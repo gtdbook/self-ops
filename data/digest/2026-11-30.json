@@ -1,0 +1,641 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T02:49:47.464506+08:00",
+ "sources": {
+  "blog_rss": {
+   "title": "博客与技术媒体",
+   "emoji": "📰",
+   "errors": [],
+   "items": [
+    {
+     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+     "url": "https://huggingface.co/blog/video-trainium3",
+     "meta": "Hugging Face · 2026-11-27",
+     "summary": "",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Where scientists draw the line on AI agents",
+     "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+     "meta": "Hugging Face · 2026-11-25",
+     "summary": "",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Guilty: Huawei faces steep penalties for stealing T-Mobile, Cisco trade secrets",
+     "url": "https://arstechnica.com/tech-policy/2026/11/jury-convicts-huawei-of-stealing-us-trade-secrets-evading-iran-sanctions/",
+     "meta": "Ars Technica · 2026-11-25",
+     "summary": "Huawei didn’t try very hard to hide thefts of US trade secrets, DOJ says.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
+     "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+     "meta": "TechCrunch AI · 2026-11-25",
+     "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Introducing ChatGPT for Sales",
+     "url": "https://openai.com/index/introducing-chatgpt-for-sales",
+     "meta": "OpenAI · 2026-11-17",
+     "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Gondola doubles revenue as its team builds more with Codex",
+     "url": "https://openai.com/business/customer-stories/gondola",
+     "meta": "OpenAI · 2026-11-12",
+     "summary": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+     "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+     "meta": "Google AI Blog · 2026-11-10",
+     "summary": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+     "url": "https://openai.com/index/singapore-airlines-travel-work",
+     "meta": "OpenAI · 2026-11-10",
+     "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+     "url": "https://openai.com/index/cogent-security",
+     "meta": "OpenAI · 2026-11-10",
+     "summary": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+     "url": "https://openai.com/index/control-room",
+     "meta": "OpenAI · 2026-11-09",
+     "summary": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+     "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+     "meta": "Hugging Face · 2026-11-06",
+     "summary": "",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
+     "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
+     "meta": "OpenAI · 2026-11-03",
+     "summary": "Jill Hazelbaker will join OpenAI as Chief Corporate Affairs Officer, leading the company’s global communications and corporate positioning.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "LifeVal",
+     "url": "https://openai.com/index/lifeval",
+     "meta": "OpenAI · 2026-11-02",
+     "summary": "Introducing LifeVal, a benchmark measuring how well AI helps people complete everyday tasks, from finding childcare to managing finances and government paperwork.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Making it easier for websites to express AI training preferences",
+     "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
+     "meta": "OpenAI · 2026-10-30",
+     "summary": "OpenAI will honor a shared robots.txt signal to help website operators communicate their AI training preferences to participating providers.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Evernote turns AI-driven discovery into paid subscriptions",
+     "url": "https://openai.com/ads/customers/evernote",
+     "meta": "OpenAI · 2026-10-28",
+     "summary": "Evernote used ChatGPT Ads to introduce its note-taking app to people working with AI. The team tracked how often free trials led to paid subscriptions.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    }
+   ]
+  },
+  "cn_rss": {
+   "title": "中文技术圈",
+   "emoji": "🏮",
+   "errors": [],
+   "items": [
+    {
+     "title": "[分享创造] IBM Plex Sans SC 字体对比和介绍（github 网页端进行字体对比）",
+     "url": "https://www.v2ex.com/t/1260784#reply0",
+     "meta": "V2EX · 2026-11-29",
+     "summary": "中文黑体对比 · Chinese Sans Comparison 一个单文件网页，用来并排对比四款常见的中文黑体： Noto Sans SC · IBM Plex Sans SC · 苹方 PingFang SC · 微软雅黑 Microsoft YaHei 在输入框里打字，四个展示框会同步显示同一段文字，方便直接看出字形、字面大小、标点位置和中英混排的差别。 使用方法 在线打开 ：开启 GitH",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[Apple] 通过不同 app 开卡上海交通卡区别",
+     "url": "https://www.v2ex.com/t/1260783#reply1",
+     "meta": "V2EX · 2026-11-29",
+     "summary": "Apple 钱包，支付宝，上海交通卡 app 开卡后只能去上海交通卡 app 退卡嘛？至少通过支付宝开卡的是这样的 通过上海交通卡 app/Apple 钱包开卡后可以在支付宝设置自动设置吗？已知通过上海交通卡 app 开卡后可以在支付宝绑定自动充值",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 做了一个藏在 MacBook 刘海里的实时系统监控 NotchPulse（0.1% CPU，¥29 买断不订阅）",
+     "url": "https://www.v2ex.com/t/1260782#reply0",
+     "meta": "V2EX · 2026-11-29",
+     "summary": "前两天在 M3 Pro 上跑本地模型，两次内存悄悄爆掉被系统直接杀进程，才发现自己平时根本没开着活动监视器盯内存压力和 Swap。 市面上的监控工具要么塞满本来就紧缺的刘海屏菜单栏、要么按年订阅，干脆自己用纯 SwiftUI + Darwin/Mach 原生接口写了一个藏在物理刘海里的实时监控： NotchPulse 。 特点很克制： 收起态贴在刘海两侧 ：平时只显示 CPU % 和 MEM % ",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] facebook-mod/muse-scripts 让 ai 管群，muse bot 先出报告，你点头才动手",
+     "url": "https://www.v2ex.com/t/1260781#reply0",
+     "meta": "V2EX · 2026-11-29",
+     "summary": "我把自己的 muse bot 用来管 facebook 租房群的脚本开源了，别的群管理员只要有 muse bot 也能试试 它通过 facebook-cli 扫描群里的待审核帖子和垃圾帖队列，找出重复发帖的人和已经有帖子的人，写一份报告，它自己不会处理任何帖子 用法是让你的 muse bot 照着仓库里的安装文档来设置，那份文档就是写给 bot 看的，你把 config.example.json ",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 让 AI agent 远程控制另一台电脑：RockDesk，一句话把活派到你的电脑、服务器和开发板",
+     "url": "https://www.v2ex.com/t/1260780#reply0",
+     "meta": "V2EX · 2026-11-29",
+     "summary": "AI agent 操作远程电脑，可以用 RockDesk：为 AI agent 而生的远程控制（AI-native remote control）。 它是面向 AI agent 使用开发的：终端、传文件、挂目录、屏幕鼠标键盘、端口和串口 / USB 转发都做成了 skill，同时也是一个 MCP 服务（ rds mcp ，18 个工具）。Claude Code、Codex 这类 agent 的 h",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 烧掉 $10,000 的 Token，我终于造出了自己理想中的 Mac 效率工具（开源）",
+     "url": "https://www.v2ex.com/t/1260779#reply2",
+     "meta": "V2EX · 2026-11-29",
+     "summary": "大家好，之前在 V2EX 发过我做的开源 macOS 语音输入小工具 Typeflux。 距离上一个版本 0.4.0 差不多有三四个月没动静了。这期间我经历了 从独立开发到重回职场，再到重新回归独立开发 的一番周折——习惯了独立开发以后，发现自己真的很难再适应职场生活。重新回来折腾了一阵之后，我最终决定静下心来，把 Typeflux 重新好好改造一下。 于是过去这一个月，我闭关干了一件几乎等于“重",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[推广] 自荐 MAGI-2：在浏览器里做 4–30 秒、带同步声音的 1080p 短片（独立运营，与 Sand.ai 无隶属）",
+     "url": "https://www.v2ex.com/t/1260778#reply0",
+     "meta": "V2EX · 2026-11-29",
+     "summary": "大家好，自荐一下我们做的 MAGI-2 AI Video Generator。 这是一个浏览器里的 AI 视频工作室，用来生成 4–30 秒、1080p、25fps 的短片，并且带同步对白、音效和环境声，导出无水印 MP4。 可以从这几种方式开始： 文本提示词（Text to Video） 用一张图生成视频，也可以加结束帧（Image to Video） 用图片、视频或音频作为参考，引导画面和声音",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[程序员] XXL-AI v1.8.0 发布｜AI 应用开发平台（可观测、定时任务、长期记忆强化）",
+     "url": "https://www.v2ex.com/t/1260777#reply0",
+     "meta": "V2EX · 2026-11-29",
+     "summary": "Release Notes [本地版（Desk 桌面端）] 1、[观测] 可观测性增强：观测面板 新增「会话信息」Tab，集中展示会话设置、会话统计、Token 用量、上下文已用及会话摘要等；会话观测面板同时支持观测会话消息与模型通讯，便于调试和优化 Agent 行为； 2、[交互] 会话输入框调整：人机模式选项隐藏，非定时任务场景默认开启，降低用户操作/理解复杂度； 3、[Harness] Ha",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[问与答] gpt 我感觉降智真的很严重",
+     "url": "https://www.v2ex.com/t/1260776#reply4",
+     "meta": "V2EX · 2026-11-29",
+     "summary": "是我的号/vpn 被标记了吗？我都用的 astra exhigh 说 2 个我这一周最明显感觉降智的： 真的不说人话，类似的任务我让 gemini 说的就很清楚，我也能懂。而且总是干一半和我说遇到的问题，但是我的 prompt 就是让他解决这个问题 让他用了几次 computer use, 都配置好的，他肯定能用的。以前他都能自己用的，而且都是后台操作，chrome 会弹出 \"chatgpt 已经",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[Google] 拿鞭子狠狠抽 Gemini.app",
+     "url": "https://www.v2ex.com/t/1260774#reply1",
+     "meta": "V2EX · 2026-11-29",
+     "summary": "众所周知，咕噜咕噜的 Agy 额度和 Gemini 额度是分家的。 而 Gemini 由于只是个 chatbot，实用性没有 Agy 高，所以大家的 Gemini 都在吃灰吧。 然而！Gemini for mac（Gemini.app）的 Task 模式能够执行命令、访问本地文件，实际上已经是一个很简单的 agent 了！ 而阻碍我们猛蹬 Gemini.app 的点在于： 没有 Auto 模式，基",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 宝塔推出了全新 SSH 客户端，想听听大家的建议",
+     "url": "https://www.v2ex.com/t/1260773#reply3",
+     "meta": "V2EX · 2026-11-29",
+     "summary": "近期宝塔上线了一个新产品：宝塔 AI 终端。 我们尝试将 SSH、SFTP、本地终端及 AI Agent 整合到同一个工作区，减少开发与运维过程中在不同工具之间切换的成本。 目前已经实现的功能包括： SSH 多主机管理、多会话及终端分屏； SFTP 可视化文件管理； 基于主机上下文的 AI 辅助排障； 自定义模型 API； Claude Code、Codex、CodeBuddy 集成； 主流 SS",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 跟风做了一款无脑上头但很考验反应的小游戏：无限堆叠",
+     "url": "https://www.v2ex.com/t/1260772#reply0",
+     "meta": "V2EX · 2026-11-29",
+     "summary": "最近 AI 做游戏热度太高了，跟风做了一款小游戏： 无限堆叠 。 无脑上头操作但很考验反应，适合无聊的时候来一局： 一指操作，堆叠小游戏，看准移动方块的位置点击落下，重叠部分保留，偏差会被削掉。最后看你能撑多久！ 游戏已经上架微信小程序和 taptap（夸一下 taptap 对于 AI 开发的友好），欢迎体验和玩耍～ taptap 访问： https://www.taptap.cn/app/110",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[酷工作] 咨询下，新加坡雇主发工资，通过什么比较好",
+     "url": "https://www.v2ex.com/t/1260771#reply2",
+     "meta": "V2EX · 2026-11-29",
+     "summary": "",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 做了个 Chrome 扩展：给标签页音频加实时双语字幕（中日韩英可在本地识别）",
+     "url": "https://www.v2ex.com/t/1260770#reply0",
+     "meta": "V2EX · 2026-11-29",
+     "summary": "披露：我在 Rockhammer Labs 参与开发 Lingather Live，是产品的 maker，不是无关第三方评测。 Lingather Live 是一个 Chrome 扩展：在已经打开的标签页里播放视频、直播、讲座、播客或会议，就可以加上实时双语字幕。不需要邀请会议机器人，也不需要上传完整视频。 Asian mode 在所需模型准备好后，在设备上进行语音识别和翻译，不会上传原始音频。语",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[问与答] 曝光无良 ChatGPT 代充平台明月 Plus，充了 ChatGPT Pro 用了两天账号就掉了会员，随之账号被封。",
+     "url": "https://www.v2ex.com/t/1260768#reply3",
+     "meta": "V2EX · 2026-11-29",
+     "summary": "我就是用来做公司的 PPt，做策划，没有做任何违法违规的事情，这个平台真黑，Pro 卖 850，掉会员封号都让我遇到了，找他们客服让退款，也不退。骂了一句骗子把我拉黑了。十分怀疑他们用的是黑卡，或者是盗刷的卡。",
+     "reason": null,
+     "origin_source": "cn_rss"
+    }
+   ]
+  },
+  "github_search": {
+   "title": "GitHub 新星榜",
+   "emoji": "🚀",
+   "errors": [],
+   "items": [
+    {
+     "title": "Marvisak/VIctory",
+     "url": "https://github.com/Marvisak/VIctory",
+     "meta": "⭐ 14334 · Rust",
+     "summary": "An attempt at running GTA VI on PC",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "trustno1-coder/VIctory-NVIDIA",
+     "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+     "meta": "⭐ 8815 · Rust",
+     "summary": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats pan",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "alesha-pro/llm.asm",
+     "url": "https://github.com/alesha-pro/llm.asm",
+     "meta": "⭐ 3570 · Assembly",
+     "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "ProjectLeonida/mandy",
+     "url": "https://github.com/ProjectLeonida/mandy",
+     "meta": "⭐ 3496 · Python",
+     "summary": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "nexu-io/opengame",
+     "url": "https://github.com/nexu-io/opengame",
+     "meta": "⭐ 3404 · TypeScript",
+     "summary": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "fxceless/victory-fork",
+     "url": "https://github.com/fxceless/victory-fork",
+     "meta": "⭐ 3402 · Rust",
+     "summary": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "Reukix/Reloc",
+     "url": "https://github.com/Reukix/Reloc",
+     "meta": "⭐ 3177 · Swift",
+     "summary": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "DeadInternetStudios/100x-engineer-skill",
+     "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+     "meta": "⭐ 2225 · JavaScript",
+     "summary": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "Leaf82770/windows-mica-backdrop-customizer",
+     "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+     "meta": "⭐ 1813 · C#",
+     "summary": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "quartzdev666/windows-pdf-editor",
+     "url": "https://github.com/quartzdev666/windows-pdf-editor",
+     "meta": "⭐ 1784 · Python",
+     "summary": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "Codelab781/windows-clipboard-sync-manager",
+     "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+     "meta": "⭐ 1742 · C#",
+     "summary": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "gary23w/f-ck_data_brokers",
+     "url": "https://github.com/gary23w/f-ck_data_brokers",
+     "meta": "⭐ 1722 · Python",
+     "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "ZigZagBoi1/ScarlettPort",
+     "url": "https://github.com/ZigZagBoi1/ScarlettPort",
+     "meta": "⭐ 1702 · Rust",
+     "summary": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "hollow-445/windows-keyboard-manager",
+     "url": "https://github.com/hollow-445/windows-keyboard-manager",
+     "meta": "⭐ 1673 · Haskell",
+     "summary": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "Quill400/windows-image-viewer",
+     "url": "https://github.com/Quill400/windows-image-viewer",
+     "meta": "⭐ 1632 · C++",
+     "summary": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+     "reason": null,
+     "origin_source": "github_search"
+    }
+   ]
+  },
+  "hackernews": {
+   "title": "Hacker News 热榜",
+   "emoji": "💬",
+   "errors": [],
+   "items": [
+    {
+     "title": "Show HN: I made a tiny live replica of SFO",
+     "url": "https://tinysfo.com/",
+     "meta": "⭐ 550 · 💬 167",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+     "meta": "⭐ 497 · 💬 242",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Attention Kmart shoppers – music played over the store PA",
+     "url": "https://www.attentionshoppers.net/",
+     "meta": "⭐ 446 · 💬 131",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Your family should have a shared two-factor authentication code",
+     "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+     "meta": "⭐ 230 · 💬 73",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+     "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+     "meta": "⭐ 115 · 💬 28",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+     "url": "https://arxiv.org/abs/2609.37693",
+     "meta": "⭐ 192 · 💬 56",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "The Math Behind Counter-Strike Surfing",
+     "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+     "meta": "⭐ 148 · 💬 22",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Borland's DOS compilers, rebuilt from their own binaries",
+     "url": "https://github.com/abedegno/borland-reborn",
+     "meta": "⭐ 147 · 💬 54",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Get a Cable Modem Go to Jail (1999)",
+     "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+     "meta": "⭐ 141 · 💬 69",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Disk Utility needs loving care and attention",
+     "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+     "meta": "⭐ 135 · 💬 89",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+     "url": "https://akkartik.name/post/straumli",
+     "meta": "⭐ 108 · 💬 59",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "An exhaustive review of design tool hover areas",
+     "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+     "meta": "⭐ 107 · 💬 11",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "\"This message has been on the screen for almost two hours now.\"",
+     "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+     "meta": "⭐ 107 · 💬 74",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+     "url": "https://arxiv.org/abs/2611.27425",
+     "meta": "⭐ 100 · 💬 39",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "If you want failover to work well, use it often",
+     "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+     "meta": "⭐ 86 · 💬 17",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    }
+   ]
+  },
+  "producthunt": {
+   "title": "Product Hunt 新品",
+   "emoji": "🎯",
+   "errors": [],
+   "items": [
+    {
+     "title": "Pushary Calls",
+     "url": "https://www.producthunt.com/products/pushary",
+     "meta": "Product Hunt · 2026-11-22",
+     "summary": "Miss your AI agent’s ping? Pushary calls you.",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "ro",
+     "url": "https://www.producthunt.com/products/ro",
+     "meta": "Product Hunt · 2026-11-22",
+     "summary": "I won't bother you",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Claude-Mem Cloud Sync",
+     "url": "https://www.producthunt.com/products/claude-mem",
+     "meta": "Product Hunt · 2026-11-26",
+     "summary": "Switch devices. Keep your AI agents' memory.",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "airoom",
+     "url": "https://www.producthunt.com/products/airoom",
+     "meta": "Product Hunt · 2026-11-25",
+     "summary": "An open-source control room for your Claude Code agents",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Tano",
+     "url": "https://www.producthunt.com/products/tano",
+     "meta": "Product Hunt · 2026-11-22",
+     "summary": "Korean vocabulary app that skips the words you know",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "DeskVac",
+     "url": "https://www.producthunt.com/products/deskvac",
+     "meta": "Product Hunt · 2026-11-25",
+     "summary": "A robot vacuum that tidies your Mac desktop",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Nashra",
+     "url": "https://www.producthunt.com/products/nashra-turn-followers-into-clients",
+     "meta": "Product Hunt · 2026-10-18",
+     "summary": "A Hub to productize your expertise",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "AdsGroom",
+     "url": "https://www.producthunt.com/products/adsgroom",
+     "meta": "Product Hunt · 2026-11-18",
+     "summary": "Launch Meta & Google Search Ads with AI",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "RetainIQ",
+     "url": "https://www.producthunt.com/products/retainiq-2",
+     "meta": "Product Hunt · 2026-11-14",
+     "summary": "Know which customers need attention, why & what to do next",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Bento",
+     "url": "https://www.producthunt.com/products/bento-11",
+     "meta": "Product Hunt · 2026-11-25",
+     "summary": "Runnable lessons and interactive maps of GitHub repos",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "OpenChat",
+     "url": "https://www.producthunt.com/products/openchat-5",
+     "meta": "Product Hunt · 2026-11-25",
+     "summary": "Open-source live chat in your own Cloudflare account",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Woomool",
+     "url": "https://www.producthunt.com/products/woomool",
+     "meta": "Product Hunt · 2026-11-27",
+     "summary": "AI Canvas where thinking becomes tangible",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Stacktrace",
+     "url": "https://www.producthunt.com/products/stacktrace",
+     "meta": "Product Hunt · 2026-11-27",
+     "summary": "Real-time steering and guardrails for AI agents",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Earth Now",
+     "url": "https://www.producthunt.com/products/earth-now",
+     "meta": "Product Hunt · 2026-11-13",
+     "summary": "The real Earth, right now, as your Mac's wallpaper",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Contral",
+     "url": "https://www.producthunt.com/products/contral",
+     "meta": "Product Hunt · 2026-11-26",
+     "summary": "The AI coding agent that checks its work and teaches you",
+     "reason": null,
+     "origin_source": "producthunt"
+    }
+   ]
+  }
+ }
+}
