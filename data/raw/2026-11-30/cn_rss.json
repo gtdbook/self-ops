@@ -1,7 +1,7 @@
 {
  "source": "cn_rss",
- "updated_at": "2026-11-30T02:49:47.199019+08:00",
- "count": 148,
+ "updated_at": "2026-11-30T03:54:57.550463+08:00",
+ "count": 151,
  "items": [
   {
    "id": "rss-001a5b4c963eceef",
@@ -310,6 +310,15 @@
    "summary": "linyaps-agents （如意玲珑打包 Agents）是一组把 Linux 软件包迁移到玲珑格式的 Agents，三段组成一条流水线： linyaps-app-packaging-script-generator：把 deb、AppImage、tar 转成玲珑构建工程； debian-rules-to-linyaps-rules：把 Debian 源码构建规则翻译成玲珑规则； linyaps-packaging-scripts-r"
   },
   {
+   "id": "rss-3a86fa7d24ae6cb8",
+   "title": "[NAS] [血的教训] NAS 挂 M-Team 馒头一定要关掉 docker 镜像自动更新",
+   "url": "https://www.v2ex.com/t/1260787#reply1",
+   "feed_name": "V2EX",
+   "published": "2026-11-29T19:05:09Z",
+   "published_iso": "2026-11-29T19:05:09+00:00",
+   "summary": "今天晚上兴冲冲打开电脑，刚准备下一点电影来品鉴，结果一登陆: 你的账号已被禁用 吓得我心都凉了半截，赶紧一查封禁记录： 我百思不得其解，难道 ghcr.io/linuxserver/qbittorrent 不给用吗？ 在群友点拨之后我才发现，馒头针对不同系统的允许客户端列表竟然是不一样的！ 在 Windows 和 Mac 上， 5.3.0 已经允许了，但是 Linux 上并不允许！ 我之前一直用的 latest tag，有时候在 NAS"
+  },
+  {
    "id": "rss-3ad2c7108054a815",
    "title": "LibreOffice 收紧 AI 辅助代码贡献政策",
    "url": "https://www.oschina.net/news/503810/libreoffice-restricts-llm-use-development",
@@ -515,6 +524,15 @@
    "published": "Thu, 26 Nov 2026 08:56:18 +0800",
    "published_iso": "2026-11-26T00:56:18+00:00",
    "summary": "本次qData 数据中台专业版 v3.0.2版本围绕数据集成、运行实例管理和项目类目管理进行升级，新增离线同步、实时同步功能，优化整库同步配置流程，并完善三类同步任务的运行管理能力。 一、离线同步：完善数据读取、写入与任务调度 本次版本新增离线同步功能，将任务配置、输入、输出、字段映射和运行管理整合为五步配置流..."
+  },
+  {
+   "id": "rss-67f3b8455cd45ed9",
+   "title": "[分享创造] 做了个 Krillion 每日答题攻略站，可以看提示，也能查自己的答案值几分",
+   "url": "https://www.v2ex.com/t/1260786#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-11-29T19:01:05Z",
+   "published_iso": "2026-11-29T19:01:05+00:00",
+   "summary": "“说出一种智能手机能替代的设备。”你第一个想到的是什么？如果猜同一个答案的人越少，得分就越高，你会换一个吗？ 这是英文答题游戏 Krillion 第 137 期里的一道题。它每天出 7 道开放题，有意思的地方是，同一道题可以有很多正确答案。玩完之后，我总想知道，刚才犹豫了一下没填的那个词，到底能拿几分？ 我做了个英文攻略站 Krillion Questions Today 。想自己猜，可以直接进 Hints 看线索，避开首页的答案汇总。"
   },
   {
    "id": "rss-6973eeb03df0155d",
@@ -1262,6 +1280,15 @@
    "published": "2026-11-29T16:26:28Z",
    "published_iso": "2026-11-29T16:26:28+00:00",
    "summary": "大家好，自荐一下我们做的 MAGI-2 AI Video Generator。 这是一个浏览器里的 AI 视频工作室，用来生成 4–30 秒、1080p、25fps 的短片，并且带同步对白、音效和环境声，导出无水印 MP4。 可以从这几种方式开始： 文本提示词（Text to Video） 用一张图生成视频，也可以加结束帧（Image to Video） 用图片、视频或音频作为参考，引导画面和声音（Reference to Video）"
+  },
+  {
+   "id": "rss-ef522b99fa8a6c0b",
+   "title": "[问与答] gpt 我感觉降智真的很严重",
+   "url": "https://www.v2ex.com/t/1260776#reply5",
+   "feed_name": "V2EX",
+   "published": "2026-11-29T16:11:07Z",
+   "published_iso": "2026-11-29T16:11:07+00:00",
+   "summary": "是我的号/vpn 被标记了吗？我都用的 astra exhigh 说 2 个我这一周最明显感觉降智的： 真的不说人话，类似的任务我让 gemini 说的就很清楚，我也能懂。而且总是干一半和我说遇到的问题，但是我的 prompt 就是让他解决这个问题 让他用了几次 computer use, 都配置好的，他肯定能用的。以前他都能自己用的，而且都是后台操作，chrome 会弹出 \"chatgpt 已经开始调试此浏览器\"。但是现在，他每次一上"
   },
   {
    "id": "rss-f0d7a6781624fc6f",
