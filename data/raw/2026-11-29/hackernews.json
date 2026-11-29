@@ -1,8 +1,24 @@
 {
  "source": "hackernews",
- "updated_at": "2026-11-29T10:47:50.633115+08:00",
- "count": 38,
+ "updated_at": "2026-11-29T19:29:05.082456+08:00",
+ "count": 53,
  "items": [
+  {
+   "id": "hn-50629853",
+   "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+   "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+   "hn_url": "https://news.ycombinator.com/item?id=50629853",
+   "score": 62,
+   "comments": 41,
+   "author": "speckx",
+   "time_iso": "2026-11-24T15:43:52+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 62
+    }
+   ]
+  },
   {
    "id": "hn-50632052",
    "title": "Loom seamlessly combines weaving, knitting and braiding",
@@ -16,6 +32,22 @@
     {
      "t": "2026-11-29T05:31:32.232266+08:00",
      "score": 262
+    }
+   ]
+  },
+  {
+   "id": "hn-50636799",
+   "title": "The Rise of Low Precision Floating Point",
+   "url": "https://arxiv.org/abs/2611.00301",
+   "hn_url": "https://news.ycombinator.com/item?id=50636799",
+   "score": 45,
+   "comments": 9,
+   "author": "matt_d",
+   "time_iso": "2026-11-25T00:17:54+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 45
     }
    ]
   },
@@ -44,14 +76,18 @@
    "title": "Optimizing Rustc's next trait solver",
    "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
    "hn_url": "https://news.ycombinator.com/item?id=50641990",
-   "score": 3,
-   "comments": 0,
+   "score": 143,
+   "comments": 12,
    "author": "g0xA52A2A",
    "time_iso": "2026-11-25T13:23:58+00:00",
    "history": [
     {
      "t": "2026-11-29T10:47:50.633115+08:00",
      "score": 3
+    },
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 143
     }
    ]
   },
@@ -104,6 +140,54 @@
    ]
   },
   {
+   "id": "hn-50644839",
+   "title": "The Engineering of Smartphone Cameras",
+   "url": "https://www.pencilofrays.com/smartphone-lens/",
+   "hn_url": "https://news.ycombinator.com/item?id=50644839",
+   "score": 50,
+   "comments": 24,
+   "author": "nbernard",
+   "time_iso": "2026-11-25T17:20:14+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 50
+    }
+   ]
+  },
+  {
+   "id": "hn-50645860",
+   "title": "Decoding the Sound of Golf Club Tags",
+   "url": "https://ossgolf.com/posts/osstaglab/",
+   "hn_url": "https://news.ycombinator.com/item?id=50645860",
+   "score": 11,
+   "comments": 3,
+   "author": "hdz",
+   "time_iso": "2026-11-25T18:46:54+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 11
+    }
+   ]
+  },
+  {
+   "id": "hn-50646798",
+   "title": "Guitar Hero, but for Hand Bells",
+   "url": "https://dingdonghero.com",
+   "hn_url": "https://news.ycombinator.com/item?id=50646798",
+   "score": 42,
+   "comments": 7,
+   "author": "devbytes",
+   "time_iso": "2026-11-25T20:05:04+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 42
+    }
+   ]
+  },
+  {
    "id": "hn-50647801",
    "title": "Rødhals Man: a life at the end of the Mesolithic world",
    "url": "https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13",
@@ -116,6 +200,38 @@
     {
      "t": "2026-11-29T05:31:32.232266+08:00",
      "score": 11
+    }
+   ]
+  },
+  {
+   "id": "hn-50651289",
+   "title": "Doug Lea's Malloc",
+   "url": "https://gee.cs.oswego.edu/dl/html/malloc.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50651289",
+   "score": 41,
+   "comments": 19,
+   "author": "grep_it",
+   "time_iso": "2026-11-26T04:07:44+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 41
+    }
+   ]
+  },
+  {
+   "id": "hn-50652028",
+   "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+   "url": "https://akkartik.name/post/straumli",
+   "hn_url": "https://news.ycombinator.com/item?id=50652028",
+   "score": 9,
+   "comments": 1,
+   "author": "akkartik",
+   "time_iso": "2026-11-26T06:08:18+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 9
     }
    ]
   },
@@ -140,14 +256,18 @@
    "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
    "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
    "hn_url": "https://news.ycombinator.com/item?id=50658063",
-   "score": 61,
-   "comments": 5,
+   "score": 114,
+   "comments": 32,
    "author": "rgoomar",
    "time_iso": "2026-11-26T18:25:21+00:00",
    "history": [
     {
      "t": "2026-11-29T10:47:50.633115+08:00",
      "score": 61
+    },
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 114
     }
    ]
   },
@@ -280,8 +400,8 @@
    "title": "Audible removes download option for purchased audiobooks",
    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
    "hn_url": "https://news.ycombinator.com/item?id=50676723",
-   "score": 1145,
-   "comments": 443,
+   "score": 1354,
+   "comments": 507,
    "author": "DeepLogin",
    "time_iso": "2026-11-28T11:51:27+00:00",
    "history": [
@@ -292,6 +412,10 @@
     {
      "t": "2026-11-29T10:47:50.633115+08:00",
      "score": 1145
+    },
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 1354
     }
    ]
   },
@@ -352,8 +476,8 @@
    "title": "Silently degrading the model's capabilities is sabotage",
    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
    "hn_url": "https://news.ycombinator.com/item?id=50678901",
-   "score": 667,
-   "comments": 277,
+   "score": 862,
+   "comments": 351,
    "author": "tosh",
    "time_iso": "2026-11-28T15:55:54+00:00",
    "history": [
@@ -364,6 +488,10 @@
     {
      "t": "2026-11-29T10:47:50.633115+08:00",
      "score": 667
+    },
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 862
     }
    ]
   },
@@ -372,8 +500,8 @@
    "title": "Computer Disease (2020)",
    "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
    "hn_url": "https://news.ycombinator.com/item?id=50679708",
-   "score": 205,
-   "comments": 78,
+   "score": 243,
+   "comments": 97,
    "author": "jvanderbot",
    "time_iso": "2026-11-28T17:12:25+00:00",
    "history": [
@@ -384,6 +512,10 @@
     {
      "t": "2026-11-29T10:47:50.633115+08:00",
      "score": 205
+    },
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 243
     }
    ]
   },
@@ -496,8 +628,8 @@
    "title": "Gmail \"Send as\" ends January 2027",
    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
    "hn_url": "https://news.ycombinator.com/item?id=50681509",
-   "score": 293,
-   "comments": 189,
+   "score": 458,
+   "comments": 244,
    "author": "tombakerbuilds",
    "time_iso": "2026-11-28T20:07:37+00:00",
    "history": [
@@ -508,6 +640,10 @@
     {
      "t": "2026-11-29T10:47:50.633115+08:00",
      "score": 293
+    },
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 458
     }
    ]
   },
@@ -516,8 +652,8 @@
    "title": "Show HN: I made a tiny live replica of SFO",
    "url": "https://tinysfo.com/",
    "hn_url": "https://news.ycombinator.com/item?id=50681616",
-   "score": 316,
-   "comments": 107,
+   "score": 482,
+   "comments": 143,
    "author": "eiiot",
    "time_iso": "2026-11-28T20:19:37+00:00",
    "history": [
@@ -528,6 +664,10 @@
     {
      "t": "2026-11-29T10:47:50.633115+08:00",
      "score": 316
+    },
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 482
     }
    ]
   },
@@ -568,14 +708,18 @@
    "title": "The importance of understanding what the fuck is going on",
    "url": "https://blog.jsbarretto.com/post/understanding",
    "hn_url": "https://news.ycombinator.com/item?id=50682381",
-   "score": 119,
-   "comments": 61,
+   "score": 431,
+   "comments": 300,
    "author": "notfried",
    "time_iso": "2026-11-28T21:41:36+00:00",
    "history": [
     {
      "t": "2026-11-29T10:47:50.633115+08:00",
      "score": 119
+    },
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 431
     }
    ]
   },
@@ -600,14 +744,18 @@
    "title": "PocketBase has moved off GitHub",
    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
    "hn_url": "https://news.ycombinator.com/item?id=50682659",
-   "score": 201,
-   "comments": 88,
+   "score": 338,
+   "comments": 154,
    "author": "p2detar",
    "time_iso": "2026-11-28T22:12:15+00:00",
    "history": [
     {
      "t": "2026-11-29T10:47:50.633115+08:00",
      "score": 201
+    },
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 338
     }
    ]
   },
@@ -632,14 +780,18 @@
    "title": "Lua as a Query Language",
    "url": "https://remy.wang/blog/lua-ql.html",
    "hn_url": "https://news.ycombinator.com/item?id=50683565",
-   "score": 29,
-   "comments": 7,
+   "score": 82,
+   "comments": 17,
    "author": "remywang",
    "time_iso": "2026-11-29T00:09:06+00:00",
    "history": [
     {
      "t": "2026-11-29T10:47:50.633115+08:00",
      "score": 29
+    },
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 82
     }
    ]
   },
@@ -656,6 +808,134 @@
     {
      "t": "2026-11-29T10:47:50.633115+08:00",
      "score": 35
+    }
+   ]
+  },
+  {
+   "id": "hn-50683972",
+   "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+   "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+   "hn_url": "https://news.ycombinator.com/item?id=50683972",
+   "score": 156,
+   "comments": 54,
+   "author": "xadz",
+   "time_iso": "2026-11-29T01:14:32+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 156
+    }
+   ]
+  },
+  {
+   "id": "hn-50684400",
+   "title": "Attention Kmart shoppers – music played over the store PA",
+   "url": "https://www.attentionshoppers.net/",
+   "hn_url": "https://news.ycombinator.com/item?id=50684400",
+   "score": 321,
+   "comments": 84,
+   "author": "ChrisArchitect",
+   "time_iso": "2026-11-29T02:24:23+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 321
+    }
+   ]
+  },
+  {
+   "id": "hn-50684792",
+   "title": "Hacker Laws",
+   "url": "https://github.com/dwmkerr/hacker-laws",
+   "hn_url": "https://news.ycombinator.com/item?id=50684792",
+   "score": 57,
+   "comments": 9,
+   "author": "Olshansky",
+   "time_iso": "2026-11-29T03:42:13+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 57
+    }
+   ]
+  },
+  {
+   "id": "hn-50685105",
+   "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+   "url": "https://github.com/petabyt/clanker-rkqemu",
+   "hn_url": "https://news.ycombinator.com/item?id=50685105",
+   "score": 36,
+   "comments": 11,
+   "author": "petabyt",
+   "time_iso": "2026-11-29T04:52:21+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 36
+    }
+   ]
+  },
+  {
+   "id": "hn-50685334",
+   "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+   "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+   "hn_url": "https://news.ycombinator.com/item?id=50685334",
+   "score": 59,
+   "comments": 20,
+   "author": "xenophonf",
+   "time_iso": "2026-11-29T05:43:28+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 59
+    }
+   ]
+  },
+  {
+   "id": "hn-50685643",
+   "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+   "url": "https://arxiv.org/abs/2609.37693",
+   "hn_url": "https://news.ycombinator.com/item?id=50685643",
+   "score": 95,
+   "comments": 29,
+   "author": "peter_d_sherman",
+   "time_iso": "2026-11-29T06:58:25+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 95
+    }
+   ]
+  },
+  {
+   "id": "hn-50686078",
+   "title": "Get a Cable Modem Go to Jail (1999)",
+   "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50686078",
+   "score": 24,
+   "comments": 4,
+   "author": "romania1",
+   "time_iso": "2026-11-29T08:37:49+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 24
+    }
+   ]
+  },
+  {
+   "id": "hn-50686093",
+   "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+   "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+   "hn_url": "https://news.ycombinator.com/item?id=50686093",
+   "score": 106,
+   "comments": 59,
+   "author": "Alien1Being",
+   "time_iso": "2026-11-29T08:41:43+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T19:29:05.082456+08:00",
+     "score": 106
     }
    ]
   }

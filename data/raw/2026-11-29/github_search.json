@@ -1,6 +1,6 @@
 {
  "source": "github_search",
- "updated_at": "2026-11-29T10:47:51.483269+08:00",
+ "updated_at": "2026-11-29T19:29:05.612863+08:00",
  "count": 24,
  "items": [
   {
@@ -67,7 +67,7 @@
    "id": "gh-1468649172",
    "title": "DeadInternetStudios/100x-engineer-skill",
    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-   "stars": 1816,
+   "stars": 2070,
    "language": "JavaScript",
    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
    "created_at": "2026-11-23T11:06:07Z",
@@ -79,6 +79,10 @@
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
      "score": 1816
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
+     "score": 2070
     }
    ]
   },
@@ -93,6 +97,10 @@
    "history": [
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
+     "score": 1411
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
      "score": 1411
     }
    ]
@@ -109,6 +117,10 @@
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
      "score": 1328
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
+     "score": 1328
     }
    ]
   },
@@ -116,7 +128,7 @@
    "id": "gh-1469344551",
    "title": "Marvisak/VIctory",
    "url": "https://github.com/Marvisak/VIctory",
-   "stars": 14176,
+   "stars": 14251,
    "language": "Rust",
    "description": "An attempt at running GTA VI on PC",
    "created_at": "2026-11-23T21:47:25Z",
@@ -128,6 +140,10 @@
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
      "score": 14176
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
+     "score": 14251
     }
    ]
   },
@@ -135,7 +151,7 @@
    "id": "gh-1469441675",
    "title": "ProjectLeonida/mandy",
    "url": "https://github.com/ProjectLeonida/mandy",
-   "stars": 3291,
+   "stars": 3410,
    "language": "Python",
    "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
    "created_at": "2026-11-23T23:54:39Z",
@@ -147,6 +163,10 @@
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
      "score": 3291
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
+     "score": 3410
     }
    ]
   },
@@ -154,7 +174,7 @@
    "id": "gh-1469938415",
    "title": "ZigZagBoi1/ScarlettPort",
    "url": "https://github.com/ZigZagBoi1/ScarlettPort",
-   "stars": 1595,
+   "stars": 1648,
    "language": "Rust",
    "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
    "created_at": "2026-11-24T09:36:26Z",
@@ -166,6 +186,10 @@
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
      "score": 1595
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
+     "score": 1648
     }
    ]
   },
@@ -173,7 +197,7 @@
    "id": "gh-1470579726",
    "title": "fxceless/victory-fork",
    "url": "https://github.com/fxceless/victory-fork",
-   "stars": 3386,
+   "stars": 3393,
    "language": "Rust",
    "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
    "created_at": "2026-11-24T18:02:37Z",
@@ -185,6 +209,10 @@
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
      "score": 3386
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
+     "score": 3393
     }
    ]
   },
@@ -192,7 +220,7 @@
    "id": "gh-1471422729",
    "title": "alesha-pro/llm.asm",
    "url": "https://github.com/alesha-pro/llm.asm",
-   "stars": 3039,
+   "stars": 3350,
    "language": "Assembly",
    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "created_at": "2026-11-25T07:28:51Z",
@@ -204,6 +232,10 @@
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
      "score": 3039
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
+     "score": 3350
     }
    ]
   },
@@ -211,7 +243,7 @@
    "id": "gh-1471624301",
    "title": "nexu-io/opengame",
    "url": "https://github.com/nexu-io/opengame",
-   "stars": 3006,
+   "stars": 3205,
    "language": "TypeScript",
    "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikT",
    "created_at": "2026-11-25T10:35:45Z",
@@ -223,6 +255,10 @@
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
      "score": 3006
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
+     "score": 3205
     }
    ]
   },
@@ -230,9 +266,9 @@
    "id": "gh-1472124387",
    "title": "Reukix/Reloc",
    "url": "https://github.com/Reukix/Reloc",
-   "stars": 2717,
+   "stars": 2951,
    "language": "Swift",
-   "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+   "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
    "created_at": "2026-11-25T17:29:48Z",
    "history": [
     {
@@ -242,6 +278,10 @@
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
      "score": 2717
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
+     "score": 2951
     }
    ]
   },
@@ -249,7 +289,7 @@
    "id": "gh-1472451283",
    "title": "trustno1-coder/VIctory-NVIDIA",
    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-   "stars": 7136,
+   "stars": 7879,
    "language": "Rust",
    "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Buil",
    "created_at": "2026-11-25T23:35:29Z",
@@ -261,6 +301,10 @@
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
      "score": 7136
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
+     "score": 7879
     }
    ]
   },
@@ -268,7 +312,7 @@
    "id": "gh-1473500322",
    "title": "gary23w/f-ck_data_brokers",
    "url": "https://github.com/gary23w/f-ck_data_brokers",
-   "stars": 1396,
+   "stars": 1530,
    "language": "Python",
    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "created_at": "2026-11-26T17:53:07Z",
@@ -276,6 +320,10 @@
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
      "score": 1396
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
+     "score": 1530
     }
    ]
   },
@@ -283,7 +331,7 @@
    "id": "gh-1474578991",
    "title": "quartzdev666/windows-pdf-editor",
    "url": "https://github.com/quartzdev666/windows-pdf-editor",
-   "stars": 1772,
+   "stars": 1773,
    "language": "Python",
    "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
    "created_at": "2026-11-27T15:09:07Z",
@@ -295,6 +343,10 @@
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
      "score": 1772
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
+     "score": 1773
     }
    ]
   },
@@ -302,7 +354,7 @@
    "id": "gh-1474584825",
    "title": "flint63-code/gitdesk-windows",
    "url": "https://github.com/flint63-code/gitdesk-windows",
-   "stars": 1425,
+   "stars": 1426,
    "language": "C#",
    "description": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
    "created_at": "2026-11-27T15:14:35Z",
@@ -310,6 +362,10 @@
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
      "score": 1425
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
+     "score": 1426
     }
    ]
   },
@@ -328,6 +384,10 @@
     },
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
+     "score": 1665
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
      "score": 1665
     }
    ]
@@ -348,6 +408,10 @@
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
      "score": 1559
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
+     "score": 1559
     }
    ]
   },
@@ -366,6 +430,10 @@
     },
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
+     "score": 1800
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
      "score": 1800
     }
    ]
@@ -386,6 +454,10 @@
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
      "score": 1551
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
+     "score": 1551
     }
    ]
   },
@@ -405,6 +477,10 @@
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
      "score": 1725
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
+     "score": 1725
     }
    ]
   },
@@ -423,6 +499,10 @@
     },
     {
      "t": "2026-11-29T10:47:51.483269+08:00",
+     "score": 1620
+    },
+    {
+     "t": "2026-11-29T19:29:05.612863+08:00",
      "score": 1620
     }
    ]
