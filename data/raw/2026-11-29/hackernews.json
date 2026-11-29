@@ -1,7 +1,7 @@
 {
  "source": "hackernews",
- "updated_at": "2026-11-29T05:31:32.232266+08:00",
- "count": 25,
+ "updated_at": "2026-11-29T10:47:50.633115+08:00",
+ "count": 38,
  "items": [
   {
    "id": "hn-50632052",
@@ -24,14 +24,34 @@
    "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
    "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
    "hn_url": "https://news.ycombinator.com/item?id=50637487",
-   "score": 35,
-   "comments": 10,
+   "score": 80,
+   "comments": 30,
    "author": "zdw",
    "time_iso": "2026-11-25T02:06:32+00:00",
    "history": [
     {
      "t": "2026-11-29T05:31:32.232266+08:00",
      "score": 35
+    },
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 80
+    }
+   ]
+  },
+  {
+   "id": "hn-50641990",
+   "title": "Optimizing Rustc's next trait solver",
+   "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+   "hn_url": "https://news.ycombinator.com/item?id=50641990",
+   "score": 3,
+   "comments": 0,
+   "author": "g0xA52A2A",
+   "time_iso": "2026-11-25T13:23:58+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 3
     }
    ]
   },
@@ -48,6 +68,22 @@
     {
      "t": "2026-11-29T05:31:32.232266+08:00",
      "score": 40
+    }
+   ]
+  },
+  {
+   "id": "hn-50642567",
+   "title": "Tilapia are multi-jawed monsters",
+   "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
+   "hn_url": "https://news.ycombinator.com/item?id=50642567",
+   "score": 56,
+   "comments": 6,
+   "author": "surprisetalk",
+   "time_iso": "2026-11-25T14:20:08+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 56
     }
    ]
   },
@@ -80,6 +116,54 @@
     {
      "t": "2026-11-29T05:31:32.232266+08:00",
      "score": 11
+    }
+   ]
+  },
+  {
+   "id": "hn-50654369",
+   "title": "A World of Maps, Folded Flat",
+   "url": "https://www.chartography.net/p/a-world-of-maps-folded-flat",
+   "hn_url": "https://news.ycombinator.com/item?id=50654369",
+   "score": 8,
+   "comments": 1,
+   "author": "subaelyo",
+   "time_iso": "2026-11-26T12:01:59+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 8
+    }
+   ]
+  },
+  {
+   "id": "hn-50658063",
+   "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+   "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+   "hn_url": "https://news.ycombinator.com/item?id=50658063",
+   "score": 61,
+   "comments": 5,
+   "author": "rgoomar",
+   "time_iso": "2026-11-26T18:25:21+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 61
+    }
+   ]
+  },
+  {
+   "id": "hn-50659844",
+   "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+   "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+   "hn_url": "https://news.ycombinator.com/item?id=50659844",
+   "score": 22,
+   "comments": 2,
+   "author": "dverlaeckt80",
+   "time_iso": "2026-11-26T21:08:12+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 22
     }
    ]
   },
@@ -136,30 +220,38 @@
    "title": "Diablo II",
    "url": "https://www.filfre.net/2026/11/diablo-ii/",
    "hn_url": "https://news.ycombinator.com/item?id=50676199",
-   "score": 205,
-   "comments": 80,
+   "score": 259,
+   "comments": 98,
    "author": "doppp",
    "time_iso": "2026-11-28T09:54:19+00:00",
    "history": [
     {
      "t": "2026-11-29T05:31:32.232266+08:00",
      "score": 205
+    },
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 259
     }
    ]
   },
   {
    "id": "hn-50676390",
-   "title": "Claude Code sabotage: preliminary benchmarking",
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
    "hn_url": "https://news.ycombinator.com/item?id=50676390",
-   "score": 842,
-   "comments": 291,
+   "score": 922,
+   "comments": 359,
    "author": "abedelez",
    "time_iso": "2026-11-28T10:37:40+00:00",
    "history": [
     {
      "t": "2026-11-29T05:31:32.232266+08:00",
      "score": 842
+    },
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 922
     }
    ]
   },
@@ -168,14 +260,18 @@
    "title": "Farewell",
    "url": "https://github.com/p-e-w/heretic/issues/601",
    "hn_url": "https://news.ycombinator.com/item?id=50676672",
-   "score": 936,
-   "comments": 383,
+   "score": 1039,
+   "comments": 415,
    "author": "nolist_policy",
    "time_iso": "2026-11-28T11:42:26+00:00",
    "history": [
     {
      "t": "2026-11-29T05:31:32.232266+08:00",
      "score": 936
+    },
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 1039
     }
    ]
   },
@@ -184,14 +280,18 @@
    "title": "Audible removes download option for purchased audiobooks",
    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
    "hn_url": "https://news.ycombinator.com/item?id=50676723",
-   "score": 835,
-   "comments": 358,
+   "score": 1145,
+   "comments": 443,
    "author": "DeepLogin",
    "time_iso": "2026-11-28T11:51:27+00:00",
    "history": [
     {
      "t": "2026-11-29T05:31:32.232266+08:00",
      "score": 835
+    },
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 1145
     }
    ]
   },
@@ -200,14 +300,18 @@
    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
    "hn_url": "https://news.ycombinator.com/item?id=50676752",
-   "score": 228,
-   "comments": 68,
+   "score": 267,
+   "comments": 88,
    "author": "homarp",
    "time_iso": "2026-11-28T11:57:04+00:00",
    "history": [
     {
      "t": "2026-11-29T05:31:32.232266+08:00",
      "score": 228
+    },
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 267
     }
    ]
   },
@@ -245,17 +349,21 @@
   },
   {
    "id": "hn-50678901",
-   "title": "Silently degrading the model's capabilities IS sabotage",
+   "title": "Silently degrading the model's capabilities is sabotage",
    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
    "hn_url": "https://news.ycombinator.com/item?id=50678901",
-   "score": 419,
-   "comments": 149,
+   "score": 667,
+   "comments": 277,
    "author": "tosh",
    "time_iso": "2026-11-28T15:55:54+00:00",
    "history": [
     {
      "t": "2026-11-29T05:31:32.232266+08:00",
      "score": 419
+    },
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 667
     }
    ]
   },
@@ -264,14 +372,18 @@
    "title": "Computer Disease (2020)",
    "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
    "hn_url": "https://news.ycombinator.com/item?id=50679708",
-   "score": 149,
-   "comments": 53,
+   "score": 205,
+   "comments": 78,
    "author": "jvanderbot",
    "time_iso": "2026-11-28T17:12:25+00:00",
    "history": [
     {
      "t": "2026-11-29T05:31:32.232266+08:00",
      "score": 149
+    },
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 205
     }
    ]
   },
@@ -325,17 +437,21 @@
   },
   {
    "id": "hn-50680175",
-   "title": "5.0 Earthquake West of LA",
+   "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
    "hn_url": "https://news.ycombinator.com/item?id=50680175",
-   "score": 92,
-   "comments": 35,
+   "score": 159,
+   "comments": 96,
    "author": "dboreham",
    "time_iso": "2026-11-28T17:53:53+00:00",
    "history": [
     {
      "t": "2026-11-29T05:31:32.232266+08:00",
      "score": 92
+    },
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 159
     }
    ]
   },
@@ -360,14 +476,18 @@
    "title": "Language Modeling Is Compression [pdf]",
    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
    "hn_url": "https://news.ycombinator.com/item?id=50681474",
-   "score": 16,
-   "comments": 2,
+   "score": 77,
+   "comments": 16,
    "author": "gmays",
    "time_iso": "2026-11-28T20:03:12+00:00",
    "history": [
     {
      "t": "2026-11-29T05:31:32.232266+08:00",
      "score": 16
+    },
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 77
     }
    ]
   },
@@ -376,14 +496,18 @@
    "title": "Gmail \"Send as\" ends January 2027",
    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
    "hn_url": "https://news.ycombinator.com/item?id=50681509",
-   "score": 113,
-   "comments": 66,
+   "score": 293,
+   "comments": 189,
    "author": "tombakerbuilds",
    "time_iso": "2026-11-28T20:07:37+00:00",
    "history": [
     {
      "t": "2026-11-29T05:31:32.232266+08:00",
      "score": 113
+    },
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 293
     }
    ]
   },
@@ -392,14 +516,146 @@
    "title": "Show HN: I made a tiny live replica of SFO",
    "url": "https://tinysfo.com/",
    "hn_url": "https://news.ycombinator.com/item?id=50681616",
-   "score": 48,
-   "comments": 21,
+   "score": 316,
+   "comments": 107,
    "author": "eiiot",
    "time_iso": "2026-11-28T20:19:37+00:00",
    "history": [
     {
      "t": "2026-11-29T05:31:32.232266+08:00",
      "score": 48
+    },
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 316
+    }
+   ]
+  },
+  {
+   "id": "hn-50681878",
+   "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+   "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50681878",
+   "score": 46,
+   "comments": 22,
+   "author": "simonebrunozzi",
+   "time_iso": "2026-11-28T20:47:38+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 46
+    }
+   ]
+  },
+  {
+   "id": "hn-50682132",
+   "title": "Show HN: Archive95, an independent archive of the early web",
+   "url": "https://archive95.net/",
+   "hn_url": "https://news.ycombinator.com/item?id=50682132",
+   "score": 67,
+   "comments": 9,
+   "author": "WumboSpasm",
+   "time_iso": "2026-11-28T21:17:51+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 67
+    }
+   ]
+  },
+  {
+   "id": "hn-50682381",
+   "title": "The importance of understanding what the fuck is going on",
+   "url": "https://blog.jsbarretto.com/post/understanding",
+   "hn_url": "https://news.ycombinator.com/item?id=50682381",
+   "score": 119,
+   "comments": 61,
+   "author": "notfried",
+   "time_iso": "2026-11-28T21:41:36+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 119
+    }
+   ]
+  },
+  {
+   "id": "hn-50682432",
+   "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+   "url": "https://trost.co/venndetta/",
+   "hn_url": "https://news.ycombinator.com/item?id=50682432",
+   "score": 35,
+   "comments": 19,
+   "author": "matthewtoast",
+   "time_iso": "2026-11-28T21:47:13+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 35
+    }
+   ]
+  },
+  {
+   "id": "hn-50682659",
+   "title": "PocketBase has moved off GitHub",
+   "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+   "hn_url": "https://news.ycombinator.com/item?id=50682659",
+   "score": 201,
+   "comments": 88,
+   "author": "p2detar",
+   "time_iso": "2026-11-28T22:12:15+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 201
+    }
+   ]
+  },
+  {
+   "id": "hn-50682897",
+   "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+   "url": "https://github.com/Zabaca/peat",
+   "hn_url": "https://news.ycombinator.com/item?id=50682897",
+   "score": 43,
+   "comments": 8,
+   "author": "uptownhr",
+   "time_iso": "2026-11-28T22:39:20+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 43
+    }
+   ]
+  },
+  {
+   "id": "hn-50683565",
+   "title": "Lua as a Query Language",
+   "url": "https://remy.wang/blog/lua-ql.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50683565",
+   "score": 29,
+   "comments": 7,
+   "author": "remywang",
+   "time_iso": "2026-11-29T00:09:06+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 29
+    }
+   ]
+  },
+  {
+   "id": "hn-50683882",
+   "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
+   "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+   "hn_url": "https://news.ycombinator.com/item?id=50683882",
+   "score": 35,
+   "comments": 12,
+   "author": "vismit2000",
+   "time_iso": "2026-11-29T00:57:07+00:00",
+   "history": [
+    {
+     "t": "2026-11-29T10:47:50.633115+08:00",
+     "score": 35
     }
    ]
   }
