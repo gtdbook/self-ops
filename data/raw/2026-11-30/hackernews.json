@@ -1,21 +1,25 @@
 {
  "source": "hackernews",
- "updated_at": "2026-11-30T09:47:27.252163+08:00",
- "count": 46,
+ "updated_at": "2026-11-30T19:01:45.514287+08:00",
+ "count": 57,
  "items": [
   {
    "id": "hn-50617489",
    "title": "Mass Destruction of Weapons",
    "url": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html",
    "hn_url": "https://news.ycombinator.com/item?id=50617489",
-   "score": 20,
-   "comments": 9,
+   "score": 84,
+   "comments": 37,
    "author": "Sniffnoy",
    "time_iso": "2026-11-23T19:17:04+00:00",
    "history": [
     {
      "t": "2026-11-30T09:47:27.252163+08:00",
      "score": 20
+    },
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 84
     }
    ]
   },
@@ -128,18 +132,102 @@
    ]
   },
   {
+   "id": "hn-50670668",
+   "title": "Cloth Simulation with XBPD",
+   "url": "https://ricar.do/2026/11/26/cloth-sim.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50670668",
+   "score": 3,
+   "comments": 0,
+   "author": "ricardobeat",
+   "time_iso": "2026-11-27T19:21:54+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 3
+    }
+   ]
+  },
+  {
    "id": "hn-50671342",
    "title": "So, I rewrote my game in C3",
    "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
    "hn_url": "https://news.ycombinator.com/item?id=50671342",
-   "score": 50,
-   "comments": 6,
+   "score": 127,
+   "comments": 27,
    "author": "lerno",
    "time_iso": "2026-11-27T20:29:30+00:00",
    "history": [
     {
      "t": "2026-11-30T09:47:27.252163+08:00",
      "score": 50
+    },
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 127
+    }
+   ]
+  },
+  {
+   "id": "hn-50673082",
+   "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+   "url": "https://hyperties.org/machine/games/zork/",
+   "hn_url": "https://news.ycombinator.com/item?id=50673082",
+   "score": 52,
+   "comments": 3,
+   "author": "DonHopkins",
+   "time_iso": "2026-11-28T00:25:06+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 52
+    }
+   ]
+  },
+  {
+   "id": "hn-50673375",
+   "title": "Historic Great Lakes Bulker Departs for Boneyard",
+   "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+   "hn_url": "https://news.ycombinator.com/item?id=50673375",
+   "score": 24,
+   "comments": 5,
+   "author": "hermitdev",
+   "time_iso": "2026-11-28T01:08:30+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 24
+    }
+   ]
+  },
+  {
+   "id": "hn-50675526",
+   "title": "So, how fast is numerical computation in Lean?",
+   "url": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/",
+   "hn_url": "https://news.ycombinator.com/item?id=50675526",
+   "score": 28,
+   "comments": 2,
+   "author": "matt_d",
+   "time_iso": "2026-11-28T07:28:36+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 28
+    }
+   ]
+  },
+  {
+   "id": "hn-50676130",
+   "title": "The state of Rust allocators in 2026: stabilised",
+   "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+   "hn_url": "https://news.ycombinator.com/item?id=50676130",
+   "score": 114,
+   "comments": 30,
+   "author": "fanf2",
+   "time_iso": "2026-11-28T09:42:09+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 114
     }
    ]
   },
@@ -184,8 +272,8 @@
    "title": "\"This message has been on the screen for almost two hours now.\"",
    "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
    "hn_url": "https://news.ycombinator.com/item?id=50680841",
-   "score": 221,
-   "comments": 137,
+   "score": 287,
+   "comments": 173,
    "author": "firloop",
    "time_iso": "2026-11-28T18:57:47+00:00",
    "history": [
@@ -200,6 +288,10 @@
     {
      "t": "2026-11-30T09:47:27.252163+08:00",
      "score": 221
+    },
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 287
     }
    ]
   },
@@ -468,8 +560,8 @@
    "title": "If you want failover to work well, use it often",
    "url": "https://bencane.com/posts/2026-11-25-failover-often/",
    "hn_url": "https://news.ycombinator.com/item?id=50689816",
-   "score": 294,
-   "comments": 77,
+   "score": 428,
+   "comments": 114,
    "author": "madflojo",
    "time_iso": "2026-11-29T17:02:54+00:00",
    "history": [
@@ -484,6 +576,10 @@
     {
      "t": "2026-11-30T09:47:27.252163+08:00",
      "score": 294
+    },
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 428
     }
    ]
   },
@@ -492,8 +588,8 @@
    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
    "url": "https://arxiv.org/abs/2611.27425",
    "hn_url": "https://news.ycombinator.com/item?id=50689903",
-   "score": 192,
-   "comments": 68,
+   "score": 235,
+   "comments": 73,
    "author": "hvp1621",
    "time_iso": "2026-11-29T17:12:02+00:00",
    "history": [
@@ -508,6 +604,10 @@
     {
      "t": "2026-11-30T09:47:27.252163+08:00",
      "score": 192
+    },
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 235
     }
    ]
   },
@@ -532,8 +632,8 @@
    "title": "Nearly 2B credentials exposed in a publicly accessible database",
    "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
    "hn_url": "https://news.ycombinator.com/item?id=50690043",
-   "score": 191,
-   "comments": 93,
+   "score": 248,
+   "comments": 135,
    "author": "basilgohar",
    "time_iso": "2026-11-29T17:26:09+00:00",
    "history": [
@@ -548,6 +648,10 @@
     {
      "t": "2026-11-30T09:47:27.252163+08:00",
      "score": 191
+    },
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 248
     }
    ]
   },
@@ -576,8 +680,8 @@
    "title": "Underrated reasons to be thankful VI",
    "url": "https://dynomight.net/thanks-6/",
    "hn_url": "https://news.ycombinator.com/item?id=50690404",
-   "score": 138,
-   "comments": 42,
+   "score": 193,
+   "comments": 66,
    "author": "Curiositry",
    "time_iso": "2026-11-29T18:03:47+00:00",
    "history": [
@@ -588,6 +692,10 @@
     {
      "t": "2026-11-30T09:47:27.252163+08:00",
      "score": 138
+    },
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 193
     }
    ]
   },
@@ -616,8 +724,8 @@
    "title": "Why I can't sell you a €1 email inbox",
    "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
    "hn_url": "https://news.ycombinator.com/item?id=50690685",
-   "score": 665,
-   "comments": 321,
+   "score": 862,
+   "comments": 389,
    "author": "amaccuish",
    "time_iso": "2026-11-29T18:35:02+00:00",
    "history": [
@@ -628,6 +736,10 @@
     {
      "t": "2026-11-30T09:47:27.252163+08:00",
      "score": 665
+    },
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 862
     }
    ]
   },
@@ -668,14 +780,18 @@
    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
    "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
    "hn_url": "https://news.ycombinator.com/item?id=50691466",
-   "score": 184,
-   "comments": 120,
+   "score": 464,
+   "comments": 403,
    "author": "bifftastic",
    "time_iso": "2026-11-29T19:54:02+00:00",
    "history": [
     {
      "t": "2026-11-30T09:47:27.252163+08:00",
      "score": 184
+    },
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 464
     }
    ]
   },
@@ -700,14 +816,18 @@
    "title": "Banned from Google?",
    "url": "https://bannedfromgoogle.com/",
    "hn_url": "https://news.ycombinator.com/item?id=50693315",
-   "score": 238,
-   "comments": 114,
+   "score": 613,
+   "comments": 310,
    "author": "ondas",
    "time_iso": "2026-11-29T23:02:27+00:00",
    "history": [
     {
      "t": "2026-11-30T09:47:27.252163+08:00",
      "score": 238
+    },
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 613
     }
    ]
   },
@@ -729,17 +849,21 @@
   },
   {
    "id": "hn-50693569",
-   "title": "Post-Quantum Encryption Adoption",
+   "title": "Post-quantum encryption adoption",
    "url": "https://radar.cloudflare.com/post-quantum",
    "hn_url": "https://news.ycombinator.com/item?id=50693569",
-   "score": 62,
-   "comments": 7,
+   "score": 295,
+   "comments": 146,
    "author": "mfiguiere",
    "time_iso": "2026-11-29T23:31:48+00:00",
    "history": [
     {
      "t": "2026-11-30T09:47:27.252163+08:00",
      "score": 62
+    },
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 295
     }
    ]
   },
@@ -764,14 +888,18 @@
    "title": "Self-hosted software development factory",
    "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
    "hn_url": "https://news.ycombinator.com/item?id=50693617",
-   "score": 35,
-   "comments": 18,
+   "score": 198,
+   "comments": 94,
    "author": "ingve",
    "time_iso": "2026-11-29T23:36:19+00:00",
    "history": [
     {
      "t": "2026-11-30T09:47:27.252163+08:00",
      "score": 35
+    },
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 198
     }
    ]
   },
@@ -780,14 +908,18 @@
    "title": "Cyanobacterium can adapt to simulated Martian conditions",
    "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
    "hn_url": "https://news.ycombinator.com/item?id=50693623",
-   "score": 41,
-   "comments": 5,
+   "score": 107,
+   "comments": 32,
    "author": "hackthemack",
    "time_iso": "2026-11-29T23:36:54+00:00",
    "history": [
     {
      "t": "2026-11-30T09:47:27.252163+08:00",
      "score": 41
+    },
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 107
     }
    ]
   },
@@ -812,14 +944,34 @@
    "title": "Claude and I found a dwarf planet candidate",
    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
    "hn_url": "https://news.ycombinator.com/item?id=50693649",
-   "score": 106,
-   "comments": 49,
+   "score": 385,
+   "comments": 151,
    "author": "nhatcher",
    "time_iso": "2026-11-29T23:39:37+00:00",
    "history": [
     {
      "t": "2026-11-30T09:47:27.252163+08:00",
      "score": 106
+    },
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 385
+    }
+   ]
+  },
+  {
+   "id": "hn-50693701",
+   "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+   "url": "https://health.clevelandclinic.org/ozempic-babies",
+   "hn_url": "https://news.ycombinator.com/item?id=50693701",
+   "score": 256,
+   "comments": 230,
+   "author": "illidan1000",
+   "time_iso": "2026-11-29T23:42:42+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 256
     }
    ]
   },
@@ -852,6 +1004,86 @@
     {
      "t": "2026-11-30T09:47:27.252163+08:00",
      "score": 8
+    }
+   ]
+  },
+  {
+   "id": "hn-50694650",
+   "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+   "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+   "hn_url": "https://news.ycombinator.com/item?id=50694650",
+   "score": 88,
+   "comments": 33,
+   "author": "umerf",
+   "time_iso": "2026-11-30T01:40:11+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 88
+    }
+   ]
+  },
+  {
+   "id": "hn-50695539",
+   "title": "Sudoku's Hidden Rule",
+   "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+   "hn_url": "https://news.ycombinator.com/item?id=50695539",
+   "score": 265,
+   "comments": 118,
+   "author": "multifasciatus",
+   "time_iso": "2026-11-30T03:49:48+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 265
+    }
+   ]
+  },
+  {
+   "id": "hn-50695689",
+   "title": "Emulator for Symbolics XL-1200 Lisp machine",
+   "url": "https://unya.github.io/xl1200-emu/",
+   "hn_url": "https://news.ycombinator.com/item?id=50695689",
+   "score": 49,
+   "comments": 6,
+   "author": "p_l",
+   "time_iso": "2026-11-30T04:17:15+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 49
+    }
+   ]
+  },
+  {
+   "id": "hn-50697450",
+   "title": "AWS Launches Quick Docs, Sheets and Slides",
+   "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+   "hn_url": "https://news.ycombinator.com/item?id=50697450",
+   "score": 23,
+   "comments": 11,
+   "author": "onza",
+   "time_iso": "2026-11-30T09:02:38+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 23
+    }
+   ]
+  },
+  {
+   "id": "hn-50697631",
+   "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+   "url": "https://news.ycombinator.com/item?id=50697631",
+   "hn_url": "https://news.ycombinator.com/item?id=50697631",
+   "score": 153,
+   "comments": 56,
+   "author": "spichakovda",
+   "time_iso": "2026-11-30T09:28:41+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T19:01:45.514287+08:00",
+     "score": 153
     }
    ]
   }
