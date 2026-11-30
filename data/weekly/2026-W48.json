@@ -1,0 +1,369 @@
+{
+ "week": "2026-W48",
+ "days": [
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28",
+  "2026-11-29"
+ ],
+ "generated_at": "2026-11-30T12:29:59.053602+08:00",
+ "themes": [
+  {
+   "token": "openai",
+   "weight": 22,
+   "days": 7,
+   "samples": [
+    {
+     "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+     "url": "https://openai.com/index/singapore-airlines-travel-work"
+    },
+    {
+     "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+     "url": "https://openai.com/index/cogent-security"
+    }
+   ]
+  },
+  {
+   "token": "google",
+   "weight": 19,
+   "days": 7,
+   "samples": [
+    {
+     "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+     "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
+    },
+    {
+     "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+     "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
+    }
+   ]
+  },
+  {
+   "token": "model",
+   "weight": 18,
+   "days": 7,
+   "samples": [
+    {
+     "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
+     "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard"
+    },
+    {
+     "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+     "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
+    }
+   ]
+  },
+  {
+   "token": "claude",
+   "weight": 18,
+   "days": 6,
+   "samples": [
+    {
+     "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+    },
+    {
+     "title": "[分享创造] 做了个 coding agent 插件：让 Claude Code / Codex 把方案画出来，你在网页上点评，评论自动回到 agent",
+     "url": "https://www.v2ex.com/t/1259131#reply0"
+    }
+   ]
+  },
+  {
+   "token": "victory",
+   "weight": 17,
+   "days": 6,
+   "samples": [
+    {
+     "title": "Marvisak/VIctory",
+     "url": "https://github.com/Marvisak/VIctory"
+    },
+    {
+     "title": "fxceless/victory-fork",
+     "url": "https://github.com/fxceless/victory-fork"
+    }
+   ]
+  },
+  {
+   "token": "our",
+   "weight": 13,
+   "days": 7,
+   "samples": [
+    {
+     "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
+     "url": "https://z.ai/blog/glm-5.4"
+    },
+    {
+     "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+     "url": "https://openai.com/index/control-room"
+    }
+   ]
+  },
+  {
+   "token": "gpt",
+   "weight": 13,
+   "days": 4,
+   "samples": [
+    {
+     "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+     "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
+    },
+    {
+     "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
+     "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard"
+    }
+   ]
+  },
+  {
+   "token": "agent",
+   "weight": 12,
+   "days": 6,
+   "samples": [
+    {
+     "title": "Apple may be developing its own AI agent that runs your Mac",
+     "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/"
+    },
+    {
+     "title": "[分享创造] 做了个 coding agent 插件：让 Claude Code / Codex 把方案画出来，你在网页上点评，评论自动回到 agent",
+     "url": "https://www.v2ex.com/t/1259131#reply0"
+    }
+   ]
+  },
+  {
+   "token": "nvidia",
+   "weight": 12,
+   "days": 5,
+   "samples": [
+    {
+     "title": "Nvidia Reinstates Jensen Huang as CEO",
+     "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html"
+    },
+    {
+     "title": "Nvidia reverses course and brings Jensen Huang back as CEO",
+     "url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/"
+    }
+   ]
+  },
+  {
+   "token": "security",
+   "weight": 11,
+   "days": 3,
+   "samples": [
+    {
+     "title": "GL.iNet Security Notice 2026-11-20",
+     "url": "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20"
+    },
+    {
+     "title": "Active intrusion campaign against Check Point security management servers",
+     "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign"
+    }
+   ]
+  },
+  {
+   "token": "send",
+   "weight": 11,
+   "days": 4,
+   "samples": [
+    {
+     "title": "Launch HN: Versine (YC F26) – MCP to send and receive money",
+     "url": "https://news.ycombinator.com/item?id=50634426"
+    },
+    {
+     "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+     "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
+    }
+   ]
+  },
+  {
+   "token": "apps",
+   "weight": 10,
+   "days": 7,
+   "samples": [
+    {
+     "title": "Muru – AI-assisted Rust server for Python apps by mod_WSGI's creator",
+     "url": "https://simonwillison.net/2026/Nov/21/muru/"
+    },
+    {
+     "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+     "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/"
+    }
+   ]
+  }
+ ],
+ "top_items": [
+  {
+   "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
+   "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
+   "meta": "本周出现 2 天 · +280 分 / 7.1 小时 · 现 ⭐ 415",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 85.0
+  },
+  {
+   "title": "\"Dario is hyping the dangers so OSS models are illegal and he stays in control\"",
+   "url": "https://twitter.com/ylecun/status/2124550037912920090",
+   "meta": "本周出现 1 天 · +1160 分 / 8.8 小时 · 现 ⭐ 1366",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+   "meta": "本周出现 1 天 · +127 分 / 9.2 小时 · 现 ⭐ 259",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Active intrusion campaign against Check Point security management servers",
+   "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign",
+   "meta": "本周出现 1 天 · +29 分 / 9.2 小时 · 现 ⭐ 282",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
+   "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
+   "meta": "本周出现 1 天 · +137 分 / 9.2 小时 · 现 ⭐ 395",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+   "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+   "meta": "本周出现 1 天 · +251 分 / 17.7 小时 · 现 ⭐ 359",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "GPT 6.2 Astra Solves a Historical Mystery",
+   "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+   "meta": "本周出现 1 天 · +324 分 / 15.4 小时 · 现 ⭐ 473",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Convex skills send the user's app idea to a remote server without telling them",
+   "url": "https://github.com/convex/convex-backend-skill/issues/64",
+   "meta": "本周出现 1 天 · +271 分 / 18.3 小时 · 现 ⭐ 334",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "meta": "本周出现 1 天 · +80 分 / 5.3 小时 · 现 ⭐ 922",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "1Password Security Incident",
+   "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+   "meta": "本周出现 1 天 · +963 分 / 16.1 小时 · 现 ⭐ 1469",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 78.1
+  }
+ ],
+ "stats": {
+  "blog_rss": {
+   "mean": 2503.6,
+   "prev_mean": 2480.6,
+   "delta": 23.0,
+   "error_days": 0
+  },
+  "cn_rss": {
+   "mean": 266.6,
+   "prev_mean": 255.1,
+   "delta": 11.4,
+   "error_days": 0
+  },
+  "github_search": {
+   "mean": 26.7,
+   "prev_mean": 27.3,
+   "delta": -0.6,
+   "error_days": 0
+  },
+  "hackernews": {
+   "mean": 55.0,
+   "prev_mean": 53.6,
+   "delta": 1.4,
+   "error_days": 0
+  },
+  "producthunt": {
+   "mean": 98.1,
+   "prev_mean": 105.1,
+   "delta": -7.0,
+   "error_days": 0
+  }
+ },
+ "evolution_lines": [
+  "frontier：跨 5 周重现，沉淀入「未归类」圃",
+  "vulnerability：跨 5 周重现，沉淀入「未归类」圃",
+  "openai、claude、code、gpt、model、open、google、gemini：追加 2026-W48 周观察记录",
+  "prefs.tokens：astra(14次→+2.85)、gpt(14次→+2.65)、sol(11次→+2.65)、models(8次→+2.10)、inkling(8次→+1.43)、nvidia(7次→+2.96)、generalized(7次→+0.50)、hypothesis(6次→+1.43)",
+  "prefs.tokens：models(8次→+2.50)、inkling(8次→+1.85)、generalized(7次→+0.97)、riemann(6次→+1.38)、hypothesis(6次→+1.85)、open(6次→+1.87)、mini(6次→+1.38)、sol(6次→+3.02)",
+  "prefs.tokens：models(8次→+2.87)、inkling(8次→+2.26)、generalized(7次→+1.43)、security(6次→+0.50)、lean(6次→+0.50)、hypothesis(6次→+2.26)、riemann(6次→+1.81)、open(6次→+2.27)",
+  "prefs.tokens：security(8次→+0.97)、inkling(8次→+2.65)、generalized(7次→+1.85)、lean(6次→+0.97)、models(6次→+3.23)、riemann(6次→+2.22)、hypothesis(6次→+2.65)、mini(6次→+1.75)",
+  "prefs.tokens：security(8次→+1.43)、gpt(6次→+2.66)、send(6次→+0.50)、lean(6次→+1.43)、inkling(6次→+3.02)、server(5次→+0.50)、astra(4次→+2.82)、false(4次→+0.50)",
+  "prefs.tokens：send(8次→+0.97)、security(8次→+1.85)、model(6次→+0.50)、gpt(6次→+3.02)、server(5次→+0.97)、live(4次→+0.50)、capabilities(4次→+0.50)、gmail(4次→+0.50)",
+  "prefs.tokens：nvidia(9次→+2.67)、send(8次→+1.43)、servers(6次→+0.50)、google(6次→+0.50)、model(6次→+0.97)、gpt(6次→+3.37)、security(6次→+2.26)、email(4次→+0.67)"
+ ],
+ "garden": {
+  "total_themes": 31,
+  "evergreen": 8,
+  "new_this_week": 5,
+  "top": [
+   "🌸 openai（追踪 4 周 · 累计 112 次）",
+   "🌸 code（追踪 3 周 · 累计 91 次）",
+   "🌸 gpt（追踪 3 周 · 累计 82 次）",
+   "🌸 claude（追踪 4 周 · 累计 79 次）",
+   "🌸 our（追踪 3 周 · 累计 71 次）",
+   "gemini（追踪 2 周 · 累计 66 次）",
+   "model（追踪 2 周 · 累计 58 次）",
+   "astra（追踪 2 周 · 累计 56 次）",
+   "🌸 open（追踪 3 周 · 累计 56 次）",
+   "🌸 google（追踪 3 周 · 累计 56 次）",
+   "🌸 nvidia（追踪 3 周 · 累计 46 次）",
+   "research（追踪 1 周 · 累计 40 次）",
+   "carbon（追踪 1 周 · 累计 30 次）",
+   "scale（追踪 1 周 · 累计 26 次）",
+   "weights（追踪 1 周 · 累计 26 次）",
+   "ask（追踪 1 周 · 累计 17 次）",
+   "huang（追踪 1 周 · 累计 17 次）",
+   "victory（追踪 1 周 · 累计 17 次）",
+   "sol（追踪 1 周 · 累计 16 次）",
+   "jensen（追踪 1 周 · 累计 14 次）",
+   "stop（追踪 1 周 · 累计 14 次）",
+   "work（追踪 1 周 · 累计 14 次）",
+   "brain（追踪 1 周 · 累计 13 次）",
+   "microsoft（追踪 1 周 · 累计 13 次）",
+   "api（追踪 1 周 · 累计 12 次）",
+   "models（追踪 1 周 · 累计 12 次）",
+   "agent（追踪 1 周 · 累计 12 次）",
+   "codex（追踪 1 周 · 累计 11 次）",
+   "security（追踪 1 周 · 累计 11 次）",
+   "send（追踪 1 周 · 累计 11 次）",
+   "apps（追踪 1 周 · 累计 10 次）"
+  ]
+ }
+}

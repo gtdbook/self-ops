@@ -28,9 +28,10 @@
    "first_week": "2026-W45",
    "weeks": [
     "2026-W45",
-    "2026-W47"
+    "2026-W47",
+    "2026-W48"
    ],
-   "hits": 69,
+   "hits": 82,
    "samples": [
     {
      "title": "GPT-5.6 Sol can beat Factorio on peaceful mode",
@@ -45,7 +46,7 @@
      "url": "https://openai.com/index/greptile-code-review-codex-astra"
     }
    ],
-   "last_week": "2026-W47"
+   "last_week": "2026-W48"
   },
   "gemini": {
    "first_week": "2026-W45",
@@ -91,9 +92,10 @@
   "model": {
    "first_week": "2026-W45",
    "weeks": [
-    "2026-W45"
+    "2026-W45",
+    "2026-W48"
    ],
-   "hits": 40,
+   "hits": 58,
    "samples": [
     {
      "title": "A tiny world model running games on a Raspberry Pi Pico 2 W",
@@ -108,7 +110,7 @@
      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
     }
    ],
-   "last_week": "2026-W45"
+   "last_week": "2026-W48"
   },
   "scale": {
    "first_week": "2026-W45",
@@ -133,9 +135,10 @@
    "weeks": [
     "2026-W45",
     "2026-W46",
-    "2026-W47"
+    "2026-W47",
+    "2026-W48"
    ],
-   "hits": 90,
+   "hits": 112,
    "samples": [
     {
      "title": "OpenAI's agents talked to each other through the CPU Cache",
@@ -150,15 +153,16 @@
      "url": "https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/"
     }
    ],
-   "last_week": "2026-W47"
+   "last_week": "2026-W48"
   },
   "our": {
    "first_week": "2026-W45",
    "weeks": [
     "2026-W45",
-    "2026-W46"
+    "2026-W46",
+    "2026-W48"
    ],
-   "hits": 58,
+   "hits": 71,
    "samples": [
     {
      "title": "Gemini 4 Carbon: Our next frontier model",
@@ -173,7 +177,7 @@
      "url": "https://research.meta.ai/blog/muse-ember"
     }
    ],
-   "last_week": "2026-W46"
+   "last_week": "2026-W48"
   },
   "astra": {
    "first_week": "2026-W45",
@@ -267,9 +271,10 @@
    "weeks": [
     "2026-W45",
     "2026-W46",
-    "2026-W47"
+    "2026-W47",
+    "2026-W48"
    ],
-   "hits": 61,
+   "hits": 79,
    "samples": [
     {
      "title": "Claude Code sends your email address to websites",
@@ -284,7 +289,7 @@
      "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers"
     }
    ],
-   "last_week": "2026-W47"
+   "last_week": "2026-W48"
   },
   "ask": {
    "first_week": "2026-W45",
@@ -344,9 +349,10 @@
    "first_week": "2026-W46",
    "weeks": [
     "2026-W46",
-    "2026-W47"
+    "2026-W47",
+    "2026-W48"
    ],
-   "hits": 34,
+   "hits": 46,
    "samples": [
     {
      "title": "Nvidia CEO Jensen Huang's letter to staff about affair",
@@ -361,15 +367,16 @@
      "url": "https://steveblank.com/2026/11/15/whats-next-for-nvidia/"
     }
    ],
-   "last_week": "2026-W47"
+   "last_week": "2026-W48"
   },
   "google": {
    "first_week": "2026-W46",
    "weeks": [
     "2026-W46",
-    "2026-W47"
+    "2026-W47",
+    "2026-W48"
    ],
-   "hits": 37,
+   "hits": 56,
    "samples": [
     {
      "title": "Google Gemini routes personal Drive files and emails to human annotators",
@@ -384,7 +391,7 @@
      "url": "https://revscope.co/blog/search-seo-geo-2026/"
     }
    ],
-   "last_week": "2026-W47"
+   "last_week": "2026-W48"
   },
   "huang": {
    "first_week": "2026-W46",
@@ -529,8 +536,98 @@
     }
    ],
    "last_week": "2026-W47"
+  },
+  "victory": {
+   "first_week": "2026-W48",
+   "weeks": [
+    "2026-W48"
+   ],
+   "hits": 17,
+   "samples": [
+    {
+     "title": "Marvisak/VIctory",
+     "url": "https://github.com/Marvisak/VIctory"
+    },
+    {
+     "title": "fxceless/victory-fork",
+     "url": "https://github.com/fxceless/victory-fork"
+    }
+   ],
+   "last_week": "2026-W48"
+  },
+  "agent": {
+   "first_week": "2026-W48",
+   "weeks": [
+    "2026-W48"
+   ],
+   "hits": 12,
+   "samples": [
+    {
+     "title": "Apple may be developing its own AI agent that runs your Mac",
+     "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/"
+    },
+    {
+     "title": "[分享创造] 做了个 coding agent 插件：让 Claude Code / Codex 把方案画出来，你在网页上点评，评论自动回到 agent",
+     "url": "https://www.v2ex.com/t/1259131#reply0"
+    }
+   ],
+   "last_week": "2026-W48"
+  },
+  "security": {
+   "first_week": "2026-W48",
+   "weeks": [
+    "2026-W48"
+   ],
+   "hits": 11,
+   "samples": [
+    {
+     "title": "GL.iNet Security Notice 2026-11-20",
+     "url": "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20"
+    },
+    {
+     "title": "Active intrusion campaign against Check Point security management servers",
+     "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign"
+    }
+   ],
+   "last_week": "2026-W48"
+  },
+  "send": {
+   "first_week": "2026-W48",
+   "weeks": [
+    "2026-W48"
+   ],
+   "hits": 11,
+   "samples": [
+    {
+     "title": "Launch HN: Versine (YC F26) – MCP to send and receive money",
+     "url": "https://news.ycombinator.com/item?id=50634426"
+    },
+    {
+     "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+     "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
+    }
+   ],
+   "last_week": "2026-W48"
+  },
+  "apps": {
+   "first_week": "2026-W48",
+   "weeks": [
+    "2026-W48"
+   ],
+   "hits": 10,
+   "samples": [
+    {
+     "title": "Muru – AI-assisted Rust server for Python apps by mod_WSGI's creator",
+     "url": "https://simonwillison.net/2026/Nov/21/muru/"
+    },
+    {
+     "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+     "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/"
+    }
+   ],
+   "last_week": "2026-W48"
   }
  },
- "updated_at": "2026-11-23T11:59:40.477377+08:00",
- "week": "2026-W47"
+ "updated_at": "2026-11-30T12:29:59.102430+08:00",
+ "week": "2026-W48"
 }
