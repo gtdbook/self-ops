@@ -6,7 +6,7 @@ first_week: 2026-W42
 last_week: 2026-W48
 weeks: 6
 hits: 26
-status: 常青
+status: 休眠
 ---
 
 # video
@@ -45,7 +45,6 @@ status: 常青
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[time]]（共同出现 2 条）
 - [[built]]（共同出现 2 条）
 - [[free]]（共同出现 2 条）
 - [[claude]]（共同出现 2 条）

@@ -6,7 +6,7 @@ first_week: 2026-W41
 last_week: 2026-W48
 weeks: 7
 hits: 18
-status: 常青
+status: 休眠
 ---
 
 # source
@@ -50,8 +50,9 @@ status: 常青
 
 - [[open]]（共同出现 21 条）
 - [[built]]（共同出现 3 条）
+- [[room]]（共同出现 3 条）
+- [[adobe]]（共同出现 3 条）
 - [[takes]]（共同出现 3 条）
 - [[rust]]（共同出现 3 条）
 - [[free]]（共同出现 3 条）
 - [[code]]（共同出现 2 条）
-- [[anthropic]]（共同出现 2 条）

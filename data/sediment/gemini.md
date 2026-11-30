@@ -3,15 +3,15 @@ type: theme
 token: gemini
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W48
-weeks: 6
-hits: 60
+last_week: 2026-W49
+weeks: 7
+hits: 68
 status: 常青
 ---
 
 # gemini
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W48
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
 
 ## 观察记录
 
@@ -38,14 +38,18 @@ status: 常青
 ### 2026-W46
 
 - [Gemini 4 Carbon: Our next frontier model](https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/) — 博客与技术媒体 · 2026-11-09
+### 2026-W49
+
+- [[Google] 做了一个监听 Antigravity 以及 Gemini 官方动态的网站](https://www.v2ex.com/t/1260818#reply0) — 中文技术圈 · 2026-11-30
+- [[Google Gemini] 几年前的老 google 号一直没怎么用，上了土区 gemini pro，cloud 300 美金和每个月 10 美金也点了。有些疑问？](https://www.v2ex.com/t/1260814#reply5) — 中文技术圈 · 2026-11-30
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[carbon]]（共同出现 20 条）
-- [[frontier]]（共同出现 17 条）
-- [[model]]（共同出现 17 条）
-- [[next]]（共同出现 15 条）
-- [[our]]（共同出现 15 条）
-- [[google]]（共同出现 6 条）
-- [[api]]（共同出现 3 条）
-- [[decisions]]（共同出现 3 条）
+- [[carbon]]（共同出现 23 条）
+- [[frontier]]（共同出现 19 条）
+- [[model]]（共同出现 19 条）
+- [[next]]（共同出现 17 条）
+- [[our]]（共同出现 17 条）
+- [[google]]（共同出现 10 条）
+- [[api]]（共同出现 4 条）
+- [[pro]]（共同出现 3 条）

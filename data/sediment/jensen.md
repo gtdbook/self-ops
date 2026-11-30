@@ -1,0 +1,40 @@
+---
+type: theme
+token: jensen
+bed: 未归类
+first_week: 2026-W45
+last_week: 2026-W49
+weeks: 4
+hits: 28
+status: 常青
+---
+
+# jensen
+
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
+
+## 观察记录
+
+### 2026-W45
+
+- [Nvidia CEO Jensen Huang summoned by Congress over Chinese espionage concerns](https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-jensen-huang-summoned-by-congress-over-chinese-espionage-concerns/) — 博客与技术媒体 · 2026-11-07
+### 2026-W46
+
+- [Nvidia is preparing to oust Jensen Huang](https://www.wsj.com/business/nvidia-is-preparing-to-oust-nvidia-ceo-jensen-huang-30f421ad) — 飙升榜 · 2026-11-12
+- [Nvidia CEO Jensen Huang's letter to staff about affair](https://nvidianews.nvidia.com/news/a-message-to-our-company) — 飙升榜 · 2026-11-09
+- [Jensen Huang resigns](https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f) — 飙升榜 · 2026-11-13
+### 2026-W47
+
+- [Nvidia’s first big move after Jensen Huang’s exit targets national security](https://techcrunch.com/2026/11/17/nvidias-first-big-move-after-jensen-huangs-exit-targets-national-security/) — 博客与技术媒体 · 2026-11-18
+- [The unfolding Jensen Huang scandal: a timeline](https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/) — 博客与技术媒体 · 2026-11-20
+### 2026-W48
+
+- [Nvidia Reinstates Jensen Huang as CEO](https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html) — 多源共振 · 2026-11-24
+- [The unfolding Jensen Huang scandal: a timeline](https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/) — 博客与技术媒体 · 2026-11-23
+- [Nvidia reverses course and brings Jensen Huang back as CEO](https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/) — 博客与技术媒体 · 2026-11-24
+
+## 相关页（真实共同出现 ≥2 条）
+
+- [[huang]]（共同出现 22 条）
+- [[nvidia]]（共同出现 14 条）
+- [[ceo]]（共同出现 9 条）

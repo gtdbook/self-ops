@@ -3,15 +3,15 @@ type: theme
 token: security
 bed: 未归类
 first_week: 2026-W43
-last_week: 2026-W48
+last_week: 2026-W49
 weeks: 5
-hits: 34
+hits: 35
 status: 常青
 ---
 
 # security
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W48
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
 
 ## 观察记录
 

@@ -6,7 +6,7 @@ first_week: 2026-W41
 last_week: 2026-W48
 weeks: 6
 hits: 24
-status: 常青
+status: 休眠
 ---
 
 # free
@@ -45,3 +45,4 @@ status: 常青
 - [[source]]（共同出现 3 条）
 - [[google]]（共同出现 2 条）
 - [[video]]（共同出现 2 条）
+- [[built]]（共同出现 2 条）

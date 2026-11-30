@@ -6,7 +6,7 @@ first_week: 2026-W41
 last_week: 2026-W48
 weeks: 8
 hits: 32
-status: 常青
+status: 休眠
 ---
 
 # deepseek
@@ -50,5 +50,4 @@ status: 常青
 ## 相关页（真实共同出现 ≥2 条）
 
 - [[out]]（共同出现 3 条）
-- [[inference]]（共同出现 3 条）
 - [[claude]]（共同出现 2 条）

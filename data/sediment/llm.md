@@ -3,15 +3,15 @@ type: theme
 token: llm
 bed: AI 与智能体
 first_week: 2026-W42
-last_week: 2026-W48
-weeks: 6
-hits: 25
+last_week: 2026-W49
+weeks: 7
+hits: 23
 status: 常青
 ---
 
 # llm
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W48
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
 
 ## 观察记录
 
@@ -39,10 +39,14 @@ status: 常青
 ### 2026-W48
 
 - [Show HN: I built a game where you are an LLM's subagent](https://github.com/gulivan/worker755) — 飙升榜 · 2026-11-23
+### 2026-W49
+
+- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) — GitHub 新星榜 · 2026-11-30
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[own]]（共同出现 5 条）
+- [[pro]]（共同出现 4 条）
 - [[anthropic]]（共同出现 2 条）
 - [[openai]]（共同出现 2 条）
 - [[built]]（共同出现 2 条）
+- [[work]]（共同出现 2 条）

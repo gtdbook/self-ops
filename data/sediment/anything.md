@@ -3,15 +3,15 @@ type: theme
 token: anything
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W48
+last_week: 2026-W49
 weeks: 6
-hits: 25
+hits: 28
 status: 常青
 ---
 
 # anything
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W48
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
 
 ## 观察记录
 

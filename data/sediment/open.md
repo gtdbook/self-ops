@@ -3,15 +3,15 @@ type: theme
 token: open
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W48
-weeks: 8
-hits: 63
+last_week: 2026-W49
+weeks: 9
+hits: 60
 status: 常青
 ---
 
 # open
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W48
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
 
 ## 观察记录
 
@@ -53,14 +53,17 @@ status: 常青
 
 - [Open Social Web Alliance](https://osw-alliance.net/en/) — 飙升榜 · 2026-11-23
 - [Egyptian and Nigerian English join the Open ASR Leaderboard](https://huggingface.co/blog/open-asr-leaderboard-liva) — 博客与技术媒体 · 2026-11-23
+### 2026-W49
+
+- [Egyptian and Nigerian English join the Open ASR Leaderboard](https://huggingface.co/blog/open-asr-leaderboard-liva) — 博客与技术媒体 · 2026-11-30
 
 ## 相关页（真实共同出现 ≥2 条）
 
+- [[asr]]（共同出现 24 条）
+- [[egyptian]]（共同出现 24 条）
+- [[english]]（共同出现 24 条）
+- [[join]]（共同出现 24 条）
+- [[leaderboard]]（共同出现 24 条）
+- [[nigerian]]（共同出现 24 条）
 - [[source]]（共同出现 21 条）
-- [[join]]（共同出现 17 条）
 - [[claude]]（共同出现 7 条）
-- [[built]]（共同出现 3 条）
-- [[takes]]（共同出现 3 条）
-- [[model]]（共同出现 3 条）
-- [[rust]]（共同出现 3 条）
-- [[free]]（共同出现 3 条）

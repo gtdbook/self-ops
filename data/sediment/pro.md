@@ -3,15 +3,15 @@ type: theme
 token: pro
 bed: 未归类
 first_week: 2026-W43
-last_week: 2026-W48
-weeks: 5
-hits: 32
+last_week: 2026-W49
+weeks: 6
+hits: 37
 status: 常青
 ---
 
 # pro
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W48
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
 
 ## 观察记录
 
@@ -37,13 +37,19 @@ status: 常青
 
 - [The MacBook Pro's OLED PWM problem](https://macanorak.com/the-macbook-pros-oled-pwm-problem-when-a-better-display-becomes-worse-to-use/) — 飙升榜 · 2026-11-16
 - [[推广] ChatGPT Plus/Pro 直充 GPT 账号 长期稳定](https://www.v2ex.com/t/1257284#reply0) — 中文技术圈 · 2026-11-16
+### 2026-W49
+
+- [[Google Gemini] 几年前的老 google 号一直没怎么用，上了土区 gemini pro，cloud 300 美金和每个月 10 美金也点了。有些疑问？](https://www.v2ex.com/t/1260814#reply5) — 中文技术圈 · 2026-11-30
+- [[推广] 🎁 ChatGPT Plus/Pro 稳定代充，欢迎 v 友咨询](https://www.v2ex.com/t/1260806#reply0) — 中文技术圈 · 2026-11-30
+- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) — GitHub 新星榜 · 2026-11-30
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[google]]（共同出现 10 条）
+- [[google]]（共同出现 11 条）
+- [[llm]]（共同出现 4 条）
+- [[gemini]]（共同出现 3 条）
 - [[model]]（共同出现 3 条）
 - [[out]]（共同出现 3 条）
 - [[apple]]（共同出现 2 条）
 - [[level]]（共同出现 2 条）
 - [[claude]]（共同出现 2 条）
-- [[gpt]]（共同出现 2 条）

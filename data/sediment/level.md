@@ -6,7 +6,7 @@ first_week: 2026-W41
 last_week: 2026-W48
 weeks: 6
 hits: 19
-status: 常青
+status: 休眠
 ---
 
 # level
@@ -38,7 +38,6 @@ status: 常青
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[aws]]（共同出现 15 条）
 - [[system]]（共同出现 15 条）
 - [[model]]（共同出现 9 条）
 - [[apple]]（共同出现 2 条）

@@ -3,15 +3,15 @@ type: theme
 token: work
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W48
-weeks: 7
-hits: 30
+last_week: 2026-W49
+weeks: 8
+hits: 35
 status: 常青
 ---
 
 # work
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W48
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
 
 ## 观察记录
 
@@ -39,11 +39,17 @@ status: 常青
 ### 2026-W48
 
 - [Singapore Airlines elevates travel & work with OpenAI technology](https://openai.com/index/singapore-airlines-travel-work) — 博客与技术媒体 · 2026-11-23
+### 2026-W49
+
+- [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/) — 飙升榜 · 2026-11-30
+- [Singapore Airlines elevates travel & work with OpenAI technology](https://openai.com/index/singapore-airlines-travel-work) — 博客与技术媒体 · 2026-11-30
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[openai]]（共同出现 25 条）
-- [[airlines]]（共同出现 13 条）
+- [[openai]]（共同出现 32 条）
+- [[airlines]]（共同出现 20 条）
+- [[singapore]]（共同出现 20 条）
+- [[travel]]（共同出现 20 条）
 - [[beyond]]（共同出现 12 条）
 - [[code]]（共同出现 12 条）
 - [[making]]（共同出现 2 条）

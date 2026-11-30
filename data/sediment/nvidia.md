@@ -3,15 +3,15 @@ type: theme
 token: nvidia
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W48
-weeks: 7
-hits: 44
+last_week: 2026-W49
+weeks: 8
+hits: 59
 status: 常青
 ---
 
 # nvidia
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W48
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
 
 ## 观察记录
 
@@ -44,12 +44,19 @@ status: 常青
 
 - [Where was Nvidia’s security team?](https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/) — 博客与技术媒体 · 2026-11-16
 - [Jensen Huang discusses comeback as Nvidia CEO with allies](https://www.ft.com/content/45383d86-33c4-4d99-86e5-5e058d3567c1) — Hacker News 热榜 · 2026-11-16
+### 2026-W49
+
+- [Four federal cases trace $974M in Nvidia chips and servers to China](https://ailately.com/articles/chip-smuggling-route-to-china) — 飙升榜 · 2026-11-30
+- [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) — 飙升榜 · 2026-11-30
+- [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) — GitHub 新星榜 · 2026-11-30
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[huang]]（共同出现 14 条）
-- [[jensen]]（共同出现 10 条）
+- [[huang]]（共同出现 18 条）
+- [[jensen]]（共同出现 14 条）
+- [[ceo]]（共同出现 11 条）
 - [[chatgpt]]（共同出现 4 条）
 - [[security]]（共同出现 4 条）
 - [[team]]（共同出现 3 条）
 - [[next]]（共同出现 3 条）
+- [[adobe]]（共同出现 2 条）

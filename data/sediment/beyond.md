@@ -6,7 +6,7 @@ first_week: 2026-W42
 last_week: 2026-W48
 weeks: 5
 hits: 23
-status: 常青
+status: 休眠
 ---
 
 # beyond
@@ -36,7 +36,6 @@ status: 常青
 
 - [[code]]（共同出现 27 条）
 - [[astra]]（共同出现 15 条）
-- [[bug]]（共同出现 15 条）
 - [[gpt]]（共同出现 15 条）
 - [[takes]]（共同出现 15 条）
 - [[openai]]（共同出现 12 条）

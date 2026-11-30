@@ -6,7 +6,7 @@ first_week: 2026-W41
 last_week: 2026-W48
 weeks: 5
 hits: 23
-status: 常青
+status: 休眠
 ---
 
 # out
@@ -39,7 +39,7 @@ status: 常青
 ## 相关页（真实共同出现 ≥2 条）
 
 - [[data]]（共同出现 4 条）
+- [[control]]（共同出现 3 条）
 - [[model]]（共同出现 3 条）
 - [[pro]]（共同出现 3 条）
 - [[deepseek]]（共同出现 3 条）
-- [[time]]（共同出现 2 条）

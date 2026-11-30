@@ -3,15 +3,15 @@ type: theme
 token: microsoft
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W48
+last_week: 2026-W49
 weeks: 5
-hits: 26
+hits: 29
 status: 常青
 ---
 
 # microsoft
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W48
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
 
 ## 观察记录
 
@@ -38,5 +38,7 @@ status: 常青
 
 ## 相关页（真实共同出现 ≥2 条）
 
+- [[ceo]]（共同出现 4 条）
+- [[revenue]]（共同出现 2 条）
 - [[windows]]（共同出现 2 条）
 - [[research]]（共同出现 2 条）

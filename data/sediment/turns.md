@@ -6,7 +6,7 @@ first_week: 2026-W41
 last_week: 2026-W48
 weeks: 7
 hits: 21
-status: 常青
+status: 休眠
 ---
 
 # turns
@@ -41,6 +41,6 @@ status: 常青
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[creative]]（共同出现 18 条）
 - [[openai]]（共同出现 18 条）
-- [[bug]]（共同出现 4 条）
+- [[discovery]]（共同出现 18 条）
+- [[driven]]（共同出现 18 条）

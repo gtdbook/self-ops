@@ -3,15 +3,15 @@ type: theme
 token: openai
 bed: AI 与智能体
 first_week: 2026-W41
-last_week: 2026-W48
-weeks: 8
-hits: 105
+last_week: 2026-W49
+weeks: 9
+hits: 106
 status: 常青
 ---
 
 # openai
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W48
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
 
 ## 观察记录
 
@@ -54,14 +54,19 @@ status: 常青
 - [Singapore Airlines elevates travel & work with OpenAI technology](https://openai.com/index/singapore-airlines-travel-work) — 博客与技术媒体 · 2026-11-23
 - [Cogent and OpenAI build cyber defense factories for enterprises](https://openai.com/index/cogent-security) — 博客与技术媒体 · 2026-11-23
 - [OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer](https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer) — 博客与技术媒体 · 2026-11-23
+### 2026-W49
+
+- [Singapore Airlines elevates travel & work with OpenAI technology](https://openai.com/index/singapore-airlines-travel-work) — 博客与技术媒体 · 2026-11-30
+- [Cogent and OpenAI build cyber defense factories for enterprises](https://openai.com/index/cogent-security) — 博客与技术媒体 · 2026-11-30
+- [OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer](https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer) — 博客与技术媒体 · 2026-11-30
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[work]]（共同出现 25 条）
-- [[creative]]（共同出现 18 条）
-- [[turns]]（共同出现 18 条）
-- [[airlines]]（共同出现 13 条）
-- [[build]]（共同出现 13 条）
-- [[beyond]]（共同出现 12 条）
-- [[code]]（共同出现 12 条）
-- [[gpt]]（共同出现 9 条）
+- [[work]]（共同出现 32 条）
+- [[affairs]]（共同出现 24 条）
+- [[appoints]]（共同出现 24 条）
+- [[chief]]（共同出现 24 条）
+- [[corporate]]（共同出现 24 条）
+- [[hazelbaker]]（共同出现 24 条）
+- [[jill]]（共同出现 24 条）
+- [[officer]]（共同出现 24 条）

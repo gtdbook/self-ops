@@ -3,15 +3,15 @@ type: theme
 token: build
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W48
-weeks: 8
-hits: 35
+last_week: 2026-W49
+weeks: 9
+hits: 36
 status: 常青
 ---
 
 # build
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W48
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
 
 ## 观察记录
 
@@ -47,14 +47,16 @@ status: 常青
 
 - [Gondola doubles revenue as its team builds more with Codex](https://openai.com/business/customer-stories/gondola) — 博客与技术媒体 · 2026-11-23
 - [Cogent and OpenAI build cyber defense factories for enterprises](https://openai.com/index/cogent-security) — 博客与技术媒体 · 2026-11-23
+### 2026-W49
+
+- [Gondola doubles revenue as its team builds more with Codex](https://openai.com/business/customer-stories/gondola) — 博客与技术媒体 · 2026-11-30
+- [Cogent and OpenAI build cyber defense factories for enterprises](https://openai.com/index/cogent-security) — 博客与技术媒体 · 2026-11-30
 
 ## 相关页（真实共同出现 ≥2 条）
 
+- [[openai]]（共同出现 20 条）
 - [[api]]（共同出现 15 条）
 - [[decisions]]（共同出现 15 条）
-- [[openai]]（共同出现 13 条）
 - [[google]]（共同出现 4 条）
 - [[model]]（共同出现 3 条）
-- [[own]]（共同出现 3 条）
-- [[android]]（共同出现 2 条）
 - [[data]]（共同出现 2 条）

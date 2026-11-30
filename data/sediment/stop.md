@@ -3,15 +3,15 @@ type: theme
 token: stop
 bed: 未归类
 first_week: 2026-W44
-last_week: 2026-W48
-weeks: 4
-hits: 26
+last_week: 2026-W49
+weeks: 5
+hits: 36
 status: 常青
 ---
 
 # stop
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W48
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
 
 ## 观察记录
 
@@ -30,13 +30,17 @@ status: 常青
 ### 2026-W48
 
 - [Control Room: A central system to track and stop model workloads across our research infrastructure](https://openai.com/index/control-room) — 博客与技术媒体 · 2026-11-23
+### 2026-W49
+
+- [Control Room: A central system to track and stop model workloads across our research infrastructure](https://openai.com/index/control-room) — 博客与技术媒体 · 2026-11-30
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[system]]（共同出现 15 条）
-- [[across]]（共同出现 14 条）
-- [[model]]（共同出现 14 条）
-- [[our]]（共同出现 14 条）
-- [[research]]（共同出现 14 条）
-- [[open]]（共同出现 2 条）
-- [[work]]（共同出现 2 条）
+- [[system]]（共同出现 22 条）
+- [[across]]（共同出现 21 条）
+- [[control]]（共同出现 21 条）
+- [[infrastructure]]（共同出现 21 条）
+- [[model]]（共同出现 21 条）
+- [[our]]（共同出现 21 条）
+- [[research]]（共同出现 21 条）
+- [[room]]（共同出现 21 条）

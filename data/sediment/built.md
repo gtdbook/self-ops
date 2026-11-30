@@ -6,7 +6,7 @@ first_week: 2026-W41
 last_week: 2026-W48
 weeks: 7
 hits: 27
-status: 常青
+status: 休眠
 ---
 
 # built
@@ -46,8 +46,8 @@ status: 常青
 - [[model]]（共同出现 5 条）
 - [[open]]（共同出现 3 条）
 - [[source]]（共同出现 3 条）
-- [[years]]（共同出现 2 条）
-- [[language]]（共同出现 2 条）
-- [[programming]]（共同出现 2 条）
+- [[track]]（共同出现 2 条）
 - [[video]]（共同出现 2 条）
 - [[rust]]（共同出现 2 条）
+- [[app]]（共同出现 2 条）
+- [[llm]]（共同出现 2 条）
