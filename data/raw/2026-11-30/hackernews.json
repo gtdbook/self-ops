@@ -1,8 +1,24 @@
 {
  "source": "hackernews",
- "updated_at": "2026-11-30T03:54:50.092223+08:00",
- "count": 31,
+ "updated_at": "2026-11-30T09:47:27.252163+08:00",
+ "count": 46,
  "items": [
+  {
+   "id": "hn-50617489",
+   "title": "Mass Destruction of Weapons",
+   "url": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50617489",
+   "score": 20,
+   "comments": 9,
+   "author": "Sniffnoy",
+   "time_iso": "2026-11-23T19:17:04+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 20
+    }
+   ]
+  },
   {
    "id": "hn-50651729",
    "title": "Study explains why radiation-triggered failures occur in electronics",
@@ -96,6 +112,38 @@
    ]
   },
   {
+   "id": "hn-50669096",
+   "title": "How to Brew Solar Powered Coffee",
+   "url": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/",
+   "hn_url": "https://news.ycombinator.com/item?id=50669096",
+   "score": 10,
+   "comments": 4,
+   "author": "Sir_Twist",
+   "time_iso": "2026-11-27T17:07:31+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 10
+    }
+   ]
+  },
+  {
+   "id": "hn-50671342",
+   "title": "So, I rewrote my game in C3",
+   "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+   "hn_url": "https://news.ycombinator.com/item?id=50671342",
+   "score": 50,
+   "comments": 6,
+   "author": "lerno",
+   "time_iso": "2026-11-27T20:29:30+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 50
+    }
+   ]
+  },
+  {
    "id": "hn-50678153",
    "title": "Disk Utility needs loving care and attention",
    "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
@@ -136,8 +184,8 @@
    "title": "\"This message has been on the screen for almost two hours now.\"",
    "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
    "hn_url": "https://news.ycombinator.com/item?id=50680841",
-   "score": 136,
-   "comments": 90,
+   "score": 221,
+   "comments": 137,
    "author": "firloop",
    "time_iso": "2026-11-28T18:57:47+00:00",
    "history": [
@@ -148,6 +196,10 @@
     {
      "t": "2026-11-30T03:54:50.092223+08:00",
      "score": 136
+    },
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 221
     }
    ]
   },
@@ -232,8 +284,8 @@
    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
    "hn_url": "https://news.ycombinator.com/item?id=50686688",
-   "score": 516,
-   "comments": 265,
+   "score": 600,
+   "comments": 296,
    "author": "bloopernova",
    "time_iso": "2026-11-29T10:46:31+00:00",
    "history": [
@@ -244,6 +296,10 @@
     {
      "t": "2026-11-30T03:54:50.092223+08:00",
      "score": 516
+    },
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 600
     }
    ]
   },
@@ -268,8 +324,8 @@
    "title": "Borland's DOS compilers, rebuilt from their own binaries",
    "url": "https://github.com/abedegno/borland-reborn",
    "hn_url": "https://news.ycombinator.com/item?id=50687448",
-   "score": 162,
-   "comments": 65,
+   "score": 196,
+   "comments": 77,
    "author": "frostbyte7",
    "time_iso": "2026-11-29T12:51:39+00:00",
    "history": [
@@ -280,6 +336,10 @@
     {
      "t": "2026-11-30T03:54:50.092223+08:00",
      "score": 162
+    },
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 196
     }
    ]
   },
@@ -408,8 +468,8 @@
    "title": "If you want failover to work well, use it often",
    "url": "https://bencane.com/posts/2026-11-25-failover-often/",
    "hn_url": "https://news.ycombinator.com/item?id=50689816",
-   "score": 133,
-   "comments": 34,
+   "score": 294,
+   "comments": 77,
    "author": "madflojo",
    "time_iso": "2026-11-29T17:02:54+00:00",
    "history": [
@@ -420,6 +480,10 @@
     {
      "t": "2026-11-30T03:54:50.092223+08:00",
      "score": 133
+    },
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 294
     }
    ]
   },
@@ -428,8 +492,8 @@
    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
    "url": "https://arxiv.org/abs/2611.27425",
    "hn_url": "https://news.ycombinator.com/item?id=50689903",
-   "score": 137,
-   "comments": 53,
+   "score": 192,
+   "comments": 68,
    "author": "hvp1621",
    "time_iso": "2026-11-29T17:12:02+00:00",
    "history": [
@@ -440,6 +504,10 @@
     {
      "t": "2026-11-30T03:54:50.092223+08:00",
      "score": 137
+    },
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 192
     }
    ]
   },
@@ -464,8 +532,8 @@
    "title": "Nearly 2B credentials exposed in a publicly accessible database",
    "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
    "hn_url": "https://news.ycombinator.com/item?id=50690043",
-   "score": 86,
-   "comments": 38,
+   "score": 191,
+   "comments": 93,
    "author": "basilgohar",
    "time_iso": "2026-11-29T17:26:09+00:00",
    "history": [
@@ -476,22 +544,30 @@
     {
      "t": "2026-11-30T03:54:50.092223+08:00",
      "score": 86
+    },
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 191
     }
    ]
   },
   {
    "id": "hn-50690267",
-   "title": "Microplastics in Household Dust",
+   "title": "Microplastics in household dust",
    "url": "https://idw-online.de/en/news881452",
    "hn_url": "https://news.ycombinator.com/item?id=50690267",
-   "score": 44,
-   "comments": 32,
+   "score": 140,
+   "comments": 152,
    "author": "randycupertino",
    "time_iso": "2026-11-29T17:48:42+00:00",
    "history": [
     {
      "t": "2026-11-30T02:49:36.637751+08:00",
      "score": 44
+    },
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 140
     }
    ]
   },
@@ -500,14 +576,18 @@
    "title": "Underrated reasons to be thankful VI",
    "url": "https://dynomight.net/thanks-6/",
    "hn_url": "https://news.ycombinator.com/item?id=50690404",
-   "score": 15,
-   "comments": 0,
+   "score": 138,
+   "comments": 42,
    "author": "Curiositry",
    "time_iso": "2026-11-29T18:03:47+00:00",
    "history": [
     {
      "t": "2026-11-30T03:54:50.092223+08:00",
      "score": 15
+    },
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 138
     }
    ]
   },
@@ -516,14 +596,18 @@
    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
    "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
    "hn_url": "https://news.ycombinator.com/item?id=50690625",
-   "score": 30,
-   "comments": 1,
+   "score": 219,
+   "comments": 94,
    "author": "ryanedennis",
    "time_iso": "2026-11-29T18:28:11+00:00",
    "history": [
     {
      "t": "2026-11-30T03:54:50.092223+08:00",
      "score": 30
+    },
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 219
     }
    ]
   },
@@ -532,14 +616,18 @@
    "title": "Why I can't sell you a €1 email inbox",
    "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
    "hn_url": "https://news.ycombinator.com/item?id=50690685",
-   "score": 175,
-   "comments": 60,
+   "score": 665,
+   "comments": 321,
    "author": "amaccuish",
    "time_iso": "2026-11-29T18:35:02+00:00",
    "history": [
     {
      "t": "2026-11-30T03:54:50.092223+08:00",
      "score": 175
+    },
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 665
     }
    ]
   },
@@ -572,6 +660,198 @@
     {
      "t": "2026-11-30T03:54:50.092223+08:00",
      "score": 15
+    }
+   ]
+  },
+  {
+   "id": "hn-50691466",
+   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+   "hn_url": "https://news.ycombinator.com/item?id=50691466",
+   "score": 184,
+   "comments": 120,
+   "author": "bifftastic",
+   "time_iso": "2026-11-29T19:54:02+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 184
+    }
+   ]
+  },
+  {
+   "id": "hn-50692592",
+   "title": "The End of Robot Learning and the Last Research Agenda",
+   "url": "https://vedder.io/misc/end_of_robot_learning.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50692592",
+   "score": 40,
+   "comments": 20,
+   "author": "gmays",
+   "time_iso": "2026-11-29T21:48:10+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 40
+    }
+   ]
+  },
+  {
+   "id": "hn-50693315",
+   "title": "Banned from Google?",
+   "url": "https://bannedfromgoogle.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50693315",
+   "score": 238,
+   "comments": 114,
+   "author": "ondas",
+   "time_iso": "2026-11-29T23:02:27+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 238
+    }
+   ]
+  },
+  {
+   "id": "hn-50693390",
+   "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+   "url": "https://github.com/oxydizer/rediwm",
+   "hn_url": "https://news.ycombinator.com/item?id=50693390",
+   "score": 38,
+   "comments": 8,
+   "author": "oxydizer",
+   "time_iso": "2026-11-29T23:12:16+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 38
+    }
+   ]
+  },
+  {
+   "id": "hn-50693569",
+   "title": "Post-Quantum Encryption Adoption",
+   "url": "https://radar.cloudflare.com/post-quantum",
+   "hn_url": "https://news.ycombinator.com/item?id=50693569",
+   "score": 62,
+   "comments": 7,
+   "author": "mfiguiere",
+   "time_iso": "2026-11-29T23:31:48+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 62
+    }
+   ]
+  },
+  {
+   "id": "hn-50693574",
+   "title": "Increased Capacity Amplifies Direction",
+   "url": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50693574",
+   "score": 15,
+   "comments": 10,
+   "author": "OakNinja",
+   "time_iso": "2026-11-29T23:32:07+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 15
+    }
+   ]
+  },
+  {
+   "id": "hn-50693617",
+   "title": "Self-hosted software development factory",
+   "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+   "hn_url": "https://news.ycombinator.com/item?id=50693617",
+   "score": 35,
+   "comments": 18,
+   "author": "ingve",
+   "time_iso": "2026-11-29T23:36:19+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 35
+    }
+   ]
+  },
+  {
+   "id": "hn-50693623",
+   "title": "Cyanobacterium can adapt to simulated Martian conditions",
+   "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+   "hn_url": "https://news.ycombinator.com/item?id=50693623",
+   "score": 41,
+   "comments": 5,
+   "author": "hackthemack",
+   "time_iso": "2026-11-29T23:36:54+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 41
+    }
+   ]
+  },
+  {
+   "id": "hn-50693631",
+   "title": "Porting Old Llamasoft Games to iOS",
+   "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+   "hn_url": "https://news.ycombinator.com/item?id=50693631",
+   "score": 14,
+   "comments": 1,
+   "author": "ingve",
+   "time_iso": "2026-11-29T23:37:49+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 14
+    }
+   ]
+  },
+  {
+   "id": "hn-50693649",
+   "title": "Claude and I found a dwarf planet candidate",
+   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "hn_url": "https://news.ycombinator.com/item?id=50693649",
+   "score": 106,
+   "comments": 49,
+   "author": "nhatcher",
+   "time_iso": "2026-11-29T23:39:37+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 106
+    }
+   ]
+  },
+  {
+   "id": "hn-50693812",
+   "title": "The US Lock of the Web: Let's Talk about Let's Encrypt",
+   "url": "https://ache.one/notes/the-us-lock-of-the-web",
+   "hn_url": "https://news.ycombinator.com/item?id=50693812",
+   "score": 39,
+   "comments": 19,
+   "author": "zdw",
+   "time_iso": "2026-11-29T23:54:57+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 39
+    }
+   ]
+  },
+  {
+   "id": "hn-50694072",
+   "title": "Eve's Revenge: What If AI Breaks RSA?",
+   "url": "https://niyikiza.com/posts/eves-revenge/",
+   "hn_url": "https://news.ycombinator.com/item?id=50694072",
+   "score": 8,
+   "comments": 0,
+   "author": "niyikiza",
+   "time_iso": "2026-11-30T00:23:09+00:00",
+   "history": [
+    {
+     "t": "2026-11-30T09:47:27.252163+08:00",
+     "score": 8
     }
    ]
   }
