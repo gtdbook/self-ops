@@ -1,7 +1,7 @@
 {
  "source": "github_search",
- "updated_at": "2026-12-01T07:31:54.851381+08:00",
- "count": 20,
+ "updated_at": "2026-12-01T09:00:58.260496+08:00",
+ "count": 22,
  "items": [
   {
    "id": "gh-1469938415",
@@ -37,7 +37,7 @@
    "id": "gh-1471422729",
    "title": "alesha-pro/llm.asm",
    "url": "https://github.com/alesha-pro/llm.asm",
-   "stars": 4183,
+   "stars": 4214,
    "language": "Assembly",
    "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
    "created_at": "2026-11-25T07:28:51Z",
@@ -45,6 +45,10 @@
     {
      "t": "2026-12-01T07:31:54.851381+08:00",
      "score": 4183
+    },
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 4214
     }
    ]
   },
@@ -52,7 +56,7 @@
    "id": "gh-1471624301",
    "title": "nexu-io/opengame",
    "url": "https://github.com/nexu-io/opengame",
-   "stars": 4101,
+   "stars": 4117,
    "language": "TypeScript",
    "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playab",
    "created_at": "2026-11-25T10:35:45Z",
@@ -60,6 +64,10 @@
     {
      "t": "2026-12-01T07:31:54.851381+08:00",
      "score": 4101
+    },
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 4117
     }
    ]
   },
@@ -67,7 +75,7 @@
    "id": "gh-1472124387",
    "title": "Reukix/Reloc",
    "url": "https://github.com/Reukix/Reloc",
-   "stars": 4017,
+   "stars": 4066,
    "language": "Swift",
    "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
    "created_at": "2026-11-25T17:29:48Z",
@@ -75,6 +83,10 @@
     {
      "t": "2026-12-01T07:31:54.851381+08:00",
      "score": 4017
+    },
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 4066
     }
    ]
   },
@@ -82,7 +94,7 @@
    "id": "gh-1472451283",
    "title": "trustno1-coder/VIctory-NVIDIA",
    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-   "stars": 10847,
+   "stars": 10900,
    "language": "Rust",
    "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Buil",
    "created_at": "2026-11-25T23:35:29Z",
@@ -90,6 +102,25 @@
     {
      "t": "2026-12-01T07:31:54.851381+08:00",
      "score": 10847
+    },
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 10900
+    }
+   ]
+  },
+  {
+   "id": "gh-1473475459",
+   "title": "sol1560/Captae",
+   "url": "https://github.com/sol1560/Captae",
+   "stars": 1534,
+   "language": "Rust",
+   "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+   "created_at": "2026-11-26T17:28:47Z",
+   "history": [
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 1534
     }
    ]
   },
@@ -97,7 +128,7 @@
    "id": "gh-1473500322",
    "title": "gary23w/f-ck_data_brokers",
    "url": "https://github.com/gary23w/f-ck_data_brokers",
-   "stars": 3289,
+   "stars": 3314,
    "language": "Python",
    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
    "created_at": "2026-11-26T17:53:07Z",
@@ -105,6 +136,10 @@
     {
      "t": "2026-12-01T07:31:54.851381+08:00",
      "score": 3289
+    },
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 3314
     }
    ]
   },
@@ -112,14 +147,18 @@
    "id": "gh-1473688332",
    "title": "readmet3xt-lab/foxhound",
    "url": "https://github.com/readmet3xt-lab/foxhound",
-   "stars": 1664,
+   "stars": 1750,
    "language": "Rust",
-   "description": "VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, Series X at native 1440p, fewer stalls. Bring your own copy of the title.",
+   "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
    "created_at": "2026-11-26T21:26:45Z",
    "history": [
     {
      "t": "2026-12-01T07:31:54.851381+08:00",
      "score": 1664
+    },
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 1750
     }
    ]
   },
@@ -127,7 +166,7 @@
    "id": "gh-1474578991",
    "title": "quartzdev666/windows-pdf-editor",
    "url": "https://github.com/quartzdev666/windows-pdf-editor",
-   "stars": 2093,
+   "stars": 2126,
    "language": "Python",
    "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
    "created_at": "2026-11-27T15:09:07Z",
@@ -135,6 +174,10 @@
     {
      "t": "2026-12-01T07:31:54.851381+08:00",
      "score": 2093
+    },
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 2126
     }
    ]
   },
@@ -142,7 +185,7 @@
    "id": "gh-1474580438",
    "title": "Ash793318/windows-hardware-monitor",
    "url": "https://github.com/Ash793318/windows-hardware-monitor",
-   "stars": 1635,
+   "stars": 1692,
    "language": "C#",
    "description": "Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance.",
    "created_at": "2026-11-27T15:10:30Z",
@@ -150,6 +193,10 @@
     {
      "t": "2026-12-01T07:31:54.851381+08:00",
      "score": 1635
+    },
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 1692
     }
    ]
   },
@@ -157,7 +204,7 @@
    "id": "gh-1474581999",
    "title": "Loris-593/notebook-fan-control-windows",
    "url": "https://github.com/Loris-593/notebook-fan-control-windows",
-   "stars": 1736,
+   "stars": 1797,
    "language": "C#",
    "description": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
    "created_at": "2026-11-27T15:11:59Z",
@@ -165,6 +212,10 @@
     {
      "t": "2026-12-01T07:31:54.851381+08:00",
      "score": 1736
+    },
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 1797
     }
    ]
   },
@@ -172,7 +223,7 @@
    "id": "gh-1474584825",
    "title": "flint63-code/gitdesk-windows",
    "url": "https://github.com/flint63-code/gitdesk-windows",
-   "stars": 1853,
+   "stars": 1907,
    "language": "C#",
    "description": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
    "created_at": "2026-11-27T15:14:35Z",
@@ -180,6 +231,10 @@
     {
      "t": "2026-12-01T07:31:54.851381+08:00",
      "score": 1853
+    },
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 1907
     }
    ]
   },
@@ -187,7 +242,7 @@
    "id": "gh-1474586742",
    "title": "hollow-445/windows-keyboard-manager",
    "url": "https://github.com/hollow-445/windows-keyboard-manager",
-   "stars": 2016,
+   "stars": 2060,
    "language": "Haskell",
    "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
    "created_at": "2026-11-27T15:16:16Z",
@@ -195,6 +250,10 @@
     {
      "t": "2026-12-01T07:31:54.851381+08:00",
      "score": 2016
+    },
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 2060
     }
    ]
   },
@@ -202,7 +261,7 @@
    "id": "gh-1474588528",
    "title": "Red2076-arch/waifu2x-image-upscaler-windows",
    "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
-   "stars": 1638,
+   "stars": 1685,
    "language": "C++",
    "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
    "created_at": "2026-11-27T15:17:56Z",
@@ -210,6 +269,10 @@
     {
      "t": "2026-12-01T07:31:54.851381+08:00",
      "score": 1638
+    },
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 1685
     }
    ]
   },
@@ -217,7 +280,7 @@
    "id": "gh-1474593596",
    "title": "riveran0226/windows-explorer-blur-mica",
    "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
-   "stars": 1949,
+   "stars": 1971,
    "language": "C++",
    "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
    "created_at": "2026-11-27T15:22:34Z",
@@ -225,6 +288,10 @@
     {
      "t": "2026-12-01T07:31:54.851381+08:00",
      "score": 1949
+    },
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 1971
     }
    ]
   },
@@ -232,7 +299,7 @@
    "id": "gh-1474596017",
    "title": "Leaf82770/windows-mica-backdrop-customizer",
    "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-   "stars": 2128,
+   "stars": 2157,
    "language": "C#",
    "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
    "created_at": "2026-11-27T15:24:42Z",
@@ -240,6 +307,10 @@
     {
      "t": "2026-12-01T07:31:54.851381+08:00",
      "score": 2128
+    },
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 2157
     }
    ]
   },
@@ -247,7 +318,7 @@
    "id": "gh-1474599413",
    "title": "mist-8659/windows-mouse-keyboard-sharing-kvm",
    "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
-   "stars": 1954,
+   "stars": 2006,
    "language": "C++",
    "description": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
    "created_at": "2026-11-27T15:27:54Z",
@@ -255,6 +326,10 @@
     {
      "t": "2026-12-01T07:31:54.851381+08:00",
      "score": 1954
+    },
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 2006
     }
    ]
   },
@@ -262,7 +337,7 @@
    "id": "gh-1474605762",
    "title": "leaf7684/windows-modern-media-player",
    "url": "https://github.com/leaf7684/windows-modern-media-player",
-   "stars": 1665,
+   "stars": 1715,
    "language": "C#",
    "description": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
    "created_at": "2026-11-27T15:34:01Z",
@@ -270,6 +345,10 @@
     {
      "t": "2026-12-01T07:31:54.851381+08:00",
      "score": 1665
+    },
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 1715
     }
    ]
   },
@@ -277,7 +356,7 @@
    "id": "gh-1474608806",
    "title": "Quill400/windows-image-viewer",
    "url": "https://github.com/Quill400/windows-image-viewer",
-   "stars": 2003,
+   "stars": 2035,
    "language": "C++",
    "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
    "created_at": "2026-11-27T15:36:56Z",
@@ -285,6 +364,10 @@
     {
      "t": "2026-12-01T07:31:54.851381+08:00",
      "score": 2003
+    },
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 2035
     }
    ]
   },
@@ -292,7 +375,7 @@
    "id": "gh-1474611005",
    "title": "nocta1554/windows-video-downloader-gui",
    "url": "https://github.com/nocta1554/windows-video-downloader-gui",
-   "stars": 1754,
+   "stars": 1799,
    "language": "C++",
    "description": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
    "created_at": "2026-11-27T15:39:05Z",
@@ -300,6 +383,25 @@
     {
      "t": "2026-12-01T07:31:54.851381+08:00",
      "score": 1754
+    },
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 1799
+    }
+   ]
+  },
+  {
+   "id": "gh-1474889702",
+   "title": "QuixiAI/nvdriver",
+   "url": "https://github.com/QuixiAI/nvdriver",
+   "stars": 1709,
+   "language": "Rust",
+   "description": "",
+   "created_at": "2026-11-27T20:42:34Z",
+   "history": [
+    {
+     "t": "2026-12-01T09:00:58.260496+08:00",
+     "score": 1709
     }
    ]
   }

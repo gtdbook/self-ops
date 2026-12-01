@@ -1,21 +1,41 @@
 {
  "source": "hackernews",
- "updated_at": "2026-12-01T07:31:54.070391+08:00",
- "count": 25,
+ "updated_at": "2026-12-01T09:00:57.333301+08:00",
+ "count": 31,
  "items": [
   {
    "id": "hn-50678290",
    "title": "iOS on iPod Nano",
    "url": "https://github.com/nfzerox/iOSOniPodNano",
    "hn_url": "https://news.ycombinator.com/item?id=50678290",
-   "score": 137,
-   "comments": 48,
+   "score": 152,
+   "comments": 55,
    "author": "msephton",
    "time_iso": "2026-11-28T14:54:24+00:00",
    "history": [
     {
      "t": "2026-12-01T07:31:54.070391+08:00",
      "score": 137
+    },
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 152
+    }
+   ]
+  },
+  {
+   "id": "hn-50678938",
+   "title": "Show HN: Understanding FAT16 – an interactive filesystem explainer",
+   "url": "https://fat16.asciitweezers.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50678938",
+   "score": 10,
+   "comments": 1,
+   "author": "giant_fern",
+   "time_iso": "2026-11-28T16:00:01+00:00",
+   "history": [
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 10
     }
    ]
   },
@@ -40,7 +60,7 @@
    "title": "Rail Cube in Prolog",
    "url": "https://chen.cat/prolog/railcube/",
    "hn_url": "https://news.ycombinator.com/item?id=50686625",
-   "score": 15,
+   "score": 21,
    "comments": 0,
    "author": "triska",
    "time_iso": "2026-11-29T10:33:13+00:00",
@@ -48,6 +68,10 @@
     {
      "t": "2026-12-01T07:31:54.070391+08:00",
      "score": 15
+    },
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 21
     }
    ]
   },
@@ -56,14 +80,18 @@
    "title": "Roc version 0.1.0, eight years in the making",
    "url": "https://rtfeldman.com/roc-0.1.0",
    "hn_url": "https://news.ycombinator.com/item?id=50698834",
-   "score": 423,
-   "comments": 110,
+   "score": 434,
+   "comments": 114,
    "author": "DrDeadCrash",
    "time_iso": "2026-11-30T12:15:41+00:00",
    "history": [
     {
      "t": "2026-12-01T07:31:54.070391+08:00",
      "score": 423
+    },
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 434
     }
    ]
   },
@@ -72,14 +100,18 @@
    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
    "url": "https://github.com/QuixiAI/nvdriver",
    "hn_url": "https://news.ycombinator.com/item?id=50698903",
-   "score": 762,
-   "comments": 381,
+   "score": 790,
+   "comments": 392,
    "author": "rreyes1979",
    "time_iso": "2026-11-30T12:24:47+00:00",
    "history": [
     {
      "t": "2026-12-01T07:31:54.070391+08:00",
      "score": 762
+    },
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 790
     }
    ]
   },
@@ -88,14 +120,18 @@
    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
    "url": "https://weights-as-code.pages.dev/",
    "hn_url": "https://news.ycombinator.com/item?id=50699217",
-   "score": 463,
-   "comments": 149,
+   "score": 475,
+   "comments": 154,
    "author": "umjunsik132",
    "time_iso": "2026-11-30T13:00:19+00:00",
    "history": [
     {
      "t": "2026-12-01T07:31:54.070391+08:00",
      "score": 463
+    },
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 475
     }
    ]
   },
@@ -104,14 +140,18 @@
    "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
    "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
    "hn_url": "https://news.ycombinator.com/item?id=50699391",
-   "score": 290,
-   "comments": 33,
+   "score": 304,
+   "comments": 36,
    "author": "josefinaspidlen",
    "time_iso": "2026-11-30T13:15:32+00:00",
    "history": [
     {
      "t": "2026-12-01T07:31:54.070391+08:00",
      "score": 290
+    },
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 304
     }
    ]
   },
@@ -120,14 +160,18 @@
    "title": "We Must Pace the Frontier, Part 2",
    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
    "hn_url": "https://news.ycombinator.com/item?id=50699609",
-   "score": 320,
-   "comments": 601,
+   "score": 354,
+   "comments": 695,
    "author": "denysvitali",
    "time_iso": "2026-11-30T13:35:52+00:00",
    "history": [
     {
      "t": "2026-12-01T07:31:54.070391+08:00",
      "score": 320
+    },
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 354
     }
    ]
   },
@@ -136,14 +180,18 @@
    "title": "Cryptanalytic result from Anthropic: paper title leaked",
    "url": "https://twitter.com/justalexoki/status/2127397764250456277",
    "hn_url": "https://news.ycombinator.com/item?id=50701252",
-   "score": 481,
-   "comments": 663,
+   "score": 506,
+   "comments": 704,
    "author": "aklein",
    "time_iso": "2026-11-30T15:41:36+00:00",
    "history": [
     {
      "t": "2026-12-01T07:31:54.070391+08:00",
      "score": 481
+    },
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 506
     }
    ]
   },
@@ -152,7 +200,7 @@
    "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
    "hn_url": "https://news.ycombinator.com/item?id=50701430",
-   "score": 132,
+   "score": 140,
    "comments": 53,
    "author": "lumpa",
    "time_iso": "2026-11-30T15:52:05+00:00",
@@ -160,6 +208,10 @@
     {
      "t": "2026-12-01T07:31:54.070391+08:00",
      "score": 132
+    },
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 140
     }
    ]
   },
@@ -184,14 +236,18 @@
    "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
    "url": "https://github.com/maam00/fujikit",
    "hn_url": "https://news.ycombinator.com/item?id=50703504",
-   "score": 66,
-   "comments": 16,
+   "score": 78,
+   "comments": 20,
    "author": "maam00",
    "time_iso": "2026-11-30T18:08:05+00:00",
    "history": [
     {
      "t": "2026-12-01T07:31:54.070391+08:00",
      "score": 66
+    },
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 78
     }
    ]
   },
@@ -216,14 +272,18 @@
    "title": "A 5090 has more transistors than existed on the planet in 1972",
    "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
    "hn_url": "https://news.ycombinator.com/item?id=50703799",
-   "score": 291,
-   "comments": 134,
+   "score": 314,
+   "comments": 140,
    "author": "piyh",
    "time_iso": "2026-11-30T18:28:15+00:00",
    "history": [
     {
      "t": "2026-12-01T07:31:54.070391+08:00",
      "score": 291
+    },
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 314
     }
    ]
   },
@@ -232,14 +292,18 @@
    "title": "People must remain in control of the future",
    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
    "hn_url": "https://news.ycombinator.com/item?id=50704063",
-   "score": 95,
-   "comments": 133,
+   "score": 129,
+   "comments": 192,
    "author": "j4mie",
    "time_iso": "2026-11-30T18:49:06+00:00",
    "history": [
     {
      "t": "2026-12-01T07:31:54.070391+08:00",
      "score": 95
+    },
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 129
     }
    ]
   },
@@ -280,14 +344,18 @@
    "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
    "url": "https://devicedaw.github.io/",
    "hn_url": "https://news.ycombinator.com/item?id=50704595",
-   "score": 61,
-   "comments": 22,
+   "score": 80,
+   "comments": 36,
    "author": "devicedaw",
    "time_iso": "2026-11-30T19:18:14+00:00",
    "history": [
     {
      "t": "2026-12-01T07:31:54.070391+08:00",
      "score": 61
+    },
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 80
     }
    ]
   },
@@ -296,14 +364,18 @@
    "title": "CrowdGPT – A Collaboratively Trained AI",
    "url": "https://www.crowdgpt.net/",
    "hn_url": "https://news.ycombinator.com/item?id=50705136",
-   "score": 234,
-   "comments": 90,
+   "score": 286,
+   "comments": 113,
    "author": "Vxtzq",
    "time_iso": "2026-11-30T19:48:01+00:00",
    "history": [
     {
      "t": "2026-12-01T07:31:54.070391+08:00",
      "score": 234
+    },
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 286
     }
    ]
   },
@@ -312,14 +384,18 @@
    "title": "Behringer shuts down its German development center after 37 Years",
    "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
    "hn_url": "https://news.ycombinator.com/item?id=50705876",
-   "score": 193,
-   "comments": 103,
+   "score": 210,
+   "comments": 125,
    "author": "mobilio",
    "time_iso": "2026-11-30T20:35:08+00:00",
    "history": [
     {
      "t": "2026-12-01T07:31:54.070391+08:00",
      "score": 193
+    },
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 210
     }
    ]
   },
@@ -328,14 +404,18 @@
    "title": "Usb2shell: Root on Linux from a USB Plug-In",
    "url": "https://usb2shell.com/",
    "hn_url": "https://news.ycombinator.com/item?id=50706614",
-   "score": 68,
-   "comments": 16,
+   "score": 107,
+   "comments": 35,
    "author": "matanyall",
    "time_iso": "2026-11-30T21:26:04+00:00",
    "history": [
     {
      "t": "2026-12-01T07:31:54.070391+08:00",
      "score": 68
+    },
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 107
     }
    ]
   },
@@ -360,14 +440,50 @@
    "title": "ItaliaCiv",
    "url": "https://italiaciv.it/",
    "hn_url": "https://news.ycombinator.com/item?id=50707363",
-   "score": 15,
-   "comments": 0,
+   "score": 51,
+   "comments": 3,
    "author": "simonebrunozzi",
    "time_iso": "2026-11-30T22:18:48+00:00",
    "history": [
     {
      "t": "2026-12-01T07:31:54.070391+08:00",
      "score": 15
+    },
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 51
+    }
+   ]
+  },
+  {
+   "id": "hn-50707490",
+   "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+   "url": "https://bel.belfortlabs.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50707490",
+   "score": 18,
+   "comments": 3,
+   "author": "solyin",
+   "time_iso": "2026-11-30T22:27:19+00:00",
+   "history": [
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 18
+    }
+   ]
+  },
+  {
+   "id": "hn-50707829",
+   "title": "Opus 5.5 is the most condescending model",
+   "url": "https://micjm.com/blog/opus-5.5-most-condescending/",
+   "hn_url": "https://news.ycombinator.com/item?id=50707829",
+   "score": 52,
+   "comments": 51,
+   "author": "seizethecheese",
+   "time_iso": "2026-11-30T22:54:47+00:00",
+   "history": [
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 52
     }
    ]
   },
@@ -376,14 +492,34 @@
    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
    "url": "https://cirg.org/statements/1/?dedupe",
    "hn_url": "https://news.ycombinator.com/item?id=50707834",
-   "score": 103,
-   "comments": 37,
+   "score": 244,
+   "comments": 159,
    "author": "nwcs",
    "time_iso": "2026-11-30T22:55:32+00:00",
    "history": [
     {
      "t": "2026-12-01T07:31:54.070391+08:00",
      "score": 103
+    },
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 244
+    }
+   ]
+  },
+  {
+   "id": "hn-50707866",
+   "title": "Best Buy will officially sell physical media in stores again",
+   "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+   "hn_url": "https://news.ycombinator.com/item?id=50707866",
+   "score": 101,
+   "comments": 51,
+   "author": "kartik147",
+   "time_iso": "2026-11-30T22:58:26+00:00",
+   "history": [
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 101
     }
    ]
   },
@@ -392,14 +528,50 @@
    "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
    "hn_url": "https://news.ycombinator.com/item?id=50707904",
-   "score": 53,
-   "comments": 9,
+   "score": 132,
+   "comments": 51,
    "author": "Skrillor",
    "time_iso": "2026-11-30T23:00:42+00:00",
    "history": [
     {
      "t": "2026-12-01T07:31:54.070391+08:00",
      "score": 53
+    },
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 132
+    }
+   ]
+  },
+  {
+   "id": "hn-50708657",
+   "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+   "url": "https://adventofpuzzles.io/",
+   "hn_url": "https://news.ycombinator.com/item?id=50708657",
+   "score": 19,
+   "comments": 7,
+   "author": "ruslan5t",
+   "time_iso": "2026-12-01T00:01:11+00:00",
+   "history": [
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 19
+    }
+   ]
+  },
+  {
+   "id": "hn-50708911",
+   "title": "GPT-6 Astra sabotages AI safety efforts",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+   "hn_url": "https://news.ycombinator.com/item?id=50708911",
+   "score": 59,
+   "comments": 14,
+   "author": "theahura",
+   "time_iso": "2026-12-01T00:22:15+00:00",
+   "history": [
+    {
+     "t": "2026-12-01T09:00:57.333301+08:00",
+     "score": 59
     }
    ]
   }
