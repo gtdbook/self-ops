@@ -1,7 +1,7 @@
 {
  "source": "hackernews",
- "updated_at": "2026-12-02T02:36:34.658407+08:00",
- "count": 25,
+ "updated_at": "2026-12-02T16:10:16.461058+08:00",
+ "count": 45,
  "items": [
   {
    "id": "hn-50680403",
@@ -36,6 +36,70 @@
    ]
   },
   {
+   "id": "hn-50687515",
+   "title": "TCP/IP over the air with LinHT",
+   "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+   "hn_url": "https://news.ycombinator.com/item?id=50687515",
+   "score": 155,
+   "comments": 21,
+   "author": "otto-mate",
+   "time_iso": "2026-11-29T12:59:16+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 155
+    }
+   ]
+  },
+  {
+   "id": "hn-50690049",
+   "title": "Paprika Powers This Village in Serbia",
+   "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50690049",
+   "score": 18,
+   "comments": 0,
+   "author": "mooreds",
+   "time_iso": "2026-11-29T17:26:28+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 18
+    }
+   ]
+  },
+  {
+   "id": "hn-50693207",
+   "title": "Show HN: Gully Cricket",
+   "url": "https://varun.ca/gully-cricket/",
+   "hn_url": "https://news.ycombinator.com/item?id=50693207",
+   "score": 79,
+   "comments": 20,
+   "author": "winkerVSbecks",
+   "time_iso": "2026-11-29T22:49:09+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 79
+    }
+   ]
+  },
+  {
+   "id": "hn-50695740",
+   "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+   "hn_url": "https://news.ycombinator.com/item?id=50695740",
+   "score": 199,
+   "comments": 45,
+   "author": "dabinat",
+   "time_iso": "2026-11-30T04:25:25+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 199
+    }
+   ]
+  },
+  {
    "id": "hn-50696271",
    "title": "Return to the Boston Area After 50+ Years: What can we learn from VLDB 1975?",
    "url": "https://www.vldb.org/pvldb/vol19/p4983-srivastava.pdf",
@@ -48,6 +112,22 @@
     {
      "t": "2026-12-02T02:36:34.658407+08:00",
      "score": 8
+    }
+   ]
+  },
+  {
+   "id": "hn-50698717",
+   "title": "Advent of Code 2026",
+   "url": "https://adventofcode.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50698717",
+   "score": 507,
+   "comments": 566,
+   "author": "saisundar",
+   "time_iso": "2026-11-30T11:52:50+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 507
     }
    ]
   },
@@ -248,14 +328,18 @@
    "title": "Micromorts – visualizing your chances of dying doing everyday activities",
    "url": "https://hugo0.com/micromorts",
    "hn_url": "https://news.ycombinator.com/item?id=50715275",
-   "score": 192,
-   "comments": 101,
+   "score": 351,
+   "comments": 182,
    "author": "montenegrohugo",
    "time_iso": "2026-12-01T14:13:59+00:00",
    "history": [
     {
      "t": "2026-12-02T02:36:34.658407+08:00",
      "score": 192
+    },
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 351
     }
    ]
   },
@@ -264,14 +348,18 @@
    "title": "Cryptopocalypse",
    "url": "https://www.argmin.net/p/cryptopocalypse",
    "hn_url": "https://news.ycombinator.com/item?id=50716305",
-   "score": 229,
-   "comments": 113,
+   "score": 583,
+   "comments": 310,
    "author": "_delirium",
    "time_iso": "2026-12-01T15:37:49+00:00",
    "history": [
     {
      "t": "2026-12-02T02:36:34.658407+08:00",
      "score": 229
+    },
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 583
     }
    ]
   },
@@ -293,33 +381,41 @@
   },
   {
    "id": "hn-50717029",
-   "title": "Claude's 5-minute timer is 23% of your coding bill",
+   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
    "hn_url": "https://news.ycombinator.com/item?id=50717029",
-   "score": 110,
-   "comments": 32,
+   "score": 381,
+   "comments": 171,
    "author": "danvdb",
    "time_iso": "2026-12-01T16:27:59+00:00",
    "history": [
     {
      "t": "2026-12-02T02:36:34.658407+08:00",
      "score": 110
+    },
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 381
     }
    ]
   },
   {
    "id": "hn-50717444",
-   "title": "Ty 1.0: an extremely fast Python type checker and language server",
+   "title": "Ty 1.0: Fast Python type checker and language server",
    "url": "https://astral.sh/blog/ty-1.0",
    "hn_url": "https://news.ycombinator.com/item?id=50717444",
-   "score": 83,
-   "comments": 13,
+   "score": 566,
+   "comments": 131,
    "author": "burntsushi",
    "time_iso": "2026-12-01T16:55:20+00:00",
    "history": [
     {
      "t": "2026-12-02T02:36:34.658407+08:00",
      "score": 83
+    },
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 566
     }
    ]
   },
@@ -328,14 +424,18 @@
    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
    "hn_url": "https://news.ycombinator.com/item?id=50717614",
-   "score": 23,
-   "comments": 2,
+   "score": 232,
+   "comments": 70,
    "author": "carlesonielfa",
    "time_iso": "2026-12-01T17:06:27+00:00",
    "history": [
     {
      "t": "2026-12-02T02:36:34.658407+08:00",
      "score": 23
+    },
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 232
     }
    ]
   },
@@ -352,6 +452,22 @@
     {
      "t": "2026-12-02T02:36:34.658407+08:00",
      "score": 43
+    }
+   ]
+  },
+  {
+   "id": "hn-50718402",
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "hn_url": "https://news.ycombinator.com/item?id=50718402",
+   "score": 1389,
+   "comments": 562,
+   "author": "mtw14",
+   "time_iso": "2026-12-01T17:52:30+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 1389
     }
    ]
   },
@@ -400,6 +516,230 @@
     {
      "t": "2026-12-02T02:36:34.658407+08:00",
      "score": 148
+    }
+   ]
+  },
+  {
+   "id": "hn-50718594",
+   "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+   "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+   "hn_url": "https://news.ycombinator.com/item?id=50718594",
+   "score": 176,
+   "comments": 111,
+   "author": "ivell",
+   "time_iso": "2026-12-01T18:05:55+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 176
+    }
+   ]
+  },
+  {
+   "id": "hn-50719485",
+   "title": "ATProto's private data protocol is now in beta",
+   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "hn_url": "https://news.ycombinator.com/item?id=50719485",
+   "score": 313,
+   "comments": 135,
+   "author": "pfraze",
+   "time_iso": "2026-12-01T19:07:37+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 313
+    }
+   ]
+  },
+  {
+   "id": "hn-50720734",
+   "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+   "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+   "hn_url": "https://news.ycombinator.com/item?id=50720734",
+   "score": 241,
+   "comments": 82,
+   "author": "gmays",
+   "time_iso": "2026-12-01T20:39:45+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 241
+    }
+   ]
+  },
+  {
+   "id": "hn-50721097",
+   "title": "The cost of a story, and how it’s gone since we removed the paywall",
+   "url": "https://www.sltrib.com/annual-report-2026/",
+   "hn_url": "https://news.ycombinator.com/item?id=50721097",
+   "score": 111,
+   "comments": 37,
+   "author": "danso",
+   "time_iso": "2026-12-01T21:14:21+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 111
+    }
+   ]
+  },
+  {
+   "id": "hn-50721160",
+   "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+   "url": "https://caveman.so/news/introducing-caveling-2-mini",
+   "hn_url": "https://news.ycombinator.com/item?id=50721160",
+   "score": 121,
+   "comments": 16,
+   "author": "cobychapple",
+   "time_iso": "2026-12-01T21:20:01+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 121
+    }
+   ]
+  },
+  {
+   "id": "hn-50721509",
+   "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
+   "url": "https://www.microcontroland.org/en/projet.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50721509",
+   "score": 48,
+   "comments": 10,
+   "author": "dverlaeckt80",
+   "time_iso": "2026-12-01T21:47:47+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 48
+    }
+   ]
+  },
+  {
+   "id": "hn-50722317",
+   "title": "Warren Buffett has died",
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50722317",
+   "score": 1700,
+   "comments": 639,
+   "author": "United857",
+   "time_iso": "2026-12-01T23:04:12+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 1700
+    }
+   ]
+  },
+  {
+   "id": "hn-50723105",
+   "title": "Finding your ISP router's credentials",
+   "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+   "hn_url": "https://news.ycombinator.com/item?id=50723105",
+   "score": 89,
+   "comments": 35,
+   "author": "8organicbits",
+   "time_iso": "2026-12-02T00:08:29+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 89
+    }
+   ]
+  },
+  {
+   "id": "hn-50723511",
+   "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+   "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+   "hn_url": "https://news.ycombinator.com/item?id=50723511",
+   "score": 240,
+   "comments": 164,
+   "author": "infosecau",
+   "time_iso": "2026-12-02T00:52:21+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 240
+    }
+   ]
+  },
+  {
+   "id": "hn-50724017",
+   "title": "Code-driven AI illustrations are more useful than images from image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "hn_url": "https://news.ycombinator.com/item?id=50724017",
+   "score": 151,
+   "comments": 93,
+   "author": "gmays",
+   "time_iso": "2026-12-02T01:56:11+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 151
+    }
+   ]
+  },
+  {
+   "id": "hn-50724245",
+   "title": "Repository Is Maintained by the New Official Heretic Community",
+   "url": "https://github.com/Vinay-Umrethe/heretic",
+   "hn_url": "https://news.ycombinator.com/item?id=50724245",
+   "score": 136,
+   "comments": 13,
+   "author": "jacquesm",
+   "time_iso": "2026-12-02T02:30:49+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 136
+    }
+   ]
+  },
+  {
+   "id": "hn-50724381",
+   "title": "OpenMono: The open-source mono font",
+   "url": "https://openmono.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50724381",
+   "score": 131,
+   "comments": 38,
+   "author": "hn-aarvin",
+   "time_iso": "2026-12-02T02:50:06+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 131
+    }
+   ]
+  },
+  {
+   "id": "hn-50724771",
+   "title": "TinyGo 0.45.0 Released",
+   "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+   "hn_url": "https://news.ycombinator.com/item?id=50724771",
+   "score": 115,
+   "comments": 14,
+   "author": "iaaan",
+   "time_iso": "2026-12-02T03:49:59+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 115
+    }
+   ]
+  },
+  {
+   "id": "hn-50724820",
+   "title": "Cognitive Surrender – Addyosmani.com",
+   "url": "https://addyosmani.com/blog/cognitive-surrender/",
+   "hn_url": "https://news.ycombinator.com/item?id=50724820",
+   "score": 88,
+   "comments": 56,
+   "author": "JohnBerryman",
+   "time_iso": "2026-12-02T03:58:22+00:00",
+   "history": [
+    {
+     "t": "2026-12-02T16:10:16.461058+08:00",
+     "score": 88
     }
    ]
   }
