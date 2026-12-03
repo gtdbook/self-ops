@@ -1,0 +1,1384 @@
+{
+ "source": "cn_rss",
+ "updated_at": "2026-12-04T01:49:05.140801+08:00",
+ "count": 153,
+ "items": [
+  {
+   "id": "rss-03ebb55ff96b8b07",
+   "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
+   "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
+   "feed_name": "阮一峰周刊",
+   "published": "2026-11-27T00:10:30Z",
+   "published_iso": "2026-11-27T00:10:30+00:00",
+   "summary": "这里记录每周值得分享的科技内容，周五发布。..."
+  },
+  {
+   "id": "rss-06f165e7890593e5",
+   "title": "[程序员] Python http.server 替代品：HFS mini 化繁为简的简易服务器",
+   "url": "https://www.v2ex.com/t/1261982#reply14",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T11:18:47Z",
+   "published_iso": "2026-12-03T11:18:47+00:00",
+   "summary": "平时临时启动一个静态服务或局域网传文件，用 python -m http.server 每次都要打开终端、切目录、敲命令、复制地址到浏览器……太繁琐了。 这个开源的轻量级 HTTP 文件服务器 HFS Mini ，定位就是把这件事化繁为简， 绿色单文件、开箱即用 ： 核心特点 Go 语言单文件 + 资源内嵌，零依赖跨平台, 9MB,没有 Electron 前端资源直接打包进二进制文件，无 Node.js / Python 运行时依赖，1"
+  },
+  {
+   "id": "rss-071a7a3e4562d709",
+   "title": "[分享发现] 买不起 Fences 自己手搓了一个，放 GitHub 上了，欢迎大家玩",
+   "url": "https://www.v2ex.com/t/1261996#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T12:58:24Z",
+   "published_iso": "2026-12-03T12:58:24+00:00",
+   "summary": "我不是码农，所以都是根据自己需要让 Gemini 搓的，肯定会有 bug，大伙让 ai 改改，或者我让 ai 改就行了 没太复杂的功能，就三个 1.桌面图标收纳 2.桌面便签，临时记录点东西还挺方便 3.电脑性能监控，有时候打游戏电脑风扇就乱转，偶尔看一眼 放 GitHub 了（MIT）需要的话自取： https://github.com/Guanyanbin/DeskBox"
+  },
+  {
+   "id": "rss-079f69950d902b3f",
+   "title": "Nim 下一代编译器稳定版确认了版本号：6.0.0",
+   "url": "https://www.oschina.net/news/503906",
+   "feed_name": "OSCHINA",
+   "published": "Mon, 30 Nov 2026 11:59:54 +0800",
+   "published_iso": "2026-11-30T03:59:54+00:00",
+   "summary": "Nim 的下一个编译器 Nimony 出了 0.6.4，作者 Andreas Rumpf 在发布说明里花了大半篇幅解释一件事：为什么第一个稳定版要叫 6.0.0。 答案很简单，因为它在 2026 年发布。这套版本号是时间驱动的，不是 semver。 规则是这样的：格式仍是 major.minor.patch。major 定产品线，可预见的未来都是 6。patch 是奇数表示开发中的..."
+  },
+  {
+   "id": "rss-07c025177e2da861",
+   "title": "亚马逊发布开放权重模型“Amazon Ergo”：专为长时程任务设计、拥有 1.1 万亿参数",
+   "url": "https://www.oschina.net/news/504039/amazon-ergo",
+   "feed_name": "OSCHINA",
+   "published": "Thu, 03 Dec 2026 17:27:54 +0800",
+   "published_iso": "2026-12-03T09:27:54+00:00",
+   "summary": "亚马逊发布其首个开放权重模型“Amazon Ergo”——拥有 1.1 万亿参数，专为长时程任务设计。主打两个数字：每百万 token 输入 1 美元、输出 3 美元，以及每秒 400 个以上输出 token。 Amazon Ergo 由亚马逊前沿模型研究团队（FMR）开发，定位很明确——\"为真实工作而生的智能体推理模型\"，专攻企业智能体和软件开发场景。..."
+  },
+  {
+   "id": "rss-0aa75a59e30ca16b",
+   "title": "全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前",
+   "url": "https://www.solidot.org/story?sid=86057",
+   "feed_name": "Solidot",
+   "published": "Wed, 02 Dec 2026 23:21:00 +0800",
+   "published_iso": "2026-12-02T15:21:00+00:00",
+   "summary": "根据发表在《Environmental Research Letters》期刊上的一项研究，全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前，强度也显著加强。研究人员指出，厄尔尼诺现象已存在数百万年，但由于人类的活动它们正在加剧。正在发生的厄尔尼诺事件被认为是有记录以来最强的一次，目前还未达到峰值。工业化前的气候下，如此强度的厄尔尼诺事件被认为是两千年一遇。但目前的气候下它正变成约 300 年一遇的事件，且随着地球持续暖化，其发生"
+  },
+  {
+   "id": "rss-0b77800b978569e0",
+   "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+   "url": "https://sspai.com/post/119930",
+   "feed_name": "少数派",
+   "published": "Thu, 03 Dec 2026 07:35:33 +0800",
+   "published_iso": "2026-12-02T23:35:33+00:00",
+   "summary": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。 查看全文"
+  },
+  {
+   "id": "rss-0bd68b0f77fd9436",
+   "title": "13% 的肺癌患者从未吸过烟",
+   "url": "https://www.solidot.org/story?sid=86054",
+   "feed_name": "Solidot",
+   "published": "Wed, 02 Dec 2026 20:47:46 +0800",
+   "published_iso": "2026-12-02T12:47:46+00:00",
+   "summary": "对美国 2023 年新确诊的 18 岁及以上肺癌成年患者的分析显示，13% 的患者从未吸过烟。2023 年有 106,029 名患者新确诊肺癌，平均年龄 69.1 岁，女性 54,514 人，男性 51,515 人，西裔 4,583 人，非西的亚裔 3,964 人，非西黑人 12,191 人，非西白人 83,284 人，从未吸烟者有 14,146 人（占 13.3%），既往吸烟者有 51,386 人，当前吸烟者 40,497 人。从未吸"
+  },
+  {
+   "id": "rss-0cd86a4b59ceca26",
+   "title": "31 克的最轻 iOS 设备：把 iOS 10 塞进 2012 年的 iPod nano",
+   "url": "https://www.oschina.net/news/503977/ios-on-ipod-nano",
+   "feed_name": "OSCHINA",
+   "published": "Wed, 02 Dec 2026 11:55:04 +0800",
+   "published_iso": "2026-12-02T03:55:04+00:00",
+   "summary": "一台 2012 年出厂的 iPod nano，现在能跑 iOS 10。32 位 ARM 内核，苹果原装用户态，GPU 硬件加速，多点触控，能装 App Store 里的老游戏。 项目叫 iOS on iPod nano，作者 nfzerox。README 第一句话是\"向全世界最轻的 iOS 设备问好，只有 31 克\"。 从技术上看，这件事的难度主要卡在三个地方。 第一是没有内核。iPod na..."
+  },
+  {
+   "id": "rss-12d16799cff9caf7",
+   "title": "Verre 0.5.3 发布，新增额度总览与会话选项记忆",
+   "url": "https://www.oschina.net/news/504004",
+   "feed_name": "OSCHINA",
+   "published": "Thu, 03 Dec 2026 06:54:25 +0800",
+   "published_iso": "2026-12-02T22:54:25+00:00",
+   "summary": "开源轻量级 AI 编程命令行统一客户端 Verre 已发布 0.5.3 版本。Verre（法语“玻璃”）基于 Rust 与系统原生 WebView（Tauri 2）构建，主程序约 14 MB，无需 Electron 或 Node 运行时。它能在同一个窗口中使用本机已安装并登录的 Claude Code、Codex、Cursor、Antigravity、Gemini CLI、DeepSeek Harness、CodeBuddy、Q..."
+  },
+  {
+   "id": "rss-12e8ad731ea06255",
+   "title": "[推广] Flow AI Video：在线的 flow ai 视频生成器，把文字或照片生成带声音的 AI 视频",
+   "url": "https://www.v2ex.com/t/1262017#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T15:28:46Z",
+   "published_iso": "2026-12-03T15:28:46+00:00",
+   "summary": "我最近做了个 Flow AI Video ，起因是自己想试不同的 AI 视频模型时，总得在几个平台之间切换。现在把它做成了一个网页：输入一段描述，或者上传一张照片，选好模型和参数就能生成视频。发到「推广」节点，想听听大家的使用感受。 Flow AI Video 简介 flow ai video generator 支持文生视频和图生视频，目前接入了 Veo 3.1、Gemini Omni Flash、Seedance 和 Kling 等"
+  },
+  {
+   "id": "rss-13e100186fe44a54",
+   "title": "实测 LibTV APP：把「无限画布」装进口袋，随时随地都能开始创作",
+   "url": "https://www.ifanr.com/1697071?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Tue, 01 Dec 2026 10:54:11 +0000",
+   "published_iso": "2026-12-01T10:54:11+00:00",
+   "summary": "把「摄影机」装进口袋之后 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-15d86609db4f8d69",
+   "title": "谷歌 DeepMind 开源细胞反应预测模型“CellGemma”",
+   "url": "https://www.oschina.net/news/504003/google-deepmind-cellgemma",
+   "feed_name": "OSCHINA",
+   "published": "Wed, 02 Dec 2026 19:14:28 +0800",
+   "published_iso": "2026-12-02T11:14:28+00:00",
+   "summary": "Google DeepMind 推出了新的开源模型，用来预测细胞对药物的反应。它做到的成果是：在一个实验室里，用算法找出一种能让原本对 CAR-T 免疫疗法没反应的肿瘤细胞变得有反应的药。 模型叫 CellGemma，12 月 1 日发布，它是 Gemma 系列里的新一代基础模型，专门做细胞反应预测。 要说清楚它解决什么问题，得先理解一个难点：..."
+  },
+  {
+   "id": "rss-163d8a152eb3400f",
+   "title": "WireGuard v2 开始规划开发，因为 AI 可能正在攻破密码学",
+   "url": "https://www.oschina.net/news/504011",
+   "feed_name": "OSCHINA",
+   "published": "Thu, 03 Dec 2026 11:46:10 +0800",
+   "published_iso": "2026-12-03T03:46:10+00:00",
+   "summary": "WireGuard 的作者 Jason Donenfeld 在邮件列表里发布邮件，说项目正在着手做 WireGuard v2——原因是「AI 带来的数学进展可能影响密码学安全」。 WireGuard 是开源的 VPN（虚拟专用网络）协议和软件，能在设备之间建一条加密隧道，让它们像在同一个局域网里一样安全通信 。WireGuard 协议的流量经由 UDP 传输。 先说他给..."
+  },
+  {
+   "id": "rss-1ccada21b1aeaf43",
+   "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
+   "url": "https://sspai.com/post/119957",
+   "feed_name": "少数派",
+   "published": "Thu, 03 Dec 2026 12:01:31 +0800",
+   "published_iso": "2026-12-03T04:01:31+00:00",
+   "summary": "设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。 查看全文"
+  },
+  {
+   "id": "rss-1e7a8159730bd4bf",
+   "title": "DARPA 测试轨道装配和制造",
+   "url": "https://www.solidot.org/story?sid=86070",
+   "feed_name": "Solidot",
+   "published": "Thu, 03 Dec 2026 22:00:58 +0800",
+   "published_iso": "2026-12-03T14:00:58+00:00",
+   "summary": "上周末发射的 Northrop Grumman CRS-25 商业补给任务搭载了 DARPA 资助的一项化学实验，旨在验证在太空中制造材料的可行性。任务名称是 Novel Orbital and Moon Manufacturing, Materials and Mass-efficient Design，缩写 NOM4D。项目的核心目标是实现太空超大型结构的建造。所谓超大型结构指的是长度超过 100 米。要建造此类结构，要么采用折叠方"
+  },
+  {
+   "id": "rss-2010ec52e364ac30",
+   "title": "[分享创造] [开源] 智轩（ThinkHome）智能家居倒闭 2 年，逆向了协议写了个纯本地 HA 集成插件",
+   "url": "https://www.v2ex.com/t/1261978#reply2",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T10:54:41Z",
+   "published_iso": "2026-12-03T10:54:41+00:00",
+   "summary": "背景：几万块有线智轩硬件，不该因为厂家倒闭就变砖 家里装了 智轩（ThinkHome） 全屋有线智能家居的朋友应该都知道，厂商已经倒闭快两年了。官方云端彻底停服、旧 App 登不上去、墙面 K8pro 温湿度面板时间越走越偏、卧室夜间亮屏也关不掉。 但实际上，埋在墙里和强弱电箱里的那一大套 RS-485 有线硬件 （P9S 主网关、P8C 多路灯控、P9C 智能空开、K8pro 环境面板、中央空调 / 地暖 / 新风 / 窗帘模块）本身"
+  },
+  {
+   "id": "rss-212ef838126e9a09",
+   "title": "[Nintendo] 火焰纹章万紫千红快玩不下去了",
+   "url": "https://www.v2ex.com/t/1261984#reply6",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T11:31:06Z",
+   "published_iso": "2026-12-03T11:31:06+00:00",
+   "summary": "梦战玩家，喜欢战旗类。目前进度第一个主线凯伊篇，第十章，几个点不吐不快： 只有一个存档 玩的应该是经典模式，第七章战斗结束后死亡的人脱离队伍，女发小死了但是剧情动画仍在，搜索后发现只能重新降临打，差点儿就弃坑了（目前知道可以回退，但是不消耗那个沙子不知道为啥） 购物没办法对比 我要买武器不能左右直接对比属性，只能记下来再去商店里翻，还要再按一次 x 人物要自己招揽 要自己去拉人，还得世界各地去买中意的礼物，一周只能吃饭送礼一次，剧院跟饭"
+  },
+  {
+   "id": "rss-22a1b40f86a20026",
+   "title": "跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统",
+   "url": "https://www.ifanr.com/1698142?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Thu, 03 Dec 2026 09:31:39 +0000",
+   "published_iso": "2026-12-03T09:31:39+00:00",
+   "summary": "智能从来不是电动车的专利，也不只有一种标准答案。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-22f7e543e7808540",
+   "title": "亚马逊与 Blue Origin 签订 120 次发射合同",
+   "url": "https://www.solidot.org/story?sid=86068",
+   "feed_name": "Solidot",
+   "published": "Thu, 03 Dec 2026 21:09:46 +0800",
+   "published_iso": "2026-12-03T13:09:46+00:00",
+   "summary": "Jeff Bezos 的亚马逊与其私人火箭公司 Blue Origin 周四签订了 120 次发射合同，计划将逾 5000 颗亚马逊下一代宽带卫星送入轨道。发射计划将始于 2029 年，首先是使用现有的 New Glenn 7×2 火箭执行 50 次发射，然后是使用尚未经过飞行测试的更强大的新火箭 New Glenn 9×4 执行 70 次发射。亚马逊此前已经预订了逾 100 次的火箭发射合同，签订的火箭公司包括了 ULA、欧洲阿丽亚娜"
+  },
+  {
+   "id": "rss-297f179e3c0f232d",
+   "title": "[分享创造] 把闲置的 iPhone 改成了盯着 Claude Code / Codex 干活的桌宠：看额度、算省钱、手机上批准，开源免费",
+   "url": "https://www.v2ex.com/t/1262011#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T14:29:36Z",
+   "published_iso": "2026-12-03T14:29:36+00:00",
+   "summary": "起因：AI 在等我，我在等 AI 现在写代码，很多时间是让 Claude Code 或 Codex 自己跑。问题是它跑起来以后，我就去干别的了：回消息、倒水、看另一个项目。等我想起来回到终端，经常发现它五分钟前就停在一句“要不要执行这条命令？”上，一直在等我点确认。 另一个烦恼是额度。Claude 有 5 小时和每周两道限额，Codex 也有。不打开网页根本不知道还剩多少，经常是干到一半突然被限流。 我抽屉里正好有一台换下来的旧 iPh"
+  },
+  {
+   "id": "rss-2a1933b8889568ed",
+   "title": "百度开源 0.5B 参数的小模型，能把任何图片重画成可编辑的 SVG 矢量图",
+   "url": "https://www.oschina.net/news/504000",
+   "feed_name": "OSCHINA",
+   "published": "Wed, 02 Dec 2026 16:59:25 +0800",
+   "published_iso": "2026-12-02T08:59:25+00:00",
+   "summary": "百度文心多模态团队 12 月 1 日开源了 Unlimited SVG，是继 Unlimited OCR 系列之后 Unlimited 家族的新成员。 模型做的事说起来简单：给它一张图，它像人类画师临摹那样，一笔一画把整张图重绘成 SVG。输出是结构化、可逐层编辑的矢量代码，不是像素。 这跟传统的矢量化技术有个本质区别。 老办法是沿像素轮廓描点，再把..."
+  },
+  {
+   "id": "rss-2aa1212c39017b0b",
+   "title": "Cappy Agent 正式发布：让企业数据分析更简单、更智能",
+   "url": "https://www.oschina.net/news/503998",
+   "feed_name": "OSCHINA",
+   "published": "Wed, 02 Dec 2026 16:06:05 +0800",
+   "published_iso": "2026-12-02T08:06:05+00:00",
+   "summary": "2026 年 11 月 26 日，飞轮科技正式发布企业数据分析 Agent Cappy。Cappy 用自然语言沉淀和复用业务规则，支持数据团队统一部署，提供 Web、IM、MCP 多种便捷访问入口，支持对话式智能数据分析和报表生成，让企业数据分析更简单、更智能，准确率达到 90% 以上。 越来越多用户开始在 Apache Doris 和 SelectDB 数仓上构建..."
+  },
+  {
+   "id": "rss-2d5580bb6604076f",
+   "title": "新玩意 257｜少数派的编辑们最近买了啥？",
+   "url": "https://sspai.com/post/119988",
+   "feed_name": "少数派",
+   "published": "Thu, 03 Dec 2026 20:14:00 +0800",
+   "published_iso": "2026-12-03T12:14:00+00:00",
+   "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ... 查看全文"
+  },
+  {
+   "id": "rss-2ebe8dd3b18c6742",
+   "title": "微语 5.4.0 发布 - 开源智能客服",
+   "url": "https://www.oschina.net/news/503941",
+   "feed_name": "OSCHINA",
+   "published": "Tue, 01 Dec 2026 08:58:50 +0800",
+   "published_iso": "2026-12-01T00:58:50+00:00",
+   "summary": "微语是基于AI全新打造的一款开源企业级多租户团队智能协同平台，提供一站式客户服务解决方案/客服中心/联络中心，能够显著提高内部员工和外部客户沟通效率。 企业IM、智能客服、企业知识库、智能工单、AI Agent智能体、工作流、客户之声、呼叫中心、视频客服、视频会议、客户管理CRM、远程协助、培训管理、开放平台 1. 让..."
+  },
+  {
+   "id": "rss-2f667e8c8f42f4cd",
+   "title": "以放量定义增长，2026年度AIGC行业四大标杆榜单重磅揭晓",
+   "url": "https://www.oschina.net/news/503960",
+   "feed_name": "OSCHINA",
+   "published": "Tue, 01 Dec 2026 18:19:54 +0800",
+   "published_iso": "2026-12-01T10:19:54+00:00",
+   "summary": "2026年11月26日，由杭州市良渚新城管理委员会指导，极新主办，水母智能、致趣百川、北航杭研院概念验证中心、良渚芯云影视基地联合主办的【放量·2026极新AIGC创新大会】在杭州良渚芯云影视基地成功举办，汇聚了从技术先驱、产业巨头到跨界创变者的全行业智慧。 会上，极新联合烯牛数据发布了《2026 AIGC行业创新榜TOP10..."
+  },
+  {
+   "id": "rss-303bd3585c9d04e9",
+   "title": "[OpenAI] GPT-6-Luna 还有用处吗？手上还有好几个 free 号",
+   "url": "https://www.v2ex.com/t/1261991#reply2",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T12:31:41Z",
+   "published_iso": "2026-12-03T12:31:41+00:00",
+   "summary": "不知道能用来干嘛，6-luna 和 5.6-luna 和 dsv4.1f，日常可以怎么分配任务？"
+  },
+  {
+   "id": "rss-31c6ea2e6cdfcb94",
+   "title": "影石 Ace Pro 3 体验：日常好用的扫街神器，「离经叛道」的运动相机",
+   "url": "https://www.ifanr.com/1696169?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Tue, 01 Dec 2026 12:00:14 +0000",
+   "published_iso": "2026-12-01T12:00:14+00:00",
+   "summary": "运动是生活的一部分，而生活远比运动辽阔。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-3351fd15d6eb8dd8",
+   "title": "一个被遗漏的阈值，回补六个 PostgreSQL 版本：中国架构师如何把研发做进全球上游",
+   "url": "https://www.oschina.net/news/503928",
+   "feed_name": "OSCHINA",
+   "published": "Mon, 30 Nov 2026 18:18:02 +0800",
+   "published_iso": "2026-11-30T10:18:02+00:00",
+   "summary": "——对话瀚高数据库首席架构师厉超（Chao Li） 2026年10月16日，PostgreSQL 开发者邮件列表中出现了一份关于内存管理的补丁。 瀚高数据库首席架构师厉超（Chao Li）发现，PostgreSQL 在复用内存上下文时遗漏了一项参数更新，可能导致数据库在相同配置下表现出不同的内存分配行为。 实验证明，这个缺陷虽然不会造成内存泄..."
+  },
+  {
+   "id": "rss-340c7e915526956a",
+   "title": "优化静态生成性能 | gpress v1.2.8 发布",
+   "url": "https://www.oschina.net/news/503918",
+   "feed_name": "OSCHINA",
+   "published": "Mon, 30 Nov 2026 14:33:21 +0800",
+   "published_iso": "2026-11-30T06:33:21+00:00",
+   "summary": "gpress 是 Web3 内容平台，Hertz + Go template + FTS5 全文检索，支持以太坊和百度超级链，兼容 Hugo、WordPress 生态，使用 Wasm 扩展插件，只需 200M 内存. 作为静态站点： gpress 生成的静态文件和 Hugo 一致，也可以简单认为 gpress 是 Hugo 的后台管理，兼容 Hugo 主题生态，已迁移多款 Hugo 主题:even、doks、boo..."
+  },
+  {
+   "id": "rss-34dde91ce4397262",
+   "title": "在 Steam 取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节",
+   "url": "https://www.solidot.org/story?sid=86055",
+   "feed_name": "Solidot",
+   "published": "Wed, 02 Dec 2026 21:08:29 +0800",
+   "published_iso": "2026-12-02T13:08:29+00:00",
+   "summary": "在 Steam 宣布取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节。itch.io 允许开发者使用生成式 AI，但其平台的内容筛选机制比 Steam 更完善，允许玩家过滤掉此类内容。itch.io 的新品节将于明年 2 月底举行，要求参加该活动的游戏或者是未发布游戏，或者是已发布项目的重大更新如 Early Access 状态的游戏发布正式版。参加游戏在活动开始时必须处于可游玩状态，严禁提交由 AI 批量"
+  },
+  {
+   "id": "rss-34e692a8f905c5bc",
+   "title": "科技爱好者周刊（第 420 期）：最分心的一年",
+   "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html",
+   "feed_name": "阮一峰周刊",
+   "published": "2026-11-20T00:07:30Z",
+   "published_iso": "2026-11-20T00:07:30+00:00",
+   "summary": "这里记录每周值得分享的科技内容，周五发布。..."
+  },
+  {
+   "id": "rss-35f33aaaa2d78e18",
+   "title": "[Google Gemini] 谷歌旗下 AI 编程平台 Antigravity（AGY）今天正式面向中国香港及澳门地区开放了",
+   "url": "https://www.v2ex.com/t/1261969#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T10:03:01Z",
+   "published_iso": "2026-12-03T10:03:01+00:00",
+   "summary": "我的香港订阅有救了，棒啊 。"
+  },
+  {
+   "id": "rss-370bb968b31b030b",
+   "title": "[机场] 便宜机场就是用的烧心",
+   "url": "https://www.v2ex.com/t/1261967#reply32",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T09:56:14Z",
+   "published_iso": "2026-12-03T09:56:14+00:00",
+   "summary": "最近经常要上 GitHub 和其他网站，系统需要下载大文件。自己原来的机场质量不错，就是流量不够用，只好去找些量大管饱的。先用了 LinkCube，100G 流量很快就跑完了，还是不够；后来在 V 站看到其它 V 友推荐这个机场，又换了现在的 iKuuu。结果不是断流就是超时，用得真烧心。真佩服一些 V 友，把它当主力机场使用。 LinkCube iKuuu 几乎全部节点网络超时"
+  },
+  {
+   "id": "rss-3b69eced971ca9ec",
+   "title": "[酷工作] [远程] UE 科技 诚聘 区块链交易所后端开发工程师 20k-50k RMB/月",
+   "url": "https://www.v2ex.com/t/1262025#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T16:49:54Z",
+   "published_iso": "2026-12-03T16:49:54+00:00",
+   "summary": "薪资福利待遇 月薪：20k - 50k RMB / 月（可按 USDT / USD 等值结算，视经验与能力面议） 弹性远程办公，绩效奖金，核心技术成长空间 地点与工作性质 工作地点：全远程办公（Remote），全职 岗位要求、职责 岗位职责 负责区块链交易所核心后端服务设计与开发（账户账务、资产清结算、充提币/链上对账、订单与行情网关等模块）； 优化高并发低延迟交易链路，保障核心资金与交易系统的稳定性、一致性与安全性； 参与系统架构演进"
+  },
+  {
+   "id": "rss-3be1b0634bdd2f55",
+   "title": "保时捷纯电 718 即将发布，用上模拟换挡，就能留住老车迷吗？",
+   "url": "https://www.ifanr.com/1697178?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Wed, 02 Dec 2026 02:21:39 +0000",
+   "published_iso": "2026-12-02T02:21:39+00:00",
+   "summary": "究竟会是美好重现还是东施效颦？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-3d9c7a57e22ca5a6",
+   "title": "[分享创造] 一个人做了半年的美股卖 put 筛选工具 PutFinder，今天上了 Product Hunt，求拍砖",
+   "url": "https://www.v2ex.com/t/1262021#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T16:06:13Z",
+   "published_iso": "2026-12-03T16:06:13+00:00",
+   "summary": "大家好，我是 Jeffery。之前在北美做了 12 年技术（Goldman Sachs、Amazon/AWS、OKX），去年离职，今年 6 月开始一个人做这个产品，基本每天都在发版。 起因是我自己一直在卖现金担保 put（cash-secured put）。一只股票有几百个 put 合约，要在权利金、delta、安全垫、流动性、财报日、年化收益之间来回比，最后往往就是按年化排个序，结果承担了自己没算进去的风险。 PutFinder 做三"
+  },
+  {
+   "id": "rss-3f6b2075ca008eeb",
+   "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
+   "url": "https://sspai.com/post/119867",
+   "feed_name": "少数派",
+   "published": "Wed, 02 Dec 2026 11:37:05 +0800",
+   "published_iso": "2026-12-02T03:37:05+00:00",
+   "summary": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ... 查看全文"
+  },
+  {
+   "id": "rss-3f91041a4edc7a92",
+   "title": "后 AI 时代，创造力即生产力",
+   "url": "https://www.ifanr.com/1697035?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Tue, 01 Dec 2026 09:08:54 +0000",
+   "published_iso": "2026-12-01T09:08:54+00:00",
+   "summary": "当制造不再是少数人掌握的手艺，制造就能成为每个人的生产力 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-413decce3ab721ed",
+   "title": "Violet IDC 2.5.0.1 开源发布：Go 单二进制 + PostgreSQL + Proxmox VE",
+   "url": "https://www.oschina.net/news/503969",
+   "feed_name": "OSCHINA",
+   "published": "Wed, 02 Dec 2026 09:49:08 +0800",
+   "published_iso": "2026-12-02T01:49:08+00:00",
+   "summary": "紫薇 IDC 业务管理系统社区版（Violet IDC，原名 Smart Cloud）正式发布 2.5.0.1 开源版本。该项目面向 IDC 与中小云服务商，用于销售与管理云服务器、物理机、SSL 证书等产品，核心源码采用 GNU AGPL-3.0 协议在 GitHub 与 Gitee 同步开源，免激活即可使用全部开源功能且不设租户数上限。 核心架构与技术特性 单二进制交..."
+  },
+  {
+   "id": "rss-4327396b430cdd75",
+   "title": "「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义",
+   "url": "https://www.ifanr.com/1697143?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Wed, 02 Dec 2026 01:50:37 +0000",
+   "published_iso": "2026-12-02T01:50:37+00:00",
+   "summary": "再见，股神 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-4438774e37e09c3e",
+   "title": "WIKI 知识库 v1.1.5 正式发布 v1.1 正式定版",
+   "url": "https://www.oschina.net/news/503905",
+   "feed_name": "OSCHINA",
+   "published": "Mon, 30 Nov 2026 10:35:51 +0800",
+   "published_iso": "2026-11-30T02:35:51+00:00",
+   "summary": "这个版本解决什么问题 从 v1.1.0～v1.1.4 把评测、看板、可调参、混合检索、引用归因补齐了用户接下来会问落地的话这些能力合在一起，质量线到底过没过、调参以后怎么复跑、怎么证明没退步、证据门槛会不会太严，把真命中误杀掉。以前常见问题有如下三种情况： 功能都有了，但没有一份「定版」说明，别人不知道该以哪一版..."
+  },
+  {
+   "id": "rss-44f08ea35da8e431",
+   "title": "入门到精通：从今天开始成为感冒专家",
+   "url": "https://sspai.com/post/84574",
+   "feed_name": "少数派",
+   "published": "Wed, 02 Dec 2026 14:55:00 +0800",
+   "published_iso": "2026-12-02T06:55:00+00:00",
+   "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。 查看全文"
+  },
+  {
+   "id": "rss-4a89c774e73adab7",
+   "title": "[宽带症候群] 北方联通到日本方向路由绕上海出口已经一个多月，以后还改回来吗？以前 60ms 现在 105ms",
+   "url": "https://www.v2ex.com/t/1261975#reply4",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T10:30:04Z",
+   "published_iso": "2026-12-03T10:30:04+00:00",
+   "summary": "还是不改了？ 所有都是我的瓦工软银 aws 光帆 vultr 之前好多年都是 60-70ms 最近一个月全变 105-110ms 了"
+  },
+  {
+   "id": "rss-4b0a0bbc8de4a06d",
+   "title": "[生活] 雅迪电动车总裁送一天外卖，赚不到一百元",
+   "url": "https://www.v2ex.com/t/1261976#reply4",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T10:39:48Z",
+   "published_iso": "2026-12-03T10:39:48+00:00",
+   "summary": "雅迪总裁周朝阳还是接地气的，很认真的跑了一天美团、淘宝闪购，总共八九个小时，从早跑到晚，中午没休息，下午 3 点才吃碗热干面，接着干到晚上，总共 15 单，每单按均价 5 元，收入七八十左右 那些天天叫着大不了去送外卖的老铁，估计要心凉了，这™根本不够活的啊 周总裁看着真没偷懒，累的跟狗🐶一样，时薪算下来不超过 10 元，搞毛呢💩"
+  },
+  {
+   "id": "rss-4bfe7abafb085c03",
+   "title": "[程序员] 模型升级以后，大家删过哪些原来觉得挺有用的配置？",
+   "url": "https://www.v2ex.com/t/1262009#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T14:14:18Z",
+   "published_iso": "2026-12-03T14:14:18+00:00",
+   "summary": "我最近在整理自己的 dotfiles，想慢慢把 skills 减到个位数， AGENTS.md 也尽量控制在 3000 token 左右。这次删掉的一个 skill 叫 set-goal ，是我以前配合 /goal 用的 。 当时用 /goal 跑长任务，我经常只有个大概的想法，就会让 agent 先帮我想想，做到什么程度算完成，最后怎么检查。等这些说清楚了，再交给 /goal 去跑。用得多了，干脆做成了 skill。后来有些任务要转给"
+  },
+  {
+   "id": "rss-4c81ce273e0d0f61",
+   "title": "ChatGPT 四岁了，OpenAI 却迎来最糟糕的一年",
+   "url": "https://www.ifanr.com/1697716?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Thu, 03 Dec 2026 01:46:47 +0000",
+   "published_iso": "2026-12-03T01:46:47+00:00",
+   "summary": "OpenAI 需要再创造一次 ChatGPT #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-4da5b216a538d7ba",
+   "title": "[Apple] 微信适配 iPhone Duo",
+   "url": "https://www.v2ex.com/t/1261998#reply9",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T13:07:01Z",
+   "published_iso": "2026-12-03T13:07:01+00:00",
+   "summary": "比较让人意外的是小程序，居然都做了液态玻璃+底栏移动 展开内屏 外屏 小程序"
+  },
+  {
+   "id": "rss-4fe329ba5cd1401c",
+   "title": "ty 1.0 正式发布：Rust 编写的 Python 类型检查器、已被 OpenAI 广泛部署使用",
+   "url": "https://www.oschina.net/news/503991/astral-ty-1-0",
+   "feed_name": "OSCHINA",
+   "published": "Wed, 02 Dec 2026 15:03:23 +0800",
+   "published_iso": "2026-12-02T07:03:23+00:00",
+   "summary": "知名开源企业 Astral 宣布推出 ty 1.0 正式版，ty 是采用 Rust 写的 Python 类型检查器兼语言服务器，定位是 mypy、Pyright、Pyrefly 的替代品。和 uv、Ruff 出自同一家公司。 今年 3 月，OpenAI 收购 Astral，将其开源 Python 工具生态整合进 Codex。交易完成后，Astral 团队将加入 OpenAI 的 Codex 团队。 公告里说，t..."
+  },
+  {
+   "id": "rss-50090b537d861bdb",
+   "title": "[分享发现] Bing 也有李鬼网站排在第一的情况和百度坐一桌",
+   "url": "https://www.v2ex.com/t/1261979#reply1",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T11:05:28Z",
+   "published_iso": "2026-12-03T11:05:28+00:00",
+   "summary": "我使用 Bing 搜索 buymeacoffee 的时候，第一个居然是一个李鬼的网站 https://buymeacaffee.com/ , 我没有详细审查，然后导致账号泄漏了。没想到 Bing 也会有这种李鬼网站情况的，目前看并没有比百度好多少的。"
+  },
+  {
+   "id": "rss-505bfc17351806ad",
+   "title": "小行星 Bennu 发现含磷化合物",
+   "url": "https://www.solidot.org/story?sid=86059",
+   "feed_name": "Solidot",
+   "published": "Thu, 03 Dec 2026 13:10:05 +0800",
+   "published_iso": "2026-12-03T05:10:05+00:00",
+   "summary": "研究人员在小行星贝努(Bennu)的样本中发现生命分子的关键组成部分——含磷化合物，为其可能形成过程提供了证据。研究结果表明，这些化合物可能是通过贝努行星体上的地质过程形成。含磷化合物常见于地球上的有机分子中，包括ATP(三磷酸腺苷)、DNA(脱氧核糖核酸)中的核酸、磷脂。其广泛存在表明，这些化合物早在生命起源之前就已大量出现，提示它们是在地球上产生或来自地外。之前很少在小行星这类地外天体上检测到这些含磷化合物。研究人员分析了从贝努带回"
+  },
+  {
+   "id": "rss-520c29e6f19d0afc",
+   "title": "币安律师通过小额比特币支付向黑客递交法庭命令",
+   "url": "https://www.solidot.org/story?sid=86062",
+   "feed_name": "Solidot",
+   "published": "Thu, 03 Dec 2026 15:05:41 +0800",
+   "published_iso": "2026-12-03T07:05:41+00:00",
+   "summary": "币安律师找到了一种方法向没人知道位置的黑客递交法院命令：将其写进比特币区块链。周二早晨，一个比特币地址向 23,000 多个地址发送了小额款项；这些地址全都与 10 月针对币安的一起黑客攻击事件相关，币安被盗走了逾 60 亿美元的加密货币，其中约 30 亿美元的稳定币被追回，其余比特币等则被分散到了数以千计的地址。律师在比特币交易中附带了英文、中文和韩文信息，指引黑客查看托管在币安服务器上的法院文件。在 23,444 个接收地址中，有 "
+  },
+  {
+   "id": "rss-557a76b7c3c7a8ab",
+   "title": "科学家发现能抑制食欲的新物质",
+   "url": "https://www.solidot.org/story?sid=86065",
+   "feed_name": "Solidot",
+   "published": "Thu, 03 Dec 2026 16:58:48 +0800",
+   "published_iso": "2026-12-03T08:58:48+00:00",
+   "summary": "肥胖已成为全球性的慢性健康挑战，预计到 2035 年将影响全球超过 25% 的人口。尽管 GLP-1 受体激动剂（如司美格鲁肽）等肽类疗法在控制食欲和体重方面展现出显著效果，但不同患者的治疗反应存在差异，胃肠道不良反应也较为常见。寻找不依赖传统通路、且副作用更少的新机制，一直是代谢研究的重要方向。发表在《细胞》（Cell）杂志上的一项研究识别出一种此前未被报道的生物活性短肽 BRP3。在小鼠实验中，BRP3 能快速、剂量依赖性地抑制摄食"
+  },
+  {
+   "id": "rss-595a529359b8672d",
+   "title": "Steam 11 月发行游戏逾半数使用生成式 AI",
+   "url": "https://www.solidot.org/story?sid=86066",
+   "feed_name": "Solidot",
+   "published": "Thu, 03 Dec 2026 17:41:36 +0800",
+   "published_iso": "2026-12-03T09:41:36+00:00",
+   "summary": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了 2024 年全年的 2,323 款。45% 的游戏开发者将生成式 AI 用于文本和翻译，近三分之二将 AI 用于美术。2026 年至今使用"
+  },
+  {
+   "id": "rss-5b9f426b6bb91f9c",
+   "title": "[云计算] 被阿里云封了，不光是封实例，账号也永封",
+   "url": "https://www.v2ex.com/t/1262024#reply3",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T16:48:09Z",
+   "published_iso": "2026-12-03T16:48:09+00:00",
+   "summary": "下午收到两封邮件，中间间隔 5 分钟，第一次轻量云被拖沙箱了，第二次阿里云控制台直接报 403，刷新后被强制退出，不能登录了。 只能打阿里云的客服，处理的很快，就是跟没处理一样。 说问了安全团队那边，因为涉及“翻墙”被判最高处罚（邮件写的发布传播违禁器具软件类违法违规内容），不予解禁，且 没有任何其他方案 。同实名下的所有账号都封禁且不允许新注册。这个理由给我听乐了，我阿里云只有一台国内的轻量+ESA，先抛开国内服务器能不能用来翻不谈，"
+  },
+  {
+   "id": "rss-5ed30504f4e9e66e",
+   "title": "[分享创造] 既想免费，又说 CLI 命令行麻烦，那你就直接用 MoleClis",
+   "url": "https://www.v2ex.com/t/1261980#reply3",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T11:07:23Z",
+   "published_iso": "2026-12-03T11:07:23+00:00",
+   "summary": "MoleClis 是 Mole CLI + Clis 两个开源 CLI 的本地控制台（Web Panel） 用了一个下午经过十几次修改完成 既想免费，又觉得 CLI 命令行麻烦，那你就直接用 MoleClis 清理软件 + Mac 主机风扇控制（系统自带设置太保守，自定义会好一些） https://github.com/EvanTop/MoleClis2 shot.png shot-1.png"
+  },
+  {
+   "id": "rss-5f550bf2946ceee4",
+   "title": "DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队的低延迟和经济性",
+   "url": "https://www.oschina.net/news/503972",
+   "feed_name": "OSCHINA",
+   "published": "Wed, 02 Dec 2026 10:47:20 +0800",
+   "published_iso": "2026-12-02T02:47:20+00:00",
+   "summary": "DeepSeek 开源了一套能在华为昇腾上跑的生产级推理代码。关键不止是\"能跑\"，是它跑在真实业务流量上，而且给出了收入数字。 昨天晚间，DeepSeek 官方发布了开源公告，开源的是 DeepInfer 在昇腾平台上的适配版本，系统性优化了核心算子、通信与内存管理、推理流程和任务调度。 官方给的是线上实测数据，机型是华为昇腾 ..."
+  },
+  {
+   "id": "rss-624a07c21d310d3b",
+   "title": "[分享发现] Antigravity 现在已经全面支持香港地区了，有港卡和香港手机号的老哥可以单独注册一个号开冲了！",
+   "url": "https://www.v2ex.com/t/1262030#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T17:44:18Z",
+   "published_iso": "2026-12-03T17:44:18+00:00",
+   "summary": "https://antigravity.google/docs/faq?hl=zh-cn#what-is-google-antigravitys-geographical-availability 谷歌是支持一个人持有多个谷歌账户的。 找一个 esim 手机，就可以直接去办理 3hk 的 esim 套餐。 港卡只要落地香港，就可以办理 zabank 和几个在线银行。"
+  },
+  {
+   "id": "rss-62764eb2aed1fc72",
+   "title": "[酷工作] 有参加过兴业数金 ai 面试的大佬吗？",
+   "url": "https://www.v2ex.com/t/1261963#reply1",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T09:38:37Z",
+   "published_iso": "2026-12-03T09:38:37+00:00",
+   "summary": "面兴业数金的后端，有一个 ai 面试，有面过的大佬吗，都会问些啥问题啊？"
+  },
+  {
+   "id": "rss-63399a4fb095fb99",
+   "title": "[问与答] AI 编码完成后 sandbox 用啥方案？",
+   "url": "https://www.v2ex.com/t/1261972#reply1",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T10:09:31Z",
+   "published_iso": "2026-12-03T10:09:31+00:00",
+   "summary": "公司要搭建一套 AI Codeing pipeline。非技术的同事也可以借助于 AI 完成需求后上线。 如何设计这套流程？由此引出 sanbox 的问题。如何快速的 run 一套环境？将编码流程与 sanbox 结合? sanbox 如何选型？如果代码依赖中间件，例如 数据库和 redis，该怎么集成？求大佬指点🙏"
+  },
+  {
+   "id": "rss-63b0580e94394385",
+   "title": "代码之外，人人都是创新者",
+   "url": "https://www.oschina.net/news/503948",
+   "feed_name": "OSCHINA",
+   "published": "Tue, 01 Dec 2026 11:26:43 +0800",
+   "published_iso": "2026-12-01T03:26:43+00:00",
+   "summary": "GOTC 2026 主会场上，开源中国董事长马越用一条时间轴讲完了公司创业的十八年：2008 年的开源社区，2013 年的源代码社区，2020 年的研发效能平台，2023 年的人工智能平台，2026 年的创新孵化平台。表面看是业务在不断升级，背后其实是一个需要反复回答的问题 —— 开源中国到底服务谁。 2008 年，这个问题的答案很清楚：..."
+  },
+  {
+   "id": "rss-65695c7644d6bf2c",
+   "title": "早报｜华为给6.2万人升档涨薪/黄仁勋突然现身GTC大会，回应短暂离职/GTA6获评《时代》年度最佳游戏",
+   "url": "https://www.ifanr.com/1697968?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Thu, 03 Dec 2026 00:08:57 +0000",
+   "published_iso": "2026-12-03T00:08:57+00:00",
+   "summary": "· 三星否认设备体验部门拟裁员约一万人 · 张雪机车公布员工年货与年终奖，年终奖预计人均 1.5 万元 · 小红书将整治操纵「点点」推荐，涉事品牌可能被限制展示 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-66324db37632c6c2",
+   "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
+   "url": "https://sspai.com/post/119902",
+   "feed_name": "少数派",
+   "published": "Wed, 02 Dec 2026 08:56:16 +0800",
+   "published_iso": "2026-12-02T00:56:16+00:00",
+   "summary": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。 查看全文"
+  },
+  {
+   "id": "rss-667e06df30e814bc",
+   "title": "密码学要完了，你的密码也要完了｜附防范指南",
+   "url": "https://www.ifanr.com/1697692?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Wed, 02 Dec 2026 09:52:27 +0000",
+   "published_iso": "2026-12-02T09:52:27+00:00",
+   "summary": "对我们来说，改掉简单密码才是正经事 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-67b5a2a50c203df8",
+   "title": "阶跃正式发布新一代旗舰模型 Step 5，主打“更聪明、更省钱”",
+   "url": "https://www.oschina.net/news/503949",
+   "feed_name": "OSCHINA",
+   "published": "Tue, 01 Dec 2026 11:38:09 +0800",
+   "published_iso": "2026-12-01T03:38:09+00:00",
+   "summary": "阶跃星辰今天正式发布新一代旗舰模型 Step 5，架构上它延续 Step 5 Preview，重点放在\"综合智能水平与推理效率\"的同步提升。在 Artificial Analysis 的评测里，综合智能指数从 Step 5 Preview 的 29 分提到 40 分，涨了 11 分。 同时，跑完整套评测所需的总输出 token 减少了约 38%，单任务加权平均 token 用量减少 53%，..."
+  },
+  {
+   "id": "rss-6826cd6391355f8f",
+   "title": "[OpenAI] 不要再购买 GPT 套餐",
+   "url": "https://www.v2ex.com/t/1261983#reply9",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T11:26:15Z",
+   "published_iso": "2026-12-03T11:26:15+00:00",
+   "summary": "目前是 20$ plus 套餐 完全是一个智障，除了消耗 token，啥事干不了。"
+  },
+  {
+   "id": "rss-69ef263562c3cd41",
+   "title": "11 月成为有记录以来首个升温突破 2℃ 的月份",
+   "url": "https://www.solidot.org/story?sid=86052",
+   "feed_name": "Solidot",
+   "published": "Wed, 02 Dec 2026 17:35:02 +0800",
+   "published_iso": "2026-12-02T09:35:02+00:00",
+   "summary": "欧盟哥白尼气候变化服务中心（C3S）的数据显示，11 月 1 日至 29 日全球平均地表气温比工业化前水平高 2.05℃，使该月成为首个全球平均气温较工业化前水平高出 2℃ 的月份。11 月连续 11 天气温都比工业化前水平高 2℃，其中 11 月 28 日创下比工业化前水平高 2.3℃ 的新温度异常纪录。有记录以来最热的 3 个 11 月都发生在过去 3 年，其中 2023 年 11 月是此前有记录以来最热的 11 月，当月全球平均气"
+  },
+  {
+   "id": "rss-6b6baafad29cd09c",
+   "title": "通用代码生成器光船，特默尔尝鲜版三，人工智能和伪人工智能生成示例二",
+   "url": "https://www.oschina.net/news/504038",
+   "feed_name": "OSCHINA",
+   "published": "Thu, 03 Dec 2026 17:10:24 +0800",
+   "published_iso": "2026-12-03T09:10:24+00:00",
+   "summary": "通用代码生成器光船，特默尔尝鲜版三，人工智能和伪人工智能生成示例二 通用代码生成器光船已发布特默尔尝鲜版三，使用人工智能和伪人工智能界面演示生成示例。相关视频请见：https://www.bilibili.com/video/BV1VPkvz1E6X/ 光船特默尔尝鲜版三修复了人工智能界面前端代码生成的缺陷，请见相关视频中的演示内容。光船特默..."
+  },
+  {
+   "id": "rss-6ce2ec7128245ecd",
+   "title": "[问与答] 为什么 google 服务条款里的地区属性与实际使用的代理不一样",
+   "url": "https://www.v2ex.com/t/1262002#reply2",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T13:27:19Z",
+   "published_iso": "2026-12-03T13:27:19+00:00",
+   "summary": "今天点击服务条款发现关联的国家/地区版本显示日本，虽然有时也用日本香港美国的 ip 登录，但绝大多数时间都用新加坡的 IP。 为什么会显示很少使用的日本？另外我的商店支付是美区，支付时会有风险吗？"
+  },
+  {
+   "id": "rss-6e16c1f1f1692ae4",
+   "title": "专访华为Fellow李世军：共建开源鸿蒙跨平台中间件生态，夯实万物智联数字底座",
+   "url": "https://www.oschina.net/news/503974",
+   "feed_name": "OSCHINA",
+   "published": "Wed, 02 Dec 2026 10:55:09 +0800",
+   "published_iso": "2026-12-02T02:55:09+00:00",
+   "summary": "2026 年 11 月，华为宣布搭载 HarmonyOS 5/6/7 的手机、平板和电脑设备正式达成 1 亿台里程碑，搭载开源鸿蒙生态的各类型设备已突破 14 亿台，覆盖金融、超高清、航天、教育、商显、工业、警务、城市、交通、医疗、电力、能源、政务等多个关键行业。 万物智联时代，终端硬件走向高度异构，消费设备、行业终端算力跨度巨大..."
+  },
+  {
+   "id": "rss-7444f6d35de1be49",
+   "title": "开源版 qOntology 本体工程平台 v1.1.5 发布：新增智能问答，支持自然语言查询知识图谱",
+   "url": "https://www.oschina.net/news/504023",
+   "feed_name": "OSCHINA",
+   "published": "Thu, 03 Dec 2026 14:50:17 +0800",
+   "published_iso": "2026-12-03T06:50:17+00:00",
+   "summary": "qOntology 本体工程平台开源版 v1.1.5 正式发布。本次更新新增智能问答功能，支持通过自然语言提问，自动完成语义识别、本体检索、图谱查询与结果生成，并提供查询依据和执行过程追溯，进一步降低知识图谱的使用门槛。 开源地址： https://github.com/qiantongtech/qOntology 01 智能问答：支持自然语言查询知识图谱 v1..."
+  },
+  {
+   "id": "rss-7949b688eceb6190",
+   "title": "AI 与开源，正在破圈",
+   "url": "https://www.oschina.net/news/504008",
+   "feed_name": "OSCHINA",
+   "published": "Thu, 03 Dec 2026 10:54:04 +0800",
+   "published_iso": "2026-12-03T02:54:04+00:00",
+   "summary": "过去至今很长一段时间里，开源和 AI 都局限在技术圈子内部。相关峰会大多闭门研讨，交流集中在邮件列表、代码仓库的 Issue 讨论里，满是专业术语，圈外人很难参与。在技术资源紧缺的阶段，这种模式无可厚非，毕竟当时的受众本就是一小批从业者。但随着大模型走进课堂、设计工作室，甚至装在每个人的手机里，旧的闭环就显..."
+  },
+  {
+   "id": "rss-799eae39e04df590",
+   "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+   "url": "https://sspai.com/post/119918",
+   "feed_name": "少数派",
+   "published": "Wed, 02 Dec 2026 17:31:00 +0800",
+   "published_iso": "2026-12-02T09:31:00+00:00",
+   "summary": "告新版运行对话框和新版搜索即将推送，但如果你不打算等…… 查看全文"
+  },
+  {
+   "id": "rss-7dec03f0c8b59297",
+   "title": "[宽带症候群] 求推荐支持 IPv6 防火墙的有线路由",
+   "url": "https://www.v2ex.com/t/1261985#reply7",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T11:33:24Z",
+   "published_iso": "2026-12-03T11:33:24+00:00",
+   "summary": "现在家里是用 tplink 的 TL-R5408M 放到弱电箱当 AC,已经开了拨号上网。今天想开 ipv6，发现这个设备不支持 ipv6 防火墙，有什么大小类似的适合放弱电箱的设备吗？"
+  },
+  {
+   "id": "rss-827b71258ace1e86",
+   "title": "Cursor 改名为 Grok Build，重写后的新版本速度最高提升到 10 倍",
+   "url": "https://www.oschina.net/news/503953/cursor-is-now-grok-build",
+   "feed_name": "OSCHINA",
+   "published": "Tue, 01 Dec 2026 15:14:38 +0800",
+   "published_iso": "2026-12-01T07:14:38+00:00",
+   "summary": "Cursor 这个名字没有了。11 月 30 日，它改名叫 Grok Build。 官方公告的原话是：\"今天，我们把 SpaceXSI 和 Cursor 的 AI 编程产品归到一个名字下：Grok Build。\" 产品结构变成了五块：Grok 是通用聊天助手，Grok Build 是给开发者和企业团队的编码应用，Grok Bot 是通用知识工作的 AI 队友，Grok API 提供语音和图像等..."
+  },
+  {
+   "id": "rss-8b99627cb5d296bf",
+   "title": "这个 299 美元的「钥匙扣」，可能是明年最有趣的 AI 硬件 | AI 器物志",
+   "url": "https://www.ifanr.com/1697668?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Wed, 02 Dec 2026 09:44:03 +0000",
+   "published_iso": "2026-12-02T09:44:03+00:00",
+   "summary": "是智能怀表，还是电子宠物？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-8cc68e0ee71215f4",
+   "title": "[随想] Something Happened",
+   "url": "https://www.v2ex.com/t/1262015#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T14:55:23Z",
+   "published_iso": "2026-12-03T14:55:23+00:00",
+   "summary": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文关于向后量子密码学过渡的联合声明： 我们坚决支持美国政府发布的指导意见，敦促各组织采用美国国家标准与技术研究院（NIST）后量子密码学（PQC）标准中的算法，并尽快加快迁移。我们正努力支持各组织和政府在整个互联网上实施这一转变。 怀疑前沿模型发现了针对整数分解或离散对数问题的更高效经典算法，尚未得到证实。 比特币大跌中。"
+  },
+  {
+   "id": "rss-936b28e5bf1c0720",
+   "title": "OpenAI 和 SpaceX 达成协议，Grok Build 可接入 GPT 模型",
+   "url": "https://www.oschina.net/news/504024/openai-models-stay-grok-build-after-spacex",
+   "feed_name": "OSCHINA",
+   "published": "Thu, 03 Dec 2026 14:55:25 +0800",
+   "published_iso": "2026-12-03T06:55:25+00:00",
+   "summary": "OpenAI 官宣和 SpaceX 达成新协议，旗下包括 Astra 在内的模型会继续留在 Grok Build 里。 OpenAI 那条帖子写得很客气：“对开发者来说是好消息，OpenAI 和 SpaceX 的团队努力达成了一项新协议，把包括 Astra 在内的 OpenAI 模型带到 @Build（原 Cursor）。我们一起取得了重要的技术进展，使我们能够把这些模型继续留在一..."
+  },
+  {
+   "id": "rss-96834d53a5008edc",
+   "title": "中国游戏市场收入今年预计突破 3700 亿",
+   "url": "https://www.solidot.org/story?sid=86067",
+   "feed_name": "Solidot",
+   "published": "Thu, 03 Dec 2026 18:06:45 +0800",
+   "published_iso": "2026-12-03T10:06:45+00:00",
+   "summary": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 3700 亿元，意味着同比增幅将超过 5%。报告指出，游戏产业的应用场景已从传统娱乐延伸至教育、医疗与助残等领域。例如中国游戏企业已开发出专为视障"
+  },
+  {
+   "id": "rss-99cc41ff23ca16a0",
+   "title": "[网络安全] 互联网要变天吗？",
+   "url": "https://www.v2ex.com/t/1261966#reply2",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T09:47:53Z",
+   "published_iso": "2026-12-03T09:47:53+00:00",
+   "summary": "看到群友发了个消息： https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities 亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAl 和 Oracle 联合发表后量子密码学声明： 我们强烈支持美国政府发布的指导意见，敦促各组织机构采用美国国"
+  },
+  {
+   "id": "rss-9a127ec75b4b9ce7",
+   "title": "这家公司用了十五年 vSphere，报价翻三倍后他们一个周末就迁走了",
+   "url": "https://www.oschina.net/news/503947/vmware-migration-reduces-romanoff-renovations-it-costs",
+   "feed_name": "OSCHINA",
+   "published": "Tue, 01 Dec 2026 11:16:09 +0800",
+   "published_iso": "2026-12-01T03:16:09+00:00",
+   "summary": "一家用了 vSphere 十五年的公司，今年决定把它替换掉。触发点是报价单——\"几乎是我们原来支出的三倍\"。 Romanoff Renovations 是为 Home Depot 在 13 个州做地板安装的承包商，员工和分包商加起来超过 500 人。它的 IT 高级经理 Curtis Hanible 对 Ars Technica 讲了这个过程。 他们今年和托管基础设施服务商 Summit 合..."
+  },
+  {
+   "id": "rss-9b66e2de017e8bc6",
+   "title": "[机场] ikuuu 跑路了？",
+   "url": "https://www.v2ex.com/t/1262007#reply4",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T14:10:04Z",
+   "published_iso": "2026-12-03T14:10:04+00:00",
+   "summary": "啊啊啊啊啊啊？刚充 30rmb🤡"
+  },
+  {
+   "id": "rss-9cae37d0de3adbfa",
+   "title": "60万奖金、三大赛道、五款专属赛具！首届移远开发者大赛开启报名",
+   "url": "https://www.oschina.net/news/503945",
+   "feed_name": "OSCHINA",
+   "published": "Tue, 01 Dec 2026 10:38:58 +0800",
+   "published_iso": "2026-12-01T02:38:58+00:00",
+   "summary": "11 月 30 日，首届移远开发者大赛正式启动，面向全国高校学生、各行业开发者及技术爱好者开放报名。大赛围绕物联网、人工智能、具身智能三大技术方向，鼓励开发者结合实际应用需求，开展创新应用设计与原型开发，推动前沿技术的实践探索与创新成果转化。 据悉，本届大赛设立总额60万元的现金奖池。除现金奖励外，赛事还提..."
+  },
+  {
+   "id": "rss-9d8b0fe0e7df0c35",
+   "title": "[AI Tools 精品 AI 工具导航] 做了一个在线 OCR 工具：Handwriting to OCR",
+   "url": "https://www.v2ex.com/t/1261962#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T09:31:35Z",
+   "published_iso": "2026-12-03T09:31:35+00:00",
+   "summary": "大家好，做了一个在线 OCR 工具： Handwriting to OCR 支持上传 PDF、jpg, jpeg, png, avif, tiff, gif, heic, heif, bmp, webp 格式的文件，结果可以导出为 markdown 、PDF、 docx，也能复制为纯文本。 主要的功能点有三个： 支持识别数学公式，识别结果为 LaTeX 格式的文本。 识别结果保留了每个内容块的相对位置信息，如果是那种比较零散的手写笔记，"
+  },
+  {
+   "id": "rss-9f9ea253efe46329",
+   "title": "ProcHub v0.9.0 断电不再丢进程列表，配置能换设备还原",
+   "url": "https://www.oschina.net/news/503962",
+   "feed_name": "OSCHINA",
+   "published": "Tue, 01 Dec 2026 21:38:01 +0800",
+   "published_iso": "2026-12-01T13:38:01+00:00",
+   "summary": "这一次更新把三类数据事故和一项迁移能力一起补齐了。 ProcHub 是一个桌面端进程管理器，帮你照看开发时长期跑着的 nginx、redis、mysql 和自写 worker。v0.9.0 的重点放在数据可靠性上：断电不丢列表，配置能带走，日志重启后还在，点了停止就真的停。升级不需要重建进程列表。 :arrow_forward: 进程挂了可以重启，进程..."
+  },
+  {
+   "id": "rss-a0a1e9022ae712d6",
+   "title": "Kimi 给科学家提供最高 2 万美元 API 额度",
+   "url": "https://www.oschina.net/news/503921/kimi-for-science-program",
+   "feed_name": "OSCHINA",
+   "published": "Mon, 30 Nov 2026 15:17:09 +0800",
+   "published_iso": "2026-11-30T07:17:09+00:00",
+   "summary": "月之暗面发起了「Kimi for Science」项目，入选的研究者最高能拿到 2 万美元的 Kimi API 额度，约合 70 亿 token。申请通道已经开放，首批截止 12 月 8 日。 公告的开篇有一段话，把动机讲得挺清楚： \"一个有价值的科学假设，往往需要经过大量的文献调研、数据分析和反复验证。而一次意料之外的发现，也可能成为下一项重..."
+  },
+  {
+   "id": "rss-a7a3f52b4149c3ec",
+   "title": "Verre 0.5.1 发布：14MB 原生 Rust 的 AI 编程 CLI 统一客户端",
+   "url": "https://www.oschina.net/news/503963",
+   "feed_name": "OSCHINA",
+   "published": "Wed, 02 Dec 2026 06:23:19 +0800",
+   "published_iso": "2026-12-01T22:23:19+00:00",
+   "summary": "Verre 0.5.1 现已正式发布。Verre（法语“玻璃”）是一个基于 Rust 与系统原生 WebView（Tauri 2）构建的轻量级开源客户端（主程序约 14 MB，无 Electron 与 Node 运行时），可将本机已安装登录的 Claude Code、Codex、Cursor、Antigravity、Gemini CLI、DeepSeek Harness、CodeBuddy、Qwen Code、Kiro、Devin、Pi"
+  },
+  {
+   "id": "rss-a8068a3d8e45213c",
+   "title": "[酷工作] 远程居家办公-后端技术负责人 (API Platform)35K-65K 13 薪",
+   "url": "https://www.v2ex.com/t/1262005#reply2",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T14:03:07Z",
+   "published_iso": "2026-12-03T14:03:07+00:00",
+   "summary": "About AIsa（ https://aisa.one/zh-cn ） AIsa 是一家 AI Native、技术驱动的全球化创业公司，致力于为生产级 AI Agent 构建 Resource & Payment Network（资源与支付网络），让 AI Agent 能够自主发现、访问、使用并支付所需的数据、AI 模型、API、SaaS 工具及其他数字资源，真正实现从智能对话到自主执行。 公司目前处于 A 轮融资阶段，累计融资超过 "
+  },
+  {
+   "id": "rss-a994cb4499e68e9a",
+   "title": "👍JeeSite V5.20.0 发布，AI 智枢、帮填、任务、工具集、智能体",
+   "url": "https://www.oschina.net/news/503936",
+   "feed_name": "OSCHINA",
+   "published": "Tue, 01 Dec 2026 08:39:34 +0800",
+   "published_iso": "2026-12-01T00:39:34+00:00",
+   "summary": "升级内容 AI 智枢（界面化配置） 新增 AI 大模型：基于 Spring AI 接入 OpenAI、Ollama、DeepSeek、通义千问、等更多模型 新增 AI 向量库：Chroma、PGVector、Elasticsearch、Milvus、等更多向量库 新增 AI Tool：Spring Bean 本地调用、MCP 远程调用、HTTP 调用 新增 AI MCP：客户端和服务端 Streamable_HTTP、SSE、Std.."
+  },
+  {
+   "id": "rss-aafc0b44eb012cf6",
+   "title": "新王 MiniMax M4 突袭！3T，谁说国模掉队了？",
+   "url": "https://www.ifanr.com/1698206?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Thu, 03 Dec 2026 15:43:28 +0000",
+   "published_iso": "2026-12-03T15:43:28+00:00",
+   "summary": "MiniMax 重回牌桌！ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-ab026943524ccbcf",
+   "title": "uya-agent 1.0.0：进入内置 tmux 与真 tty 时代",
+   "url": "https://www.oschina.net/news/503959",
+   "feed_name": "OSCHINA",
+   "published": "Tue, 01 Dec 2026 17:07:50 +0800",
+   "published_iso": "2026-12-01T09:07:50+00:00",
+   "summary": "uya-agent 是一个单文件的编程 Agent：一个静态 ELF，不要 node、python、glibc 和容器。1.0.0 里塞进了一件和「单文件」不太搭的事——一套 tmux式的窗口管理，和一个真 tty。 以前用 Agent 改代码，想顺手敲条命令，得切到另一个终端。现在按 ctrl+b，再按 c，当前界面里就开出一个终端。它不是日志回放，也不是把命令..."
+  },
+  {
+   "id": "rss-ab151e2ad8fbf00f",
+   "title": "入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了",
+   "url": "https://www.ifanr.com/1698035?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Thu, 03 Dec 2026 04:41:31 +0000",
+   "published_iso": "2026-12-03T04:41:31+00:00",
+   "summary": "编辑部的活现在都让它揽下来了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-acc1fce549245552",
+   "title": "ModStart 框架Laravel 5.1 v12.1.0 新窗口打开、验证码体验升级",
+   "url": "https://www.oschina.net/news/503932",
+   "feed_name": "OSCHINA",
+   "published": "Mon, 30 Nov 2026 21:42:57 +0800",
+   "published_iso": "2026-11-30T13:42:57+00:00",
+   "summary": "ModStart 是基于 Laravel 的模块化建站框架。业务能力以模块形式提供，后台可以安装、启用、禁用、卸载，也可以从模块市场安装现成应用。 当前发行版运行在 Laravel 5.1 上，底座是 ModStart 6.0.0 基础库，默认只装配 6 个模块： 模块 作用 Welcome 介绍型首页，提供后台、文档与模块市场的入口 Site 站点名称、Logo、S..."
+  },
+  {
+   "id": "rss-b1f916747f1877ab",
+   "title": "阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」",
+   "url": "https://www.ifanr.com/1697546?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Wed, 02 Dec 2026 09:01:18 +0000",
+   "published_iso": "2026-12-02T09:01:18+00:00",
+   "summary": "旗舰模型也要卷能效比 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-b3ef5dcec161820c",
+   "title": "残差连接改成按 token 动态路由，Google 说训练快了三倍",
+   "url": "https://www.oschina.net/news/503920/google-supercharging-transformer-residual-connections",
+   "feed_name": "OSCHINA",
+   "published": "Mon, 30 Nov 2026 15:10:02 +0800",
+   "published_iso": "2026-11-30T07:10:02+00:00",
+   "summary": "Transformer 的残差连接一直是把上一层输出和输入直接相加。Google 研究团队说，这个\"等权相加\"正是深层网络里细节被冲淡的原因，他们用一套按 token 动态路由的层间注意力把它换掉了。 方法叫 DeepCrossAttention，简称 DCA，出自 ICML 2025 的论文。Google Research 11 月 23 日才在博客上正式介绍。HN 上这篇拿到 62..."
+  },
+  {
+   "id": "rss-b70152de37c5af65",
+   "title": "谷歌就误封开发者账号公开道歉，称与 AI 使用无关",
+   "url": "https://www.oschina.net/news/504009",
+   "feed_name": "OSCHINA",
+   "published": "Thu, 03 Dec 2026 10:55:51 +0800",
+   "published_iso": "2026-12-03T02:55:51+00:00",
+   "summary": "Google 罕见地就一个被封禁的账号公开道歉，而且明确说了：这事跟 AI 无关。 事件起因是一位开发者的 Google 账号被临时封禁，他在 X 上抱怨之后引起大量关注。Google 官方账号随后发帖解释，原话是\"这是我们这边的错误，与 AI 使用无关\"。 紧接着是 Pichai 本人用自己的账号跟进回复：\"确认了，是自动化的账号安全信号导..."
+  },
+  {
+   "id": "rss-b73c0e295246ab6c",
+   "title": "两天内连发 Go 和 Rust 版，Laravel 押注 AI 写代码的未来",
+   "url": "https://www.oschina.net/news/504036/laravel-for-rust-golang",
+   "feed_name": "OSCHINA",
+   "published": "Thu, 03 Dec 2026 15:39:08 +0800",
+   "published_iso": "2026-12-03T07:39:08+00:00",
+   "summary": "Laravel 这两天连着发了两个新框架：12 月 1 日 Laravel Rust，12 月 2 日 Laravel Go。 创始人 Taylor Otwell 表示这是一份献给社区的礼物。 Taylor Otwell 在《致 Laravel 社区的信》中说道，“面向一个前瞻性的判断：人类将越来越多地既不亲手写、也不人工阅读大规模的应用代码。在那个世界里，强护栏、严格的编译器和..."
+  },
+  {
+   "id": "rss-b7a33270f3e384b0",
+   "title": "QuotaPanel v0.3.0 升级不用再去官网下载安装包",
+   "url": "https://www.oschina.net/news/503935",
+   "feed_name": "OSCHINA",
+   "published": "Mon, 30 Nov 2026 21:44:18 +0800",
+   "published_iso": "2026-11-30T13:44:18+00:00",
+   "summary": "QuotaPanel 0.3.0：应用内升级、额度长图分享、第 17 个来源 OpenDesign。 QuotaPanel 是一个桌面面板，把 Claude、Codex、Cursor、DeepSeek 等 17 家 AI 服务的额度收进一张卡片列表：5 小时窗口、每周额度、余额、下次重置时间，一个账号一张卡。账号、API Key 和浏览器登录态只存在本机，查询由客户端直接发往各家接口..."
+  },
+  {
+   "id": "rss-b8f70be9d8fae127",
+   "title": "🔥Jync v2.5.0 · 用户管理、ETL 批次写入方式与克隆、原生 uuid、CDC 部分列更新",
+   "url": "https://www.oschina.net/news/503994",
+   "feed_name": "OSCHINA",
+   "published": "Wed, 02 Dec 2026 15:04:17 +0800",
+   "published_iso": "2026-12-02T07:04:17+00:00",
+   "summary": "本版概要 v2.5.0 是 2.4.9 之后的功能版本：新增管理员用户管理（改名、建号、改角色、重置密码、删除、资源归属转移）、ETL 批次的新建写入方式 / 批量修改 / 克隆 / 加表继承、PostgreSQL 与 openGauss 的原生 uuid 目标，以及 PostgreSQL CDC 对未变化 TOAST 列的部分列更新；同时修复 GaussDB A 兼容绑定、LOB 物化与..."
+  },
+  {
+   "id": "rss-ba53d19764080b73",
+   "title": "这款编程 Agent 为了优化体验，专门开发“定制”字体 OpenMono",
+   "url": "https://www.oschina.net/news/504002",
+   "feed_name": "OSCHINA",
+   "published": "Wed, 02 Dec 2026 17:59:41 +0800",
+   "published_iso": "2026-12-02T09:59:41+00:00",
+   "summary": "一个等宽字体，90 种样式、9 个字重、5 种宽度、55 个代码连字，免费开源。 OpenMono 由 Anomaly 出品，SIL Open Font License 1.1 协议。它基于 Iosevka 构建。Iosevka 是 Belleve Invis 做的著名等宽字体，Anomaly 用自家做的等宽字体编辑器 Punch 来生成 OpenMono。 Anomaly 做它是为了 OpenCode——那个覆盖终端、桌..."
+  },
+  {
+   "id": "rss-bb907ddcf998326b",
+   "title": "Dario Amodei 提议给前沿 AI 模型研发设等待期",
+   "url": "https://www.oschina.net/news/503961",
+   "feed_name": "OSCHINA",
+   "published": "Tue, 01 Dec 2026 19:18:37 +0800",
+   "published_iso": "2026-12-01T11:18:37+00:00",
+   "summary": "Anthropic CEO Dario Amodei 近日发文提议给 AI 立法。其中最具争议的一条是：给前沿模型的研发设一个\"等待期\"，初始 60 到 90 天。 这是《We Must Pace the Frontier》的第二篇，11 月发的。第一篇在九月，当时提了三步方案：公司内部派驻评审员、政府与行业共同治理节奏、美国与中国做安全协调同时守住出口管制。 这次..."
+  },
+  {
+   "id": "rss-bd45c108af0327aa",
+   "title": "科技爱好者周刊（第 419 期）：机房来了，写字楼走了",
+   "url": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-419.html",
+   "feed_name": "阮一峰周刊",
+   "published": "2026-11-13T00:08:29Z",
+   "published_iso": "2026-11-13T00:08:29+00:00",
+   "summary": "这里记录每周值得分享的科技内容，周五发布。..."
+  },
+  {
+   "id": "rss-c0f291087f0cd43d",
+   "title": "[问与答] 虚拟信用卡是否存在一些什么坑",
+   "url": "https://www.v2ex.com/t/1261986#reply3",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T11:38:40Z",
+   "published_iso": "2026-12-03T11:38:40+00:00",
+   "summary": "我想要充值海外的一些 ai 平台，但是没有看，我看有一些虚拟信用卡可以搞，看起来价格还可以，他说是可以用很久。这个有什么坑吗？就算是真的办了，我也不会冲很多钱，就是需要的话再充值。"
+  },
+  {
+   "id": "rss-c1b59ab8acbbbf80",
+   "title": "Renomee v0.3.6 发布：UI 全面升级，修复重复支付记录",
+   "url": "https://www.oschina.net/news/503975",
+   "feed_name": "OSCHINA",
+   "published": "Wed, 02 Dec 2026 10:59:03 +0800",
+   "published_iso": "2026-12-02T02:59:03+00:00",
+   "summary": "Renomee 是一款面向 Windows 和 macOS 的 AI 文件批量重命名工具。 与传统重命名工具依赖正则表达式或手动规则不同，Renomee 是内容感知型的—— 它能读取 PDF 文档标题、照片 EXIF 拍摄信息、音频 ID3 标签， 结合用户用自然语言描述的命名意图，自动生成有意义的文件名。 比如一批命名混乱的论文扫描件，只需输入\"按 ..."
+  },
+  {
+   "id": "rss-c31a1ae625c332c5",
+   "title": "独立开发者创造的“开源PS”，在 Photoshop 兼容性上测出了六个程序里的最高分",
+   "url": "https://www.oschina.net/news/503990/patchy-image-editor",
+   "feed_name": "OSCHINA",
+   "published": "Wed, 02 Dec 2026 14:38:45 +0800",
+   "published_iso": "2026-12-02T06:38:45+00:00",
+   "summary": "Patchy 是一个独立开发者做的开源图像编辑器，支持在 Windows、macOS、Linux 和浏览器运行。定位很明确——冲着游戏美术和像素画去的，但核心卖点是兼容原生 PSD 格式：文本、矢量、蒙版、图层样式、智能对象，在分层的 Photoshop 文件里都保持可编辑。快捷键和工作流也是照着 Photoshop 来的。 兼容性这块他给的是可核对..."
+  },
+  {
+   "id": "rss-c3e6e6a3608eff2a",
+   "title": "腾讯发布 AI 原生语音助手“Chatterfly”",
+   "url": "https://www.oschina.net/news/503925",
+   "feed_name": "OSCHINA",
+   "published": "Mon, 30 Nov 2026 16:33:39 +0800",
+   "published_iso": "2026-11-30T08:33:39+00:00",
+   "summary": "腾讯上线了一个语音助手，卖点不是\"听得准\"，是\"说完就给你成稿\"。 产品叫 Chatterfly，腾讯 AI 原生语音助手。官方文章里给了个挺清楚的对比：传统语音输入像速记员，你说一个字它记一个字；Chatterfly 更像助理，先听你说完，理解你要表达什么、想做什么，再交出成稿，或者把事办了。 用起来的形态是按键唤起，按下 Fn..."
+  },
+  {
+   "id": "rss-c6026e541ae2fd29",
+   "title": "AI 撼动密码学安全体系？后量子加密技术仍然安全",
+   "url": "https://www.oschina.net/news/504010/post-quantum-cryptography-is-still-safe",
+   "feed_name": "OSCHINA",
+   "published": "Thu, 03 Dec 2026 11:28:34 +0800",
+   "published_iso": "2026-12-03T03:28:34+00:00",
+   "summary": "美国国家安全局（NSA）近日发布公告，建议立即向后量子加密技术（Post-quantum cryptography）迁移过渡。英国的同级机构 NCSC 当天跟进，说这“强化了”他们自己的时间表。 Cloudflare 同一天写了篇文章，标题直接是《后量子加密仍然安全》。 先说触发点。11 月 30 日，Anthropic 公开发了四篇关于格密码学的数学论文，附..."
+  },
+  {
+   "id": "rss-c6b4f5830b58d2cd",
+   "title": "[分享创造] 圣诞快到了,分享一个圣诞主题的小游戏, 快来挑战吧!",
+   "url": "https://www.v2ex.com/t/1261968#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T09:57:04Z",
+   "published_iso": "2026-12-03T09:57:04+00:00",
+   "summary": "Christmas Merge ，打开即玩，免费 访问地址： https://christmasmerge.com/ 玩法介绍 11 级圣诞饰品合成 ：雪花 → 冬青 → 铃铛 → 薄荷糖 → 玻璃球 → 姜饼人 …… 一路合到圣诞老人（两个圣诞老人合成还能触发消除拿高分） 每日挑战（Daily challenge） ：每天固定种子，所有人当天的掉落顺序一致，可以冲当日 / 周 / 总榜；也有 Free play 自由模式 两个救急小道"
+  },
+  {
+   "id": "rss-c83b24b9da8f7623",
+   "title": "[程序员] 使用微软的 OAuth2 要注册 Azure 吗？",
+   "url": "https://www.v2ex.com/t/1261995#reply1",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T12:48:55Z",
+   "published_iso": "2026-12-03T12:48:55+00:00",
+   "summary": "如题，想用微软的 OAuth2，但是发现好像要注册 Azure 账户才能用？还是我操作方式不对？"
+  },
+  {
+   "id": "rss-c908c3fc651f68ed",
+   "title": "2026 年美国人口预计历史上首次减少",
+   "url": "https://www.solidot.org/story?sid=86053",
+   "feed_name": "Solidot",
+   "published": "Wed, 02 Dec 2026 18:37:25 +0800",
+   "published_iso": "2026-12-02T10:37:25+00:00",
+   "summary": "美国在 2026 年很可能出现史上首次人口萎缩。受特朗普移民政策的影响，人口转折点将比以前预测的提前数十年到来。2023 年美国人口普查局曾预测，美国人口要到 2081 年才会开始萎缩。根据美国企业研究所和布鲁金斯学会对人口流动的最新分析，2026 年美国预计将净减少 61.5 万名移民。即便出生人数仍多于死亡人数，到今年年底美国总人口数仍将出现下降——这是自 1790 年开始统计人口以来的首次。过去两百多年——历经南北战争和大萧条——"
+  },
+  {
+   "id": "rss-ca25c03a614b8e94",
+   "title": "[分享创造] 做了一个 AI 游戏导航站，欢迎大家提交自己的游戏",
+   "url": "https://www.v2ex.com/t/1262028#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T17:29:47Z",
+   "published_iso": "2026-12-03T17:29:47+00:00",
+   "summary": "最近发现用 AI 开发游戏的人越来越多，感觉明年可能会出现一波独立游戏爆发潮。 于是做了一个游戏导航站 Vibe Game List，主要收录 AI 开发的游戏和一些有趣的独立游戏，也希望帮助个人开发者获得更多曝光。 网站： https://vibegamelist.com/ 目前支持免费提交游戏，有自己作品的朋友欢迎来提交。 网站刚上线，还有很多地方需要完善，欢迎大家体验、提建议。"
+  },
+  {
+   "id": "rss-cc0007f6defb8ca3",
+   "title": "[硬件] 在家配置一个流畅运行大模型的机器多少钱?可以编程可以制作短剧",
+   "url": "https://www.v2ex.com/t/1262023#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T16:28:36Z",
+   "published_iso": "2026-12-03T16:28:36+00:00",
+   "summary": "有什么硬件方案吗/?"
+  },
+  {
+   "id": "rss-ceb1b1d6717c6d06",
+   "title": "[问与答] ChatGPT pro 会员送的 100$ API 调用额度快过期了，大家有没有推荐的用途",
+   "url": "https://www.v2ex.com/t/1261970#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T10:09:18Z",
+   "published_iso": "2026-12-03T10:09:18+00:00",
+   "summary": "最近一直在蹬 Antigravity，codex 的额度都用不完，pro 会员送的 100$ 的 API 额度还没时间用，大家有推荐的用途吗？"
+  },
+  {
+   "id": "rss-d259b613fa41b0f2",
+   "title": "刚刚！微信完美适配 iPhone Duo，终于没有「公摊面积」",
+   "url": "https://www.ifanr.com/1698183?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Thu, 03 Dec 2026 11:58:40 +0000",
+   "published_iso": "2026-12-03T11:58:40+00:00",
+   "summary": "告别屏幕公摊 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-d32fc8094597a748",
+   "title": "跟着做了一遍升级实测，PostgreSQL 19 最有用的改动只有三处",
+   "url": "https://www.oschina.net/news/503919",
+   "feed_name": "OSCHINA",
+   "published": "Mon, 30 Nov 2026 15:03:54 +0800",
+   "published_iso": "2026-11-30T07:03:54+00:00",
+   "summary": "往带外键的表里批量插 10 万行，PostgreSQL 19 比 18 快了 41%。什么都不用改，SQL 一个字不动。 Rishi Goomar 搭了 18.6 和 19.0 两个容器并排跑同一份数据，测了三件事：外键批量插入、NOT IN 查缺失 ID、以及新的原生 repack。PostgreSQL 19 是 11 月 19 日发布的，他的实测在 11 月 26 日发出。所有数字是七次运行的..."
+  },
+  {
+   "id": "rss-d381e2a7ee493bd7",
+   "title": "往返日本数次，这是我的东京购物地图",
+   "url": "https://sspai.com/post/119848",
+   "feed_name": "少数派",
+   "published": "Tue, 01 Dec 2026 15:00:00 +0800",
+   "published_iso": "2026-12-01T07:00:00+00:00",
+   "summary": "Hello Tokyo，下次我再带着空行李与你相见。 查看全文"
+  },
+  {
+   "id": "rss-d5a1182744b4d277",
+   "title": "以前修图靠手艺，现在还能靠小艺？",
+   "url": "https://www.ifanr.com/1697741?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Wed, 02 Dec 2026 10:06:36 +0000",
+   "published_iso": "2026-12-02T10:06:36+00:00",
+   "summary": "带上 AI 摄影搭子小艺，开启一天广州街拍。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-d5c9486109a958db",
+   "title": "所有人都用 AI 作弊，这家公司干脆要求技术面试时必须用 AI",
+   "url": "https://www.oschina.net/news/503996",
+   "feed_name": "OSCHINA",
+   "published": "Wed, 02 Dec 2026 15:27:27 +0800",
+   "published_iso": "2026-12-02T07:27:27+00:00",
+   "summary": "一家 AI 创业公司把考核应聘者的“远程技术测试”环节取消了，理由很直接：\"所有人在这个环节都用 AI 作弊。\" 说这话的是 Warp 的 COO 兼首席人事官 Gabriella Garcia。Warp 是一家位于纽约的公司，核心业务是用 AI 自动化工资、合规和福利流程。 据了解，该公司之前会让应聘者在面试之外的时间完成一项技术任务并提交结..."
+  },
+  {
+   "id": "rss-d5e8971d0cfd7871",
+   "title": "早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
+   "url": "https://www.ifanr.com/1697104?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Tue, 01 Dec 2026 23:51:55 +0000",
+   "published_iso": "2026-12-01T23:51:55+00:00",
+   "summary": "· 力箭一号完成首次海上发射，三颗导航增强卫星入轨 · 11 月车企成绩单：上汽销量近 44 万辆，零跑、小鹏交付创新高 · 小米 18 Fold 涨价 1000 元，起售价调至 11999 元 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-d692aae30d4265bb",
+   "title": "[推广] Gemini 的号池带缓存欢迎来用",
+   "url": "https://www.v2ex.com/t/1261994#reply4",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T12:44:38Z",
+   "published_iso": "2026-12-03T12:44:38+00:00",
+   "summary": "Gemini 的号池，可以用 4 的全系列模型，带缓存，gemini 原生协议 api.tuftech.dev"
+  },
+  {
+   "id": "rss-d7d5da5be976b002",
+   "title": "[酷工作] 远程居家办公（AI agent 方向）-大模型聚合业务负责人 、AI Agent 支付与金融基础设施负责人",
+   "url": "https://www.v2ex.com/t/1262001#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T13:25:31Z",
+   "published_iso": "2026-12-03T13:25:31+00:00",
+   "summary": "关于我们 AIsa 成立于 2025 年，需梯子打开网址： https://aisa.one/zh-cn 总部位于美国旧金山。公司背后汇聚了顶尖的投资阵容，包括阿里巴巴、Tribe Capital、Draper Associates、Sumitomo Corporation（住友商事）以及 Saison Capital 等知名机构投资人，是一家专注于 AI 智能体的基础设施的创业公司，为智能体生态提供统一的 API 网关、大模型智能路由"
+  },
+  {
+   "id": "rss-d95ef809696fcea2",
+   "title": "[程序员] 看到很多人反应 Agy pro 消耗快，大概是 Claude code pro 的一半，比 codex 多一些",
+   "url": "https://www.v2ex.com/t/1262014#reply6",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T14:43:28Z",
+   "published_iso": "2026-12-03T14:43:28+00:00",
+   "summary": "想听听大家的体感，有使用其中两款 pro 或三款 pro 订阅的朋友说一下。 我个人感觉 codex pro 也就 claude code 的 1/3。"
+  },
+  {
+   "id": "rss-daeae6a84b5e2b35",
+   "title": "「豆包版 Vision Pro」发布，能超越苹果吗？",
+   "url": "https://www.ifanr.com/1697756?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Thu, 03 Dec 2026 01:00:50 +0000",
+   "published_iso": "2026-12-03T01:00:50+00:00",
+   "summary": "戴字节眼镜，看 Seedance 短剧 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-db3c4f57d3f1c326",
+   "title": "[问与答] [Qoder] 意外地发现 Qoder 比 Codex 好用是怎么回事,错觉吗？",
+   "url": "https://www.v2ex.com/t/1262019#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T15:32:20Z",
+   "published_iso": "2026-12-03T15:32:20+00:00",
+   "summary": "背景 公司里用的是 Qoder + qwen3.8Max 家里用的是 Codex + 6.1 Sol 任务 安装仓耳今楷字体到本地 Qoder: 没有问我安装哪一款，但是它说安装了官方推荐的 02 款，最常被当正文阅读的字体，然后告诉我还有 01/03/04/05 Codex：没有问我安装哪一款，直接就安装了 01 就结束了"
+  },
+  {
+   "id": "rss-de798dba6ebc0496",
+   "title": "[问与答] mac 无法登录反重力",
+   "url": "https://www.v2ex.com/t/1262008#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T14:11:32Z",
+   "published_iso": "2026-12-03T14:11:32+00:00",
+   "summary": "美国节点 iphone，新的土区 apple id, 新美区 google 账号（新手机号），219.99/月 拉里 美国节点 mac，反重力桌面端验证就是通不过，到底咋回事"
+  },
+  {
+   "id": "rss-e19958eb551d3175",
+   "title": "[分享创造] ChatGPT 说我这是一个好创意，我今天注册了域名，但现在后悔了，有人接盘吗？",
+   "url": "https://www.v2ex.com/t/1261973#reply3",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T10:18:04Z",
+   "published_iso": "2026-12-03T10:18:04+00:00",
+   "summary": "你实际上不是想做一个社交平台，而是想做一个 Email-based Pen Pal Matching Platform（基于邮件的笔友匹配平台）。 它与传统社交网络有一个本质区别： 平台负责寻找合适的人，真正的社交关系发生在平台之外，通过 Email 建立和维持。 我认为这是一个值得保留的产品定位。 一、重新定义产品 整个产品可以非常简单： 告诉平台你是谁，你喜欢什么，以及你希望认识什么样的人。 平台根据双方的条件和通信意愿，寻找合适的"
+  },
+  {
+   "id": "rss-e1d894de312566de",
+   "title": "DCloud 官方澄清“uni-app 停更”传闻",
+   "url": "https://www.oschina.net/news/503976",
+   "feed_name": "OSCHINA",
+   "published": "Wed, 02 Dec 2026 11:01:36 +0800",
+   "published_iso": "2026-12-02T03:01:36+00:00",
+   "summary": "DCloud 今天发了份公告，起因是有自媒体写了耸动的标题，搞得很多开发者跑来问 uni-app 是不是要停了。 公告的答案：确实要停，但停的是「老版 uni-app 的 App 平台」，而且时间是 2027 年初。 这个澄清很关键，因为原文的表述很容易被截断成\"uni-app 停更\"。DCloud 列了一份更精确的范围： 2027 年初停的是老 uni-app ..."
+  },
+  {
+   "id": "rss-e1f32afc09612d73",
+   "title": "[酷工作] 游戏策划",
+   "url": "https://www.v2ex.com/t/1262016#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T15:10:10Z",
+   "published_iso": "2026-12-03T15:10:10+00:00",
+   "summary": "薪资范围：15~25K 岗位职责 核心玩法设计：负责 AI 互动游戏的核心玩法和系统设计，包括角色关系推进、好感度和情感状态、剧情分支与结局等，打造有沉浸感、可重复游玩的互动体验。 人机交互设计：设计玩家和 AI 角色之间的交互方式，比如自由对话、选项引导、语音互动、视频场景等，平衡自由度和剧情可控性，让 AI 的反馈自然、及时、有情绪张力。 AI 角色与剧情设计：制定角色人设、性格逻辑、说话风格和行为边界；设计章节剧情结构、关键事件和"
+  },
+  {
+   "id": "rss-e268268b582373b1",
+   "title": "NSA 建议立即转向后量子加密",
+   "url": "https://www.solidot.org/story?sid=86060",
+   "feed_name": "Solidot",
+   "published": "Thu, 03 Dec 2026 13:47:58 +0800",
+   "published_iso": "2026-12-03T05:47:58+00:00",
+   "summary": "NSA 发表新闻稿，建议立即加速转向后量子加密技术，否则敏感信息可能面临泄露风险，关键任务系统可能受到干扰。NSA 称，Frontier SI 等公司接触美国政府，披露了目前使用的加密系统的安全问题。现代技术都依赖加密技术去实现安全通信和构建可信系统。当旧的加密系统发现弱点之后，过渡到更安全的后量子加密技术有助于确保长期安全。"
+  },
+  {
+   "id": "rss-e3aa6f0f25005925",
+   "title": "[问与答] 求大佬指点，私有化部署 OCR 服务，哪一个效果最好？",
+   "url": "https://www.v2ex.com/t/1262013#reply5",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T14:42:53Z",
+   "published_iso": "2026-12-03T14:42:53+00:00",
+   "summary": "公司要部署内部使用的 OCR 服务，对这个完全不了解，用什么模型效果最好，需要什么样的服务器配置，对并发没有什么要求，求有经验的大佬推荐和指点。"
+  },
+  {
+   "id": "rss-e3f00856a74d7a94",
+   "title": "[问与答] IBKR",
+   "url": "https://www.v2ex.com/t/1261974#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T10:26:21Z",
+   "published_iso": "2026-12-03T10:26:21+00:00",
+   "summary": "IBKR 地址的问题，有办法吗 找别人说是 800 块钱能稳定搞定"
+  },
+  {
+   "id": "rss-e5c06f909e5c0536",
+   "title": "教师在帮助学生解难题上优于 AI",
+   "url": "https://www.solidot.org/story?sid=86056",
+   "feed_name": "Solidot",
+   "published": "Wed, 02 Dec 2026 22:58:23 +0800",
+   "published_iso": "2026-12-02T14:58:23+00:00",
+   "summary": "一项研究显示，人类教师在帮助学生解数学难题上优于 AI 工具。参与研究的学生年龄在 16-18 岁之间，来自一所英国的高中后两年制学院（sixth-form college），他们被要求在 20 分钟内完成一系列高难度数学题——问题难度特意设定在 A-level 标准之上。学生被随机分到三组，分别获得人类教师、AI 辅导工具 Khanmigo Lite，禁用 AI 功能的网络搜索引擎的帮助。人类教师和 AI 辅导工具均被要求不得直接给出"
+  },
+  {
+   "id": "rss-e71f18b497aeecbd",
+   "title": "LinkAndroid v2.6.0 多台手机一起控制，投屏快捷键可自定义",
+   "url": "https://www.oschina.net/news/503934",
+   "feed_name": "OSCHINA",
+   "published": "Mon, 30 Nov 2026 21:43:41 +0800",
+   "published_iso": "2026-11-30T13:43:41+00:00",
+   "summary": "这一版把「控制手机」的 AI 从一台扩到多台，也给投屏加了一套可自定义的快捷键；任务失败会自动修复，并留下能回滚的历史。 LinkAndroid 用 adb 把 Android 手机接到电脑上，投屏、文件、Shell、Python 任务都在一个窗口里完成。v2.6.0 把两件天天要做的操作往前推了一步：AI 能同时盯着几台手机，投屏也能用键盘代替鼠..."
+  },
+  {
+   "id": "rss-e7e3953f3aec476e",
+   "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+   "url": "https://sspai.com/post/119984",
+   "feed_name": "少数派",
+   "published": "Thu, 03 Dec 2026 22:05:35 +0800",
+   "published_iso": "2026-12-03T14:05:35+00:00",
+   "summary": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ... 查看全文"
+  },
+  {
+   "id": "rss-e8b331db05d0bb72",
+   "title": "Steam 用户中使用 Linux 比例达到 4.18%",
+   "url": "https://www.solidot.org/story?sid=86051",
+   "feed_name": "Solidot",
+   "published": "Wed, 02 Dec 2026 16:45:00 +0800",
+   "published_iso": "2026-12-02T08:45:00+00:00",
+   "summary": "Valve 公布的 2026 年 11 月 Steam 硬件和软件调查显示，玩家运行的操作系统中 Linux 比例达到了 4.18%，比前一个月增长 0.23%。Windows 操作系统的份额略微降至 93.57%，OSX 占 2.25%。英语仍然是最流行的语言，英语用户占 39.50%，其次是简体中文用户占 21.90%，俄语用户占 10.22%。Steam 玩家所用 PC 最流行配置是 16GB 内存，8 核 CPU，以及英伟达 G"
+  },
+  {
+   "id": "rss-e9e0e685e96da049",
+   "title": "美国男性的睾酮水平过去十年略有上升",
+   "url": "https://www.solidot.org/story?sid=86069",
+   "feed_name": "Solidot",
+   "published": "Thu, 03 Dec 2026 21:25:53 +0800",
+   "published_iso": "2026-12-03T13:25:53+00:00",
+   "summary": "根据最新研究，美国男性体内的睾酮水平过去十年略有上升。研究人员对逾 4400 名成年男性的数据分析后发现，2021-2023 年间 20 岁以上男性的平均总睾酮水平比 2011-2016 年间的水平高 7.4%。这一结果是在排除了年龄、BMI、吸烟、饮酒、糖尿病以及其它可能影响性激素的健康因素后得出的。这一结果对近期部分科学家的警告提出了挑战——这些科学家警告人类正面临一场全球性的男性生殖健康危机。这一男性危机可能并不存在。"
+  },
+  {
+   "id": "rss-eb593b9f283e90a0",
+   "title": "骁龙与野生生物影像年赛合作的第 7 年，我看到了影像创作的自由边界被再一次拓宽了",
+   "url": "https://www.ifanr.com/1697383?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Wed, 02 Dec 2026 04:12:28 +0000",
+   "published_iso": "2026-12-02T04:12:28+00:00",
+   "summary": "创作者越自由，被记录的生命也就越有可能保持它原本的自由。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-eba329f2e5067399",
+   "title": "水熊虫如何在无水条件下存活 30 年",
+   "url": "https://www.solidot.org/story?sid=86071",
+   "feed_name": "Solidot",
+   "published": "Thu, 03 Dec 2026 22:16:25 +0800",
+   "published_iso": "2026-12-03T14:16:25+00:00",
+   "summary": "微生物水熊虫以在极端环境下生存的能力著称，它是已知唯一一种能在太空真空环境生存下来的动物。在缺水或极端温度下，水熊虫能进入被称为 tun 的状态——这是一种假死状态，新陈代谢停滞。在这种状态下，水熊虫能没有水生存数十年。为了解其生存策略，研究人员细致观察了水熊虫负责储存能量、运输养分的储存细胞，分析了细胞的蛋白质组。他们发现，无论细胞处于干燥还是复水状态，其蛋白质水平相近，说明细胞对极端干燥的耐受并不依赖于降解和更换蛋白质。无论含水量如"
+  },
+  {
+   "id": "rss-ec58bca64d2ce41f",
+   "title": "ext4 维护者将 4 万行新增代码提交到 rc5，Linus 骂完还是合并了",
+   "url": "https://www.oschina.net/news/503929/linus-torvalds-ext4-ai-big",
+   "feed_name": "OSCHINA",
+   "published": "Mon, 30 Nov 2026 18:51:32 +0800",
+   "published_iso": "2026-11-30T10:51:32+00:00",
+   "summary": "Linus Torvalds 在邮件列表里骂人不是新闻，但这次他骂的对象和理由都值得看：ext4 维护者把 41197 行新增代码塞进了发布候选阶段，其中大头是验证 AI 生成补丁的 KUnit 测试。 事情完整的经过是这样的。11 月 24 日，Theodore Ts'o（ext4 维护者，也就是大家叫的 Ted）发了封 [GIT PULL] updates for 7.4-rc5 邮件。合并..."
+  },
+  {
+   "id": "rss-ed1cf6879dc10534",
+   "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
+   "url": "https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Thu, 03 Dec 2026 08:05:08 +0000",
+   "published_iso": "2026-12-03T08:05:08+00:00",
+   "summary": "从 HTTP 全面转向 HTTPS 花了整整十余年时间，留给人类的时间不多了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-eee994f8672721ae",
+   "title": "[Google Gemini] 话说闲鱼上搜不到 gooleone 会员任何信息了",
+   "url": "https://www.v2ex.com/t/1261999#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T13:08:35Z",
+   "published_iso": "2026-12-03T13:08:35+00:00",
+   "summary": "顺便求一个 google one 学生认证服务。"
+  },
+  {
+   "id": "rss-ef6b23efc2dc02d9",
+   "title": "AIGCPanel v2.8.0 批量下载不再漏文件，任务列表打开和切换更快",
+   "url": "https://www.oschina.net/news/503933",
+   "feed_name": "OSCHINA",
+   "published": "Mon, 30 Nov 2026 21:43:15 +0800",
+   "published_iso": "2026-11-30T13:43:15+00:00",
+   "summary": "同一批任务里重名的文件，现在各落一份，条数对得上。 v2.8.0 没有新页面。它修的是三件每天都会碰到、但一直忍着的事：批量下载会漏文件，任务列表越用越慢，模型权重会在你开机时自己开下。这一版还往模型市场放了五个本地运行包。AIGCPanel 装在 Windows、macOS、Linux 上，口型合成、语音合成、语音识别、音视频处理..."
+  },
+  {
+   "id": "rss-efb6cc9e02748d16",
+   "title": "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖",
+   "url": "https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Thu, 03 Dec 2026 16:11:51 +0000",
+   "published_iso": "2026-12-03T16:11:51+00:00",
+   "summary": "AI 退居幕后，好设计依然是主角。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-effc87c827a72f5c",
+   "title": "B 站 UP 主发现技嘉 GCC 应用导致游戏性能下降，反馈后官方称已解散团队",
+   "url": "https://www.oschina.net/news/503989",
+   "feed_name": "OSCHINA",
+   "published": "Wed, 02 Dec 2026 14:18:04 +0800",
+   "published_iso": "2026-12-02T06:18:04+00:00",
+   "summary": "B 站 UP 主 51972 的团队排查一台出问题的游戏主机时发现，技嘉控制中心 (Gigabyte Control Center，GCC) 应用会导致电脑性能下降。 根据视频描述，这台主机配置 AMD Ryzen 7 9800X3D 加技嘉的 RTX 显卡，最初大家都往 CPU 上想——国内玩家管这类说不清的 9800X3D 问题叫\"AMDip\"。 他们查了整整一个月才有结论，卡顿跟 ..."
+  },
+  {
+   "id": "rss-f1359db548b34033",
+   "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
+   "url": "https://sspai.com/post/119862",
+   "feed_name": "少数派",
+   "published": "Tue, 01 Dec 2026 17:08:45 +0800",
+   "published_iso": "2026-12-01T09:08:45+00:00",
+   "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文"
+  },
+  {
+   "id": "rss-f44e7fd1d2ac7dd9",
+   "title": "《堡垒之夜》支持 Linux",
+   "url": "https://www.solidot.org/story?sid=86064",
+   "feed_name": "Solidot",
+   "published": "Thu, 03 Dec 2026 16:47:51 +0800",
+   "published_iso": "2026-12-03T08:47:51+00:00",
+   "summary": "受益于 Easy Anti-Cheat (EAC) for Linux v2，《堡垒之夜（Fortnite）》开发商 Epic Games 宣布 Windows 版本的游戏通过 Proton 兼容层支持在 Linux 上运行。玩家可以在 Linux 发行版上通过 Epic Games Launcher 安装并启动《堡垒之夜》。目前支持的 Linux 发行版包括 Bazzite、CachyOS、Fedora、Omarchy 和 Ubunt"
+  },
+  {
+   "id": "rss-f472988efeab6c7c",
+   "title": "[推广] 独立做了一个免费在线明信片盲盒网站",
+   "url": "https://www.v2ex.com/t/1262010#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T14:21:44Z",
+   "published_iso": "2026-12-03T14:21:44+00:00",
+   "summary": "最近独立做了一个轻量级网页小作品 Unbox With Friends，主打「在线抽艺术明信片盲盒 + 好友互送带秘密留言的礼盒架」，打开浏览器就能玩，不用注册也不用下载 App，目前完全免费。 官网： https://unboxwithfriends.com/ 直接试玩 Demo 架子： https://unboxwithfriends.com/demo 主要包含三个玩法： 每日传送带抽盲盒：每天可以免费在传送带上抽 1 次盲盒，收集"
+  },
+  {
+   "id": "rss-f5512437d422222a",
+   "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
+   "url": "https://www.solidot.org/story?sid=86063",
+   "feed_name": "Solidot",
+   "published": "Thu, 03 Dec 2026 15:52:47 +0800",
+   "published_iso": "2026-12-03T07:52:47+00:00",
+   "summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowment)和盖茨基金会等美国最大的个人慈善组织。OpenAI 基金会手中拥有的现金仍然很少，2025 年初只有约 1400 万美元。今年 Ope"
+  },
+  {
+   "id": "rss-f7ed1306d5109067",
+   "title": "[问与答] 访问令牌接入 ai 用来获取信息,会违规吗",
+   "url": "https://www.v2ex.com/t/1261997#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T13:06:08Z",
+   "published_iso": "2026-12-03T13:06:08+00:00",
+   "summary": "访问令牌接入 ai 用来获取信息,会违规吗.纯自己的笔记使用"
+  },
+  {
+   "id": "rss-f8a664146a1d42b7",
+   "title": "[OpenAI] 下个月不会续订 Codex 了",
+   "url": "https://www.v2ex.com/t/1262003#reply14",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T13:41:02Z",
+   "published_iso": "2026-12-03T13:41:02+00:00",
+   "summary": "我感觉现在的 Gpt 简直是人工智障，在我的所有任务上，我是说所有任务，sol6.2 都远远不如 ds4.1flash，比如让他解决一个 bug，sol6.2 回复得很快，但是会给一些假大空的泛泛之谈，不像是 agent 反倒是 chatbot，反观 ds，能够不断思考、执行，很久之后会给我找到 bug 的解决办法。可能给 sol 更全的提示词也能做到，但是 ds 更简单的提示词就能完成啊（缺点就是真的很慢），更别提 opus5.5 了"
+  },
+  {
+   "id": "rss-f8fa39ccfdc7a94f",
+   "title": "[微信] 业余折腾了一个干净的微信小程序「奇趣小口袋」，顺手搓了个高清防抖版合成大西瓜，欢迎提建议",
+   "url": "https://www.v2ex.com/t/1261977#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T10:49:45Z",
+   "published_iso": "2026-12-03T10:49:45+00:00",
+   "summary": "知道站友喜欢真诚、干净、不吹牛、无强制登录/无广告的产品。 所以做了一个安静、无广告的小程序「奇趣小口袋」：日常小桌 + 天气黄历 + 合成大果果 + 一堆离线小工具"
+  },
+  {
+   "id": "rss-fcbd4f196a1a00cc",
+   "title": "玩家在 Steam 上减少原价购买游戏",
+   "url": "https://www.solidot.org/story?sid=86058",
+   "feed_name": "Solidot",
+   "published": "Thu, 03 Dec 2026 00:49:38 +0800",
+   "published_iso": "2026-12-02T16:49:38+00:00",
+   "summary": "对 1500 名美国和英国 Steam 玩家的调查显示，逾三分之二玩家会为了省钱在第三方商店购买游戏，近半数人购买原价游戏数量少于去年。不断上涨的成本促使玩家减少在 Steam 平台上的直接消费，56% 的玩家表示更低的价格是选择其它平台的主要原因。平台优惠和会员奖励对玩家有较强的吸引力，44% 的用户会因此转向 Steam 以外的平台。36% 的用户看重第三方平台允许玩家交易、转售或赠送闲置激活码的灵活性。在仍选择通过 Steam 购"
+  },
+  {
+   "id": "rss-fe9be9876aaef26f",
+   "title": "[游戏] 魔兽世界无限好玩吗？",
+   "url": "https://www.v2ex.com/t/1261964#reply9",
+   "feed_name": "V2EX",
+   "published": "2026-12-03T09:42:47Z",
+   "published_iso": "2026-12-03T09:42:47+00:00",
+   "summary": "之前没玩过这种网游，一年 800 多，适合新人入坑吗"
+  }
+ ]
+}
