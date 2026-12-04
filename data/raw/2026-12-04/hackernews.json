@@ -1,7 +1,7 @@
 {
  "source": "hackernews",
- "updated_at": "2026-12-04T01:48:53.385776+08:00",
- "count": 25,
+ "updated_at": "2026-12-04T17:28:23.015307+08:00",
+ "count": 44,
  "items": [
   {
    "id": "hn-50702816",
@@ -100,6 +100,38 @@
    ]
   },
   {
+   "id": "hn-50736151",
+   "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+   "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+   "hn_url": "https://news.ycombinator.com/item?id=50736151",
+   "score": 221,
+   "comments": 118,
+   "author": "thehoff",
+   "time_iso": "2026-12-02T21:04:24+00:00",
+   "history": [
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 221
+    }
+   ]
+  },
+  {
+   "id": "hn-50736311",
+   "title": "Launching S3 Wormhole",
+   "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50736311",
+   "score": 209,
+   "comments": 59,
+   "author": "lewww",
+   "time_iso": "2026-12-02T21:15:08+00:00",
+   "history": [
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 209
+    }
+   ]
+  },
+  {
    "id": "hn-50736409",
    "title": "Sift: The Lisp formatter I kept trying to write (+lint and LSP)",
    "url": "https://jointhefreeworld.org/blog/articles/lisps/sift-the-lisp-formatter-i-kept-trying-to-write/",
@@ -128,6 +160,22 @@
     {
      "t": "2026-12-04T01:48:53.385776+08:00",
      "score": 253
+    }
+   ]
+  },
+  {
+   "id": "hn-50741720",
+   "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
+   "url": "https://github.com/adriantips/boltossource",
+   "hn_url": "https://news.ycombinator.com/item?id=50741720",
+   "score": 33,
+   "comments": 15,
+   "author": "adrianbyte",
+   "time_iso": "2026-12-03T06:51:12+00:00",
+   "history": [
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 33
     }
    ]
   },
@@ -184,14 +232,18 @@
    "title": "Cloudflare will be fully post-quantum in 2027",
    "url": "https://blog.cloudflare.com/project-quantum-leap/",
    "hn_url": "https://news.ycombinator.com/item?id=50744609",
-   "score": 541,
-   "comments": 269,
+   "score": 847,
+   "comments": 425,
    "author": "jupenur",
    "time_iso": "2026-12-03T12:26:38+00:00",
    "history": [
     {
      "t": "2026-12-04T01:48:53.385776+08:00",
      "score": 541
+    },
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 847
     }
    ]
   },
@@ -324,34 +376,58 @@
    ]
   },
   {
+   "id": "hn-50747426",
+   "title": "Fingerprinting Chess Players by Their Move Timings",
+   "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+   "hn_url": "https://news.ycombinator.com/item?id=50747426",
+   "score": 129,
+   "comments": 41,
+   "author": "healeycodes",
+   "time_iso": "2026-12-03T15:40:53+00:00",
+   "history": [
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 129
+    }
+   ]
+  },
+  {
    "id": "hn-50747624",
-   "title": "Introducing MiniMax M4",
+   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
    "hn_url": "https://news.ycombinator.com/item?id=50747624",
-   "score": 146,
-   "comments": 40,
+   "score": 494,
+   "comments": 169,
    "author": "cmrdporcupine",
    "time_iso": "2026-12-03T15:52:34+00:00",
    "history": [
     {
      "t": "2026-12-04T01:48:53.385776+08:00",
      "score": 146
+    },
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 494
     }
    ]
   },
   {
    "id": "hn-50748168",
-   "title": "How Far Behind Are Open-Weight Models?",
+   "title": "How far behind are open-weight models?",
    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
    "hn_url": "https://news.ycombinator.com/item?id=50748168",
-   "score": 110,
-   "comments": 73,
+   "score": 666,
+   "comments": 529,
    "author": "ModelForge",
    "time_iso": "2026-12-03T16:22:57+00:00",
    "history": [
     {
      "t": "2026-12-04T01:48:53.385776+08:00",
      "score": 110
+    },
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 666
     }
    ]
   },
@@ -360,14 +436,18 @@
    "title": "Laravel for COBOL",
    "url": "https://github.com/pihedy/laravel-cobol",
    "hn_url": "https://news.ycombinator.com/item?id=50748433",
-   "score": 116,
-   "comments": 34,
+   "score": 435,
+   "comments": 137,
    "author": "choult",
    "time_iso": "2026-12-03T16:37:44+00:00",
    "history": [
     {
      "t": "2026-12-04T01:48:53.385776+08:00",
      "score": 116
+    },
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 435
     }
    ]
   },
@@ -376,14 +456,18 @@
    "title": "Rex is now available to everyone",
    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
    "hn_url": "https://news.ycombinator.com/item?id=50749139",
-   "score": 16,
-   "comments": 3,
+   "score": 861,
+   "comments": 292,
    "author": "kylebarron",
    "time_iso": "2026-12-03T17:20:53+00:00",
    "history": [
     {
      "t": "2026-12-04T01:48:53.385776+08:00",
      "score": 16
+    },
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 861
     }
    ]
   },
@@ -392,14 +476,258 @@
    "title": "Prelude 9B open European model",
    "url": "https://openeurollm.eu/blog/prelude-announcement",
    "hn_url": "https://news.ycombinator.com/item?id=50749376",
-   "score": 17,
-   "comments": 1,
+   "score": 890,
+   "comments": 229,
    "author": "magru",
    "time_iso": "2026-12-03T17:32:51+00:00",
    "history": [
     {
      "t": "2026-12-04T01:48:53.385776+08:00",
      "score": 17
+    },
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 890
+    }
+   ]
+  },
+  {
+   "id": "hn-50750276",
+   "title": "Post-quantum key exchange in Tailscale v1.106",
+   "url": "https://tailscale.com/blog/pqc-key-exchange",
+   "hn_url": "https://news.ycombinator.com/item?id=50750276",
+   "score": 426,
+   "comments": 72,
+   "author": "tatersolid",
+   "time_iso": "2026-12-03T18:29:02+00:00",
+   "history": [
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 426
+    }
+   ]
+  },
+  {
+   "id": "hn-50750293",
+   "title": "Flux 3.1 Image",
+   "url": "https://bfl.ai/blog/flux-3-1",
+   "hn_url": "https://news.ycombinator.com/item?id=50750293",
+   "score": 150,
+   "comments": 46,
+   "author": "leumon",
+   "time_iso": "2026-12-03T18:30:20+00:00",
+   "history": [
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 150
+    }
+   ]
+  },
+  {
+   "id": "hn-50751763",
+   "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+   "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+   "hn_url": "https://news.ycombinator.com/item?id=50751763",
+   "score": 164,
+   "comments": 62,
+   "author": "olaird25",
+   "time_iso": "2026-12-03T20:15:19+00:00",
+   "history": [
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 164
+    }
+   ]
+  },
+  {
+   "id": "hn-50751970",
+   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+   "hn_url": "https://news.ycombinator.com/item?id=50751970",
+   "score": 329,
+   "comments": 69,
+   "author": "bobbitybobob",
+   "time_iso": "2026-12-03T20:30:54+00:00",
+   "history": [
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 329
+    }
+   ]
+  },
+  {
+   "id": "hn-50752861",
+   "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+   "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+   "hn_url": "https://news.ycombinator.com/item?id=50752861",
+   "score": 304,
+   "comments": 208,
+   "author": "latexr",
+   "time_iso": "2026-12-03T21:41:18+00:00",
+   "history": [
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 304
+    }
+   ]
+  },
+  {
+   "id": "hn-50753804",
+   "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+   "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+   "hn_url": "https://news.ycombinator.com/item?id=50753804",
+   "score": 214,
+   "comments": 614,
+   "author": "JumpCrisscross",
+   "time_iso": "2026-12-03T23:09:47+00:00",
+   "history": [
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 214
+    }
+   ]
+  },
+  {
+   "id": "hn-50754860",
+   "title": "I quit big tech to build with AI",
+   "url": "https://drawsolve.com/blog/building-with-ai",
+   "hn_url": "https://news.ycombinator.com/item?id=50754860",
+   "score": 571,
+   "comments": 273,
+   "author": "James_Stryker_D",
+   "time_iso": "2026-12-04T00:55:48+00:00",
+   "history": [
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 571
+    }
+   ]
+  },
+  {
+   "id": "hn-50755297",
+   "title": "Am I a developer or just a good Googler? (2013)",
+   "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+   "hn_url": "https://news.ycombinator.com/item?id=50755297",
+   "score": 75,
+   "comments": 34,
+   "author": "bariumbitmap",
+   "time_iso": "2026-12-04T01:49:01+00:00",
+   "history": [
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 75
+    }
+   ]
+  },
+  {
+   "id": "hn-50755448",
+   "title": "Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "hn_url": "https://news.ycombinator.com/item?id=50755448",
+   "score": 675,
+   "comments": 146,
+   "author": "Philpax",
+   "time_iso": "2026-12-04T02:12:12+00:00",
+   "history": [
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 675
+    }
+   ]
+  },
+  {
+   "id": "hn-50756365",
+   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "hn_url": "https://news.ycombinator.com/item?id=50756365",
+   "score": 186,
+   "comments": 169,
+   "author": "ryan_j_naughton",
+   "time_iso": "2026-12-04T04:14:12+00:00",
+   "history": [
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 186
+    }
+   ]
+  },
+  {
+   "id": "hn-50756380",
+   "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+   "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+   "hn_url": "https://news.ycombinator.com/item?id=50756380",
+   "score": 87,
+   "comments": 3,
+   "author": "FiderHi",
+   "time_iso": "2026-12-04T04:17:06+00:00",
+   "history": [
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 87
+    }
+   ]
+  },
+  {
+   "id": "hn-50756729",
+   "title": "Keeping HTTPS Connections Safe in Chrome",
+   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "hn_url": "https://news.ycombinator.com/item?id=50756729",
+   "score": 212,
+   "comments": 105,
+   "author": "arwt",
+   "time_iso": "2026-12-04T05:16:56+00:00",
+   "history": [
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 212
+    }
+   ]
+  },
+  {
+   "id": "hn-50757204",
+   "title": "Future of Software Is Open Source",
+   "url": "https://bexx.io/post/future-of-software-is-open-source/",
+   "hn_url": "https://news.ycombinator.com/item?id=50757204",
+   "score": 61,
+   "comments": 32,
+   "author": "bexxmodd",
+   "time_iso": "2026-12-04T06:34:56+00:00",
+   "history": [
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 61
+    }
+   ]
+  },
+  {
+   "id": "hn-50757517",
+   "title": "Intellectual Debt After Generative AI",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "hn_url": "https://news.ycombinator.com/item?id=50757517",
+   "score": 117,
+   "comments": 72,
+   "author": "theanonymousone",
+   "time_iso": "2026-12-04T07:24:44+00:00",
+   "history": [
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 117
+    }
+   ]
+  },
+  {
+   "id": "hn-50757548",
+   "title": "Avoiding embarrassment is getting expensive",
+   "url": "https://tornikeo.com/avoiding-embarrassment/",
+   "hn_url": "https://news.ycombinator.com/item?id=50757548",
+   "score": 18,
+   "comments": 0,
+   "author": "tornikeo",
+   "time_iso": "2026-12-04T07:29:18+00:00",
+   "history": [
+    {
+     "t": "2026-12-04T17:28:23.015307+08:00",
+     "score": 18
     }
    ]
   }
