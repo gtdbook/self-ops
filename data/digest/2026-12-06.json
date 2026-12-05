@@ -1,22 +1,7 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T02:51:58.579006+08:00",
+ "generated_at": "2026-12-06T03:04:17.027574+08:00",
  "sources": {
-  "resonance": {
-   "title": "多源共振",
-   "emoji": "🔗",
-   "errors": [],
-   "items": [
-    {
-     "title": "两天内连发 Go 和 Rust 版，Laravel 押注 AI 写代码的未来",
-     "url": "https://www.oschina.net/news/504036/laravel-for-rust-golang",
-     "meta": "中文技术圈 · Product Hunt 新品",
-     "summary": "Laravel 这两天连着发了两个新框架：12 月 1 日 Laravel Rust，12 月 2 日 Laravel Go。 创始人 Taylor Otwell 表示这是一份献给社区的礼物。 Taylor Otwell 在《致 Laravel 社区的信》中说道，“面向一个前瞻性的判断：人类将越来越多地既不亲手写、也不",
-     "reason": null,
-     "origin_source": "cn_rss"
-    }
-   ]
-  },
   "blog_rss": {
    "title": "博客与技术媒体",
    "emoji": "📰",
@@ -223,6 +208,14 @@
     },
     {
      "title": "[程序员] 双十二给自己的 pycharm 和 goland 续了三年，依然需要好用的 IDE 看代码",
+     "url": "https://www.v2ex.com/t/1262457#reply8",
+     "meta": "V2EX · 2026-12-05",
+     "summary": "虽然现在 AI 写代码这么屌炸天 但是工作中，楼主依然有在认真 review AI 拉的代码 pycharm 和 goland 用好多年， 其他的都用不上 看公众号说，双十二有特殊优惠，买三年送一年，赶紧又上车了 不晓得是不是最后一次买了",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[程序员] 双十二给自己的 pycharm 和 goland 续了三年，依然需要好用的 IDE 看代码",
      "url": "https://www.v2ex.com/t/1262457#reply7",
      "meta": "V2EX · 2026-12-05",
      "summary": "虽然现在 AI 写代码这么屌炸天 但是工作中，楼主依然有在认真 review AI 拉的代码 pycharm 和 goland 用好多年， 其他的都用不上 看公众号说，双十二有特殊优惠，买三年送一年，赶紧又上车了 不晓得是不是最后一次买了",
@@ -255,17 +248,9 @@
     },
     {
      "title": "[分享创造] 天天看黑灰极简的 AI 编程工具看麻了，我给 T3 Code 做了 9 套 QQ 怀旧主题",
-     "url": "https://www.v2ex.com/t/1262451#reply2",
+     "url": "https://www.v2ex.com/t/1262451#reply3",
      "meta": "V2EX · 2026-12-05",
      "summary": "天天盯着清一色的黑灰极简 AI 工具写代码，看久了真有点麻。这几天手痒，干脆把平时用的 T3 Code 改回了 2008 年网吧风格，开源出来给大伙乐呵乐呵。 先看效果，直接上图 👇 QQ2006 经典 （梦回包夜 5 块）： QQ 空间葬爱 （深色模式， 伱の上丅文裏，從來沒囿莪 ）： QQ 农场 （写代码写着写着会话就从「生长中」养到「已收获」了）： QQ 宠物 （侧边栏有只企鹅一直帮你打工，",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "比特币币值跌至 4.1 万美元左右",
-     "url": "https://www.solidot.org/story?sid=86088",
-     "meta": "Solidot · 2026-12-05",
-     "summary": "因最近几天与椭圆曲线加密标准相关的传言，基于椭圆曲线等加密技术的加密货币比特币的币值出现了巨幅震荡。虽然没有发生加密货币资产被盗或交易所出现问题，比特币币值跌至了 4.1 万美元左右，24 小时内有 36.2 亿美元的头寸被清算。投资者将世界分为两类：一类只需要简单安装更新；另一类则必须先说服数百万陌生人达成共识。比特币属于后者。对银行而言，加密技术只是多重保护措施中的一层；而比特币的设计初衷就是",
      "reason": null,
      "origin_source": "cn_rss"
     }
@@ -279,7 +264,7 @@
     {
      "title": "wrong-nebula/forma",
      "url": "https://github.com/wrong-nebula/forma",
-     "meta": "⭐ 9352 · Rust",
+     "meta": "⭐ 9371 · Rust",
      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
      "reason": null,
      "origin_source": "github_search"
@@ -287,7 +272,7 @@
     {
      "title": "mxhm11cr/WSM",
      "url": "https://github.com/mxhm11cr/WSM",
-     "meta": "⭐ 3636 · C++",
+     "meta": "⭐ 3638 · C++",
      "summary": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
      "reason": null,
      "origin_source": "github_search"
@@ -311,7 +296,7 @@
     {
      "title": "openai/mcpfs",
      "url": "https://github.com/openai/mcpfs",
-     "meta": "⭐ 1159 · Rust",
+     "meta": "⭐ 1180 · Rust",
      "summary": "MCP Filesystem Tools",
      "reason": null,
      "origin_source": "github_search"
@@ -343,7 +328,7 @@
     {
      "title": "seeARMS/keystone",
      "url": "https://github.com/seeARMS/keystone",
-     "meta": "⭐ 1021 · Python",
+     "meta": "⭐ 1026 · Python",
      "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
      "reason": null,
      "origin_source": "github_search"
@@ -351,7 +336,7 @@
     {
      "title": "MiniMax-AI/MiniMax-M4",
      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-     "meta": "⭐ 1013",
+     "meta": "⭐ 1014",
      "summary": "",
      "reason": null,
      "origin_source": "github_search"
@@ -375,7 +360,7 @@
     {
      "title": "NebuSec/ArtexPot",
      "url": "https://github.com/NebuSec/ArtexPot",
-     "meta": "⭐ 873 · Python",
+     "meta": "⭐ 874 · Python",
      "summary": "Honeypots that hack the hacking agent back",
      "reason": null,
      "origin_source": "github_search"
@@ -406,7 +391,7 @@
     {
      "title": "Your Attention Costs $100k",
      "url": "https://tornikeo.com/your-attention-costs-100k/",
-     "meta": "⭐ 865 · 💬 390",
+     "meta": "⭐ 869 · 💬 394",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -414,7 +399,7 @@
     {
      "title": "Google Play Integrity locks out alternative operating systems",
      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-     "meta": "⭐ 641 · 💬 290",
+     "meta": "⭐ 649 · 💬 293",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -422,7 +407,7 @@
     {
      "title": "California to require businesses to provide customers with human support",
      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-     "meta": "⭐ 518 · 💬 315",
+     "meta": "⭐ 524 · 💬 318",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -430,7 +415,7 @@
     {
      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-     "meta": "⭐ 374 · 💬 173",
+     "meta": "⭐ 388 · 💬 182",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -438,7 +423,7 @@
     {
      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-     "meta": "⭐ 250 · 💬 200",
+     "meta": "⭐ 289 · 💬 236",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -446,7 +431,7 @@
     {
      "title": "FreeHand",
      "url": "https://microsoft.github.io/FreeHand/",
-     "meta": "⭐ 269 · 💬 124",
+     "meta": "⭐ 275 · 💬 128",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -462,7 +447,7 @@
     {
      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
      "url": "https://andonlabs.com/evals/mmm-bench",
-     "meta": "⭐ 244 · 💬 168",
+     "meta": "⭐ 247 · 💬 169",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -470,7 +455,15 @@
     {
      "title": "BetterSPICE is a free SPICE circuit simulator",
      "url": "https://bspicesim.com/",
-     "meta": "⭐ 221 · 💬 80",
+     "meta": "⭐ 223 · 💬 82",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "What broke when I enabled PQC for Git and SSH",
+     "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+     "meta": "⭐ 191 · 💬 74",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -486,7 +479,7 @@
     {
      "title": "Mistral Vibe: The coding agent for chonky codebases",
      "url": "https://mistral.ai/products/vibe/",
-     "meta": "⭐ 127 · 💬 45",
+     "meta": "⭐ 136 · 💬 48",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -494,7 +487,7 @@
     {
      "title": "Website where an animated cat generates your password",
      "url": "https://www.catpassword.com",
-     "meta": "⭐ 154 · 💬 51",
+     "meta": "⭐ 156 · 💬 52",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -502,7 +495,7 @@
     {
      "title": "Why not rewrite ESLint in Rust?",
      "url": "https://github.com/eslint/eslint/discussions/21626",
-     "meta": "⭐ 148 · 💬 139",
+     "meta": "⭐ 152 · 💬 148",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -510,15 +503,7 @@
     {
      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
      "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
-     "meta": "⭐ 107 · 💬 30",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "OpenAI mcpfs: MCP Filesystem Tools",
-     "url": "https://github.com/openai/mcpfs",
-     "meta": "⭐ 76 · 💬 42",
+     "meta": "⭐ 110 · 💬 31",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -547,10 +532,10 @@
      "origin_source": "producthunt"
     },
     {
-     "title": "Laravel Rust",
+     "title": "Laravel Go",
      "url": "https://www.producthunt.com/products/laravel-framework",
      "meta": "Product Hunt · 2026-12-03",
-     "summary": "Laravel's full-stack framework, reimagined in Rust",
+     "summary": "Laravel's developer experience meets the power of Go",
      "reason": null,
      "origin_source": "producthunt"
     },
