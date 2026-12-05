@@ -1,7 +1,7 @@
 {
  "source": "hackernews",
- "updated_at": "2026-12-05T02:42:32.338684+08:00",
- "count": 25,
+ "updated_at": "2026-12-05T09:31:41.140961+08:00",
+ "count": 37,
  "items": [
   {
    "id": "hn-50746915",
@@ -20,6 +20,22 @@
    ]
   },
   {
+   "id": "hn-50753784",
+   "title": "You probably don't care about Unix File Mode and octmode bitwise comparison",
+   "url": "https://delicate-pegasus-aac583.netlify.app/posts/octmode.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50753784",
+   "score": 4,
+   "comments": 0,
+   "author": "sebg",
+   "time_iso": "2026-12-03T23:07:46+00:00",
+   "history": [
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 4
+    }
+   ]
+  },
+  {
    "id": "hn-50756729",
    "title": "Keeping HTTPS Connections Safe in Chrome",
    "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
@@ -32,6 +48,22 @@
     {
      "t": "2026-12-05T02:42:32.338684+08:00",
      "score": 459
+    }
+   ]
+  },
+  {
+   "id": "hn-50757517",
+   "title": "Intellectual Debt After Generative AI",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "hn_url": "https://news.ycombinator.com/item?id=50757517",
+   "score": 476,
+   "comments": 343,
+   "author": "theanonymousone",
+   "time_iso": "2026-12-04T07:24:44+00:00",
+   "history": [
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 476
     }
    ]
   },
@@ -72,14 +104,18 @@
    "title": "An OS with no threads: The Actor Model",
    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
    "hn_url": "https://news.ycombinator.com/item?id=50758542",
-   "score": 244,
-   "comments": 121,
+   "score": 295,
+   "comments": 141,
    "author": "ingve",
    "time_iso": "2026-12-04T09:34:13+00:00",
    "history": [
     {
      "t": "2026-12-05T02:42:32.338684+08:00",
      "score": 244
+    },
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 295
     }
    ]
   },
@@ -88,14 +124,18 @@
    "title": "Got PQC?",
    "url": "https://www.gotpqc.com",
    "hn_url": "https://news.ycombinator.com/item?id=50759568",
-   "score": 239,
-   "comments": 111,
+   "score": 300,
+   "comments": 157,
    "author": "owenthejumper",
    "time_iso": "2026-12-04T11:50:20+00:00",
    "history": [
     {
      "t": "2026-12-05T02:42:32.338684+08:00",
      "score": 239
+    },
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 300
     }
    ]
   },
@@ -168,14 +208,18 @@
    "title": "Wax: A User-Friendly Syntax for WebAssembly",
    "url": "https://tarides.com/blog/2026-11-26-wax/",
    "hn_url": "https://news.ycombinator.com/item?id=50761885",
-   "score": 103,
-   "comments": 21,
+   "score": 178,
+   "comments": 44,
    "author": "theanonymousone",
    "time_iso": "2026-12-04T15:12:21+00:00",
    "history": [
     {
      "t": "2026-12-05T02:42:32.338684+08:00",
      "score": 103
+    },
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 178
     }
    ]
   },
@@ -184,14 +228,18 @@
    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
    "url": "https://cleanyour.tv",
    "hn_url": "https://news.ycombinator.com/item?id=50762368",
-   "score": 161,
-   "comments": 74,
+   "score": 406,
+   "comments": 151,
    "author": "kls0e",
    "time_iso": "2026-12-04T15:44:29+00:00",
    "history": [
     {
      "t": "2026-12-05T02:42:32.338684+08:00",
      "score": 161
+    },
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 406
     }
    ]
   },
@@ -216,14 +264,18 @@
    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "url": "https://an.dywa.ng/ecc.html",
    "hn_url": "https://news.ycombinator.com/item?id=50762585",
-   "score": 362,
-   "comments": 229,
+   "score": 759,
+   "comments": 541,
    "author": "cbeuw",
    "time_iso": "2026-12-04T16:00:11+00:00",
    "history": [
     {
      "t": "2026-12-05T02:42:32.338684+08:00",
      "score": 362
+    },
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 759
     }
    ]
   },
@@ -232,14 +284,18 @@
    "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
    "url": "https://github.com/weavon/weavon",
    "hn_url": "https://news.ycombinator.com/item?id=50762625",
-   "score": 78,
-   "comments": 27,
+   "score": 218,
+   "comments": 104,
    "author": "deyvium",
    "time_iso": "2026-12-04T16:03:19+00:00",
    "history": [
     {
      "t": "2026-12-05T02:42:32.338684+08:00",
      "score": 78
+    },
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 218
     }
    ]
   },
@@ -264,14 +320,18 @@
    "title": "The spectrum between coding and vibe coding",
    "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
    "hn_url": "https://news.ycombinator.com/item?id=50763084",
-   "score": 32,
-   "comments": 17,
+   "score": 139,
+   "comments": 89,
    "author": "dimonomid",
    "time_iso": "2026-12-04T16:33:53+00:00",
    "history": [
     {
      "t": "2026-12-05T02:42:32.338684+08:00",
      "score": 32
+    },
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 139
     }
    ]
   },
@@ -296,14 +356,18 @@
    "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
    "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
    "hn_url": "https://news.ycombinator.com/item?id=50763308",
-   "score": 76,
-   "comments": 23,
+   "score": 178,
+   "comments": 44,
    "author": "futurecat",
    "time_iso": "2026-12-04T16:47:29+00:00",
    "history": [
     {
      "t": "2026-12-05T02:42:32.338684+08:00",
      "score": 76
+    },
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 178
     }
    ]
   },
@@ -328,30 +392,38 @@
    "title": "Into which trinitarian heresy hath ye fallen?",
    "url": "https://blesswrong.com",
    "hn_url": "https://news.ycombinator.com/item?id=50764235",
-   "score": 47,
-   "comments": 22,
+   "score": 355,
+   "comments": 261,
    "author": "rachelshu",
    "time_iso": "2026-12-04T17:48:54+00:00",
    "history": [
     {
      "t": "2026-12-05T02:42:32.338684+08:00",
      "score": 47
+    },
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 355
     }
    ]
   },
   {
    "id": "hn-50764364",
-   "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
+   "title": "Rare books destroyed in truck crash, upending Oakland man's future",
    "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
    "hn_url": "https://news.ycombinator.com/item?id=50764364",
-   "score": 34,
-   "comments": 2,
+   "score": 205,
+   "comments": 63,
    "author": "gnabgib",
    "time_iso": "2026-12-04T17:56:12+00:00",
    "history": [
     {
      "t": "2026-12-05T02:42:32.338684+08:00",
      "score": 34
+    },
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 205
     }
    ]
   },
@@ -360,7 +432,7 @@
    "title": "Open Source Volumetric Capture",
    "url": "https://ritmps.github.io/chumps/",
    "hn_url": "https://news.ycombinator.com/item?id=50764457",
-   "score": 4,
+   "score": 120,
    "comments": 0,
    "author": "bongoherbert",
    "time_iso": "2026-12-04T18:01:59+00:00",
@@ -368,22 +440,30 @@
     {
      "t": "2026-12-05T02:42:32.338684+08:00",
      "score": 4
+    },
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 120
     }
    ]
   },
   {
    "id": "hn-50764475",
-   "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+   "title": "Claude still falls for old jailbreak exploits",
    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
    "hn_url": "https://news.ycombinator.com/item?id=50764475",
-   "score": 52,
-   "comments": 10,
+   "score": 300,
+   "comments": 171,
    "author": "speckx",
    "time_iso": "2026-12-04T18:03:19+00:00",
    "history": [
     {
      "t": "2026-12-05T02:42:32.338684+08:00",
      "score": 52
+    },
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 300
     }
    ]
   },
@@ -392,14 +472,178 @@
    "title": "Our next chapter: Thunderbird Technologies Corporation",
    "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
    "hn_url": "https://news.ycombinator.com/item?id=50764602",
-   "score": 3,
-   "comments": 0,
+   "score": 169,
+   "comments": 101,
    "author": "abraham",
    "time_iso": "2026-12-04T18:12:51+00:00",
    "history": [
     {
      "t": "2026-12-05T02:42:32.338684+08:00",
      "score": 3
+    },
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 169
+    }
+   ]
+  },
+  {
+   "id": "hn-50764816",
+   "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+   "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+   "hn_url": "https://news.ycombinator.com/item?id=50764816",
+   "score": 115,
+   "comments": 20,
+   "author": "LubosD",
+   "time_iso": "2026-12-04T18:28:08+00:00",
+   "history": [
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 115
+    }
+   ]
+  },
+  {
+   "id": "hn-50765213",
+   "title": "Rust (game) is being rewritten in C#",
+   "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+   "hn_url": "https://news.ycombinator.com/item?id=50765213",
+   "score": 79,
+   "comments": 86,
+   "author": "flykespice",
+   "time_iso": "2026-12-04T18:57:46+00:00",
+   "history": [
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 79
+    }
+   ]
+  },
+  {
+   "id": "hn-50765700",
+   "title": "Measuring model capabilities for pacing the frontier",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "hn_url": "https://news.ycombinator.com/item?id=50765700",
+   "score": 135,
+   "comments": 64,
+   "author": "georgehill",
+   "time_iso": "2026-12-04T19:32:35+00:00",
+   "history": [
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 135
+    }
+   ]
+  },
+  {
+   "id": "hn-50765708",
+   "title": "C64 3D first person game written in assembly by an LLM",
+   "url": "https://github.com/needlestack/lest-c64",
+   "hn_url": "https://news.ycombinator.com/item?id=50765708",
+   "score": 103,
+   "comments": 33,
+   "author": "cyril-crutches",
+   "time_iso": "2026-12-04T19:33:25+00:00",
+   "history": [
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 103
+    }
+   ]
+  },
+  {
+   "id": "hn-50766453",
+   "title": "Minimax M4 Benchmarks on Artificial Analysis",
+   "url": "https://artificialanalysis.ai/models/minimax-m4",
+   "hn_url": "https://news.ycombinator.com/item?id=50766453",
+   "score": 39,
+   "comments": 13,
+   "author": "waximabbax",
+   "time_iso": "2026-12-04T20:35:27+00:00",
+   "history": [
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 39
+    }
+   ]
+  },
+  {
+   "id": "hn-50767100",
+   "title": "I just heard from a reliable source that ECC P-256 was broken",
+   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50767100",
+   "score": 265,
+   "comments": 125,
+   "author": "arto",
+   "time_iso": "2026-12-04T21:25:29+00:00",
+   "history": [
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 265
+    }
+   ]
+  },
+  {
+   "id": "hn-50767519",
+   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "hn_url": "https://news.ycombinator.com/item?id=50767519",
+   "score": 42,
+   "comments": 5,
+   "author": "shinryuu",
+   "time_iso": "2026-12-04T22:01:24+00:00",
+   "history": [
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 42
+    }
+   ]
+  },
+  {
+   "id": "hn-50767641",
+   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "hn_url": "https://news.ycombinator.com/item?id=50767641",
+   "score": 91,
+   "comments": 42,
+   "author": "recsv-heredoc",
+   "time_iso": "2026-12-04T22:12:40+00:00",
+   "history": [
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 91
+    }
+   ]
+  },
+  {
+   "id": "hn-50767789",
+   "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "hn_url": "https://news.ycombinator.com/item?id=50767789",
+   "score": 97,
+   "comments": 42,
+   "author": "lumpa",
+   "time_iso": "2026-12-04T22:28:51+00:00",
+   "history": [
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 97
+    }
+   ]
+  },
+  {
+   "id": "hn-50768834",
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://echo.ls/dots-cwc/",
+   "hn_url": "https://news.ycombinator.com/item?id=50768834",
+   "score": 36,
+   "comments": 4,
+   "author": "maplet",
+   "time_iso": "2026-12-05T00:32:42+00:00",
+   "history": [
+    {
+     "t": "2026-12-05T09:31:41.140961+08:00",
+     "score": 36
     }
    ]
   }
