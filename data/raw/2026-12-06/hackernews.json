@@ -1,8 +1,24 @@
 {
  "source": "hackernews",
- "updated_at": "2026-12-06T03:04:04.783372+08:00",
- "count": 26,
+ "updated_at": "2026-12-06T09:28:26.350477+08:00",
+ "count": 45,
  "items": [
+  {
+   "id": "hn-50722754",
+   "title": "Celestial Navigation",
+   "url": "https://calebkruse.com/10-projects/sextant/",
+   "hn_url": "https://news.ycombinator.com/item?id=50722754",
+   "score": 29,
+   "comments": 2,
+   "author": "oliverkwebb",
+   "time_iso": "2026-12-01T23:39:10+00:00",
+   "history": [
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 29
+    }
+   ]
+  },
   {
    "id": "hn-50734463",
    "title": "For random numbers on the GPU, encrypt a counter",
@@ -44,6 +60,22 @@
    ]
   },
   {
+   "id": "hn-50735473",
+   "title": "Implementing 128-bit atomics in Cranelift",
+   "url": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
+   "hn_url": "https://news.ycombinator.com/item?id=50735473",
+   "score": 11,
+   "comments": 0,
+   "author": "dverlaeckt80",
+   "time_iso": "2026-12-02T20:22:47+00:00",
+   "history": [
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 11
+    }
+   ]
+  },
+  {
    "id": "hn-50742755",
    "title": "Forced Colour Testing",
    "url": "https://www.24a11y.com/2026/forced-colour-testing/",
@@ -60,6 +92,22 @@
     {
      "t": "2026-12-06T03:04:04.783372+08:00",
      "score": 13
+    }
+   ]
+  },
+  {
+   "id": "hn-50743213",
+   "title": "Proof-oriented programming in Verus vs. Lean",
+   "url": "https://willcrichton.net/notes/verus-lean-bitset/",
+   "hn_url": "https://news.ycombinator.com/item?id=50743213",
+   "score": 37,
+   "comments": 10,
+   "author": "fanf2",
+   "time_iso": "2026-12-03T09:42:09+00:00",
+   "history": [
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 37
     }
    ]
   },
@@ -200,8 +248,8 @@
    "title": "Your Attention Costs $100k",
    "url": "https://tornikeo.com/your-attention-costs-100k/",
    "hn_url": "https://news.ycombinator.com/item?id=50772169",
-   "score": 869,
-   "comments": 394,
+   "score": 1015,
+   "comments": 435,
    "author": "tornikeo",
    "time_iso": "2026-12-05T10:41:53+00:00",
    "history": [
@@ -212,6 +260,10 @@
     {
      "t": "2026-12-06T03:04:04.783372+08:00",
      "score": 869
+    },
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 1015
     }
    ]
   },
@@ -260,8 +312,8 @@
    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
    "hn_url": "https://news.ycombinator.com/item?id=50772977",
-   "score": 388,
-   "comments": 182,
+   "score": 544,
+   "comments": 275,
    "author": "throw0101d",
    "time_iso": "2026-12-05T12:51:07+00:00",
    "history": [
@@ -272,6 +324,10 @@
     {
      "t": "2026-12-06T03:04:04.783372+08:00",
      "score": 388
+    },
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 544
     }
    ]
   },
@@ -300,8 +356,8 @@
    "title": "Why not rewrite ESLint in Rust?",
    "url": "https://github.com/eslint/eslint/discussions/21626",
    "hn_url": "https://news.ycombinator.com/item?id=50773224",
-   "score": 152,
-   "comments": 148,
+   "score": 230,
+   "comments": 210,
    "author": "ksec",
    "time_iso": "2026-12-05T13:19:55+00:00",
    "history": [
@@ -312,6 +368,10 @@
     {
      "t": "2026-12-06T03:04:04.783372+08:00",
      "score": 152
+    },
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 230
     }
    ]
   },
@@ -420,8 +480,8 @@
    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
    "hn_url": "https://news.ycombinator.com/item?id=50773867",
-   "score": 52,
-   "comments": 10,
+   "score": 109,
+   "comments": 45,
    "author": "rbanffy",
    "time_iso": "2026-12-05T14:23:49+00:00",
    "history": [
@@ -432,6 +492,10 @@
     {
      "t": "2026-12-06T03:04:04.783372+08:00",
      "score": 52
+    },
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 109
     }
    ]
   },
@@ -460,8 +524,8 @@
    "title": "Mistral Vibe: The coding agent for chonky codebases",
    "url": "https://mistral.ai/products/vibe/",
    "hn_url": "https://news.ycombinator.com/item?id=50774578",
-   "score": 136,
-   "comments": 48,
+   "score": 320,
+   "comments": 119,
    "author": "doener",
    "time_iso": "2026-12-05T15:38:36+00:00",
    "history": [
@@ -472,6 +536,10 @@
     {
      "t": "2026-12-06T03:04:04.783372+08:00",
      "score": 136
+    },
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 320
     }
    ]
   },
@@ -500,8 +568,8 @@
    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "hn_url": "https://news.ycombinator.com/item?id=50775641",
-   "score": 289,
-   "comments": 236,
+   "score": 881,
+   "comments": 647,
    "author": "aghuang",
    "time_iso": "2026-12-05T17:22:31+00:00",
    "history": [
@@ -512,6 +580,266 @@
     {
      "t": "2026-12-06T03:04:04.783372+08:00",
      "score": 289
+    },
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 881
+    }
+   ]
+  },
+  {
+   "id": "hn-50775795",
+   "title": "Yes, P-256 is probably cooked",
+   "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+   "hn_url": "https://news.ycombinator.com/item?id=50775795",
+   "score": 212,
+   "comments": 108,
+   "author": "int08h",
+   "time_iso": "2026-12-05T17:37:21+00:00",
+   "history": [
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 212
+    }
+   ]
+  },
+  {
+   "id": "hn-50776787",
+   "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+   "url": "https://dreamstation.systems/personal/dkimdebian.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50776787",
+   "score": 173,
+   "comments": 28,
+   "author": "robinpie",
+   "time_iso": "2026-12-05T19:12:56+00:00",
+   "history": [
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 173
+    }
+   ]
+  },
+  {
+   "id": "hn-50776982",
+   "title": "The need for at least a third mobile OS option",
+   "url": "https://blog.ovalerio.net/archives/3359",
+   "hn_url": "https://news.ycombinator.com/item?id=50776982",
+   "score": 110,
+   "comments": 77,
+   "author": "brazukadev",
+   "time_iso": "2026-12-05T19:30:07+00:00",
+   "history": [
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 110
+    }
+   ]
+  },
+  {
+   "id": "hn-50777628",
+   "title": "Anthropic is not living up to its ideals",
+   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "hn_url": "https://news.ycombinator.com/item?id=50777628",
+   "score": 266,
+   "comments": 179,
+   "author": "eatitraw",
+   "time_iso": "2026-12-05T20:43:01+00:00",
+   "history": [
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 266
+    }
+   ]
+  },
+  {
+   "id": "hn-50777717",
+   "title": "All-Attention Transformer",
+   "url": "https://arxiv.org/abs/1907.01470",
+   "hn_url": "https://news.ycombinator.com/item?id=50777717",
+   "score": 30,
+   "comments": 8,
+   "author": "E-Reverance",
+   "time_iso": "2026-12-05T20:52:00+00:00",
+   "history": [
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 30
+    }
+   ]
+  },
+  {
+   "id": "hn-50777765",
+   "title": "Cryptography rumors are getting more specific",
+   "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+   "hn_url": "https://news.ycombinator.com/item?id=50777765",
+   "score": 118,
+   "comments": 77,
+   "author": "christophetd",
+   "time_iso": "2026-12-05T20:59:58+00:00",
+   "history": [
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 118
+    }
+   ]
+  },
+  {
+   "id": "hn-50777858",
+   "title": "Science fiction for people who hate science fiction",
+   "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+   "hn_url": "https://news.ycombinator.com/item?id=50777858",
+   "score": 64,
+   "comments": 95,
+   "author": "rdmuser",
+   "time_iso": "2026-12-05T21:10:19+00:00",
+   "history": [
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 64
+    }
+   ]
+  },
+  {
+   "id": "hn-50777899",
+   "title": "I'm Archiving the GTK Bindings",
+   "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+   "hn_url": "https://news.ycombinator.com/item?id=50777899",
+   "score": 61,
+   "comments": 37,
+   "author": "ht_th",
+   "time_iso": "2026-12-05T21:14:57+00:00",
+   "history": [
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 61
+    }
+   ]
+  },
+  {
+   "id": "hn-50777949",
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "hn_url": "https://news.ycombinator.com/item?id=50777949",
+   "score": 152,
+   "comments": 47,
+   "author": "gnabgib",
+   "time_iso": "2026-12-05T21:20:56+00:00",
+   "history": [
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 152
+    }
+   ]
+  },
+  {
+   "id": "hn-50778049",
+   "title": "OpenBridge, a modern standard for industrial UIs",
+   "url": "https://www.openbridge.no",
+   "hn_url": "https://news.ycombinator.com/item?id=50778049",
+   "score": 179,
+   "comments": 32,
+   "author": "starkparker",
+   "time_iso": "2026-12-05T21:31:51+00:00",
+   "history": [
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 179
+    }
+   ]
+  },
+  {
+   "id": "hn-50778103",
+   "title": "Royal Society Publishing Photography Competition Finalists 2026",
+   "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+   "hn_url": "https://news.ycombinator.com/item?id=50778103",
+   "score": 44,
+   "comments": 3,
+   "author": "gnabgib",
+   "time_iso": "2026-12-05T21:37:08+00:00",
+   "history": [
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 44
+    }
+   ]
+  },
+  {
+   "id": "hn-50778105",
+   "title": "RSS Still Works",
+   "url": "https://toolbox.rss.here.now/",
+   "hn_url": "https://news.ycombinator.com/item?id=50778105",
+   "score": 234,
+   "comments": 82,
+   "author": "DeepLogin",
+   "time_iso": "2026-12-05T21:37:19+00:00",
+   "history": [
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 234
+    }
+   ]
+  },
+  {
+   "id": "hn-50778581",
+   "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+   "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+   "hn_url": "https://news.ycombinator.com/item?id=50778581",
+   "score": 22,
+   "comments": 16,
+   "author": "extraextra",
+   "time_iso": "2026-12-05T22:28:18+00:00",
+   "history": [
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 22
+    }
+   ]
+  },
+  {
+   "id": "hn-50779126",
+   "title": "Secret Elliptic Curveballs",
+   "url": "https://www.netmeister.org/blog/curveballs.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50779126",
+   "score": 18,
+   "comments": 0,
+   "author": "zdw",
+   "time_iso": "2026-12-05T23:29:00+00:00",
+   "history": [
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 18
+    }
+   ]
+  },
+  {
+   "id": "hn-50779419",
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "hn_url": "https://news.ycombinator.com/item?id=50779419",
+   "score": 70,
+   "comments": 12,
+   "author": "tosh",
+   "time_iso": "2026-12-06T00:06:28+00:00",
+   "history": [
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 70
+    }
+   ]
+  },
+  {
+   "id": "hn-50779630",
+   "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+   "url": "https://github.com/ActionRetro/nugget-linux",
+   "hn_url": "https://news.ycombinator.com/item?id=50779630",
+   "score": 10,
+   "comments": 0,
+   "author": "hochmartinez",
+   "time_iso": "2026-12-06T00:37:45+00:00",
+   "history": [
+    {
+     "t": "2026-12-06T09:28:26.350477+08:00",
+     "score": 10
     }
    ]
   }

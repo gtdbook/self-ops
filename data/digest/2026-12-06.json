@@ -1,12 +1,90 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T03:04:17.027574+08:00",
+ "generated_at": "2026-12-06T09:28:36.627055+08:00",
  "sources": {
+  "resonance": {
+   "title": "多源共振",
+   "emoji": "🔗",
+   "errors": [],
+   "items": [
+    {
+     "title": "两天内连发 Go 和 Rust 版，Laravel 押注 AI 写代码的未来",
+     "url": "https://www.oschina.net/news/504036/laravel-for-rust-golang",
+     "meta": "中文技术圈 · Product Hunt 新品",
+     "summary": "Laravel 这两天连着发了两个新框架：12 月 1 日 Laravel Rust，12 月 2 日 Laravel Go。 创始人 Taylor Otwell 表示这是一份献给社区的礼物。 Taylor Otwell 在《致 Laravel 社区的信》中说道，“面向一个前瞻性的判断：人类将越来越多地既不亲手写、也不",
+     "reason": null,
+     "origin_source": "cn_rss"
+    }
+   ]
+  },
+  "rising": {
+   "title": "飙升榜",
+   "emoji": "📈",
+   "errors": [],
+   "items": [
+    {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "meta": "+631 分 / 6.6 小时 · 现 ⭐ 881",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Mistral Vibe: The coding agent for chonky codebases",
+     "url": "https://mistral.ai/products/vibe/",
+     "meta": "+193 分 / 6.6 小时 · 现 ⭐ 320",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+     "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+     "meta": "+170 分 / 6.6 小时 · 现 ⭐ 544",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Your Attention Costs $100k",
+     "url": "https://tornikeo.com/your-attention-costs-100k/",
+     "meta": "+150 分 / 6.6 小时 · 现 ⭐ 1015",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Why not rewrite ESLint in Rust?",
+     "url": "https://github.com/eslint/eslint/discussions/21626",
+     "meta": "+82 分 / 6.6 小时 · 现 ⭐ 230",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+     "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+     "meta": "+58 分 / 6.6 小时 · 现 ⭐ 109",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    }
+   ]
+  },
   "blog_rss": {
    "title": "博客与技术媒体",
    "emoji": "📰",
    "errors": [],
    "items": [
+    {
+     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+     "meta": "TechCrunch AI · 2026-12-05",
+     "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
     {
      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
@@ -99,7 +177,7 @@
      "title": "Joint statement on transition to post-quantum cryptography",
      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
      "meta": "OpenAI · 2026-12-02",
-     "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+     "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
      "reason": null,
      "origin_source": "blog_rss"
     },
@@ -118,14 +196,6 @@
      "summary": "",
      "reason": null,
      "origin_source": "blog_rss"
-    },
-    {
-     "title": "Introducing ChatGPT for Sales",
-     "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-     "meta": "OpenAI · 2026-11-17",
-     "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
-     "reason": null,
-     "origin_source": "blog_rss"
     }
    ]
   },
@@ -135,122 +205,122 @@
    "errors": [],
    "items": [
     {
-     "title": "[VPS] 联通宽带无法连接到洛杉矶的服务器，但电信流量可以，这种情况怎么解决？",
-     "url": "https://www.v2ex.com/t/1262466#reply0",
-     "meta": "V2EX · 2026-12-05",
-     "summary": "如题，发现这种情况是原先有一台洛杉矶 vps，本来都是只用宽带正常使用，后来有一天突然连不上了也没管。 直到最近服务器快过期，想着也连不上了就去另一家开了新的 vps，结果也连不上。 于是突发奇想用流量连接试试，结果发现两台都能连上，至此才发现是宽带问题。 刚发了工单请求换 ip，但如果是宽带问题，是不是无论怎么换 ip 都没有用？这种情况该怎么解决好呀。。",
+     "title": "[VPS] 出一台 vps，qqg.net 的美西 cn2 小鸡",
+     "url": "https://www.v2ex.com/t/1262483#reply0",
+     "meta": "V2EX · 2026-12-06",
+     "summary": "vps 太多了，出一台小鸡，2-027-12-4 日到期。价格 220 元 微信:aHVzbGRscQ== 具体看截图： https://img.lzlby.online/file/1796520126211_Shotnix_2026-12-06_at_09.17.34.png 性能测试： https://nodequality.com/r/6y0Y6lFRnangDk7omAm9KAEFxbEZ",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] Tapslate：免费安卓全屏 AI 翻译，点一下悬浮球整屏原位翻译，支持 35 种语言",
-     "url": "https://www.v2ex.com/t/1262465#reply0",
-     "meta": "V2EX · 2026-12-05",
-     "summary": "自己做了个安卓屏幕翻译工具 Tapslate，免费下载使用。 怎么用 屏幕边上有个小悬浮球，任何 App 里点一下 整屏文字直接翻译在原位置，布局不乱 长按看原文，点 × 关闭 亮点 整屏一起交给 AI，按上下文翻，不是逐词硬翻 翻译成 35 种语言，能识别 30 多种文字（中日韩、泰文、阿拉伯文、俄文等） 社交、购物、游戏、地图、聊天都能用 文字识别在手机本地完成，截图不上传，只发送文字 可接任",
+     "title": "[Apple] 没想到我这个对苹果软件无感的人，居然买了两台二手的苹果电脑",
+     "url": "https://www.v2ex.com/t/1262482#reply0",
+     "meta": "V2EX · 2026-12-06",
+     "summary": "主要是他家的硬件实在是太好了。目前买了一台 Macbook M1 Pro 16GB，还买了一台 Macbook Pro 2019 i7 64GB 的老机器，不知道能做啥，据说发热厉害。以后可能还会再买一台 Macbook Air，用来在通勤的时候写自己个人的代码。 要是公司配给的 M4 Pro 能够在离职的时候买下来就好了。。。可以玩 BG3 和 2077 了。",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 做了个推送 + 监控的 App：curl 一下手机就响，iOS 公测开了",
-     "url": "https://www.v2ex.com/t/1262464#reply0",
-     "meta": "V2EX · 2026-12-05",
-     "summary": "自己做的东西，iOS 公测刚过审，来求大家试用和挑毛病。 是什么 注册后拿到一个专属推送地址，脚本、cron、CI、面板的 webhook 打一下，几秒内推到手机： curl https://opu.sh/你的KEY/备份完成 支持常见的推送 URL 格式，原来接过类似工具的脚本基本不用改。 为什么做 我自己的服务器、定时备份、CI 散在好几个地方，通知也散在邮件、Telegram 和各家 App",
+     "title": "[分享发现] Typora V2 版本真的很不错，可以升级了",
+     "url": "https://www.v2ex.com/t/1262481#reply0",
+     "meta": "V2EX · 2026-12-06",
+     "summary": "v1 版本的许可证 v2 可以使用 下载地址 https://v2.typora.io/download",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "鸿蒙星光盛典把排面留给伙伴",
-     "url": "https://www.ifanr.com/1698898?utm_source=rss&utm_medium=rss&utm_campaign",
+     "title": "[问与答] 使用 nx2apple 玩 switch 游戏遇到了手柄连接问题",
+     "url": "https://www.v2ex.com/t/1262479#reply0",
+     "meta": "V2EX · 2026-12-06",
+     "summary": "买了国产三方手柄澳加狮 J20 joycon,蓝牙连接到 Macbook 后，nx2apple 只能识别到一个 JoyCon(L/R)，无法识别成左右两个，就无法分配给玩家 1 和玩家 2",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[问与答] 求问大佬，有没有什么非实名的卡，能在国内使用的？主要用来接收短信，注册会员啥的",
+     "url": "https://www.v2ex.com/t/1262478#reply2",
+     "meta": "V2EX · 2026-12-06",
+     "summary": "如题，主要用来接收短信、注册会员 之类的，非实名卡，一年的费用比较低的",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[程序员] 程序员的你，会教自己的孩子编程吗",
+     "url": "https://www.v2ex.com/t/1262476#reply12",
+     "meta": "V2EX · 2026-12-06",
+     "summary": "现在 ai 发展太快了，我觉得晚教和少教都没啥问题，但老婆看到其他小孩在学，想让我早点教，看我一直拖着，她想报个班。 你们有小孩的目前什么状态？",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[问与答] 大家是怎么治疗游戏阳痿的？",
+     "url": "https://www.v2ex.com/t/1262475#reply5",
+     "meta": "V2EX · 2026-12-05",
+     "summary": "买了一堆主机掌机手柄，各类游戏下了一箩筐，最后拿着玩的时间屈指可数，老吃灰感觉不行啊。大家都是怎么治疗的呢？",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
+     "url": "https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign",
      "meta": "爱范儿 · 2026-12-05",
-     "summary": "好底座托举好应用，好伙伴成就好生态，当每一份微光汇成星河，万千共建者正“在一起，向未来”，奔赴更广阔的鸿蒙新世界！ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+     "summary": "人类原本为量子计算时代准备的安全方案，如今也因为 AI 的到来，不得不提前启用。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享发现] 我靠，终于在新手机上登录上 talkatone 了",
-     "url": "https://www.v2ex.com/t/1262463#reply0",
+     "title": "[问与答] NAS 这玩意怎么感觉是和现在互联网发展趋势背道而行的东西？",
+     "url": "https://www.v2ex.com/t/1262474#reply6",
      "meta": "V2EX · 2026-12-05",
-     "summary": "之前 iPhone15pro 直接用 dmit 的 ip 注册的 talkatone，上个月换 duo 之后，同样的 ip 一直登录不上，无论是改手机地区、shadowrocket 全局都不行，一直是 registration erroe 这会用动态住宅 ip（无法直连，需要设置“代理通过”选择 dmit 节点），然后开 shadowrocket 全局，一次就通过邮箱验证码登录上去了，也不出 re",
+     "summary": "现在个人 NAS 市场，绝大多数推荐的都是什么？纯照片、纯视频、纯音乐的场景吧。一些商品还用这个这类方向的优点做卖点。 但实际上现在互联网版权越来越严格，除非照片、视频和音乐，基本上所谓的下载下来的都是盗版的东西吧。而且下载也越来越难了吧？ 但是只管照片的话，现在开两个云盘服务不是也挺好？",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[.NET] 微内核 .NET 框架 XiHan.Framework v5.0.0 正式发布",
-     "url": "https://www.v2ex.com/t/1262462#reply2",
+     "title": "[Google] Antigravity 周活突破 500 万，全员重置额度",
+     "url": "https://www.v2ex.com/t/1262473#reply4",
      "meta": "V2EX · 2026-12-05",
-     "summary": "微内核 .NET 框架 XiHan.Framework v5.0.0 正式发布 2026 年 12 月 1 日，XiHan.Framework 5.0.0 推上了 nuget.org ，代号「浴火」。 大家好，我是摘繁华。 版本号从 4 走到 5，看上去只是又一次升级。可这一回，我没有在 4.x 那座房子上再加盖一层，而是另择了一块空地，从地基开始重新浇筑。 一座还住着人的房子，为什么要另起一座？",
+     "summary": "Varun Mohan 宣布 Antigravity 周活跃用户达到 500 万，并为此向所有用户重置 Gemini 配额。公告未提及任何档位限制，重置面向全平台。 AGY/Gemini 重置与更新动态追踪网站: https://agytracker.com/",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[宽带症候群] 请问有大佬知道北京联通宽带有什么便宜的套餐吗？",
-     "url": "https://www.v2ex.com/t/1262461#reply2",
+     "title": "[推广] 盲测超过 Seedance 2.5！阿里即将发布 HappyWan 视频生成模型",
+     "url": "https://www.v2ex.com/t/1262472#reply0",
      "meta": "V2EX · 2026-12-05",
-     "summary": "xhs 上看了下好像有联通政企套餐 55 一个月，默认不带宽带，不知道能不能加钱加宽带，异地宽带 300 兆 60/月，其他千兆套餐最便宜 149，不知道大佬们还有没有其他路子，现在用北京移动网络质量有点拉，准备换了",
+     "summary": "根据近期海外科技媒体的多方爆料，阿里将在 12 月上旬至中旬推出全新 AI 视频生成模型 HappyWan ，由旗下 Wan 视频团队与 HappyHorse 团队联合开发，是两条技术线的首次深度整合。 已披露的核心规格 原生时长 ：单镜头 45 秒（当前 Wan 3.0 为 15 秒，HappyHorse 1.1 为 30 秒），第三方推理平台将支持扩展至 90 秒 输入能力 ：支持文本、图片、",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享发现] 现在 80%的重装软件工作都丢给 ai 了",
-     "url": "https://www.v2ex.com/t/1262460#reply1",
+     "title": "[San Francisco] 有小伙伴面基吗？",
+     "url": "https://www.v2ex.com/t/1262471#reply0",
      "meta": "V2EX · 2026-12-05",
-     "summary": "以前重装电脑还是一个一个下载，然后下一步下一步。现在 80%的重装软件工作都丢给 ai 了。省了不少力。 就是需要在你觉得当前电脑已经基本满足工作和生活需求了。让 ai 给你提炼个 skill 放 git 上。下次换电脑，或者重装。直接拉回来。不保证 100%还原，起码 80%的能自动安装了。",
+     "summary": "最近加入了一家 AI Startup，直接住在了城里。",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[生活] 观隔壁周末计划矛盾贴有感",
-     "url": "https://www.v2ex.com/t/1262458#reply0",
+     "title": "[推广] [godsagent-ace 公益站] 对标 Augment 核心上下文引擎（ACE）公益站",
+     "url": "https://www.v2ex.com/t/1262470#reply0",
      "meta": "V2EX · 2026-12-05",
-     "summary": "源贴 里的矛盾是每周要出去玩，好奇有哪些地方可去么 城里就是商场、公园，郊区就是户外徒步，不购物或者没车郊区户外不便的话吸引力都不大 各位彦祖们有什么推荐的周末活动，如果地域性比较强的活动可以带上城市",
+     "summary": "自建了一套面向 AI 编程助手的代码上下文检索 MCP 服务（godsagent-ace）， 对标 Augment ACE 语义检索（ace_codebase_search）：一句话定位核心业务链路、跨文件调用与真实实现 代码结构工具齐全：内置符号大纲（ace_symbol_outline）、引用追踪（ace_find_references）、关联文件（ace_related_files） 开箱即",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[程序员] 双十二给自己的 pycharm 和 goland 续了三年，依然需要好用的 IDE 看代码",
-     "url": "https://www.v2ex.com/t/1262457#reply8",
+     "title": "[分享创造] 让小米 AI 眼镜接上任意大模型",
+     "url": "https://www.v2ex.com/t/1262469#reply0",
      "meta": "V2EX · 2026-12-05",
-     "summary": "虽然现在 AI 写代码这么屌炸天 但是工作中，楼主依然有在认真 review AI 拉的代码 pycharm 和 goland 用好多年， 其他的都用不上 看公众号说，双十二有特殊优惠，买三年送一年，赶紧又上车了 不晓得是不是最后一次买了",
+     "summary": "项目与演示 GitHub： xiaomi-ai-glasses2grok-and-so-on B 站实机演示： 点击观看 背景 今年年初觉得小米 AI 眼镜挺有意思就入了一副。刚到手那阵确实新鲜，出门走哪戴哪，拍了不少照片和视频；新鲜劲一过就基本只剩出门听歌了，自带小爱还是差点意思，日常打开率不高。 前段时间刷视频看到有人成功开了 ADB，跟着折腾了一通，折腾出一地鸡毛的中间产物，最后还是没成。干",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[程序员] 双十二给自己的 pycharm 和 goland 续了三年，依然需要好用的 IDE 看代码",
-     "url": "https://www.v2ex.com/t/1262457#reply7",
+     "title": "[推广] [新站推广] NatieAPI | 新人福利 | 多模型聚合 | 破限模型",
+     "url": "https://www.v2ex.com/t/1262468#reply0",
      "meta": "V2EX · 2026-12-05",
-     "summary": "虽然现在 AI 写代码这么屌炸天 但是工作中，楼主依然有在认真 review AI 拉的代码 pycharm 和 goland 用好多年， 其他的都用不上 看公众号说，双十二有特殊优惠，买三年送一年，赶紧又上车了 不晓得是不是最后一次买了",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[职场话题] 公司提供的 AI 订阅成本管理归属什么部门？",
-     "url": "https://www.v2ex.com/t/1262456#reply4",
-     "meta": "V2EX · 2026-12-05",
-     "summary": "运维，会计，还是 HR。 我认为归属运维，因为私有部署或者采购原厂主要给技术部门使用，行政及其他部门基本用白嫖额度就能满足使用需求，使用私有部署也能满足使用需求。从模型选择和用量管控来说，选运维部门可以做更专业的筛选和管控。 公司内领导认为归属会计，因为目前内部私有部署和外部采购的，大多不需要做调整优化，仅做成本管控即可。 公司上级单位的领导认为归属 HR，理由是 AI 订阅本质是内部人员指导 A",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[人工智能] 阿里新视频模型 Happy Wan（Wan 4.0 / Black Falcon？）最新爆料与 1173 Elo 盲测情报整理",
-     "url": "https://www.v2ex.com/t/1262455#reply0",
-     "meta": "V2EX · 2026-12-05",
-     "summary": "最近外网和 X 社区关于阿里新一代视频模型的爆料挺密集，趁着大家都在蹲消息，把目前能核实到的情报和传闻边界整理了一下： 1. 两个集中爆发的信号 Happy Wan 发布窗口传闻 ：近期多个海外信源传出阿里正在把通义万相（Wan 系列）和 HappyHorse 两条视频模型线合流，新版本叫 Happy Wan ，网传 12 月初进入发布窗口，主打 30–45 秒长镜头叙事、物理光影与原生声画同步。",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[推广] 生成的项目第一次检查通过，第一次编辑却过不去",
-     "url": "https://www.v2ex.com/t/1262454#reply0",
-     "meta": "V2EX · 2026-12-05",
-     "summary": "项目生成器可以生成完全合法的产物，却仍然不是一个适合继续编写的起点。Revia 当前的 project-init 就把这条差别摆在了明面上：第一次检查通过，第一次编辑失败。 我在独立的 06a7819 工作树里离线构建 native workspace，写入构建输入记录后，重新跑了一遍完整序列，避免当前工作树里的其他开发改动进入测量。 revia project-init projects/see",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[分享创造] 天天看黑灰极简的 AI 编程工具看麻了，我给 T3 Code 做了 9 套 QQ 怀旧主题",
-     "url": "https://www.v2ex.com/t/1262451#reply3",
-     "meta": "V2EX · 2026-12-05",
-     "summary": "天天盯着清一色的黑灰极简 AI 工具写代码，看久了真有点麻。这几天手痒，干脆把平时用的 T3 Code 改回了 2008 年网吧风格，开源出来给大伙乐呵乐呵。 先看效果，直接上图 👇 QQ2006 经典 （梦回包夜 5 块）： QQ 空间葬爱 （深色模式， 伱の上丅文裏，從來沒囿莪 ）： QQ 农场 （写代码写着写着会话就从「生长中」养到「已收获」了）： QQ 宠物 （侧边栏有只企鹅一直帮你打工，",
+     "summary": "新站引流 注册入口： https://api.natie.dev/register?promo=77E65BD719BCE20F 模型广场： https://api.natie.dev/model-plaza 网站程序开发，逆向渗透破解 多种模型可供选择： 包括正常多渠道 claude，gpt，gemini，自部署破限模型，prompt 破限模型 通过上方链接注册后，注册即送 1$ 测试额度，新人",
      "reason": null,
      "origin_source": "cn_rss"
     }
@@ -264,7 +334,7 @@
     {
      "title": "wrong-nebula/forma",
      "url": "https://github.com/wrong-nebula/forma",
-     "meta": "⭐ 9371 · Rust",
+     "meta": "⭐ 9835 · Rust",
      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
      "reason": null,
      "origin_source": "github_search"
@@ -272,15 +342,31 @@
     {
      "title": "mxhm11cr/WSM",
      "url": "https://github.com/mxhm11cr/WSM",
-     "meta": "⭐ 3638 · C++",
+     "meta": "⭐ 3762 · C++",
      "summary": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "gamingwithhomie/larp",
+     "url": "https://github.com/gamingwithhomie/larp",
+     "meta": "⭐ 2157 · HLSL",
+     "summary": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "meta": "⭐ 1704 · Rust",
+     "summary": "MCP Filesystem Tools",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "luka0x12/Lyra",
      "url": "https://github.com/luka0x12/Lyra",
-     "meta": "⭐ 1624 · Python",
+     "meta": "⭐ 1643 · Python",
      "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
      "reason": null,
      "origin_source": "github_search"
@@ -288,16 +374,16 @@
     {
      "title": "paipiange/uncensored-nsfw-ai-zh",
      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-     "meta": "⭐ 1252 · HTML",
+     "meta": "⭐ 1261 · HTML",
      "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
      "reason": null,
      "origin_source": "github_search"
     },
     {
-     "title": "openai/mcpfs",
-     "url": "https://github.com/openai/mcpfs",
-     "meta": "⭐ 1180 · Rust",
-     "summary": "MCP Filesystem Tools",
+     "title": "EchoStretch/kstuff-ng",
+     "url": "https://github.com/EchoStretch/kstuff-ng",
+     "meta": "⭐ 1170 · C",
+     "summary": "",
      "reason": null,
      "origin_source": "github_search"
     },
@@ -310,17 +396,9 @@
      "origin_source": "github_search"
     },
     {
-     "title": "EchoStretch/kstuff-ng",
-     "url": "https://github.com/EchoStretch/kstuff-ng",
-     "meta": "⭐ 1155 · C",
-     "summary": "",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
      "title": "Futureppo/fuck_baidunetdisk",
      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
-     "meta": "⭐ 1095 · Go",
+     "meta": "⭐ 1141 · Go",
      "summary": "去你妈的限速，百度网盘不限速下载！",
      "reason": null,
      "origin_source": "github_search"
@@ -328,16 +406,32 @@
     {
      "title": "seeARMS/keystone",
      "url": "https://github.com/seeARMS/keystone",
-     "meta": "⭐ 1026 · Python",
+     "meta": "⭐ 1091 · Python",
      "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "rinbayconra1977/mit-institute-free-ai-api",
+     "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+     "meta": "⭐ 1029",
+     "summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "MiniMax-AI/MiniMax-M4",
      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-     "meta": "⭐ 1014",
+     "meta": "⭐ 1024",
      "summary": "",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "okimesem1983/blender-ai-mcp-addon",
+     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+     "meta": "⭐ 1011",
+     "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripti",
      "reason": null,
      "origin_source": "github_search"
     },
@@ -352,32 +446,8 @@
     {
      "title": "antfu/img-auto-parallax",
      "url": "https://github.com/antfu/img-auto-parallax",
-     "meta": "⭐ 911 · TypeScript",
+     "meta": "⭐ 915 · TypeScript",
      "summary": "An drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "NebuSec/ArtexPot",
-     "url": "https://github.com/NebuSec/ArtexPot",
-     "meta": "⭐ 874 · Python",
-     "summary": "Honeypots that hack the hacking agent back",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "finiteloop/truss",
-     "url": "https://github.com/finiteloop/truss",
-     "meta": "⭐ 834 · Rust",
-     "summary": "Truss is a programming language designed for agent-written software",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "RX-003/g1-multiline-research",
-     "url": "https://github.com/RX-003/g1-multiline-research",
-     "meta": "⭐ 829 · Python",
-     "summary": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
      "reason": null,
      "origin_source": "github_search"
     }
@@ -391,7 +461,15 @@
     {
      "title": "Your Attention Costs $100k",
      "url": "https://tornikeo.com/your-attention-costs-100k/",
-     "meta": "⭐ 869 · 💬 394",
+     "meta": "⭐ 1015 · 💬 435",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "meta": "⭐ 881 · 💬 647",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -405,6 +483,14 @@
      "origin_source": "hackernews"
     },
     {
+     "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+     "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+     "meta": "⭐ 544 · 💬 275",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
      "title": "California to require businesses to provide customers with human support",
      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
      "meta": "⭐ 524 · 💬 318",
@@ -413,17 +499,17 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-     "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-     "meta": "⭐ 388 · 💬 182",
+     "title": "Mistral Vibe: The coding agent for chonky codebases",
+     "url": "https://mistral.ai/products/vibe/",
+     "meta": "⭐ 320 · 💬 119",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-     "meta": "⭐ 289 · 💬 236",
+     "title": "Anthropic is not living up to its ideals",
+     "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+     "meta": "⭐ 266 · 💬 179",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -453,6 +539,30 @@
      "origin_source": "hackernews"
     },
     {
+     "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+     "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+     "meta": "⭐ 152 · 💬 47",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "RSS Still Works",
+     "url": "https://toolbox.rss.here.now/",
+     "meta": "⭐ 234 · 💬 82",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Why not rewrite ESLint in Rust?",
+     "url": "https://github.com/eslint/eslint/discussions/21626",
+     "meta": "⭐ 230 · 💬 210",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
      "title": "BetterSPICE is a free SPICE circuit simulator",
      "url": "https://bspicesim.com/",
      "meta": "⭐ 223 · 💬 82",
@@ -461,49 +571,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "What broke when I enabled PQC for Git and SSH",
-     "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-     "meta": "⭐ 191 · 💬 74",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-     "url": "https://github.com/microtun/microtun-boot",
-     "meta": "⭐ 58 · 💬 17",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Mistral Vibe: The coding agent for chonky codebases",
-     "url": "https://mistral.ai/products/vibe/",
-     "meta": "⭐ 136 · 💬 48",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Website where an animated cat generates your password",
-     "url": "https://www.catpassword.com",
-     "meta": "⭐ 156 · 💬 52",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Why not rewrite ESLint in Rust?",
-     "url": "https://github.com/eslint/eslint/discussions/21626",
-     "meta": "⭐ 152 · 💬 148",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
-     "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
-     "meta": "⭐ 110 · 💬 31",
+     "title": "Yes, P-256 is probably cooked",
+     "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+     "meta": "⭐ 212 · 💬 108",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -532,10 +602,10 @@
      "origin_source": "producthunt"
     },
     {
-     "title": "Laravel Go",
+     "title": "Laravel Rust",
      "url": "https://www.producthunt.com/products/laravel-framework",
      "meta": "Product Hunt · 2026-12-03",
-     "summary": "Laravel's developer experience meets the power of Go",
+     "summary": "Laravel's full-stack framework, reimagined in Rust",
      "reason": null,
      "origin_source": "producthunt"
     },
