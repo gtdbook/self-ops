@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T02:31:18.732254+08:00",
+ "generated_at": "2026-12-07T08:56:51.116700+08:00",
  "sources": {
   "resonance": {
    "title": "多源共振",
@@ -14,6 +14,77 @@
      "summary": "阿里通义千问团队今天开源发布 Qwen4-35B-A3B。参数 35B，但每次推理只激活 3B，原生多模态，支持百万上下文。 官方给的定位是“面向真实世界的生产力”——这句话放在开源公告里有点虚，但后面那些具体设计确实在说明同一件事：让它在普通硬件上跑得动。 先把参数说清楚，因为这个名字有点绕。 主模型参数量 35B，",
      "reason": null,
      "origin_source": "cn_rss"
+    }
+   ]
+  },
+  "rising": {
+   "title": "飙升榜",
+   "emoji": "📈",
+   "errors": [],
+   "items": [
+    {
+     "title": "LLM UI smells and how to avoid them",
+     "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+     "meta": "+341 分 / 6.4 小时 · 现 ⭐ 690",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Making open-source models reliable research assistants for mathematicians",
+     "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+     "meta": "+303 分 / 6.4 小时 · 现 ⭐ 757",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Cracking the cryptogram in a Zürich law firm's window",
+     "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+     "meta": "+256 分 / 6.4 小时 · 现 ⭐ 408",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "I randomly started caring about coconut water",
+     "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+     "meta": "+255 分 / 6.4 小时 · 现 ⭐ 299",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "How fast can you break an elliptic curve?",
+     "url": "https://ecdlp.live/",
+     "meta": "+173 分 / 6.4 小时 · 现 ⭐ 215",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+     "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+     "meta": "+144 分 / 6.4 小时 · 现 ⭐ 246",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "How Hot Are Mitochondria?",
+     "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+     "meta": "+87 分 / 6.4 小时 · 现 ⭐ 300",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+     "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+     "meta": "+68 分 / 6.4 小时 · 现 ⭐ 91",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
     }
    ]
   },
@@ -150,6 +221,110 @@
    "errors": [],
    "items": [
     {
+     "title": "[推广] 震荡行情开个银河免 5 定投纳指或者 ETF 吧，股票也有免 5，抽键盘迈从 Ace 68 V2",
+     "url": "https://www.v2ex.com/t/1262606#reply3",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "这个 3600 点震荡行情估计会持续一段时间了 ⚠️这周抽键盘迈从 Ace 68 V2 ⚠️回帖即可参与抽奖！ ⚠️大笑脸开户，股票基金 etf 最低费率，etf 低至“万 0.5 免五”，欢迎来开！ ⚠️大笑脸开户推荐： YH 证券：ETF 万 0.5 免 5 [etf 费率最低，打新，纳指，宽基，逆回购 1 折，新手必备] GTHT ： ETF 万 0.5 免 5 [etf 费率低，头部券商]",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] AbcTab 1.6.0 更新：多屏显示策略、应用黑名单和重做的设置界面，顺便送 10 个激活码",
+     "url": "https://www.v2ex.com/t/1262605#reply2",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。 不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 离音 1.7.6 本地的音乐播放器（ iPhone / iPad / Apple 芯片 Mac）无内嵌广告、无订阅、无追踪，Wi-Fi 拖歌、APE/FLAC/DSD 10 段均衡器，再送一波永久会员码",
+     "url": "https://www.v2ex.com/t/1262604#reply8",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。 支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF） 1.7.6 更新（已提交，待审核） 播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[程序员] AI 挖洞太强了，请使用 trzsz / tssh 相关软件的兄弟们尽快升级。",
+     "url": "https://www.v2ex.com/t/1262603#reply1",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "百密一疏，没想到居然存在路径穿越，给兄弟们添麻烦了。请大家尽快升级。 如果大家使用 trzsz / tssh 登录的服务器都是安全的，那应该不受此漏洞影响。 如果会偶尔登录一些不安全的服务器，或者服务器被攻破了，那可能会影响到本地电脑的安全。 默认配置下，如果本地电脑被攻击，会先弹出选择目录对话框，只要选择“取消”就是安全的。 如果配置了默认下载目录，则远程服务器可以主动执行 tsz 将文件直接写",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定",
+     "url": "https://www.ifanr.com/1699040?utm_source=rss&utm_medium=rss&utm_campaign",
+     "meta": "爱范儿 · 2026-12-07",
+     "summary": "· 曝美国考虑限制 AI 加密研究 · Google Antigravity 周活达 500 万 · 天问二号首次取得小行星样品 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享发现] 元宝比 dsh 强多了",
+     "url": "https://www.v2ex.com/t/1262602#reply0",
+     "meta": "V2EX · 2026-12-06",
+     "summary": "桌面端选择技能：ai 换肤，然后开始用提示词说你想要的皮肤，人家思索一番后，输出一串 json 代码，直接点击“换肤”按钮，duang，客户端就穿上了新皮肤，dsh 还折腾插件弱爆了。",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] Godot + ai-godot + Cline + sand3d 打包在一起！",
+     "url": "https://www.v2ex.com/t/1262601#reply0",
+     "meta": "V2EX · 2026-12-06",
+     "summary": "内置 sand3d tools，直接生成模型，可以直接使用 mcp 连接外部 agents，也可以使用集成的 cline sdk agent， github https://github.com/longjiahui/ai-godot",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "派早报：特斯拉 FSD 在中国落地",
+     "url": "https://sspai.com/post/120108",
+     "meta": "少数派 · 2026-12-06",
+     "summary": "特斯拉 FSD 在中国落地 黄仁勋在美国国会受到严厉质询 税务总局明确个人折价出售闲置物品无需缴纳个税 美国国家安全局考虑限制 AI 密码学研究 因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书 《咬文嚼字》发布 2026 年十大流行语 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 文科生为爱勇闯 codex 之写了一个东西帮助内向的人更好地表达情绪和需求",
+     "url": "https://www.v2ex.com/t/1262598#reply10",
+     "meta": "V2EX · 2026-12-06",
+     "summary": "我跟前男友在一起五年，感情很好，但我们性格上有个非常糟糕的错位。我性格外向，擅长语言，同时性子比较急，有什么事情就想着快点沟通然后解决。我前男友性格比较慢，也难以表达自己的需求和情绪，同时他是个比较敏感的人，有很多心事藏在心里。 这种性格给我们的关系带来长久的隐患，最终爆了雷：我们没有办法理解对方。我们都用了自己的方式去维系和守护对方，还有这段关系，但最后我们没能成功。 在我们吵最后一次架之前，我",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[推广] [godsagent-ace 公益站] 全面开放免码自助注册 [拒绝抠门]+ 互助扩容",
+     "url": "https://www.v2ex.com/t/1262596#reply0",
+     "meta": "V2EX · 2026-12-06",
+     "summary": "这俩天 很多 v 友在等 godsagent-ace 的公益邀请码，现在不用蹲了—— 免码自助开通 + 老带新自动扩容 + 15 秒一键安装台 刚刚全部上线！ 在其他地方看到说我发邀请码 [抠门] :anxious_face_with_sweat:，我也是想保证每个注册的佬的体验度，我深刻反思了下，决定实施动态免码注册和禁号（一周无使用记录）的策略 一、全新三轨免码直通（每天 100 个免费名额，",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] Blackview XPLORE 1 Walkie Talkie 实机演示",
+     "url": "https://www.v2ex.com/t/1262595#reply0",
+     "meta": "V2EX · 2026-12-06",
+     "summary": "Blackview XPLORE 1 Walkie Talkie 实机演示 普通电话短信+SIP 加密电话+离线无线电对讲机+公网对讲机 四合一解决方案。 https://minghe.mobile",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 给反重力弄了个零依赖本地记忆插件 Hakimem，改善开新对话都要做前戏的痛点💕",
+     "url": "https://www.v2ex.com/t/1262594#reply0",
+     "meta": "V2EX · 2026-12-06",
+     "summary": "反重力似乎没有自己的记忆系统，开个新对话，哈基米就又傻又笨。项目的目录结构、之前敲定的技术方案、踩过的坑，还有我自己的开发习惯，每次都得从头喂一遍。肯定有人会说直接写 AGENTS.md 不就完了——定死规矩、写基础人设它确实够用，但日常干活里随手踩的坑、做到一半的进度、临时拍板的细节，总不能天天手抄进文件；真要什么都往里堆，那份文件很快就会涨成几千字的裹脚布，每轮全量灌进上下文既烧 token ",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 做了个 GTA 6 PC 移植进度追踪站，宣泄我没有 PS5 的痛",
+     "url": "https://www.v2ex.com/t/1262593#reply2",
+     "meta": "V2EX · 2026-12-06",
+     "summary": "现在做 GTA 6 PC 移植追踪的站不少，但进度条各家不一样，同一个项目在不同站上是 1 FPS 和 25 FPS。所以做了一个不显示百分比、只列证据的版本： 每条记录标明来源和最后核查日期 区分官方信息、维护者自述、仓库记录三类证据 不同版本、场景、硬件的帧数不合并排行 地址： pcportnow.com 。欢迎指出错误，更正记录是公开的。",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
      "title": "[分享创造] 做了个 GTA 6 PC 移植进度追踪站，宣泄我没有 PS5 的痛",
      "url": "https://www.v2ex.com/t/1262593#reply0",
      "meta": "V2EX · 2026-12-06",
@@ -164,110 +339,6 @@
      "summary": "地址看我头像！ 400 多个 M 型，双 12 减 40%，冲 600 到 1000，双方反额度，1000 各反 80，2000 各反 200 额度！",
      "reason": null,
      "origin_source": "cn_rss"
-    },
-    {
-     "title": "[问与答] 需要跑很多基于 cpu 的批处理任务，去哪里租服务器比较便宜？",
-     "url": "https://www.v2ex.com/t/1262591#reply1",
-     "meta": "V2EX · 2026-12-06",
-     "summary": "最近在做一些研究需要跑很多批处理任务，批处理任务可以切分成 2core + 4GB 的最小单元，最小原子任务需要 40 分钟，每次训练需要大概 1000 核 x 小时，节点间不需要通信。主要瓶颈是 CPU，硬盘只要是 SSD 有 40G 就行。请问下大家去哪里租这种按小时付的服务器比较便宜？ 目前是在 Hertzer 租冰岛的服务器，大概每核时能在 0.055 刀，也就是 0.37 RMB。云的突",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[分享发现] 推荐一款免费桌面壁纸软件 BingScape",
-     "url": "https://www.v2ex.com/t/1262590#reply1",
-     "meta": "V2EX · 2026-12-06",
-     "summary": "BingScape 一款支持 mac 和 windows 的桌面壁纸软件，每天自动从 bing 下载最新壁纸，文件保存在本地，免费无广告",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[程序员] vim -> 云端 ide",
-     "url": "https://www.v2ex.com/t/1262589#reply0",
-     "meta": "V2EX · 2026-12-06",
-     "summary": "云端 ide 感觉一直在发展, ai agent 出来后, 基本上能够替代 本地的 vim tmux , 这些东西. 也不再使用 tmux + vim, 这一套的, 直接使用云端 ide review 少量代码, 然后聊天界面通过快捷键打开服务器常驻 terminal sessiion, 每个设备只需要打开网页就可以处理事情. 完全同步. 我也没想到云端 ide 的流行是因为 agent.",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "ESA 寻求启动自己的载人航天计划",
-     "url": "https://www.solidot.org/story?sid=86091",
-     "meta": "Solidot · 2026-12-06",
-     "summary": "ESA 将于 12 月 15 日在罗马召集 23 个成员国的政府部长，寻求批准启动欧洲自主载人航天计划的早期工作。ESA 将寻求授权将现有预算中的 1 亿欧元资金重新分配用于未来欧洲载人航天器的研究及早期技术开发。ESA 还将申请向一个公私合作项目投资 1 亿欧元，用于研发无人月球着陆器；拨款 6000 万欧元用于建造额外的服务舱以支持 NASA Orion 载人航天器的月球任务。欧洲载人航天计划",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[分享创造] [开源] CFDeck：Cloudflare 管理控制台",
-     "url": "https://www.v2ex.com/t/1262588#reply0",
-     "meta": "V2EX · 2026-12-06",
-     "summary": "[开源] CFDeck：桌面端 & Android Cloudflare 管理控制台 CFDeck 是一款在本机运行的 Cloudflare 管理工具。连接账户后，可以管理域名和 DNS 记录，查看 Tunnel 状态和 Workers 部署。R2、Tailscale 和 Resend 可以按需接入，用于上传文件、查询内网设备和发送测试邮件。 管域名和邮件 在「域名」里可以更新 A 记录的 IP ",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[推广] 做了一个在线 AI 音乐分轨工具 ToneStave，可以把歌曲拆分成人声、鼓、贝斯和钢琴，每天免费体验一次",
-     "url": "https://www.v2ex.com/t/1262587#reply0",
-     "meta": "V2EX · 2026-12-06",
-     "summary": "大家好，最近做了一个和音乐处理有关的在线工具，叫 ToneStave，主要解决音乐分轨（Stem Separation）的问题，来 V 站分享一下，也想听听大家的意见。 为什么做这个工具？ 平时接触音乐的时候，其实有不少场景需要把一首完整的歌曲拆开。 比如想翻唱一首歌，但是找不到合适的伴奏；练习吉他或者贝斯的时候，想单独听一下某个乐器的演奏；学钢琴的时候，背景里的其他乐器又干扰了扒谱；或者做视频剪",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[分享创造] 在 X 上增长，别让语言把你挡在门外",
-     "url": "https://www.v2ex.com/t/1262586#reply0",
-     "meta": "V2EX · 2026-12-06",
-     "summary": "X 上热闹的空间、活跃的圈子，很多都不说你的语言。一场日语圆桌、一场西语讨论，里面可能正是你想认识的人。你点进去，听不懂，只能退出去。语言成了你和这些人之间的墙。 本文介绍的是我自己的产品 FollowHer。它想帮你在 X 上更快地走进这些房间：听懂正在发生的讨论，用自己的声音被别的语言的听众听见，找到此刻正在互动的人，并在相关帖子下用自己的口吻及时出现。关注、发言、发帖，始终由你自己在 X 里",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "考古学家称发现亚历山大大帝的陵墓",
-     "url": "https://www.solidot.org/story?sid=86090",
-     "meta": "Solidot · 2026-12-06",
-     "summary": "一位考古学家声称在埃及亚历山大港发现了亚历山大大帝的陵墓建筑群。其他考古学家对此持有异议，埃及旅游与文物部对此持谨慎立场。该考古学家团队发现了名为 Soma​​ 的皇家陵墓建筑群的一部分。根据史书记载，公元前 323 年，亚历山大大帝在巴比伦去世后，其遗体经防腐处理被运往亚历山大港，最终安葬于 Soma。该陵墓建筑群之后还容纳了后来统治埃及的托勒密王朝的皇家陵墓。亚历山大的具体安葬地点一直未被现代",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[程序员] 现在反而怎么觉得 agy 的 tui 蛮好",
-     "url": "https://www.v2ex.com/t/1262585#reply1",
-     "meta": "V2EX · 2026-12-06",
-     "summary": "都在说 agy 难用，实际用下来发现也不差，计划模式下反而比其他的 codex,opencode 之类的好用，先生成 md 文档，可以细节地查看是否有错误的，再让他修改，codex 之类的就是让你选择几个方案，实际复杂的需求，codex 也根本问不细导致做出来的都是偏方向了，不好用的点 btw 只能问一次，不能追问",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "Linux 5.x 系列内核终止支持",
-     "url": "https://www.solidot.org/story?sid=86089",
-     "meta": "Solidot · 2026-12-06",
-     "summary": "稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版本 Linux 5.10 LTS 于 2020 年 12 月释出，引入了 ARMv8.5 内存标记扩展、SM2 数字签名算法、ISO 15765-2:2016 ",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[分享创造] vibe coding 了一个新 blog，顺手 vibe videoing",
-     "url": "https://www.v2ex.com/t/1262583#reply0",
-     "meta": "V2EX · 2026-12-06",
-     "summary": "只是分享一下这个比较奇妙的感受，大家自己实现 blog 都很常见，我最近也按照自己的想法设计了一个喜欢元素比较多的 blog，最后突发奇想，是否可以做一个新旧 blog 交替的视频，来纪念用了八年的 wp+mdx 的 blog。 在 RTX5000ADA 上部署 Wan 2.2 I2V-A14B FP8，利用 Confyui 讲关键帧生成为视频，还比较满意，特地给大家分享下。",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[问与答] 这几天为啥苹果礼品卡都没货了。。。马上 ai 要续期了我好绝望。还有一个想问下大家 resip 用起来怎么样",
-     "url": "https://www.v2ex.com/t/1262582#reply5",
-     "meta": "V2EX · 2026-12-06",
-     "summary": "",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[摄影] sony a7c2 想买个竖拍跳闪的闪光灯，有必要买原厂的吗？",
-     "url": "https://www.v2ex.com/t/1262581#reply0",
-     "meta": "V2EX · 2026-12-06",
-     "summary": "目前在看 sony HVL-F46RMA，二手 1500 左右； 神牛 TT350S，二手 200 左右； 神牛 TT350S 二代，二手 400 左右 轻量化，神牛胜出，论配置，s 原厂能赢，大家怎么看，毕竟差不少，一个原装的买几个副厂的了。",
-     "reason": null,
-     "origin_source": "cn_rss"
     }
    ]
   },
@@ -279,15 +350,15 @@
     {
      "title": "wrong-nebula/forma",
      "url": "https://github.com/wrong-nebula/forma",
-     "meta": "⭐ 10988 · Rust",
+     "meta": "⭐ 11247 · Rust",
      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
      "reason": null,
      "origin_source": "github_search"
     },
     {
-     "title": "gamingwithhomie/larp",
-     "url": "https://github.com/gamingwithhomie/larp",
-     "meta": "⭐ 4910 · HLSL",
+     "title": "larpcity/larp",
+     "url": "https://github.com/larpcity/larp",
+     "meta": "⭐ 5845 · HLSL",
      "summary": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
      "reason": null,
      "origin_source": "github_search"
@@ -295,7 +366,7 @@
     {
      "title": "mxhm11cr/WSM",
      "url": "https://github.com/mxhm11cr/WSM",
-     "meta": "⭐ 4284 · C++",
+     "meta": "⭐ 4462 · C++",
      "summary": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
      "reason": null,
      "origin_source": "github_search"
@@ -303,7 +374,7 @@
     {
      "title": "openai/mcpfs",
      "url": "https://github.com/openai/mcpfs",
-     "meta": "⭐ 2417 · Rust",
+     "meta": "⭐ 2561 · Rust",
      "summary": "MCP Filesystem Tools",
      "reason": null,
      "origin_source": "github_search"
@@ -311,7 +382,7 @@
     {
      "title": "luka0x12/Lyra",
      "url": "https://github.com/luka0x12/Lyra",
-     "meta": "⭐ 1704 · Python",
+     "meta": "⭐ 1718 · Python",
      "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
      "reason": null,
      "origin_source": "github_search"
@@ -319,7 +390,7 @@
     {
      "title": "okimesem1983/blender-ai-mcp-addon",
      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-     "meta": "⭐ 1552",
+     "meta": "⭐ 1576",
      "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripti",
      "reason": null,
      "origin_source": "github_search"
@@ -335,7 +406,7 @@
     {
      "title": "paipiange/uncensored-nsfw-ai-zh",
      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-     "meta": "⭐ 1286 · HTML",
+     "meta": "⭐ 1290 · HTML",
      "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
      "reason": null,
      "origin_source": "github_search"
@@ -359,7 +430,7 @@
     {
      "title": "seeARMS/keystone",
      "url": "https://github.com/seeARMS/keystone",
-     "meta": "⭐ 1167 · Python",
+     "meta": "⭐ 1201 · Python",
      "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
      "reason": null,
      "origin_source": "github_search"
@@ -375,7 +446,7 @@
     {
      "title": "MiniMax-AI/MiniMax-M4",
      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-     "meta": "⭐ 1095",
+     "meta": "⭐ 1105",
      "summary": "",
      "reason": null,
      "origin_source": "github_search"
@@ -391,7 +462,7 @@
     {
      "title": "RX-003/g1-multiline-research",
      "url": "https://github.com/RX-003/g1-multiline-research",
-     "meta": "⭐ 957 · Python",
+     "meta": "⭐ 961 · Python",
      "summary": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
      "reason": null,
      "origin_source": "github_search"
@@ -404,9 +475,25 @@
    "errors": [],
    "items": [
     {
-     "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+     "title": "Making open-source models reliable research assistants for mathematicians",
      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-     "meta": "⭐ 454 · 💬 135",
+     "meta": "⭐ 757 · 💬 281",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "LLM UI smells and how to avoid them",
+     "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+     "meta": "⭐ 690 · 💬 278",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+     "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+     "meta": "⭐ 405 · 💬 245",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -415,6 +502,14 @@
      "title": "Local models are good enough now",
      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
      "meta": "⭐ 370 · 💬 301",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Cracking the cryptogram in a Zürich law firm's window",
+     "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+     "meta": "⭐ 408 · 💬 69",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -444,9 +539,17 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "LLM UI Smells and How to Avoid Them",
-     "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-     "meta": "⭐ 349 · 💬 166",
+     "title": "How Hot Are Mitochondria?",
+     "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+     "meta": "⭐ 300 · 💬 113",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "I randomly started caring about coconut water",
+     "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+     "meta": "⭐ 299 · 💬 199",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -455,6 +558,14 @@
      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
      "meta": "⭐ 289 · 💬 106",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+     "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+     "meta": "⭐ 246 · 💬 169",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -476,49 +587,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "How Hot Are Mitochondria?",
-     "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-     "meta": "⭐ 213 · 💬 65",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Minisign 2 Is Here",
-     "url": "https://00f.net/2026/12/04/minisign2/",
-     "meta": "⭐ 170 · 💬 20",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Cracking the cryptogram in a Zürich law firm's window",
-     "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-     "meta": "⭐ 152 · 💬 16",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
-     "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
-     "meta": "⭐ 121 · 💬 18",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-     "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-     "meta": "⭐ 102 · 💬 52",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Mid-conversation system instructions in the Gemini API",
-     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-     "meta": "⭐ 21 · 💬 4",
+     "title": "How fast can you break an elliptic curve?",
+     "url": "https://ecdlp.live/",
+     "meta": "⭐ 215 · 💬 64",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"

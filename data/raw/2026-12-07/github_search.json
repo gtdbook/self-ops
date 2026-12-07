@@ -1,7 +1,7 @@
 {
  "source": "github_search",
- "updated_at": "2026-12-07T02:31:10.702434+08:00",
- "count": 20,
+ "updated_at": "2026-12-07T08:56:42.063072+08:00",
+ "count": 28,
  "items": [
   {
    "id": "gh-1477246405",
@@ -127,7 +127,7 @@
    "id": "gh-1479234983",
    "title": "paipiange/uncensored-nsfw-ai-zh",
    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1286,
+   "stars": 1290,
    "language": "HTML",
    "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
    "created_at": "2026-12-01T11:45:03Z",
@@ -135,6 +135,10 @@
     {
      "t": "2026-12-07T02:31:10.702434+08:00",
      "score": 1286
+    },
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 1290
     }
    ]
   },
@@ -142,7 +146,7 @@
    "id": "gh-1479797392",
    "title": "seeARMS/keystone",
    "url": "https://github.com/seeARMS/keystone",
-   "stars": 1167,
+   "stars": 1201,
    "language": "Python",
    "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
    "created_at": "2026-12-01T19:40:17Z",
@@ -150,6 +154,10 @@
     {
      "t": "2026-12-07T02:31:10.702434+08:00",
      "score": 1167
+    },
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 1201
     }
    ]
   },
@@ -157,7 +165,7 @@
    "id": "gh-1479971891",
    "title": "openai/mcpfs",
    "url": "https://github.com/openai/mcpfs",
-   "stars": 2417,
+   "stars": 2561,
    "language": "Rust",
    "description": "MCP Filesystem Tools",
    "created_at": "2026-12-01T22:52:12Z",
@@ -165,6 +173,10 @@
     {
      "t": "2026-12-07T02:31:10.702434+08:00",
      "score": 2417
+    },
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 2561
     }
    ]
   },
@@ -172,7 +184,7 @@
    "id": "gh-1480450111",
    "title": "mxhm11cr/WSM",
    "url": "https://github.com/mxhm11cr/WSM",
-   "stars": 4284,
+   "stars": 4462,
    "language": "C++",
    "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
    "created_at": "2026-12-02T08:36:55Z",
@@ -180,6 +192,40 @@
     {
      "t": "2026-12-07T02:31:10.702434+08:00",
      "score": 4284
+    },
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 4462
+    }
+   ]
+  },
+  {
+   "id": "gh-1480781204",
+   "title": "huladabang/luci-theme-maofan",
+   "url": "https://github.com/huladabang/luci-theme-maofan",
+   "stars": 530,
+   "language": "JavaScript",
+   "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
+   "created_at": "2026-12-02T13:34:33Z",
+   "history": [
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 530
+    }
+   ]
+  },
+  {
+   "id": "gh-1481107156",
+   "title": "VRonGitHub/RustCord",
+   "url": "https://github.com/VRonGitHub/RustCord",
+   "stars": 632,
+   "language": "Rust",
+   "description": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
+   "created_at": "2026-12-02T18:00:25Z",
+   "history": [
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 632
     }
    ]
   },
@@ -187,7 +233,7 @@
    "id": "gh-1481116531",
    "title": "wrong-nebula/forma",
    "url": "https://github.com/wrong-nebula/forma",
-   "stars": 10988,
+   "stars": 11247,
    "language": "Rust",
    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
    "created_at": "2026-12-02T18:09:07Z",
@@ -195,6 +241,10 @@
     {
      "t": "2026-12-07T02:31:10.702434+08:00",
      "score": 10988
+    },
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 11247
     }
    ]
   },
@@ -202,7 +252,7 @@
    "id": "gh-1481287807",
    "title": "luka0x12/Lyra",
    "url": "https://github.com/luka0x12/Lyra",
-   "stars": 1704,
+   "stars": 1718,
    "language": "Python",
    "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
    "created_at": "2026-12-02T20:52:39Z",
@@ -210,6 +260,25 @@
     {
      "t": "2026-12-07T02:31:10.702434+08:00",
      "score": 1704
+    },
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 1718
+    }
+   ]
+  },
+  {
+   "id": "gh-1481388614",
+   "title": "Kenzamn/lily",
+   "url": "https://github.com/Kenzamn/lily",
+   "stars": 515,
+   "language": "HTML",
+   "description": "",
+   "created_at": "2026-12-02T22:51:25Z",
+   "history": [
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 515
     }
    ]
   },
@@ -217,7 +286,7 @@
    "id": "gh-1481773725",
    "title": "MiniMax-AI/MiniMax-M4",
    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "stars": 1095,
+   "stars": 1105,
    "language": "",
    "description": "",
    "created_at": "2026-12-03T07:05:26Z",
@@ -225,6 +294,10 @@
     {
      "t": "2026-12-07T02:31:10.702434+08:00",
      "score": 1095
+    },
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 1105
     }
    ]
   },
@@ -240,6 +313,10 @@
     {
      "t": "2026-12-07T02:31:10.702434+08:00",
      "score": 755
+    },
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 755
     }
    ]
   },
@@ -247,7 +324,7 @@
    "id": "gh-1482299968",
    "title": "RX-003/g1-multiline-research",
    "url": "https://github.com/RX-003/g1-multiline-research",
-   "stars": 957,
+   "stars": 961,
    "language": "Python",
    "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
    "created_at": "2026-12-03T15:07:52Z",
@@ -255,6 +332,40 @@
     {
      "t": "2026-12-07T02:31:10.702434+08:00",
      "score": 957
+    },
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 961
+    }
+   ]
+  },
+  {
+   "id": "gh-1482853152",
+   "title": "xikhar/pixelcore",
+   "url": "https://github.com/xikhar/pixelcore",
+   "stars": 806,
+   "language": "JavaScript",
+   "description": "An Agent Skill for making pixel art games and animations",
+   "created_at": "2026-12-04T00:52:37Z",
+   "history": [
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 806
+    }
+   ]
+  },
+  {
+   "id": "gh-1483184272",
+   "title": "DimitriFourny/vibeOS",
+   "url": "https://github.com/DimitriFourny/vibeOS",
+   "stars": 768,
+   "language": "Rust",
+   "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+   "created_at": "2026-12-04T07:40:42Z",
+   "history": [
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 768
     }
    ]
   },
@@ -262,7 +373,7 @@
    "id": "gh-1483664307",
    "title": "okimesem1983/blender-ai-mcp-addon",
    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-   "stars": 1552,
+   "stars": 1576,
    "language": "",
    "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
    "created_at": "2026-12-04T15:18:15Z",
@@ -270,6 +381,10 @@
     {
      "t": "2026-12-07T02:31:10.702434+08:00",
      "score": 1552
+    },
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 1576
     }
    ]
   },
@@ -277,7 +392,7 @@
    "id": "gh-1483794163",
    "title": "google-deepmind/formal-papers",
    "url": "https://github.com/google-deepmind/formal-papers",
-   "stars": 767,
+   "stars": 883,
    "language": "Lean",
    "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
    "created_at": "2026-12-04T17:14:54Z",
@@ -285,14 +400,33 @@
     {
      "t": "2026-12-07T02:31:10.702434+08:00",
      "score": 767
+    },
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 883
+    }
+   ]
+  },
+  {
+   "id": "gh-1484189647",
+   "title": "vercel-labs/tui",
+   "url": "https://github.com/vercel-labs/tui",
+   "stars": 511,
+   "language": "TypeScript",
+   "description": "Fast terminal apps in TypeScript, compiled to native",
+   "created_at": "2026-12-05T01:34:25Z",
+   "history": [
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 511
     }
    ]
   },
   {
    "id": "gh-1484590534",
-   "title": "gamingwithhomie/larp",
-   "url": "https://github.com/gamingwithhomie/larp",
-   "stars": 4910,
+   "title": "larpcity/larp",
+   "url": "https://github.com/larpcity/larp",
+   "stars": 5845,
    "language": "HLSL",
    "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
    "created_at": "2026-12-05T11:09:19Z",
@@ -300,6 +434,40 @@
     {
      "t": "2026-12-07T02:31:10.702434+08:00",
      "score": 4910
+    },
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 5845
+    }
+   ]
+  },
+  {
+   "id": "gh-1485318130",
+   "title": "atomsprout/vphone-windows",
+   "url": "https://github.com/atomsprout/vphone-windows",
+   "stars": 568,
+   "language": "PowerShell",
+   "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+   "created_at": "2026-12-06T02:37:02Z",
+   "history": [
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 568
+    }
+   ]
+  },
+  {
+   "id": "gh-1485412935",
+   "title": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "stars": 710,
+   "language": "JavaScript",
+   "description": "Game-Anything: Play Games. Learn Anything",
+   "created_at": "2026-12-06T05:12:35Z",
+   "history": [
+    {
+     "t": "2026-12-07T08:56:42.063072+08:00",
+     "score": 710
     }
    ]
   }
