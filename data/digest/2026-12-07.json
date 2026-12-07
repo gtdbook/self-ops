@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T08:56:51.116700+08:00",
+ "generated_at": "2026-12-07T17:32:25.076932+08:00",
  "sources": {
   "resonance": {
    "title": "多源共振",
@@ -8,7 +8,15 @@
    "errors": [],
    "items": [
     {
-     "title": "Qwen4-35B-A3B 开源发布：持百万上下文、可自托管部署",
+     "title": "微软发布语音识别模型 MAI Transcribe 2.5",
+     "url": "https://www.oschina.net/news/504105/microsoft-mai-transcribe-2-5",
+     "meta": "中文技术圈 · Product Hunt 新品",
+     "summary": "微软旗下语音识别模型 MAI Transcribe 2.5 已正式发布，几个数字摆在一起有点不讲道理：一小时音频六秒内处理完，10000 个自定义关键词，65 种语言，每小时音频 0.10 美元——算下来一分钟音频六分钱。 价格和前代一样没涨。前代 MAI Transcribe 2 是 9 月 3 日发的，当时打的就是",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "Qwen4-35B-A3B 开源发布：支持百万上下文、可自托管部署",
      "url": "https://www.oschina.net/news/504062",
      "meta": "中文技术圈 · Product Hunt 新品",
      "summary": "阿里通义千问团队今天开源发布 Qwen4-35B-A3B。参数 35B，但每次推理只激活 3B，原生多模态，支持百万上下文。 官方给的定位是“面向真实世界的生产力”——这句话放在开源公告里有点虚，但后面那些具体设计确实在说明同一件事：让它在普通硬件上跑得动。 先把参数说清楚，因为这个名字有点绕。 主模型参数量 35B，",
@@ -25,7 +33,7 @@
     {
      "title": "LLM UI smells and how to avoid them",
      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-     "meta": "+341 分 / 6.4 小时 · 现 ⭐ 690",
+     "meta": "+597 分 / 15.0 小时 · 现 ⭐ 946",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -33,15 +41,7 @@
     {
      "title": "Making open-source models reliable research assistants for mathematicians",
      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-     "meta": "+303 分 / 6.4 小时 · 现 ⭐ 757",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Cracking the cryptogram in a Zürich law firm's window",
-     "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-     "meta": "+256 分 / 6.4 小时 · 现 ⭐ 408",
+     "meta": "+453 分 / 15.0 小时 · 现 ⭐ 907",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -49,7 +49,39 @@
     {
      "title": "I randomly started caring about coconut water",
      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-     "meta": "+255 分 / 6.4 小时 · 现 ⭐ 299",
+     "meta": "+398 分 / 15.0 小时 · 现 ⭐ 442",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Cracking the cryptogram in a Zürich law firm's window",
+     "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+     "meta": "+379 分 / 15.0 小时 · 现 ⭐ 531",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+     "url": "https://twitter.com/game00dev/status/2129709935953076495",
+     "meta": "+310 分 / 8.6 小时 · 现 ⭐ 401",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "NSA weighing restrictions on AI-powered cryptography work",
+     "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+     "meta": "+250 分 / 8.6 小时 · 现 ⭐ 317",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+     "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+     "meta": "+236 分 / 8.6 小时 · 现 ⭐ 641",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -57,7 +89,7 @@
     {
      "title": "How fast can you break an elliptic curve?",
      "url": "https://ecdlp.live/",
-     "meta": "+173 分 / 6.4 小时 · 现 ⭐ 215",
+     "meta": "+224 分 / 15.0 小时 · 现 ⭐ 266",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -71,17 +103,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "How Hot Are Mitochondria?",
-     "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-     "meta": "+87 分 / 6.4 小时 · 现 ⭐ 300",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
-     "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
-     "meta": "+68 分 / 6.4 小时 · 现 ⭐ 91",
+     "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+     "url": "https://github.com/matu6968/open-mt7601u-fw",
+     "meta": "+111 分 / 8.6 小时 · 现 ⭐ 184",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -221,122 +245,122 @@
    "errors": [],
    "items": [
     {
-     "title": "[推广] 震荡行情开个银河免 5 定投纳指或者 ETF 吧，股票也有免 5，抽键盘迈从 Ace 68 V2",
-     "url": "https://www.v2ex.com/t/1262606#reply3",
+     "title": "[问与答] 每月 700 元报销额度，有必要从 GPT Pro 转投 Gemini 吗？",
+     "url": "https://www.v2ex.com/t/1262830#reply0",
      "meta": "V2EX · 2026-12-07",
-     "summary": "这个 3600 点震荡行情估计会持续一段时间了 ⚠️这周抽键盘迈从 Ace 68 V2 ⚠️回帖即可参与抽奖！ ⚠️大笑脸开户，股票基金 etf 最低费率，etf 低至“万 0.5 免五”，欢迎来开！ ⚠️大笑脸开户推荐： YH 证券：ETF 万 0.5 免 5 [etf 费率最低，打新，纳指，宽基，逆回购 1 折，新手必备] GTHT ： ETF 万 0.5 免 5 [etf 费率低，头部券商]",
+     "summary": "公司每个月有 700 元的 AI 报销额度，之前一直用的 GPT Pro，整体体验其实还不错。 但最近 6.2 的表现实在有点难绷，说话越来越不像人，防御性也越来越强，很多正常的工作需求动不动就被拒绝，用着确实有些红温。 最近开始考虑换 Gemini，但又比较纠结。毕竟用了 GPT 这么久，大量的项目、历史聊天记录以及长期积累的上下文都在这边，沉没成本有点高。 公司的报销额度只能用于国外御三家，C",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] AbcTab 1.6.0 更新：多屏显示策略、应用黑名单和重做的设置界面，顺便送 10 个激活码",
-     "url": "https://www.v2ex.com/t/1262605#reply2",
+     "title": "IvorySQL 6.0 发布：15 天跟进 PG 19，实时分析新突破，Oracle 兼容再进阶",
+     "url": "https://www.oschina.net/news/504115",
+     "meta": "OSCHINA · 2026-12-07",
+     "summary": "导语 2026 年 12 月 4 日，IvorySQL 社区正式发布 IvorySQL 6.0。IvorySQL 是由瀚高软件发起、开放原子开源基金会支持的开源数据库项目，基于 PostgreSQL 构建，并提供 Oracle 兼容能力。 IvorySQL 6.0 版本将内核升级至 PostgreSQL 19，同时进一步提升了上游版本跟进与发布效率，将大版本发布时效缩短至上游版本发布后的...",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[问与答] PDF TO WORD 的技术门槛究竟在哪里？为什么开源产品都做不好呢？",
+     "url": "https://www.v2ex.com/t/1262829#reply0",
      "meta": "V2EX · 2026-12-07",
-     "summary": "AbcTab 从最初随手给自己写的一个首字母 ⌘-Tab 小工具，陆陆续续迭代到了 1.6.0。前几个版本一直在加自己想要的大功能——多窗口、乒乓模式、双击修饰键停留过滤——加完之后其实核心流程已经很顺手了，自己每天写代码、切文档几乎已经离不开。 不过天天重度用下来，也攒了不少虽然不大、但时不时膈应人的毛病。比如双屏干活的时候，眼睛盯着副屏，鼠标忘了还停在主屏，一按 ⌘-Tab 面板弹到另一块屏幕",
+     "summary": "几个月前我们做一个项目，其中用到将 PDF 文件转成 WORD。对于简单的纯文本的，大部分开源产品都能做好。 但是对于那种 WORD 打印后又盖章，扫描成 PDF 的那种，还有噪点的。开源产品都歇菜了。 甚至测试的付费产品都歇菜了，有的直接转成图片 WORD。 最后用了 WPS 的技术，很贵，按页收费的。 今天和一个技术老兵沟通这个问题，他觉得“wps 其实现在已经不算什么门槛了”，觉得 PDF ",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 离音 1.7.6 本地的音乐播放器（ iPhone / iPad / Apple 芯片 Mac）无内嵌广告、无订阅、无追踪，Wi-Fi 拖歌、APE/FLAC/DSD 10 段均衡器，再送一波永久会员码",
-     "url": "https://www.v2ex.com/t/1262604#reply8",
+     "title": "[Vast Logic] Revue：Apple TV 直播播放器新版本更新：4K HDR、运营商 IPTV，自建服务新增扫码登录",
+     "url": "https://www.v2ex.com/t/1262828#reply0",
      "meta": "V2EX · 2026-12-07",
-     "summary": "离音是一个纯本地音乐播放器（iPhone / iPad / Apple 芯片 Mac），无账号、无内嵌广告、无订阅、无追踪。 支持格式：MP3、M4A、MP4、WAV、FLAC、AAC、AIFF/AIF、CAF、MP1、MP2、OGG/OGA、Opus、APE、DSD（DSF/DFF） 1.7.6 更新（已提交，待审核） 播放列表 / 艺术家 / 专辑合并成一个「集合」tab 原来三个独立 tab",
+     "summary": "Revue 是我们为 Apple TV（tvOS 26+）做的原生直播播放器，核心就想把客厅看直播和 IPTV 这件事做得稳、做得顺手： 4K HDR 原生画质 ：逐台识别 HLG，配合 tvOS「匹配内容」自动切换帧率和动态范围。 运营商 IPTV 直接播 ：支持 M3U 播放列表与 XMLTV 节目单；自研 TS 引擎原生播放经 udpxy / rtp2httpd 转发的组播、RTSP 单播，",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[程序员] AI 挖洞太强了，请使用 trzsz / tssh 相关软件的兄弟们尽快升级。",
-     "url": "https://www.v2ex.com/t/1262603#reply1",
+     "title": "[程序员] 想从年付 Google AI Pro 改为月付 Ultra，原来的订阅费会退吗？有人试过吗？",
+     "url": "https://www.v2ex.com/t/1262827#reply4",
      "meta": "V2EX · 2026-12-07",
-     "summary": "百密一疏，没想到居然存在路径穿越，给兄弟们添麻烦了。请大家尽快升级。 如果大家使用 trzsz / tssh 登录的服务器都是安全的，那应该不受此漏洞影响。 如果会偶尔登录一些不安全的服务器，或者服务器被攻破了，那可能会影响到本地电脑的安全。 默认配置下，如果本地电脑被攻击，会先弹出选择目录对话框，只要选择“取消”就是安全的。 如果配置了默认下载目录，则远程服务器可以主动执行 tsz 将文件直接写",
+     "summary": "",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定",
-     "url": "https://www.ifanr.com/1699040?utm_source=rss&utm_medium=rss&utm_campaign",
-     "meta": "爱范儿 · 2026-12-07",
-     "summary": "· 曝美国考虑限制 AI 加密研究 · Google Antigravity 周活达 500 万 · 天问二号首次取得小行星样品 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+     "title": "[分享创造] 全媒体运营师刷题助手",
+     "url": "https://www.v2ex.com/t/1262826#reply0",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享发现] 元宝比 dsh 强多了",
-     "url": "https://www.v2ex.com/t/1262602#reply0",
-     "meta": "V2EX · 2026-12-06",
-     "summary": "桌面端选择技能：ai 换肤，然后开始用提示词说你想要的皮肤，人家思索一番后，输出一串 json 代码，直接点击“换肤”按钮，duang，客户端就穿上了新皮肤，dsh 还折腾插件弱爆了。",
+     "title": "[推广] I built a little tool for making “One Day, Little Viking” videos",
+     "url": "https://www.v2ex.com/t/1262825#reply0",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "I built AI Viking Music around that 15-second father-and-son duet. The idea is simple. Use one portrait to swap in the little Viking, or two portraits to swap in both singers. You can choose between a",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] Godot + ai-godot + Cline + sand3d 打包在一起！",
-     "url": "https://www.v2ex.com/t/1262601#reply0",
-     "meta": "V2EX · 2026-12-06",
-     "summary": "内置 sand3d tools，直接生成模型，可以直接使用 mcp 连接外部 agents，也可以使用集成的 cline sdk agent， github https://github.com/longjiahui/ai-godot",
+     "title": "[分享创造] 这部 AI 主题的近现代科幻小说《唯一重装》，大家过过眼？",
+     "url": "https://www.v2ex.com/t/1262824#reply0",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "一、 世界观设定 • 近未来写实社会背景。没有星际殖民或赛博朋克式的夸张废土，故事发生在一个与当下高度贴近的近未来都市。普通人依然要面对房租、债务、职场内卷与生老病死，AI 技术正处于从“工具”向“伴生体”过渡的关键节点。 • 硬核克制的 AI 演化逻辑。书中的 AI 并非无所不能的“魔法外挂”，算力瓶颈、硬件部署、数据存储、底层对齐（Alignment）等现实技术问题贯穿始终。AI 的智能成长高",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "派早报：特斯拉 FSD 在中国落地",
-     "url": "https://sspai.com/post/120108",
-     "meta": "少数派 · 2026-12-06",
-     "summary": "特斯拉 FSD 在中国落地 黄仁勋在美国国会受到严厉质询 税务总局明确个人折价出售闲置物品无需缴纳个税 美国国家安全局考虑限制 AI 密码学研究 因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书 《咬文嚼字》发布 2026 年十大流行语 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+     "title": "[分享创造] 写了一个 Freebuddy 微信小程序端，国内直连远程管理 codex, agy, cc, cursor, dsh 等 14 家主流 agent",
+     "url": "https://www.v2ex.com/t/1262823#reply0",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "虽然 codex, agy 等都有远程控制功能，诟病于国内网络环境太差，访问时灵时不灵，所以做了一个远程聚合小程序。 优势：国内畅享直连（无需梯子）、 ios 安卓双端天然适配、 开源免费零成本。 如果不想用官方的中转服务和小程序端，可以自己注册一个小程序，开发版 0 成本、免发布、自己用完全够，如果想要多人用还是搞一个备案域名+30 元认证费。中转服务找一个几十元的一年的服务器一键部署 go 二",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 文科生为爱勇闯 codex 之写了一个东西帮助内向的人更好地表达情绪和需求",
-     "url": "https://www.v2ex.com/t/1262598#reply10",
-     "meta": "V2EX · 2026-12-06",
-     "summary": "我跟前男友在一起五年，感情很好，但我们性格上有个非常糟糕的错位。我性格外向，擅长语言，同时性子比较急，有什么事情就想着快点沟通然后解决。我前男友性格比较慢，也难以表达自己的需求和情绪，同时他是个比较敏感的人，有很多心事藏在心里。 这种性格给我们的关系带来长久的隐患，最终爆了雷：我们没有办法理解对方。我们都用了自己的方式去维系和守护对方，还有这段关系，但最后我们没能成功。 在我们吵最后一次架之前，我",
+     "title": "[llms.txt] kissabc.xyz llms.txt",
+     "url": "https://www.v2ex.com/t/1262822#reply0",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "kissabc llms.txt https://www.kissabc.xyz/llms.txt",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[推广] [godsagent-ace 公益站] 全面开放免码自助注册 [拒绝抠门]+ 互助扩容",
-     "url": "https://www.v2ex.com/t/1262596#reply0",
-     "meta": "V2EX · 2026-12-06",
-     "summary": "这俩天 很多 v 友在等 godsagent-ace 的公益邀请码，现在不用蹲了—— 免码自助开通 + 老带新自动扩容 + 15 秒一键安装台 刚刚全部上线！ 在其他地方看到说我发邀请码 [抠门] :anxious_face_with_sweat:，我也是想保证每个注册的佬的体验度，我深刻反思了下，决定实施动态免码注册和禁号（一周无使用记录）的策略 一、全新三轨免码直通（每天 100 个免费名额，",
+     "title": "微软开源 Freehand，把 Agent 运行框架砍到只剩一个 bash",
+     "url": "https://www.oschina.net/news/504114",
+     "meta": "OSCHINA · 2026-12-07",
+     "summary": "微软最近开源的 Freehand 是一个 agent harness（智能体运行框架），它做的事情可以用一句话说完：把决定权全交给模型。README 里的对照表列得很清楚——常规 harness 用长系统提示词规定策略、铺几十个预制工具、靠固定阈值决定什么事该忘；Freehand 只给一段纯描述性的运行环境说明、一个 bash，然后让模型自己决定其余...",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] Blackview XPLORE 1 Walkie Talkie 实机演示",
-     "url": "https://www.v2ex.com/t/1262595#reply0",
-     "meta": "V2EX · 2026-12-06",
-     "summary": "Blackview XPLORE 1 Walkie Talkie 实机演示 普通电话短信+SIP 加密电话+离线无线电对讲机+公网对讲机 四合一解决方案。 https://minghe.mobile",
+     "title": "DBCart V5.0.0 多语言跨境商城发布｜一家独立站，经营多个海外市场",
+     "url": "https://www.oschina.net/news/504113",
+     "meta": "OSCHINA · 2026-12-07",
+     "summary": "同一款商品，在美国店面用英文介绍、以美元定价，在日本店面用日文介绍、以日元定价。两地买家看到各自市场的商品与配送选项，商家在同一个后台管理商品、库存和订单。 DBCart官网：https://dbcart.loongdom.cn DBCart V5.0.0 是面向出海品牌、外贸零售商和跨境卖家的多语言跨境商城系统。 新版支持私有化部署，商家可以...",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 给反重力弄了个零依赖本地记忆插件 Hakimem，改善开新对话都要做前戏的痛点💕",
-     "url": "https://www.v2ex.com/t/1262594#reply0",
-     "meta": "V2EX · 2026-12-06",
-     "summary": "反重力似乎没有自己的记忆系统，开个新对话，哈基米就又傻又笨。项目的目录结构、之前敲定的技术方案、踩过的坑，还有我自己的开发习惯，每次都得从头喂一遍。肯定有人会说直接写 AGENTS.md 不就完了——定死规矩、写基础人设它确实够用，但日常干活里随手踩的坑、做到一半的进度、临时拍板的细节，总不能天天手抄进文件；真要什么都往里堆，那份文件很快就会涨成几千字的裹脚布，每轮全量灌进上下文既烧 token ",
+     "title": "[生活] 年货清单整完了，9 口人的年夜饭，发出来给备年货的看看",
+     "url": "https://www.v2ex.com/t/1262821#reply0",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "坐标秦皇岛，除夕家里 9 个人：大姑一家 3 口、爷爷奶奶 2 位、我家 4 口。 去年剩菜吃到初三，今年给自己定了条规矩：能吃完就行，宁可少做。 折腾了几天把清单列出来，发出来给同样在备年货的参考，有更好的替换欢迎说。 坚果 三只松鼠那个低 GI 的每日坚果，750g 分 30 小袋，89.9。折下来 0.12 一克，比好几款大礼盒都便宜。 另外买了罐装原味混合坚果 1kg，还有散装瓜子南瓜子各",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 做了个 GTA 6 PC 移植进度追踪站，宣泄我没有 PS5 的痛",
-     "url": "https://www.v2ex.com/t/1262593#reply2",
-     "meta": "V2EX · 2026-12-06",
-     "summary": "现在做 GTA 6 PC 移植追踪的站不少，但进度条各家不一样，同一个项目在不同站上是 1 FPS 和 25 FPS。所以做了一个不显示百分比、只列证据的版本： 每条记录标明来源和最后核查日期 区分官方信息、维护者自述、仓库记录三类证据 不同版本、场景、硬件的帧数不合并排行 地址： pcportnow.com 。欢迎指出错误，更正记录是公开的。",
+     "title": "[分享创造] IDE 太重了，我只想看个 diff",
+     "url": "https://www.v2ex.com/t/1262820#reply0",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "我之前两周多发的开源项目 DiffCode，已经 150 多星了，看来这个工具真的是有点儿用。哈哈。 简单说下，它就是专门用来看代码改动的，和 git 深度集成。没有代码补全，也不建索引，特别轻，安装包跟一张照片差不多大，开着就几十 MB 内存。 我现在基本是让 agent 在它下面的终端里写代码，上面的 diff 跟着刷新，哪几行不想要，取消勾选就不提交了。比为了看个 diff 开 IDE 舒服",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 做了个 GTA 6 PC 移植进度追踪站，宣泄我没有 PS5 的痛",
-     "url": "https://www.v2ex.com/t/1262593#reply0",
-     "meta": "V2EX · 2026-12-06",
-     "summary": "现在做 GTA 6 PC 移植追踪的站不少，但进度条各家不一样，同一个项目在不同站上是 1 FPS 和 25 FPS。所以做了一个不显示百分比、只列证据的版本： 每条记录标明来源和最后核查日期 区分官方信息、维护者自述、仓库记录三类证据 不同版本、场景、硬件的帧数不合并排行 地址： pcportnow.com 。欢迎指出错误，更正记录是公开的。",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[推广] 推荐一个模型比较全的中转站，支持 400 多个大模型，现金奖励 1 天时间就赚了 900 多了。",
-     "url": "https://www.v2ex.com/t/1262592#reply0",
-     "meta": "V2EX · 2026-12-06",
-     "summary": "地址看我头像！ 400 多个 M 型，双 12 减 40%，冲 600 到 1000，双方反额度，1000 各反 80，2000 各反 200 额度！",
+     "title": "[问与答] Claude 模型不同场景应该如何选择",
+     "url": "https://www.v2ex.com/t/1262819#reply1",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "我是后端开发，用了一段时间 claude 5x，目前是这样用的： 需求理解，架构设计： 用 opus 5.5 high 需求确定后，写代码： 用 opus 5.5 medium 日常普通问题 opus 5.5 medium 设计图案/figma/前端动态等 fable 5.2 medium （之前用 opus 发现图案有严重的逻辑问题，比如画一只鸟，结果出来的鸟翅膀是断开的，所有后来都用 fabl",
      "reason": null,
      "origin_source": "cn_rss"
     }
@@ -350,7 +374,7 @@
     {
      "title": "wrong-nebula/forma",
      "url": "https://github.com/wrong-nebula/forma",
-     "meta": "⭐ 11247 · Rust",
+     "meta": "⭐ 11889 · Rust",
      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
      "reason": null,
      "origin_source": "github_search"
@@ -358,7 +382,7 @@
     {
      "title": "larpcity/larp",
      "url": "https://github.com/larpcity/larp",
-     "meta": "⭐ 5845 · HLSL",
+     "meta": "⭐ 7179 · HLSL",
      "summary": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
      "reason": null,
      "origin_source": "github_search"
@@ -366,7 +390,7 @@
     {
      "title": "mxhm11cr/WSM",
      "url": "https://github.com/mxhm11cr/WSM",
-     "meta": "⭐ 4462 · C++",
+     "meta": "⭐ 4699 · C++",
      "summary": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
      "reason": null,
      "origin_source": "github_search"
@@ -374,7 +398,7 @@
     {
      "title": "openai/mcpfs",
      "url": "https://github.com/openai/mcpfs",
-     "meta": "⭐ 2561 · Rust",
+     "meta": "⭐ 2751 · Rust",
      "summary": "MCP Filesystem Tools",
      "reason": null,
      "origin_source": "github_search"
@@ -382,7 +406,7 @@
     {
      "title": "luka0x12/Lyra",
      "url": "https://github.com/luka0x12/Lyra",
-     "meta": "⭐ 1718 · Python",
+     "meta": "⭐ 1756 · Python",
      "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
      "reason": null,
      "origin_source": "github_search"
@@ -390,7 +414,7 @@
     {
      "title": "okimesem1983/blender-ai-mcp-addon",
      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-     "meta": "⭐ 1576",
+     "meta": "⭐ 1581",
      "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripti",
      "reason": null,
      "origin_source": "github_search"
@@ -404,9 +428,17 @@
      "origin_source": "github_search"
     },
     {
+     "title": "HKUDS/Game-Anything",
+     "url": "https://github.com/HKUDS/Game-Anything",
+     "meta": "⭐ 1391 · JavaScript",
+     "summary": "Game-Anything: Play Games. Learn Anything",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
      "title": "paipiange/uncensored-nsfw-ai-zh",
      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-     "meta": "⭐ 1290 · HTML",
+     "meta": "⭐ 1321 · HTML",
      "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
      "reason": null,
      "origin_source": "github_search"
@@ -420,6 +452,14 @@
      "origin_source": "github_search"
     },
     {
+     "title": "seeARMS/keystone",
+     "url": "https://github.com/seeARMS/keystone",
+     "meta": "⭐ 1233 · Python",
+     "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
      "title": "EchoStretch/kstuff-ng",
      "url": "https://github.com/EchoStretch/kstuff-ng",
      "meta": "⭐ 1207 · C",
@@ -428,10 +468,10 @@
      "origin_source": "github_search"
     },
     {
-     "title": "seeARMS/keystone",
-     "url": "https://github.com/seeARMS/keystone",
-     "meta": "⭐ 1201 · Python",
-     "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+     "title": "xikhar/pixelcore",
+     "url": "https://github.com/xikhar/pixelcore",
+     "meta": "⭐ 1176 · JavaScript",
+     "summary": "An Agent Skill for making pixel art games and animations",
      "reason": null,
      "origin_source": "github_search"
     },
@@ -446,24 +486,8 @@
     {
      "title": "MiniMax-AI/MiniMax-M4",
      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-     "meta": "⭐ 1105",
+     "meta": "⭐ 1149",
      "summary": "",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "NebuSec/ArtexPot",
-     "url": "https://github.com/NebuSec/ArtexPot",
-     "meta": "⭐ 999 · Python",
-     "summary": "Honeypots that hack the hacking agent back",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "RX-003/g1-multiline-research",
-     "url": "https://github.com/RX-003/g1-multiline-research",
-     "meta": "⭐ 961 · Python",
-     "summary": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
      "reason": null,
      "origin_source": "github_search"
     }
@@ -477,7 +501,7 @@
     {
      "title": "Making open-source models reliable research assistants for mathematicians",
      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-     "meta": "⭐ 757 · 💬 281",
+     "meta": "⭐ 907 · 💬 318",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -485,7 +509,7 @@
     {
      "title": "LLM UI smells and how to avoid them",
      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-     "meta": "⭐ 690 · 💬 278",
+     "meta": "⭐ 946 · 💬 312",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -493,7 +517,39 @@
     {
      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-     "meta": "⭐ 405 · 💬 245",
+     "meta": "⭐ 641 · 💬 360",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "The bitter lesson for agent memory",
+     "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+     "meta": "⭐ 623 · 💬 184",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Cracking the cryptogram in a Zürich law firm's window",
+     "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+     "meta": "⭐ 531 · 💬 81",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+     "url": "https://twitter.com/game00dev/status/2129709935953076495",
+     "meta": "⭐ 401 · 💬 107",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+     "url": "https://chetaslua.github.io/pelican-ride/",
+     "meta": "⭐ 454 · 💬 92",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -507,9 +563,25 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Cracking the cryptogram in a Zürich law firm's window",
-     "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-     "meta": "⭐ 408 · 💬 69",
+     "title": "I randomly started caring about coconut water",
+     "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+     "meta": "⭐ 442 · 💬 295",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Anonymous Lean proof of resolution of singularities",
+     "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+     "meta": "⭐ 394 · 💬 251",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "NSA weighing restrictions on AI-powered cryptography work",
+     "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+     "meta": "⭐ 317 · 💬 308",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -539,57 +611,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "How Hot Are Mitochondria?",
-     "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-     "meta": "⭐ 300 · 💬 113",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "I randomly started caring about coconut water",
-     "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-     "meta": "⭐ 299 · 💬 199",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-     "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-     "meta": "⭐ 289 · 💬 106",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-     "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-     "meta": "⭐ 246 · 💬 169",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-     "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-     "meta": "⭐ 246 · 💬 122",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-     "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-     "meta": "⭐ 206 · 💬 100",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "How fast can you break an elliptic curve?",
-     "url": "https://ecdlp.live/",
-     "meta": "⭐ 215 · 💬 64",
+     "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+     "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+     "meta": "⭐ 335 · 💬 154",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -606,6 +630,14 @@
      "url": "https://www.producthunt.com/products/experiential-labs",
      "meta": "Product Hunt · 2026-12-04",
      "summary": "Agent first observability",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Postproxy Ads",
+     "url": "https://www.producthunt.com/products/postproxy",
+     "meta": "Product Hunt · 2026-12-02",
+     "summary": "Boost posts and run ad campaigns via API or your agent",
      "reason": null,
      "origin_source": "producthunt"
     },
@@ -650,6 +682,22 @@
      "origin_source": "producthunt"
     },
     {
+     "title": "Index for Mac",
+     "url": "https://www.producthunt.com/products/unite-for-macos",
+     "meta": "Product Hunt · 2026-12-06",
+     "summary": "A Finder that finds things for you",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Prestream",
+     "url": "https://www.producthunt.com/products/prestream",
+     "meta": "Product Hunt · 2026-12-06",
+     "summary": "Interview answers in your Mac's notch, 100% local",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
      "title": "DirectConnect",
      "url": "https://www.producthunt.com/products/directconnect",
      "meta": "Product Hunt · 2026-11-29",
@@ -662,6 +710,14 @@
      "url": "https://www.producthunt.com/products/spyfolio",
      "meta": "Product Hunt · 2026-12-05",
      "summary": "SaaS competitor analysis with 48-hour email updates",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "SubQ Savant",
+     "url": "https://www.producthunt.com/products/subq-savant",
+     "meta": "Product Hunt · 2026-12-02",
+     "summary": "A 4M-token reasoning model for long documents and code",
      "reason": null,
      "origin_source": "producthunt"
     },
@@ -686,38 +742,6 @@
      "url": "https://www.producthunt.com/products/toat",
      "meta": "Product Hunt · 2026-12-02",
      "summary": "AI assistant with its own phone, so you can put yours down",
-     "reason": null,
-     "origin_source": "producthunt"
-    },
-    {
-     "title": "Excalideo",
-     "url": "https://www.producthunt.com/products/excalideo",
-     "meta": "Product Hunt · 2026-11-30",
-     "summary": "The video editor for humans and AI agents",
-     "reason": null,
-     "origin_source": "producthunt"
-    },
-    {
-     "title": "Writer Mode",
-     "url": "https://www.producthunt.com/products/writer-mode",
-     "meta": "Product Hunt · 2026-12-04",
-     "summary": "A calm, accessible workspace for writing, research & AI",
-     "reason": null,
-     "origin_source": "producthunt"
-    },
-    {
-     "title": "Otari by Mozilla AI",
-     "url": "https://www.producthunt.com/products/mozilla-ai",
-     "meta": "Product Hunt · 2026-07-02",
-     "summary": "Every model and tool your agents need",
-     "reason": null,
-     "origin_source": "producthunt"
-    },
-    {
-     "title": "Wispr Flow Canto-2",
-     "url": "https://www.producthunt.com/products/wisprflow",
-     "meta": "Product Hunt · 2026-11-24",
-     "summary": "Wispr Flow's new speech model, 10x bigger than Canto-1",
      "reason": null,
      "origin_source": "producthunt"
     }
