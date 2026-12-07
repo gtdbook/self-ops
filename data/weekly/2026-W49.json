@@ -1,0 +1,375 @@
+{
+ "week": "2026-W49",
+ "days": [
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06"
+ ],
+ "generated_at": "2026-12-07T12:36:22.216248+08:00",
+ "themes": [
+  {
+   "token": "open",
+   "weight": 30,
+   "days": 7,
+   "samples": [
+    {
+     "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+     "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+     "title": "OpenMono: The open-source mono font",
+     "url": "https://openmono.com/"
+    }
+   ]
+  },
+  {
+   "token": "openai",
+   "weight": 29,
+   "days": 7,
+   "samples": [
+    {
+     "title": "My OpenAI Dot made a discovery without me asking",
+     "url": "https://echo.ls/dots-cwc/"
+    },
+    {
+     "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+     "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
+    }
+   ]
+  },
+  {
+   "token": "amazon",
+   "weight": 28,
+   "days": 6,
+   "samples": [
+    {
+     "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+     "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+     "title": "Amazon Ergo",
+     "url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo"
+    }
+   ]
+  },
+  {
+   "token": "quantum",
+   "weight": 24,
+   "days": 6,
+   "samples": [
+    {
+     "title": "NSA advises immediate transition to post-quantum cryptography",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    },
+    {
+     "title": "Post-quantum encryption adoption",
+     "url": "https://radar.cloudflare.com/post-quantum"
+    }
+   ]
+  },
+  {
+   "token": "ergo",
+   "weight": 24,
+   "days": 4,
+   "samples": [
+    {
+     "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+     "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+     "title": "Amazon Ergo",
+     "url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo"
+    }
+   ]
+  },
+  {
+   "token": "post",
+   "weight": 21,
+   "days": 5,
+   "samples": [
+    {
+     "title": "NSA advises immediate transition to post-quantum cryptography",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    },
+    {
+     "title": "Post-quantum encryption adoption",
+     "url": "https://radar.cloudflare.com/post-quantum"
+    }
+   ]
+  },
+  {
+   "token": "cryptography",
+   "weight": 21,
+   "days": 6,
+   "samples": [
+    {
+     "title": "NSA advises immediate transition to post-quantum cryptography",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    },
+    {
+     "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+     "url": "https://cirg.org/statements/1/"
+    }
+   ]
+  },
+  {
+   "token": "windows",
+   "weight": 20,
+   "days": 3,
+   "samples": [
+    {
+     "title": "Leaf82770/windows-mica-backdrop-customizer",
+     "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer"
+    },
+    {
+     "title": "quartzdev666/windows-pdf-editor",
+     "url": "https://github.com/quartzdev666/windows-pdf-editor"
+    }
+   ]
+  },
+  {
+   "token": "model",
+   "weight": 19,
+   "days": 6,
+   "samples": [
+    {
+     "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+     "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+     "title": "Prelude 9B open European model",
+     "url": "https://openeurollm.eu/blog/prelude-announcement"
+    }
+   ]
+  },
+  {
+   "token": "google",
+   "weight": 17,
+   "days": 7,
+   "samples": [
+    {
+     "title": "Banned from Google?",
+     "url": "https://bannedfromgoogle.com/"
+    },
+    {
+     "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+     "url": "https://cleanyour.tv"
+    }
+   ]
+  },
+  {
+   "token": "agent",
+   "weight": 17,
+   "days": 6,
+   "samples": [
+    {
+     "title": "A Visual Guide to Agent Harnesses",
+     "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
+    },
+    {
+     "title": "Mistral Vibe: The coding agent for chonky codebases",
+     "url": "https://mistral.ai/products/vibe/"
+    }
+   ]
+  },
+  {
+   "token": "claude",
+   "weight": 16,
+   "days": 5,
+   "samples": [
+    {
+     "title": "Claude and I found a dwarf planet candidate",
+     "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+    },
+    {
+     "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+     "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+    }
+   ]
+  }
+ ],
+ "top_items": [
+  {
+   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "meta": "本周出现 3 天 · +348 分 / 15.7 小时 · 现 ⭐ 494",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 90.0
+  },
+  {
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "url": "https://cirg.org/statements/1/",
+   "meta": "本周出现 2 天 · +565 分 / 11.5 小时 · 现 ⭐ 668",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 85.0
+  },
+  {
+   "title": "Post-quantum encryption adoption",
+   "url": "https://radar.cloudflare.com/post-quantum",
+   "meta": "本周出现 1 天 · +233 分 / 9.2 小时 · 现 ⭐ 295",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+   "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+   "meta": "本周出现 1 天 · +189 分 / 5.9 小时 · 现 ⭐ 219",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+   "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+   "meta": "本周出现 1 天 · +219 分 / 11.5 小时 · 现 ⭐ 272",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "meta": "本周出现 1 天 · +271 分 / 13.6 小时 · 现 ⭐ 381",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Code-driven AI illustrations are more useful than images from image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "meta": "本周出现 1 天 · +199 分 / 7.3 小时 · 现 ⭐ 350",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Prelude 9B open European model",
+   "url": "https://openeurollm.eu/blog/prelude-announcement",
+   "meta": "本周出现 1 天 · +873 分 / 15.7 小时 · 现 ⭐ 890",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "How far behind are open-weight models?",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "meta": "本周出现 1 天 · +556 分 / 15.7 小时 · 现 ⭐ 666",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Cloudflare will be fully post-quantum in 2027",
+   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "meta": "本周出现 1 天 · +306 分 / 15.7 小时 · 现 ⭐ 847",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  }
+ ],
+ "stats": {
+  "blog_rss": {
+   "mean": 2522.6,
+   "prev_mean": 2503.6,
+   "delta": 19.0,
+   "error_days": 0
+  },
+  "cn_rss": {
+   "mean": 238.4,
+   "prev_mean": 266.6,
+   "delta": -28.1,
+   "error_days": 0
+  },
+  "github_search": {
+   "mean": 25.6,
+   "prev_mean": 26.7,
+   "delta": -1.1,
+   "error_days": 0
+  },
+  "hackernews": {
+   "mean": 48.0,
+   "prev_mean": 55.0,
+   "delta": -7.0,
+   "error_days": 0
+  },
+  "producthunt": {
+   "mean": 101.0,
+   "prev_mean": 98.1,
+   "delta": 2.9,
+   "error_days": 0
+  }
+ },
+ "evolution_lines": [
+  "preferences：跨 6 周重现，沉淀入「未归类」圃",
+  "easier：跨 6 周重现，沉淀入「未归类」圃",
+  "openai、claude、code、google、gpt、gemini、model、our：追加 2026-W49 周观察记录",
+  "prefs.tokens：send(8次→+1.85)、anthropic(6次→+0.50)、google(6次→+0.97)、servers(6次→+0.97)、model(6次→+1.43)、gpt(6次→+3.70)、security(6次→+2.65)、polynomial(4次→+0.50)",
+  "prefs.tokens：model(11次→+1.85)、claude(6次→+1.55)、gpt(6次→+4.02)、code(6次→+2.13)、anthropic(6次→+0.97)、google(6次→+1.43)、send(6次→+2.26)、server(4次→+1.34)",
+  "prefs.tokens：ergo(14次→+0.50)、amazon(14次→+0.50)、quantum(10次→+0.50)、model(9次→+2.26)、post(8次→+0.50)、cryptography(8次→+0.50)、immediate(6次→+0.50)、advises(6次→+0.50)",
+  "prefs.tokens：amazon(14次→+1.00)、ergo(14次→+1.00)、open(13次→+2.09)、model(13次→+2.76)、quantum(12次→+1.00)、post(10次→+1.00)、cryptography(8次→+1.00)、advises(6次→+1.00)",
+  "prefs.tokens：amazon(17次→+1.45)、ergo(17次→+1.45)、open(15次→+2.48)、quantum(12次→+1.45)、model(11次→+3.12)、post(10次→+1.45)、nsa(8次→+0.50)、claude(8次→+1.90)",
+  "prefs.tokens：amazon(17次→+1.88)、ergo(17次→+1.88)、open(13次→+2.86)、quantum(12次→+1.88)、cryptography(10次→+1.40)、post(10次→+1.88)、model(9次→+3.47)、rust(8次→+0.50)",
+  "prefs.tokens：amazon(17次→+2.28)、ergo(17次→+2.28)、open(15次→+3.22)、cryptography(10次→+1.83)、quantum(10次→+2.28)、35b(9次→+0.50)、a3b(9次→+0.50)、qwen4(9次→+0.50)"
+ ],
+ "garden": {
+  "total_themes": 37,
+  "evergreen": 9,
+  "new_this_week": 6,
+  "top": [
+   "🌸 openai（追踪 5 周 · 累计 141 次）",
+   "🌸 claude（追踪 5 周 · 累计 95 次）",
+   "🌸 code（追踪 3 周 · 累计 91 次）",
+   "🌸 open（追踪 4 周 · 累计 86 次）",
+   "🌸 gpt（追踪 3 周 · 累计 82 次）",
+   "🌸 model（追踪 3 周 · 累计 77 次）",
+   "🌸 google（追踪 4 周 · 累计 73 次）",
+   "🌸 our（追踪 3 周 · 累计 71 次）",
+   "gemini（追踪 2 周 · 累计 66 次）",
+   "astra（追踪 2 周 · 累计 56 次）",
+   "🌸 nvidia（追踪 3 周 · 累计 46 次）",
+   "research（追踪 1 周 · 累计 40 次）",
+   "carbon（追踪 1 周 · 累计 30 次）",
+   "agent（追踪 2 周 · 累计 29 次）",
+   "amazon（追踪 1 周 · 累计 28 次）",
+   "scale（追踪 1 周 · 累计 26 次）",
+   "weights（追踪 1 周 · 累计 26 次）",
+   "quantum（追踪 1 周 · 累计 24 次）",
+   "ergo（追踪 1 周 · 累计 24 次）",
+   "post（追踪 1 周 · 累计 21 次）",
+   "cryptography（追踪 1 周 · 累计 21 次）",
+   "windows（追踪 1 周 · 累计 20 次）",
+   "ask（追踪 1 周 · 累计 17 次）",
+   "huang（追踪 1 周 · 累计 17 次）",
+   "victory（追踪 1 周 · 累计 17 次）",
+   "sol（追踪 1 周 · 累计 16 次）",
+   "jensen（追踪 1 周 · 累计 14 次）",
+   "stop（追踪 1 周 · 累计 14 次）",
+   "work（追踪 1 周 · 累计 14 次）",
+   "brain（追踪 1 周 · 累计 13 次）",
+   "microsoft（追踪 1 周 · 累计 13 次）",
+   "api（追踪 1 周 · 累计 12 次）",
+   "models（追踪 1 周 · 累计 12 次）",
+   "codex（追踪 1 周 · 累计 11 次）",
+   "security（追踪 1 周 · 累计 11 次）",
+   "send（追踪 1 周 · 累计 11 次）",
+   "apps（追踪 1 周 · 累计 10 次）"
+  ]
+ }
+}

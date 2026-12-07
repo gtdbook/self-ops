@@ -93,9 +93,10 @@
    "first_week": "2026-W45",
    "weeks": [
     "2026-W45",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "hits": 58,
+   "hits": 77,
    "samples": [
     {
      "title": "A tiny world model running games on a Raspberry Pi Pico 2 W",
@@ -110,7 +111,7 @@
      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
     }
    ],
-   "last_week": "2026-W48"
+   "last_week": "2026-W49"
   },
   "scale": {
    "first_week": "2026-W45",
@@ -136,9 +137,10 @@
     "2026-W45",
     "2026-W46",
     "2026-W47",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "hits": 112,
+   "hits": 141,
    "samples": [
     {
      "title": "OpenAI's agents talked to each other through the CPU Cache",
@@ -153,7 +155,7 @@
      "url": "https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/"
     }
    ],
-   "last_week": "2026-W48"
+   "last_week": "2026-W49"
   },
   "our": {
    "first_week": "2026-W45",
@@ -225,9 +227,10 @@
    "weeks": [
     "2026-W45",
     "2026-W46",
-    "2026-W47"
+    "2026-W47",
+    "2026-W49"
    ],
-   "hits": 56,
+   "hits": 86,
    "samples": [
     {
      "title": "Breaking the open web won't stop the bad bots",
@@ -242,7 +245,7 @@
      "url": "https://ketchup3d.github.io/app/"
     }
    ],
-   "last_week": "2026-W47"
+   "last_week": "2026-W49"
   },
   "research": {
    "first_week": "2026-W45",
@@ -272,9 +275,10 @@
     "2026-W45",
     "2026-W46",
     "2026-W47",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "hits": 79,
+   "hits": 95,
    "samples": [
     {
      "title": "Claude Code sends your email address to websites",
@@ -289,7 +293,7 @@
      "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers"
     }
    ],
-   "last_week": "2026-W48"
+   "last_week": "2026-W49"
   },
   "ask": {
    "first_week": "2026-W45",
@@ -374,9 +378,10 @@
    "weeks": [
     "2026-W46",
     "2026-W47",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "hits": 56,
+   "hits": 73,
    "samples": [
     {
      "title": "Google Gemini routes personal Drive files and emails to human annotators",
@@ -391,7 +396,7 @@
      "url": "https://revscope.co/blog/search-seo-geo-2026/"
     }
    ],
-   "last_week": "2026-W48"
+   "last_week": "2026-W49"
   },
   "huang": {
    "first_week": "2026-W46",
@@ -558,9 +563,10 @@
   "agent": {
    "first_week": "2026-W48",
    "weeks": [
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
    ],
-   "hits": 12,
+   "hits": 29,
    "samples": [
     {
      "title": "Apple may be developing its own AI agent that runs your Mac",
@@ -569,9 +575,13 @@
     {
      "title": "[分享创造] 做了个 coding agent 插件：让 Claude Code / Codex 把方案画出来，你在网页上点评，评论自动回到 agent",
      "url": "https://www.v2ex.com/t/1259131#reply0"
+    },
+    {
+     "title": "A Visual Guide to Agent Harnesses",
+     "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
     }
    ],
-   "last_week": "2026-W48"
+   "last_week": "2026-W49"
   },
   "security": {
    "first_week": "2026-W48",
@@ -626,8 +636,116 @@
     }
    ],
    "last_week": "2026-W48"
+  },
+  "amazon": {
+   "first_week": "2026-W49",
+   "weeks": [
+    "2026-W49"
+   ],
+   "hits": 28,
+   "samples": [
+    {
+     "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+     "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+     "title": "Amazon Ergo",
+     "url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo"
+    }
+   ],
+   "last_week": "2026-W49"
+  },
+  "quantum": {
+   "first_week": "2026-W49",
+   "weeks": [
+    "2026-W49"
+   ],
+   "hits": 24,
+   "samples": [
+    {
+     "title": "NSA advises immediate transition to post-quantum cryptography",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    },
+    {
+     "title": "Post-quantum encryption adoption",
+     "url": "https://radar.cloudflare.com/post-quantum"
+    }
+   ],
+   "last_week": "2026-W49"
+  },
+  "ergo": {
+   "first_week": "2026-W49",
+   "weeks": [
+    "2026-W49"
+   ],
+   "hits": 24,
+   "samples": [
+    {
+     "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+     "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+     "title": "Amazon Ergo",
+     "url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo"
+    }
+   ],
+   "last_week": "2026-W49"
+  },
+  "post": {
+   "first_week": "2026-W49",
+   "weeks": [
+    "2026-W49"
+   ],
+   "hits": 21,
+   "samples": [
+    {
+     "title": "NSA advises immediate transition to post-quantum cryptography",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    },
+    {
+     "title": "Post-quantum encryption adoption",
+     "url": "https://radar.cloudflare.com/post-quantum"
+    }
+   ],
+   "last_week": "2026-W49"
+  },
+  "cryptography": {
+   "first_week": "2026-W49",
+   "weeks": [
+    "2026-W49"
+   ],
+   "hits": 21,
+   "samples": [
+    {
+     "title": "NSA advises immediate transition to post-quantum cryptography",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    },
+    {
+     "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+     "url": "https://cirg.org/statements/1/"
+    }
+   ],
+   "last_week": "2026-W49"
+  },
+  "windows": {
+   "first_week": "2026-W49",
+   "weeks": [
+    "2026-W49"
+   ],
+   "hits": 20,
+   "samples": [
+    {
+     "title": "Leaf82770/windows-mica-backdrop-customizer",
+     "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer"
+    },
+    {
+     "title": "quartzdev666/windows-pdf-editor",
+     "url": "https://github.com/quartzdev666/windows-pdf-editor"
+    }
+   ],
+   "last_week": "2026-W49"
   }
  },
- "updated_at": "2026-11-30T12:29:59.102430+08:00",
- "week": "2026-W48"
+ "updated_at": "2026-12-07T12:36:22.291947+08:00",
+ "week": "2026-W49"
 }
