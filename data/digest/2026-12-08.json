@@ -1,0 +1,664 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T07:34:54.215021+08:00",
+ "sources": {
+  "resonance": {
+   "title": "多源共振",
+   "emoji": "🔗",
+   "errors": [],
+   "items": [
+    {
+     "title": "微软发布语音识别模型 MAI Transcribe 2.5",
+     "url": "https://www.oschina.net/news/504105/microsoft-mai-transcribe-2-5",
+     "meta": "中文技术圈 · Product Hunt 新品",
+     "summary": "微软旗下语音识别模型 MAI Transcribe 2.5 已正式发布，几个数字摆在一起有点不讲道理：一小时音频六秒内处理完，10000 个自定义关键词，65 种语言，每小时音频 0.10 美元——算下来一分钟音频六分钱。 价格和前代一样没涨。前代 MAI Transcribe 2 是 9 月 3 日发的，当时打的就是",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "Qwen4-35B-A3B 开源发布：支持百万上下文、可自托管部署",
+     "url": "https://www.oschina.net/news/504062",
+     "meta": "中文技术圈 · Product Hunt 新品",
+     "summary": "阿里通义千问团队今天开源发布 Qwen4-35B-A3B。参数 35B，但每次推理只激活 3B，原生多模态，支持百万上下文。 官方给的定位是“面向真实世界的生产力”——这句话放在开源公告里有点虚，但后面那些具体设计确实在说明同一件事：让它在普通硬件上跑得动。 先把参数说清楚，因为这个名字有点绕。 主模型参数量 35B，",
+     "reason": null,
+     "origin_source": "cn_rss"
+    }
+   ]
+  },
+  "blog_rss": {
+   "title": "博客与技术媒体",
+   "emoji": "📰",
+   "errors": [],
+   "items": [
+    {
+     "title": "Ars Live: How to make sure AI benefits society",
+     "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+     "meta": "Ars Technica · 2026-12-07",
+     "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+     "meta": "TechCrunch AI · 2026-12-05",
+     "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+     "meta": "TechCrunch AI · 2026-12-05",
+     "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+     "meta": "TechCrunch AI · 2026-12-04",
+     "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+     "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+     "meta": "Hugging Face · 2026-12-03",
+     "summary": "",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+     "meta": "OpenAI · 2026-12-02",
+     "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "State of Open Source on Hugging Face: Fall 2026",
+     "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+     "meta": "Hugging Face · 2026-11-30",
+     "summary": "",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+     "url": "https://huggingface.co/blog/video-trainium3",
+     "meta": "Hugging Face · 2026-11-27",
+     "summary": "",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Introducing ChatGPT for Sales",
+     "url": "https://openai.com/index/introducing-chatgpt-for-sales",
+     "meta": "OpenAI · 2026-11-17",
+     "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Gondola doubles revenue as its team builds more with Codex",
+     "url": "https://openai.com/business/customer-stories/gondola",
+     "meta": "OpenAI · 2026-11-12",
+     "summary": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+     "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+     "meta": "Google AI Blog · 2026-11-10",
+     "summary": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+     "url": "https://openai.com/index/singapore-airlines-travel-work",
+     "meta": "OpenAI · 2026-11-10",
+     "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+     "url": "https://openai.com/index/cogent-security",
+     "meta": "OpenAI · 2026-11-10",
+     "summary": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+     "url": "https://openai.com/index/control-room",
+     "meta": "OpenAI · 2026-11-09",
+     "summary": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+     "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+     "meta": "Hugging Face · 2026-11-06",
+     "summary": "",
+     "reason": null,
+     "origin_source": "blog_rss"
+    }
+   ]
+  },
+  "cn_rss": {
+   "title": "中文技术圈",
+   "emoji": "🏮",
+   "errors": [],
+   "items": [
+    {
+     "title": "[分享创造] 做了个墨刀采稿 CLI：macOS 能不用 Chrome 出图了，Windows 候选版求试跑",
+     "url": "https://www.v2ex.com/t/1262923#reply0",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "平时做设计走查，要反复开分享稿、找图层、导图，再核对截图是不是同一版。我做了一个 CLI，把按画板 ID 读取结构、导出设计代码和出图放到同一个流程里。 读取和调度用 Go；像素导出复用 FusionCore 渲染器，放在独立的 Node worker 里。macOS 走离屏 OpenGL 和 ImageIO，Windows 候选版走 ANGLE D3D11（初始化失败时尝试 WARP）和 WIC",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] secretprobe：利用 Shannon 熵本地检测代码里的密钥, token",
+     "url": "https://www.v2ex.com/t/1262922#reply0",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "为什么要做这个 现在 vibe coding 越来越多，经常在代码 review 的时候发现有密钥、token 等等被 check in 到仓库中了，想要创建一个快速、依赖少、速度快的扫描 CLI 工具，找到疑似被 check in 的密码。 想到了 Shannon 熵的原理：token 或者随机创建的密码熵值更高，但是这可能会有错判，所以加入规则检测和弱密码检测来二次发现。结果从高到低排列，每条",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[程序员] 我突然发现，Gemini 的 pro，美区 App Store 订阅，前 3 个月优惠价是 5 美元，但是我绑定的 PayPal 实际上没有付钱，不知道为啥，google 是草台班子吗",
+     "url": "https://www.v2ex.com/t/1262921#reply1",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "PayPal 没看到付款通知，我咋感觉首月不会是免费的吧，因为我这个 google 号也有 9 年了，算是老号了，但是没有主号老",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 从零写了个 iOS 86 五笔输入法「易五笔」，已上架 App Store",
+     "url": "https://www.v2ex.com/t/1262919#reply0",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "市面基于 librime 的输入法已经挺多了，但我自己用下来一直觉得导词库、改 yaml、点部署太折腾，就想要一个装上直接能打的 86 五笔。后来索性没用 librime，纯 Swift 从零让 AI 写了一套五笔引擎和码表工具链，今天 1.0 刚过审。 目前定价 1 刀买断，无内购无订阅，就不发码了。除中国大陆外各区都能下，国区因为纯离线无服务器，刚提交了苹果的 ICP 免备案申请，批下来就同步",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 做了个开源实时语音转文字本地推理，voice agent 相关",
+     "url": "https://www.v2ex.com/t/1262918#reply0",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "最近在做 voice agent，第一个需求就是实时把语音转成文字，whisper 各种相关的运行时特别多，但 whisper 是批处理不是流处理，用 cuda 写了一个 nemotron-3.5-asr-streaming-0.6b 的运行时 https://github.com/voxbel/VoxASR 想问几个问题 各位觉得哪些 asr 模型比较好用 做 voice agent 最大的问题",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 用 Antigravity + Cloudflare 让 AI 上线了一个纯本地邮箱提取工具",
+     "url": "https://www.v2ex.com/t/1262917#reply0",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "上周顺手用 Antigravity 搭了个极简小工具站，直接通过 Cloudflare Workers 部署上线： https://textemailextractor.com 功能很单纯：把杂乱的纯文本或文本文件粘/拖进去，100% 浏览器本地提取邮箱地址（支持去重、按域名过滤和导出），不经过任何后端服务器，解决偶尔要从日志或导出文本里扒邮箱又不想上传隐私数据的痛点。 工具本身不复杂，这次主要也",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[推广] [极搜] 已正式关停！ TG 找群、找频道、查资料平替入口合集 ，建议收藏这 4 个 !",
+     "url": "https://www.v2ex.com/t/1262916#reply0",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "以前常用的中文搜索老大「极搜」已经宣布关闭业务并进入清算阶段，没了搜索机器人电报基本等于半残。平时撸毛、找跨境金融群组和各类资源的，建议立刻把下面这三个主流替代引擎收藏备用 👇 一、四大搜索引擎推荐 1️⃣ 快搜（响应快、资源覆盖全、约 500 万月活用户） 索引更新快，能够挖掘不少冷门频道和优质资源。 👉 https://t.me/kuai?start=a_2TYXHZ6 2️⃣ SOSO 搜搜",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[问与答] 开发瓶颈? 求 Claude 解决方案",
+     "url": "https://www.v2ex.com/t/1262915#reply5",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "RT, 目前的主力开发机是 m5 pro + 48GB +2TB 的配置, 我大概有 3 个 Claude account, 一个 Personal Ultra, 两个 Team 的, 我现在面临以下瓶颈: 本地开发内存经常不够用, RAM 和 SWAP 全满是日常了, 多个 worktree 多个 Claude 账号用不完 我想知道大家有没有什么好的解决方案, 比如在多个 Claude 账号之间",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[推广] 阿里的 HappyWan 上线了，做了个在线生成站，想听听大家对这个模型的想法",
+     "url": "https://www.v2ex.com/t/1262913#reply0",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "阿里这周在百炼上发布了视频模型 HappyWan。官方的说法是「全球首个一次直出 45 秒的视频模型」，我已经接了官方模型，做了个可以直接在网页上用的站： https://happy-wan.tv/ 先说明：这是我个人做的第三方站，和阿里没有关系。 我觉得这次还挺有意思的几个点： 1、一次最长 45 秒，1080p，一镜到底，不用拼 2、声音和画面一起出，台词能说中英日韩等几十种语言 3、据说一次",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] Bone 2D Cloud —— 网页版 2D 骨骼动画编辑器（Spine 替代，MIT 开源）",
+     "url": "https://www.v2ex.com/t/1262912#reply1",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "基于开源 Bone 2D 做了个云端版，浏览器打开就能做骨骼动画，不用装软件，不登录也能体验。 功能： 骨骼绑定、权重网格、IK 与物理、洋葱皮 导出 Spine 4.3 / GIF / 视频 / 雪碧图 注册后云端自动保存、版本历史、分享链接团队审阅 中英双语，内置课程 + 模板商店 Pro ¥99/年（无限项目 + AI 改动画 + 微信小游戏接入包），免费版 3 个项目全功能 链接： 在线体",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[宽带症候群] 上海电信精品网不同网段效果区别",
+     "url": "https://www.v2ex.com/t/1262910#reply2",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "都是精品网，58.32 和 218 以及 58.41 网段效果区别很大？ 电信为啥不愿意固定在 58.32 网段？",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 做了个开源求职工具千里策，简历放本机，想请大家帮忙挑远程岗位筛选里的漏洞",
+     "url": "https://www.v2ex.com/t/1262909#reply0",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "同样写着 Remote，下面三份后端岗位，人在深圳会投哪份？ 每天和美西重叠四小时。 只在美国境内远程办公。 接受全球独立承包人，但入职前三个月必须到办公室。 我会跳过第二份。第一份得先问能在哪些地区签约，第三份要看入职地点和差旅安排。只搜 remote，三份都可能排在前面。 我是千里策（ApplyMentor）的维护者。想把这些没问清的问题留在职位旁边，等收到回复，再决定要不要花一晚上改简历或做",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 实现 iOS 隔空投送文件到 Windows--使用 ESP32-C5",
+     "url": "https://www.v2ex.com/t/1262907#reply0",
+     "meta": "V2EX · 2026-12-07",
+     "summary": "多亏了 AI, 才能这么快速的实现, 目前实测速度到达了 800KiB/s, 最初 6.2Astra 的实现只有 200 多, 借助 Neon 优化到了目前的速度。 其实 ESP32-S3 也是可以的, 只不过因为 S3 没有 5G 频段, 速度只有几十 KiB, 所以直接放弃了。 与 LocalSend 方案相比的优点: 手机端无需安装第三方软件、手机和电脑无需连接相同的 WIFI 与网卡方案相",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "日本考虑上调高度专门职在留资格的年收入要求",
+     "url": "https://www.solidot.org/story?sid=86105",
+     "meta": "Solidot · 2026-12-07",
+     "summary": "日本考虑提高面向拥有专业知识和技能的外国人发放的“高度专门职”在留资格的门槛。“高度专门职”分为学术、技术、经营三类。各自又有“1 号”、以及“1 号”资格持有者在日本居留一定时期后转为无居留期限的“2 号”。目前学术类没有年收入要求，技术类和经营类的 1 号和 2 号均要求最低年收入达到 300 万日元。入管厅正在讨论把学术类和技术类的 1 号上调至 400 万日元、2号上调至 700 万日元，",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "巨细胞病毒感染后会终生留在大脑",
+     "url": "https://www.solidot.org/story?sid=86104",
+     "meta": "Solidot · 2026-12-07",
+     "summary": "一旦感染巨细胞病毒，它会终生留在大脑且产生影响。根据发表在《Nature Neuroscience》期刊上的一项针对小鼠的研究，即使巨细胞病毒处于休眠状态且未表现出任何外在症状，其存在也可能导致神经损伤。在美国， 50%-80% 的成年人都携带该病毒。在新生儿和弱免疫系统人群中，巨细胞病毒可能引发危险炎症。在最新针对的小鼠的研究中，研究人员发现，即使巨细胞病毒在大脑中处于休眠状态，它也可能持续激活",
+     "reason": null,
+     "origin_source": "cn_rss"
+    }
+   ]
+  },
+  "github_search": {
+   "title": "GitHub 新星榜",
+   "emoji": "🚀",
+   "errors": [],
+   "items": [
+    {
+     "title": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "meta": "⭐ 12674 · Rust",
+     "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "larpcity/larp",
+     "url": "https://github.com/larpcity/larp",
+     "meta": "⭐ 9199 · HLSL",
+     "summary": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "mxhm11cr/WSM",
+     "url": "https://github.com/mxhm11cr/WSM",
+     "meta": "⭐ 5048 · C++",
+     "summary": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "meta": "⭐ 2968 · Rust",
+     "summary": "MCP Filesystem Tools",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "HKUDS/Game-Anything",
+     "url": "https://github.com/HKUDS/Game-Anything",
+     "meta": "⭐ 2321 · JavaScript",
+     "summary": "Game-Anything: Play Games. Learn Anything",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "luka0x12/Lyra",
+     "url": "https://github.com/luka0x12/Lyra",
+     "meta": "⭐ 1812 · Python",
+     "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "xikhar/pixelcore",
+     "url": "https://github.com/xikhar/pixelcore",
+     "meta": "⭐ 1449 · JavaScript",
+     "summary": "An Agent Skill for making pixel art games and animations",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "MiniMax-AI/MFlashKV",
+     "url": "https://github.com/MiniMax-AI/MFlashKV",
+     "meta": "⭐ 1440 · C++",
+     "summary": "",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "paipiange/uncensored-nsfw-ai-zh",
+     "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+     "meta": "⭐ 1351 · HTML",
+     "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "google-deepmind/formal-papers",
+     "url": "https://github.com/google-deepmind/formal-papers",
+     "meta": "⭐ 1270 · Lean",
+     "summary": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "seeARMS/keystone",
+     "url": "https://github.com/seeARMS/keystone",
+     "meta": "⭐ 1314 · Python",
+     "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "MiniMax-AI/MiniMax-M4",
+     "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+     "meta": "⭐ 1181",
+     "summary": "",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "RX-003/g1-multiline-research",
+     "url": "https://github.com/RX-003/g1-multiline-research",
+     "meta": "⭐ 1085 · Python",
+     "summary": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "atomsprout/vphone-windows",
+     "url": "https://github.com/atomsprout/vphone-windows",
+     "meta": "⭐ 903 · PowerShell",
+     "summary": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "DimitriFourny/vibeOS",
+     "url": "https://github.com/DimitriFourny/vibeOS",
+     "meta": "⭐ 862 · Rust",
+     "summary": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+     "reason": null,
+     "origin_source": "github_search"
+    }
+   ]
+  },
+  "hackernews": {
+   "title": "Hacker News 热榜",
+   "emoji": "💬",
+   "errors": [],
+   "items": [
+    {
+     "title": "Thank You HN: Six Years of Mathematics",
+     "url": "https://news.ycombinator.com/item?id=50798828",
+     "meta": "⭐ 538 · 💬 72",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Critical Vulnerability Chain in TeamViewer Clients",
+     "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+     "meta": "⭐ 513 · 💬 138",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+     "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+     "meta": "⭐ 483 · 💬 165",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "So all software is free as in money now?",
+     "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+     "meta": "⭐ 462 · 💬 381",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "They are vibecoding in the field",
+     "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+     "meta": "⭐ 386 · 💬 244",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+     "url": "https://www.int08h.com/post/p-256-obituary/",
+     "meta": "⭐ 324 · 💬 120",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+     "url": "https://cohere.com/blog/transcribe-2",
+     "meta": "⭐ 189 · 💬 68",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+     "meta": "⭐ 290 · 💬 53",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Tesla and SpaceX end talks over merger",
+     "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+     "meta": "⭐ 294 · 💬 471",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Lawmakers Probe Data Security at ID Verification Firms",
+     "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+     "meta": "⭐ 162 · 💬 58",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+     "meta": "⭐ 75 · 💬 30",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Small acts of kindness matter more than you think (2023)",
+     "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+     "meta": "⭐ 247 · 💬 155",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: Is Learning a Waste of Time?",
+     "url": "https://news.ycombinator.com/item?id=50797973",
+     "meta": "⭐ 211 · 💬 219",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "GitHub needs collective moderation primitives",
+     "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+     "meta": "⭐ 167 · 💬 86",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+     "url": "https://news.ycombinator.com/item?id=50796504",
+     "meta": "⭐ 104 · 💬 89",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    }
+   ]
+  },
+  "producthunt": {
+   "title": "Product Hunt 新品",
+   "emoji": "🎯",
+   "errors": [],
+   "items": [
+    {
+     "title": "Postproxy Ads",
+     "url": "https://www.producthunt.com/products/postproxy",
+     "meta": "Product Hunt · 2026-12-02",
+     "summary": "Boost posts and run ad campaigns via API or your agent",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Notchy",
+     "url": "https://www.producthunt.com/products/notchy-2",
+     "meta": "Product Hunt · 2026-12-03",
+     "summary": "The notch Windows never had. Now it talks back.",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "HeyDock",
+     "url": "https://www.producthunt.com/products/heydock",
+     "meta": "Product Hunt · 2026-11-29",
+     "summary": "A Mac Dock that changes with whatever you're working on",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Marsell",
+     "url": "https://www.producthunt.com/products/marsell",
+     "meta": "Product Hunt · 2026-10-27",
+     "summary": "Content, marketing and sales on autopilot",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Index for Mac",
+     "url": "https://www.producthunt.com/products/unite-for-macos",
+     "meta": "Product Hunt · 2026-12-06",
+     "summary": "A Finder that finds things for you",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Prestream",
+     "url": "https://www.producthunt.com/products/prestream",
+     "meta": "Product Hunt · 2026-12-06",
+     "summary": "Interview answers in your Mac's notch, 100% local",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "DirectConnect",
+     "url": "https://www.producthunt.com/products/directconnect",
+     "meta": "Product Hunt · 2026-11-29",
+     "summary": "Easily transfer files between computers over USB-C",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Spyfolio",
+     "url": "https://www.producthunt.com/products/spyfolio",
+     "meta": "Product Hunt · 2026-12-05",
+     "summary": "SaaS competitor analysis with 48-hour email updates",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "SubQ Savant",
+     "url": "https://www.producthunt.com/products/subq-savant",
+     "meta": "Product Hunt · 2026-12-02",
+     "summary": "A 4M-token reasoning model for long documents and code",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "ROOTKey MCP",
+     "url": "https://www.producthunt.com/products/rootkey-mcp",
+     "meta": "Product Hunt · 2026-11-04",
+     "summary": "Connect any AI assistant to ROOTKey, with your permissions",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "2026 Year in Code",
+     "url": "https://www.producthunt.com/products/2026-year-in-code",
+     "meta": "Product Hunt · 2026-12-01",
+     "summary": "Your coding year summarized with GitHub Wrapped",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Toat",
+     "url": "https://www.producthunt.com/products/toat",
+     "meta": "Product Hunt · 2026-12-02",
+     "summary": "AI assistant with its own phone, so you can put yours down",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Excalideo",
+     "url": "https://www.producthunt.com/products/excalideo",
+     "meta": "Product Hunt · 2026-11-30",
+     "summary": "The video editor for humans and AI agents",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Writer Mode",
+     "url": "https://www.producthunt.com/products/writer-mode",
+     "meta": "Product Hunt · 2026-12-04",
+     "summary": "A calm, accessible workspace for writing, research & AI",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Otari by Mozilla AI",
+     "url": "https://www.producthunt.com/products/mozilla-ai",
+     "meta": "Product Hunt · 2026-07-02",
+     "summary": "Every model and tool your agents need",
+     "reason": null,
+     "origin_source": "producthunt"
+    }
+   ]
+  }
+ }
+}
