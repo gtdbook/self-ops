@@ -3,15 +3,15 @@ type: theme
 token: anthropic
 bed: 未归类
 first_week: 2026-W42
-last_week: 2026-W49
-weeks: 6
-hits: 41
+last_week: 2026-W50
+weeks: 7
+hits: 39
 status: 常青
 ---
 
 # anthropic
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
 
 ## 观察记录
 
@@ -39,14 +39,16 @@ status: 常青
 ### 2026-W49
 
 - [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864) — Hacker News 热榜 · 2026-11-30
+### 2026-W50
+
+- [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/) — 博客与技术媒体 · 2026-12-07
 
 ## 相关页（真实共同出现 ≥2 条）
 
+- [[openai]]（共同出现 7 条）
 - [[code]]（共同出现 4 条）
 - [[anything]]（共同出现 2 条）
 - [[training]]（共同出现 2 条）
 - [[llm]]（共同出现 2 条）
-- [[openai]]（共同出现 2 条）
-- [[ceo]]（共同出现 2 条）
 - [[control]]（共同出现 2 条）
 - [[source]]（共同出现 2 条）

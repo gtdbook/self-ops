@@ -3,15 +3,15 @@ type: theme
 token: making
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W49
-weeks: 8
-hits: 34
+last_week: 2026-W50
+weeks: 9
+hits: 40
 status: 常青
 ---
 
 # making
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
 
 ## 观察记录
 
@@ -43,11 +43,18 @@ status: 常青
 ### 2026-W49
 
 - [Making it easier for websites to express AI training preferences](https://openai.com/index/helping-websites-express-ai-training-preferences) — 博客与技术媒体 · 2026-11-30
+### 2026-W50
+
+- [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) — 飙升榜 · 2026-12-07
+- [An unprecedented El Niño is making a bad climate situation worse](https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/) — 博客与技术媒体 · 2026-12-07
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[easier]]（共同出现 25 条）
-- [[express]]（共同出现 25 条）
-- [[preferences]]（共同出现 25 条）
-- [[training]]（共同出现 25 条）
+- [[easier]]（共同出现 26 条）
+- [[express]]（共同出现 26 条）
+- [[preferences]]（共同出现 26 条）
+- [[training]]（共同出现 26 条）
 - [[work]]（共同出现 2 条）
+- [[open]]（共同出现 2 条）
+- [[research]]（共同出现 2 条）
+- [[source]]（共同出现 2 条）

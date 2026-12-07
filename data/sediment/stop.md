@@ -3,15 +3,15 @@ type: theme
 token: stop
 bed: 未归类
 first_week: 2026-W44
-last_week: 2026-W49
-weeks: 5
-hits: 36
+last_week: 2026-W50
+weeks: 6
+hits: 42
 status: 常青
 ---
 
 # stop
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
 
 ## 观察记录
 
@@ -33,14 +33,17 @@ status: 常青
 ### 2026-W49
 
 - [Control Room: A central system to track and stop model workloads across our research infrastructure](https://openai.com/index/control-room) — 博客与技术媒体 · 2026-11-30
+### 2026-W50
+
+- [Chrome will stop trusting popular HTTPS certificates in March](https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/) — 博客与技术媒体 · 2026-12-07
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[system]]（共同出现 22 条）
-- [[across]]（共同出现 21 条）
-- [[control]]（共同出现 21 条）
-- [[infrastructure]]（共同出现 21 条）
-- [[model]]（共同出现 21 条）
-- [[our]]（共同出现 21 条）
-- [[research]]（共同出现 21 条）
-- [[room]]（共同出现 21 条）
+- [[system]]（共同出现 24 条）
+- [[across]]（共同出现 23 条）
+- [[control]]（共同出现 23 条）
+- [[infrastructure]]（共同出现 23 条）
+- [[model]]（共同出现 23 条）
+- [[our]]（共同出现 23 条）
+- [[research]]（共同出现 23 条）
+- [[room]]（共同出现 23 条）

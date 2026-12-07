@@ -6,7 +6,7 @@ first_week: 2026-W41
 last_week: 2026-W49
 weeks: 6
 hits: 28
-status: 常青
+status: 休眠
 ---
 
 # anything
@@ -42,6 +42,7 @@ status: 常青
 
 - [[storytold]]（共同出现 6 条）
 - [[rust]]（共同出现 6 条）
+- [[fast]]（共同出现 6 条）
 - [[model]]（共同出现 5 条）
 - [[anthropic]]（共同出现 2 条）
 - [[training]]（共同出现 2 条）

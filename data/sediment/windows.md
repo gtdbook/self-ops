@@ -3,15 +3,15 @@ type: theme
 token: windows
 bed: 未归类
 first_week: 2026-W44
-last_week: 2026-W49
+last_week: 2026-W50
 weeks: 6
-hits: 32
+hits: 44
 status: 常青
 ---
 
 # windows
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
 
 ## 观察记录
 

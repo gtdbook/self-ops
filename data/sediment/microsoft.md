@@ -6,7 +6,7 @@ first_week: 2026-W41
 last_week: 2026-W49
 weeks: 5
 hits: 29
-status: 常青
+status: 休眠
 ---
 
 # microsoft
@@ -38,7 +38,6 @@ status: 常青
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[ceo]]（共同出现 4 条）
 - [[revenue]]（共同出现 2 条）
 - [[windows]]（共同出现 2 条）
 - [[research]]（共同出现 2 条）

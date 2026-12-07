@@ -6,7 +6,7 @@ first_week: 2026-W42
 last_week: 2026-W49
 weeks: 7
 hits: 23
-status: 常青
+status: 休眠
 ---
 
 # llm
@@ -45,8 +45,8 @@ status: 常青
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[pro]]（共同出现 4 条）
+- [[pro]]（共同出现 6 条）
+- [[built]]（共同出现 3 条）
 - [[anthropic]]（共同出现 2 条）
 - [[openai]]（共同出现 2 条）
-- [[built]]（共同出现 2 条）
 - [[work]]（共同出现 2 条）

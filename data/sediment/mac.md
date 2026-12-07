@@ -3,15 +3,15 @@ type: theme
 token: mac
 bed: 未归类
 first_week: 2026-W42
-last_week: 2026-W49
-weeks: 6
+last_week: 2026-W50
+weeks: 7
 hits: 26
 status: 常青
 ---
 
 # mac
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
 
 ## 观察记录
 
@@ -40,8 +40,12 @@ status: 常青
 - [Apple may be developing its own AI agent that runs your Mac](https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/) — 博客与技术媒体 · 2026-11-23
 - [2240 亿参数的 Hy4 flash 模型，现在能跑在 64GB 的 Mac mini 上](https://www.oschina.net/news/503813) — 中文技术圈 · 2026-11-25
 - [[问与答] Mac 怎么打 Windows 的包](https://www.v2ex.com/t/1259768#reply7) — 中文技术圈 · 2026-11-25
+### 2026-W50
+
+- [[分享创造] 离音 1.7.6 本地的音乐播放器（ iPhone / iPad / Apple 芯片 Mac）无内嵌广告、无订阅、无追踪，Wi-Fi 拖歌、APE/FLAC/DSD 10 段均衡器，再送一波永久会员码](https://www.v2ex.com/t/1262604#reply8) — 中文技术圈 · 2026-12-07
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[apple]]（共同出现 6 条）
+- [[apple]]（共同出现 7 条）
 - [[agent]]（共同出现 4 条）
+- [[app]]（共同出现 2 条）

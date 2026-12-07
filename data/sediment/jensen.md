@@ -3,15 +3,15 @@ type: theme
 token: jensen
 bed: 未归类
 first_week: 2026-W45
-last_week: 2026-W49
-weeks: 4
-hits: 28
+last_week: 2026-W50
+weeks: 5
+hits: 31
 status: 常青
 ---
 
 # jensen
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
 
 ## 观察记录
 
@@ -32,9 +32,11 @@ status: 常青
 - [Nvidia Reinstates Jensen Huang as CEO](https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html) — 多源共振 · 2026-11-24
 - [The unfolding Jensen Huang scandal: a timeline](https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/) — 博客与技术媒体 · 2026-11-23
 - [Nvidia reverses course and brings Jensen Huang back as CEO](https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/) — 博客与技术媒体 · 2026-11-24
+### 2026-W50
+
+- [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/) — 博客与技术媒体 · 2026-12-07
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[huang]]（共同出现 22 条）
-- [[nvidia]]（共同出现 14 条）
-- [[ceo]]（共同出现 9 条）
+- [[huang]]（共同出现 25 条）
+- [[nvidia]]（共同出现 17 条）

@@ -3,15 +3,15 @@ type: theme
 token: nvidia
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W49
-weeks: 8
-hits: 59
+last_week: 2026-W50
+weeks: 9
+hits: 67
 status: 常青
 ---
 
 # nvidia
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
 
 ## 观察记录
 
@@ -49,14 +49,19 @@ status: 常青
 - [Four federal cases trace $974M in Nvidia chips and servers to China](https://ailately.com/articles/chip-smuggling-route-to-china) — 飙升榜 · 2026-11-30
 - [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) — 飙升榜 · 2026-11-30
 - [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) — GitHub 新星榜 · 2026-11-30
+### 2026-W50
+
+- [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/) — 博客与技术媒体 · 2026-12-07
+- [Warren tears into Nvidia’s Huang over China chip sales and Trump ties](https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/) — 博客与技术媒体 · 2026-12-07
+- [Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi) — Hacker News 热榜 · 2026-12-07
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[huang]]（共同出现 18 条）
-- [[jensen]]（共同出现 14 条）
-- [[ceo]]（共同出现 11 条）
+- [[huang]]（共同出现 25 条）
+- [[jensen]]（共同出现 17 条）
+- [[sales]]（共同出现 6 条）
+- [[victory]]（共同出现 5 条）
 - [[chatgpt]]（共同出现 4 条）
 - [[security]]（共同出现 4 条）
 - [[team]]（共同出现 3 条）
 - [[next]]（共同出现 3 条）
-- [[adobe]]（共同出现 2 条）

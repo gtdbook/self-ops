@@ -3,15 +3,15 @@ type: theme
 token: code
 bed: AI 与智能体
 first_week: 2026-W41
-last_week: 2026-W49
-weeks: 9
-hits: 85
+last_week: 2026-W50
+weeks: 10
+hits: 69
 status: 常青
 ---
 
 # code
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
 
 ## 观察记录
 
@@ -54,14 +54,17 @@ status: 常青
 ### 2026-W49
 
 - [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/) — Hacker News 热榜 · 2026-11-30
+### 2026-W50
+
+- [2026 Year in Code](https://www.producthunt.com/products/2026-year-in-code) — Product Hunt 新品 · 2026-12-07
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[claude]]（共同出现 28 条）
+- [[claude]]（共同出现 29 条）
 - [[beyond]]（共同出现 27 条）
 - [[gpt]]（共同出现 18 条）
 - [[astra]]（共同出现 17 条）
-- [[takes]]（共同出现 15 条）
 - [[openai]]（共同出现 12 条）
 - [[work]]（共同出现 12 条）
 - [[ask]]（共同出现 5 条）
+- [[codex]]（共同出现 5 条）

@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-11-30T12:30:17.812299+08:00",
- "latest_week": "2026-W49",
+ "updated_at": "2026-12-07T12:36:38.341664+08:00",
+ "latest_week": "2026-W50",
  "entries": {
   "openai": {
    "bed": "AI 与智能体",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
-   "weeks": 9,
-   "hits": 106,
+   "last_week": "2026-W50",
+   "weeks": 10,
+   "hits": 119,
    "status": "常青",
    "observations": [
     {
@@ -191,15 +191,36 @@
      "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
      "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
      "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "openai/mcpfs",
+     "url": "https://github.com/openai/mcpfs",
+     "source": "GitHub 新星榜"
     }
    ]
   },
   "model": {
    "bed": "未归类",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
-   "weeks": 9,
-   "hits": 67,
+   "last_week": "2026-W50",
+   "weeks": 10,
+   "hits": 69,
    "status": "常青",
    "observations": [
     {
@@ -334,15 +355,29 @@
      "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
      "url": "https://openai.com/index/control-room",
      "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "Making open-source models reliable research assistants for mathematicians",
+     "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "Local models are good enough now",
+     "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+     "source": "Hacker News 热榜"
     }
    ]
   },
   "code": {
    "bed": "AI 与智能体",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
-   "weeks": 9,
-   "hits": 85,
+   "last_week": "2026-W50",
+   "weeks": 10,
+   "hits": 69,
    "status": "常青",
    "observations": [
     {
@@ -491,15 +526,22 @@
      "title": "Your family should have a shared two-factor authentication code",
      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
      "source": "Hacker News 热榜"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "2026 Year in Code",
+     "url": "https://www.producthunt.com/products/2026-year-in-code",
+     "source": "Product Hunt 新品"
     }
    ]
   },
   "claude": {
    "bed": "AI 与智能体",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 9,
-   "hits": 91,
+   "hits": 95,
    "status": "常青",
    "observations": [
     {
@@ -668,9 +710,9 @@
   "gpt": {
    "bed": "未归类",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 7,
-   "hits": 76,
+   "hits": 66,
    "status": "常青",
    "observations": [
     {
@@ -776,9 +818,9 @@
   "open": {
    "bed": "未归类",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
-   "weeks": 9,
-   "hits": 60,
+   "last_week": "2026-W50",
+   "weeks": 10,
+   "hits": 82,
    "status": "常青",
    "observations": [
     {
@@ -941,6 +983,20 @@
      "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
      "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
      "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "Making open-source models reliable research assistants for mathematicians",
+     "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "State of Open Source on Hugging Face: Fall 2026",
+     "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+     "source": "博客与技术媒体"
     }
    ]
   },
@@ -1006,9 +1062,9 @@
   "gemini": {
    "bed": "未归类",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 7,
-   "hits": 68,
+   "hits": 60,
    "status": "常青",
    "observations": [
     {
@@ -1107,9 +1163,9 @@
   "google": {
    "bed": "未归类",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 9,
-   "hits": 77,
+   "hits": 82,
    "status": "常青",
    "observations": [
     {
@@ -1257,9 +1313,9 @@
   "agent": {
    "bed": "AI 与智能体",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 9,
-   "hits": 51,
+   "hits": 60,
    "status": "常青",
    "observations": [
     {
@@ -1508,9 +1564,9 @@
   "apple": {
    "bed": "未归类",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
-   "weeks": 8,
-   "hits": 33,
+   "last_week": "2026-W50",
+   "weeks": 9,
+   "hits": 28,
    "status": "常青",
    "observations": [
     {
@@ -1610,15 +1666,22 @@
      "title": "[Apple] 美版 Apple Watch 可以国内激活心电图, 呼吸暂停以及高血压吗?",
      "url": "https://www.v2ex.com/t/1260802#reply7",
      "source": "中文技术圈"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "[分享创造] 离音 1.7.6 本地的音乐播放器（ iPhone / iPad / Apple 芯片 Mac）无内嵌广告、无订阅、无追踪，Wi-Fi 拖歌、APE/FLAC/DSD 10 段均衡器，再送一波永久会员码",
+     "url": "https://www.v2ex.com/t/1262604#reply8",
+     "source": "中文技术圈"
     }
    ]
   },
   "research": {
    "bed": "未归类",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
-   "weeks": 9,
-   "hits": 50,
+   "last_week": "2026-W50",
+   "weeks": 10,
+   "hits": 53,
    "status": "常青",
    "observations": [
     {
@@ -1718,6 +1781,27 @@
      "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
      "url": "https://openai.com/index/control-room",
      "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "Making open-source models reliable research assistants for mathematicians",
+     "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "Research roundup: 6 cool science stories we almost missed",
+     "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "RX-003/g1-multiline-research",
+     "url": "https://github.com/RX-003/g1-multiline-research",
+     "source": "GitHub 新星榜"
     }
    ]
   },
@@ -1839,9 +1923,9 @@
   "our": {
    "bed": "未归类",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
-   "weeks": 7,
-   "hits": 62,
+   "last_week": "2026-W50",
+   "weeks": 8,
+   "hits": 58,
    "status": "常青",
    "observations": [
     {
@@ -1920,15 +2004,22 @@
      "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
      "url": "https://openai.com/index/control-room",
      "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+     "source": "Hacker News 热榜"
     }
    ]
   },
   "build": {
    "bed": "未归类",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 9,
-   "hits": 36,
+   "hits": 33,
    "status": "常青",
    "observations": [
     {
@@ -2229,9 +2320,9 @@
   "chatgpt": {
    "bed": "未归类",
    "first_week": "2026-W42",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 8,
-   "hits": 27,
+   "hits": 29,
    "status": "常青",
    "observations": [
     {
@@ -2358,9 +2449,9 @@
   "next": {
    "bed": "未归类",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 6,
-   "hits": 26,
+   "hits": 27,
    "status": "常青",
    "observations": [
     {
@@ -2420,7 +2511,7 @@
    "last_week": "2026-W49",
    "weeks": 4,
    "hits": 28,
-   "status": "常青",
+   "status": "休眠",
    "observations": [
     {
      "week": "2026-W42",
@@ -2490,9 +2581,9 @@
   "astra": {
    "bed": "未归类",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 5,
-   "hits": 45,
+   "hits": 39,
    "status": "常青",
    "observations": [
     {
@@ -2601,9 +2692,9 @@
   "security": {
    "bed": "未归类",
    "first_week": "2026-W43",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 5,
-   "hits": 35,
+   "hits": 31,
    "status": "常青",
    "observations": [
     {
@@ -2667,9 +2758,9 @@
   "nvidia": {
    "bed": "未归类",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
-   "weeks": 8,
-   "hits": 59,
+   "last_week": "2026-W50",
+   "weeks": 9,
+   "hits": 67,
    "status": "常青",
    "observations": [
     {
@@ -2797,15 +2888,36 @@
      "title": "trustno1-coder/VIctory-NVIDIA",
      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
      "source": "GitHub 新星榜"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+     "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+     "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+     "source": "Hacker News 热榜"
     }
    ]
   },
   "across": {
    "bed": "未归类",
    "first_week": "2026-W42",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 7,
-   "hits": 35,
+   "hits": 32,
    "status": "常青",
    "observations": [
     {
@@ -2883,9 +2995,9 @@
   "anthropic": {
    "bed": "未归类",
    "first_week": "2026-W42",
-   "last_week": "2026-W49",
-   "weeks": 6,
-   "hits": 41,
+   "last_week": "2026-W50",
+   "weeks": 7,
+   "hits": 39,
    "status": "常青",
    "observations": [
     {
@@ -2971,15 +3083,22 @@
      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
      "source": "Hacker News 热榜"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+     "source": "博客与技术媒体"
     }
    ]
   },
   "pro": {
    "bed": "未归类",
    "first_week": "2026-W43",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 6,
-   "hits": 37,
+   "hits": 32,
    "status": "常青",
    "observations": [
     {
@@ -3092,9 +3211,9 @@
   "system": {
    "bed": "未归类",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 8,
-   "hits": 42,
+   "hits": 40,
    "status": "常青",
    "observations": [
     {
@@ -3367,9 +3486,9 @@
   "making": {
    "bed": "未归类",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
-   "weeks": 8,
-   "hits": 34,
+   "last_week": "2026-W50",
+   "weeks": 9,
+   "hits": 40,
    "status": "常青",
    "observations": [
     {
@@ -3455,15 +3574,29 @@
      "title": "Making it easier for websites to express AI training preferences",
      "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
      "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "Making open-source models reliable research assistants for mathematicians",
+     "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "An unprecedented El Niño is making a bad climate situation worse",
+     "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+     "source": "博客与技术媒体"
     }
    ]
   },
   "api": {
    "bed": "AI 与智能体",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 5,
-   "hits": 28,
+   "hits": 25,
    "status": "常青",
    "observations": [
     {
@@ -3527,10 +3660,10 @@
   "source": {
    "bed": "未归类",
    "first_week": "2026-W41",
-   "last_week": "2026-W48",
-   "weeks": 7,
-   "hits": 18,
-   "status": "休眠",
+   "last_week": "2026-W50",
+   "weeks": 9,
+   "hits": 29,
+   "status": "常青",
    "observations": [
     {
      "week": "2026-W41",
@@ -3643,15 +3776,50 @@
      "title": "All AI-generated code should be Open Source",
      "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
      "source": "Hacker News 热榜"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-02",
+     "title": "OpenMono: The open-source mono font",
+     "url": "https://openmono.com/",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-01",
+     "title": "State of Open Source on Hugging Face: Fall 2026",
+     "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-01",
+     "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+     "url": "https://github.com/QuixiAI/nvdriver",
+     "source": "Hacker News 热榜"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "Making open-source models reliable research assistants for mathematicians",
+     "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "State of Open Source on Hugging Face: Fall 2026",
+     "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+     "source": "博客与技术媒体"
     }
    ]
   },
   "work": {
    "bed": "未归类",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 8,
-   "hits": 35,
+   "hits": 38,
    "status": "常青",
    "observations": [
     {
@@ -3830,9 +3998,9 @@
   "sol": {
    "bed": "未归类",
    "first_week": "2026-W44",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 4,
-   "hits": 35,
+   "hits": 28,
    "status": "常青",
    "observations": [
     {
@@ -3906,7 +4074,7 @@
    "last_week": "2026-W49",
    "weeks": 5,
    "hits": 25,
-   "status": "常青",
+   "status": "休眠",
    "observations": [
     {
      "week": "2026-W43",
@@ -3997,7 +4165,7 @@
   "ask": {
    "bed": "未归类",
    "first_week": "2026-W43",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 4,
    "hits": 26,
    "status": "常青",
@@ -4073,7 +4241,7 @@
    "last_week": "2026-W49",
    "weeks": 5,
    "hits": 29,
-   "status": "常青",
+   "status": "休眠",
    "observations": [
     {
      "week": "2026-W41",
@@ -4150,9 +4318,9 @@
   "stop": {
    "bed": "未归类",
    "first_week": "2026-W44",
-   "last_week": "2026-W49",
-   "weeks": 5,
-   "hits": 36,
+   "last_week": "2026-W50",
+   "weeks": 6,
+   "hits": 42,
    "status": "常青",
    "observations": [
     {
@@ -4210,15 +4378,22 @@
      "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
      "url": "https://openai.com/index/control-room",
      "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "Chrome will stop trusting popular HTTPS certificates in March",
+     "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+     "source": "博客与技术媒体"
     }
    ]
   },
   "huang": {
    "bed": "未归类",
    "first_week": "2026-W45",
-   "last_week": "2026-W49",
-   "weeks": 4,
-   "hits": 33,
+   "last_week": "2026-W50",
+   "weeks": 5,
+   "hits": 40,
    "status": "常青",
    "observations": [
     {
@@ -4276,6 +4451,20 @@
      "title": "The unfolding Jensen Huang scandal: a timeline",
      "url": "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
      "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+     "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+     "source": "博客与技术媒体"
     }
    ]
   },
@@ -4285,7 +4474,7 @@
    "last_week": "2026-W49",
    "weeks": 6,
    "hits": 28,
-   "status": "常青",
+   "status": "休眠",
    "observations": [
     {
      "week": "2026-W41",
@@ -4365,7 +4554,7 @@
    "last_week": "2026-W49",
    "weeks": 7,
    "hits": 23,
-   "status": "常青",
+   "status": "休眠",
    "observations": [
     {
      "week": "2026-W42",
@@ -4612,7 +4801,7 @@
    "last_week": "2026-W49",
    "weeks": 5,
    "hits": 22,
-   "status": "常青",
+   "status": "休眠",
    "observations": [
     {
      "week": "2026-W42",
@@ -4685,7 +4874,7 @@
    "last_week": "2026-W49",
    "weeks": 5,
    "hits": 21,
-   "status": "常青",
+   "status": "休眠",
    "observations": [
     {
      "week": "2026-W41",
@@ -4741,9 +4930,9 @@
   "windows": {
    "bed": "未归类",
    "first_week": "2026-W44",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 6,
-   "hits": 32,
+   "hits": 44,
    "status": "常青",
    "observations": [
     {
@@ -4856,9 +5045,9 @@
   "codex": {
    "bed": "未归类",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
-   "weeks": 9,
-   "hits": 29,
+   "last_week": "2026-W50",
+   "weeks": 10,
+   "hits": 34,
    "status": "常青",
    "observations": [
     {
@@ -4965,6 +5154,13 @@
      "title": "Gondola doubles revenue as its team builds more with Codex",
      "url": "https://openai.com/business/customer-stories/gondola",
      "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "[分享创造] 文科生为爱勇闯 codex 之写了一个东西帮助内向的人更好地表达情绪和需求",
+     "url": "https://www.v2ex.com/t/1262598#reply10",
+     "source": "中文技术圈"
     }
    ]
   },
@@ -4974,7 +5170,7 @@
    "last_week": "2026-W49",
    "weeks": 6,
    "hits": 28,
-   "status": "常青",
+   "status": "休眠",
    "observations": [
     {
      "week": "2026-W44",
@@ -5030,9 +5226,9 @@
   "control": {
    "bed": "未归类",
    "first_week": "2026-W42",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 6,
-   "hits": 28,
+   "hits": 33,
    "status": "常青",
    "observations": [
     {
@@ -5089,9 +5285,9 @@
   "jensen": {
    "bed": "未归类",
    "first_week": "2026-W45",
-   "last_week": "2026-W49",
-   "weeks": 4,
-   "hits": 28,
+   "last_week": "2026-W50",
+   "weeks": 5,
+   "hits": 31,
    "status": "常青",
    "observations": [
     {
@@ -5156,15 +5352,22 @@
      "title": "Nvidia reverses course and brings Jensen Huang back as CEO",
      "url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
      "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+     "source": "博客与技术媒体"
     }
    ]
   },
   "team": {
    "bed": "未归类",
    "first_week": "2026-W41",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 9,
-   "hits": 27,
+   "hits": 28,
    "status": "常青",
    "observations": [
     {
@@ -5270,9 +5473,9 @@
   "join": {
    "bed": "未归类",
    "first_week": "2026-W44",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 6,
-   "hits": 27,
+   "hits": 25,
    "status": "常青",
    "observations": [
     {
@@ -5325,7 +5528,7 @@
    "last_week": "2026-W49",
    "weeks": 4,
    "hits": 26,
-   "status": "常青",
+   "status": "休眠",
    "observations": [
     {
      "week": "2026-W44",
@@ -5381,8 +5584,8 @@
   "mac": {
    "bed": "未归类",
    "first_week": "2026-W42",
-   "last_week": "2026-W49",
-   "weeks": 6,
+   "last_week": "2026-W50",
+   "weeks": 7,
    "hits": 26,
    "status": "常青",
    "observations": [
@@ -5476,15 +5679,22 @@
      "title": "[问与答] Mac 怎么打 Windows 的包",
      "url": "https://www.v2ex.com/t/1259768#reply7",
      "source": "中文技术圈"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "[分享创造] 离音 1.7.6 本地的音乐播放器（ iPhone / iPad / Apple 芯片 Mac）无内嵌广告、无订阅、无追踪，Wi-Fi 拖歌、APE/FLAC/DSD 10 段均衡器，再送一波永久会员码",
+     "url": "https://www.v2ex.com/t/1262604#reply8",
+     "source": "中文技术圈"
     }
    ]
   },
   "airlines": {
    "bed": "未归类",
    "first_week": "2026-W46",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 4,
-   "hits": 26,
+   "hits": 30,
    "status": "常青",
    "observations": [
     {
@@ -5534,9 +5744,9 @@
   "preferences": {
    "bed": "未归类",
    "first_week": "2026-W44",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 6,
-   "hits": 25,
+   "hits": 24,
    "status": "常青",
    "observations": [
     {
@@ -5586,9 +5796,9 @@
   "easier": {
    "bed": "未归类",
    "first_week": "2026-W44",
-   "last_week": "2026-W49",
+   "last_week": "2026-W50",
    "weeks": 6,
-   "hits": 25,
+   "hits": 24,
    "status": "常青",
    "observations": [
     {
@@ -5634,66 +5844,856 @@
      "source": "博客与技术媒体"
     }
    ]
+  },
+  "rust": {
+   "bed": "未归类",
+   "first_week": "2026-W41",
+   "last_week": "2026-W50",
+   "weeks": 8,
+   "hits": 36,
+   "status": "常青",
+   "observations": [
+    {
+     "week": "2026-W41",
+     "date": "2026-10-07",
+     "title": "Penguin Mail – open-source Rust email client for Linux with AI",
+     "url": "https://penguin-mail.com/",
+     "source": "Hacker News 热榜"
+    },
+    {
+     "week": "2026-W42",
+     "date": "2026-10-13",
+     "title": "11 year old unsoundness bugs found in Rust borrow checker",
+     "url": "https://github.com/rust-lang/rust/issues/164250",
+     "source": "Hacker News 热榜"
+    },
+    {
+     "week": "2026-W43",
+     "date": "2026-10-21",
+     "title": "Tsrs: A Port of TypeScript to Rust",
+     "url": "https://blog.cloudflare.com/typescript-rust-port/",
+     "source": "Hacker News 热榜"
+    },
+    {
+     "week": "2026-W45",
+     "date": "2026-11-02",
+     "title": "Show HN: OmniDiff – Opensource, super fast, content aware Git difftool, in Rust",
+     "url": "https://github.com/ivankovic/omnidiff",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W45",
+     "date": "2026-11-07",
+     "title": "[程序员] Rust 重写 Pi 编码助手 rpi ，对比 Pi 和 Pi-Bolt 三款启动耗时和内存对比",
+     "url": "https://www.v2ex.com/t/1255226#reply4",
+     "source": "中文技术圈"
+    },
+    {
+     "week": "2026-W46",
+     "date": "2026-11-09",
+     "title": "KetchUp – Open-source SketchUp alternative built with Rust and WebGPU",
+     "url": "https://ketchup3d.github.io/app/",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W46",
+     "date": "2026-11-13",
+     "title": "Rust 1.100",
+     "url": "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W47",
+     "date": "2026-11-17",
+     "title": "Jiff 1.0: A datetime library for Rust",
+     "url": "https://burntsushi.net/jiff/",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W47",
+     "date": "2026-11-18",
+     "title": "erkamyaman/rust-anything",
+     "url": "https://github.com/erkamyaman/rust-anything",
+     "source": "GitHub 新星榜"
+    },
+    {
+     "week": "2026-W48",
+     "date": "2026-11-23",
+     "title": "Muru – AI-assisted Rust server for Python apps by mod_WSGI's creator",
+     "url": "https://simonwillison.net/2026/Nov/21/muru/",
+     "source": "多源共振"
+    },
+    {
+     "week": "2026-W48",
+     "date": "2026-11-23",
+     "title": "mod_wsgi 创始人用 Rust 重写了一个 Python 服务器",
+     "url": "https://www.oschina.net/news/503742/rust-muru",
+     "source": "中文技术圈"
+    },
+    {
+     "week": "2026-W48",
+     "date": "2026-11-23",
+     "title": "erkamyaman/rust-anything",
+     "url": "https://github.com/erkamyaman/rust-anything",
+     "source": "GitHub 新星榜"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-05",
+     "title": "两天内连发 Go 和 Rust 版，Laravel 押注 AI 写代码的未来",
+     "url": "https://www.oschina.net/news/504036/laravel-for-rust-golang",
+     "source": "多源共振"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-06",
+     "title": "Why not rewrite ESLint in Rust?",
+     "url": "https://github.com/eslint/eslint/discussions/21626",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-01",
+     "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+     "url": "https://github.com/QuixiAI/nvdriver",
+     "source": "Hacker News 热榜"
+    }
+   ]
+  },
+  "amazon": {
+   "bed": "未归类",
+   "first_week": "2026-W41",
+   "last_week": "2026-W50",
+   "weeks": 7,
+   "hits": 36,
+   "status": "常青",
+   "observations": [
+    {
+     "week": "2026-W41",
+     "date": "2026-10-09",
+     "title": "Amazon's new Alexa Tablets drop the Fire branding but are more Android than ever",
+     "url": "https://arstechnica.com/gadgets/2026/10/amazons-new-alexa-tablets-drop-the-fire-branding-but-are-more-android-than-ever/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W41",
+     "date": "2026-10-09",
+     "title": "Amazon Alexa Tablets",
+     "url": "https://www.producthunt.com/products/amazon-alexa-tablets",
+     "source": "Product Hunt 新品"
+    },
+    {
+     "week": "2026-W42",
+     "date": "2026-10-15",
+     "title": "How Amazon pushes up prices all across the Internet",
+     "url": "https://www.not-ship.com/how-amazon-pushes-up-prices-all-across-the-internet/",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W46",
+     "date": "2026-11-10",
+     "title": "Amazon saves millions by replacing Sonnet 4.6 with Strands Decider",
+     "url": "https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/",
+     "source": "Hacker News 热榜"
+    },
+    {
+     "week": "2026-W47",
+     "date": "2026-11-17",
+     "title": "Many of Amazon’s Black Friday and Cyber Monday “deals” offered no savings",
+     "url": "http://groundworkcollaborative.org/news/amazons-decoy-deals-groundwork-investigation-reveals-nearly-1-in-3-black-friday-and-cyber-monday-deals-advertised-by-amazon-offered-no-savings-to-shoppers-nearly-1-in-10-w/",
+     "source": "Hacker News 热榜"
+    },
+    {
+     "week": "2026-W48",
+     "date": "2026-11-27",
+     "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
+     "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-03",
+     "title": "亚马逊发布开放权重模型“Amazon Ergo”：专为长时程任务设计、拥有 1.1 万亿参数",
+     "url": "https://www.oschina.net/news/504039/amazon-ergo",
+     "source": "多源共振"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-02",
+     "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+     "url": "https://www.aboutamazon.com/amazon-ergo",
+     "source": "多源共振"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-02",
+     "title": "Amazon Ergo",
+     "url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+     "source": "多源共振"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+     "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+     "source": "博客与技术媒体"
+    }
+   ]
+  },
+  "track": {
+   "bed": "未归类",
+   "first_week": "2026-W41",
+   "last_week": "2026-W50",
+   "weeks": 6,
+   "hits": 34,
+   "status": "常青",
+   "observations": [
+    {
+     "week": "2026-W41",
+     "date": "2026-10-10",
+     "title": "YouTuber Says Cops Visited Him After He Built a Flock-Style Camera to Track Cops",
+     "url": "https://gizmodo.com/youtuber-says-cops-paid-him-a-visit-after-he-built-flock-style-camera-to-track-cops-2000824306",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W46",
+     "date": "2026-11-12",
+     "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+     "url": "https://openai.com/index/control-room",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W47",
+     "date": "2026-11-16",
+     "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+     "url": "https://openai.com/index/control-room",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W48",
+     "date": "2026-11-27",
+     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+     "url": "https://huggingface.co/blog/video-trainium3",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W48",
+     "date": "2026-11-27",
+     "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+     "url": "https://openai.com/index/control-room",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-01",
+     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+     "url": "https://huggingface.co/blog/video-trainium3",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-01",
+     "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+     "url": "https://openai.com/index/control-room",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+     "url": "https://huggingface.co/blog/video-trainium3",
+     "source": "博客与技术媒体"
+    }
+   ]
+  },
+  "revenue": {
+   "bed": "未归类",
+   "first_week": "2026-W44",
+   "last_week": "2026-W50",
+   "weeks": 7,
+   "hits": 30,
+   "status": "常青",
+   "observations": [
+    {
+     "week": "2026-W44",
+     "date": "2026-10-29",
+     "title": "Microsoft hits 10 quarters of record-breaking revenue in a row",
+     "url": "https://techcrunch.com/2026/10/28/microsoft-hits-10-quarters-of-record-breaking-revenue-in-a-row/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W45",
+     "date": "2026-11-06",
+     "title": "Cuban: Facebook knowingly runs AI deepfake scam ads; docs say $16B fraud revenue",
+     "url": "https://finance.yahoo.com/technology/ai/articles/mark-cuban-says-facebook-knowingly-213000020.html",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W46",
+     "date": "2026-11-14",
+     "title": "Gondola doubles revenue as its team builds more with Codex",
+     "url": "https://openai.com/business/customer-stories/gondola",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W47",
+     "date": "2026-11-18",
+     "title": "Nvidia stopped disclosing Singapore sales as revenues hit $104B",
+     "url": "https://www.ft.com/content/dbde7a30-548c-4f9d-a4be-7898a0c24dcf",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W47",
+     "date": "2026-11-16",
+     "title": "Gondola doubles revenue as its team builds more with Codex",
+     "url": "https://openai.com/business/customer-stories/gondola",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W47",
+     "date": "2026-11-18",
+     "title": "Nvidia promises that revenue will keep soaring — for now",
+     "url": "https://techcrunch.com/2026/11/17/nvidia-promises-that-revenue-will-keep-soaring-for-now/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W48",
+     "date": "2026-11-27",
+     "title": "Gondola doubles revenue as its team builds more with Codex",
+     "url": "https://openai.com/business/customer-stories/gondola",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-01",
+     "title": "Gondola doubles revenue as its team builds more with Codex",
+     "url": "https://openai.com/business/customer-stories/gondola",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-05",
+     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+     "source": "博客与技术媒体"
+    }
+   ]
+  },
+  "room": {
+   "bed": "未归类",
+   "first_week": "2026-W42",
+   "last_week": "2026-W50",
+   "weeks": 6,
+   "hits": 28,
+   "status": "常青",
+   "observations": [
+    {
+     "week": "2026-W42",
+     "date": "2026-10-14",
+     "title": "OpenAI engineer arrested in bugging of executive conference room",
+     "url": "https://sfstandard.com/2026/10/13/openai-engineer-arrested-alleged-bugging-executive-conference-room/",
+     "source": "Hacker News 热榜"
+    },
+    {
+     "week": "2026-W45",
+     "date": "2026-11-05",
+     "title": "Stringman, an $800 open-source room scale gripper robot",
+     "url": "https://neufangled.com/",
+     "source": "Hacker News 热榜"
+    },
+    {
+     "week": "2026-W46",
+     "date": "2026-11-12",
+     "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+     "url": "https://openai.com/index/control-room",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W47",
+     "date": "2026-11-16",
+     "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+     "url": "https://openai.com/index/control-room",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W48",
+     "date": "2026-11-27",
+     "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+     "url": "https://openai.com/index/control-room",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-01",
+     "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+     "url": "https://openai.com/index/control-room",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-01",
+     "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+     "url": "https://github.com/QuixiAI/nvdriver",
+     "source": "Hacker News 热榜"
+    }
+   ]
+  },
+  "post": {
+   "bed": "未归类",
+   "first_week": "2026-W42",
+   "last_week": "2026-W50",
+   "weeks": 6,
+   "hits": 28,
+   "status": "常青",
+   "observations": [
+    {
+     "week": "2026-W42",
+     "date": "2026-10-15",
+     "title": "Why is every rationalist blog post way too long?",
+     "url": "https://alexwennerberg.com/blog/2026-10-13-long.html",
+     "source": "Hacker News 热榜"
+    },
+    {
+     "week": "2026-W43",
+     "date": "2026-10-21",
+     "title": "Facebook Pages require paid subscription to post more than two links per month",
+     "url": "https://mastodon.gamedev.place/@AshleyGullen/117473851565913919",
+     "source": "Hacker News 热榜"
+    },
+    {
+     "week": "2026-W45",
+     "date": "2026-11-04",
+     "title": "The 'Astra can read and write weights to improve Qwen' post is misleading",
+     "url": "https://honnibal.dev/blog/astra-read-write-misleading",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W48",
+     "date": "2026-11-24",
+     "title": "New York Bans Subscription and Post-Purchase Fees on Cars",
+     "url": "https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-03",
+     "title": "NSA advises immediate transition to post-quantum cryptography",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+     "source": "多源共振"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-11-30",
+     "title": "Post-quantum encryption adoption",
+     "url": "https://radar.cloudflare.com/post-quantum",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-04",
+     "title": "Cloudflare will be fully post-quantum in 2027",
+     "url": "https://blog.cloudflare.com/project-quantum-leap/",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W50",
+     "date": "2026-12-07",
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+     "source": "博客与技术媒体"
+    }
+   ]
+  },
+  "discovery": {
+   "bed": "未归类",
+   "first_week": "2026-W45",
+   "last_week": "2026-W50",
+   "weeks": 5,
+   "hits": 27,
+   "status": "常青",
+   "observations": [
+    {
+     "week": "2026-W45",
+     "date": "2026-11-07",
+     "title": "Evernote turns AI-driven discovery into paid subscriptions",
+     "url": "https://openai.com/ads/customers/evernote",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W46",
+     "date": "2026-11-12",
+     "title": "Evernote turns AI-driven discovery into paid subscriptions",
+     "url": "https://openai.com/ads/customers/evernote",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W46",
+     "date": "2026-11-14",
+     "title": "Nectar launches an AI agent to automate creator discovery and outreach for brands",
+     "url": "https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W47",
+     "date": "2026-11-16",
+     "title": "Nectar launches an AI agent to automate creator discovery and outreach for brands",
+     "url": "https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W48",
+     "date": "2026-11-27",
+     "title": "Evernote turns AI-driven discovery into paid subscriptions",
+     "url": "https://openai.com/ads/customers/evernote",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-05",
+     "title": "My OpenAI Dot made a discovery without me asking",
+     "url": "https://echo.ls/dots-cwc/",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-01",
+     "title": "Evernote turns AI-driven discovery into paid subscriptions",
+     "url": "https://openai.com/ads/customers/evernote",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-02",
+     "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+     "url": "https://deepmind.google/models/gemma/cellgemma/",
+     "source": "Hacker News 热榜"
+    }
+   ]
+  },
+  "adobe": {
+   "bed": "未归类",
+   "first_week": "2026-W41",
+   "last_week": "2026-W50",
+   "weeks": 5,
+   "hits": 27,
+   "status": "常青",
+   "observations": [
+    {
+     "week": "2026-W41",
+     "date": "2026-10-09",
+     "title": "“Software is over”: Bold AI developer takes aim at Adobe with open source clones",
+     "url": "https://arstechnica.com/ai/2026/10/software-is-over-bold-ai-developer-takes-aim-at-adobe-with-open-source-clones/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W46",
+     "date": "2026-11-12",
+     "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+     "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W46",
+     "date": "2026-11-12",
+     "title": "abdulmannanmalik13-wq/adobe-substance-3d-studio",
+     "url": "https://github.com/abdulmannanmalik13-wq/adobe-substance-3d-studio",
+     "source": "GitHub 新星榜"
+    },
+    {
+     "week": "2026-W47",
+     "date": "2026-11-16",
+     "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+     "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W48",
+     "date": "2026-11-27",
+     "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+     "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-01",
+     "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+     "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-11-30",
+     "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+     "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+     "source": "Hacker News 热榜"
+    }
+   ]
+  },
+  "everyday": {
+   "bed": "未归类",
+   "first_week": "2026-W46",
+   "last_week": "2026-W50",
+   "weeks": 4,
+   "hits": 27,
+   "status": "常青",
+   "observations": [
+    {
+     "week": "2026-W46",
+     "date": "2026-11-12",
+     "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+     "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W47",
+     "date": "2026-11-16",
+     "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+     "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W48",
+     "date": "2026-11-27",
+     "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+     "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-02",
+     "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+     "url": "https://hugo0.com/micromorts",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-01",
+     "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+     "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+     "source": "博客与技术媒体"
+    }
+   ]
+  },
+  "singapore": {
+   "bed": "未归类",
+   "first_week": "2026-W46",
+   "last_week": "2026-W50",
+   "weeks": 4,
+   "hits": 27,
+   "status": "常青",
+   "observations": [
+    {
+     "week": "2026-W46",
+     "date": "2026-11-12",
+     "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+     "url": "https://openai.com/index/singapore-airlines-travel-work",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W47",
+     "date": "2026-11-18",
+     "title": "Nvidia stopped disclosing Singapore sales as revenues hit $104B",
+     "url": "https://www.ft.com/content/dbde7a30-548c-4f9d-a4be-7898a0c24dcf",
+     "source": "飙升榜"
+    },
+    {
+     "week": "2026-W47",
+     "date": "2026-11-16",
+     "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+     "url": "https://openai.com/index/singapore-airlines-travel-work",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W48",
+     "date": "2026-11-27",
+     "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+     "url": "https://openai.com/index/singapore-airlines-travel-work",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-01",
+     "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+     "url": "https://openai.com/index/singapore-airlines-travel-work",
+     "source": "博客与技术媒体"
+    }
+   ]
+  },
+  "chief": {
+   "bed": "未归类",
+   "first_week": "2026-W45",
+   "last_week": "2026-W50",
+   "weeks": 5,
+   "hits": 26,
+   "status": "常青",
+   "observations": [
+    {
+     "week": "2026-W45",
+     "date": "2026-11-02",
+     "title": "Police chief unplugs Flock cameras after company ignores contract cancellation",
+     "url": "https://www.tomshardware.com/tech-industry/big-tech/police-chief-physically-unplugs-flock-cameras-after-the-company-ignores-contract-cancellation-city-takes-matters-into-its-own-hands-amid-privacy-controversies",
+     "source": "Hacker News 热榜"
+    },
+    {
+     "week": "2026-W45",
+     "date": "2026-11-07",
+     "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
+     "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W46",
+     "date": "2026-11-12",
+     "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
+     "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W47",
+     "date": "2026-11-16",
+     "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
+     "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W48",
+     "date": "2026-11-27",
+     "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
+     "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-01",
+     "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
+     "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
+     "source": "博客与技术媒体"
+    }
+   ]
+  },
+  "english": {
+   "bed": "未归类",
+   "first_week": "2026-W45",
+   "last_week": "2026-W50",
+   "weeks": 5,
+   "hits": 26,
+   "status": "常青",
+   "observations": [
+    {
+     "week": "2026-W45",
+     "date": "2026-11-07",
+     "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+     "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W46",
+     "date": "2026-11-12",
+     "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+     "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W46",
+     "date": "2026-11-15",
+     "title": "Generative AI uses more energy on non-English text",
+     "url": "https://news.umich.edu/generative-ai-uses-more-energy-on-non-english-text/",
+     "source": "Hacker News 热榜"
+    },
+    {
+     "week": "2026-W47",
+     "date": "2026-11-16",
+     "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+     "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W48",
+     "date": "2026-11-27",
+     "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+     "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+     "source": "博客与技术媒体"
+    },
+    {
+     "week": "2026-W49",
+     "date": "2026-12-01",
+     "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+     "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+     "source": "博客与技术媒体"
+    }
+   ]
   }
  },
  "links": {
   "openai": {
-   "gpt": 10,
-   "anthropic": 2,
+   "airlines": 24,
+   "singapore": 24,
+   "travel": 24,
+   "work": 36,
+   "build": 24,
+   "cyber": 24,
+   "affairs": 25,
+   "appoints": 25,
+   "chief": 25,
+   "corporate": 25,
+   "hazelbaker": 25,
+   "jill": 25,
+   "officer": 25,
+   "gpt": 12,
+   "anthropic": 7,
+   "discovery": 2,
+   "revenue": 3,
    "llm": 2,
    "beyond": 12,
    "code": 12,
-   "work": 32,
    "turns": 18,
-   "airlines": 20,
-   "singapore": 20,
-   "travel": 20,
-   "build": 20,
-   "affairs": 24,
-   "appoints": 24,
-   "chief": 24,
-   "corporate": 24,
-   "hazelbaker": 24,
-   "jill": 24,
-   "officer": 24,
    "astra": 5,
    "sol": 7,
    "apple": 2
   },
   "model": {
+   "across": 23,
+   "control": 23,
+   "infrastructure": 23,
+   "our": 44,
+   "research": 23,
+   "room": 23,
+   "stop": 23,
+   "system": 23,
+   "track": 23,
+   "amazon": 5,
+   "open": 12,
+   "fast": 3,
+   "built": 6,
    "carbon": 19,
    "frontier": 21,
    "gemini": 19,
    "next": 17,
-   "our": 42,
    "google": 4,
    "human": 3,
    "anything": 5,
-   "across": 21,
-   "control": 21,
-   "infrastructure": 21,
-   "research": 21,
-   "room": 21,
-   "stop": 21,
-   "system": 21,
-   "track": 21,
    "out": 3,
    "pro": 3,
    "level": 9,
-   "open": 3,
    "code": 3,
    "build": 3,
-   "built": 5,
    "astra": 2,
    "gpt": 2
   },
   "code": {
+   "driven": 2,
+   "claude": 29,
    "anthropic": 4,
    "astra": 17,
    "beyond": 27,
    "gpt": 18,
-   "takes": 15,
-   "claude": 28,
    "openai": 12,
    "work": 12,
    "vulnerability": 3,
@@ -5707,14 +6707,14 @@
    "agent": 2
   },
   "claude": {
-   "code": 28,
-   "gpt": 5,
+   "gpt": 7,
+   "code": 29,
+   "codex": 6,
+   "gemini": 4,
    "deepseek": 2,
    "ask": 3,
-   "codex": 5,
    "open": 7,
    "pro": 2,
-   "gemini": 2,
    "google": 3,
    "video": 2,
    "team": 2,
@@ -5722,64 +6722,71 @@
    "api": 2
   },
   "gpt": {
+   "openai": 12,
+   "claude": 7,
+   "gemini": 2,
+   "research": 12,
    "sol": 25,
    "astra": 33,
    "beyond": 15,
    "code": 18,
-   "takes": 15,
    "across": 14,
    "security": 14,
-   "openai": 10,
-   "research": 11,
-   "claude": 5,
    "pro": 2,
    "model": 2
   },
   "open": {
+   "source": 32,
+   "asr": 25,
+   "egyptian": 25,
+   "english": 25,
+   "join": 25,
+   "leaderboard": 25,
+   "nigerian": 25,
+   "linux": 2,
+   "nvidia": 2,
+   "room": 4,
+   "rust": 4,
+   "amazon": 5,
+   "model": 12,
+   "fast": 3,
    "built": 3,
-   "source": 21,
    "stop": 2,
-   "ceo": 2,
-   "asr": 24,
-   "egyptian": 24,
-   "english": 24,
-   "join": 24,
-   "leaderboard": 24,
-   "nigerian": 24,
-   "room": 3,
+   "sales": 2,
    "adobe": 3,
-   "takes": 3,
-   "model": 3,
-   "rust": 3,
    "google": 2,
    "claude": 7,
    "free": 3,
-   "code": 2
+   "code": 2,
+   "making": 2,
+   "research": 3
   },
   "storytold": {
    "anything": 6
   },
   "gemini": {
+   "claude": 4,
+   "gpt": 2,
    "carbon": 23,
    "frontier": 19,
    "model": 19,
    "next": 17,
    "our": 17,
-   "google": 10,
-   "pro": 3,
+   "google": 8,
    "api": 4,
    "decisions": 3,
    "human": 2,
-   "claude": 2
+   "pro": 2
   },
   "google": {
+   "adobe": 24,
+   "everyday": 24,
+   "chatgpt": 2,
    "carbon": 2,
    "frontier": 2,
-   "gemini": 10,
+   "gemini": 8,
    "model": 4,
-   "agent": 2,
-   "adobe": 20,
-   "pro": 11,
+   "pro": 10,
    "open": 2,
    "free": 2,
    "data": 4,
@@ -5788,7 +6795,7 @@
    "build": 4
   },
   "agent": {
-   "google": 2,
+   "amazon": 5,
    "codex": 2,
    "discovery": 4,
    "apple": 4,
@@ -5808,50 +6815,53 @@
    "pro": 2,
    "human": 2,
    "app": 3,
-   "mac": 6,
+   "mac": 7,
    "agent": 4,
    "openai": 2
   },
   "research": {
+   "across": 23,
+   "control": 23,
+   "infrastructure": 23,
+   "model": 23,
+   "our": 23,
+   "room": 23,
+   "stop": 23,
+   "system": 23,
+   "track": 23,
+   "gpt": 12,
    "vulnerability": 15,
-   "gpt": 11,
-   "across": 21,
-   "control": 21,
-   "infrastructure": 21,
-   "model": 21,
-   "our": 21,
-   "room": 21,
-   "stop": 21,
-   "system": 21,
-   "track": 21,
-   "microsoft": 2
+   "microsoft": 2,
+   "making": 2,
+   "open": 3,
+   "source": 2
   },
   "deepseek": {
    "claude": 2,
    "out": 3
   },
   "our": {
+   "across": 23,
+   "control": 23,
+   "infrastructure": 23,
+   "model": 44,
+   "research": 23,
+   "room": 23,
+   "stop": 23,
+   "system": 23,
+   "track": 23,
+   "next": 18,
    "carbon": 17,
    "frontier": 17,
    "gemini": 17,
-   "model": 42,
-   "next": 17,
    "brain": 14,
-   "human": 14,
-   "across": 21,
-   "control": 21,
-   "infrastructure": 21,
-   "research": 21,
-   "room": 21,
-   "stop": 21,
-   "system": 21,
-   "track": 21,
-   "takes": 2
+   "human": 14
   },
   "build": {
+   "cyber": 24,
+   "openai": 24,
    "api": 15,
    "decisions": 15,
-   "openai": 20,
    "model": 3,
    "google": 4,
    "data": 2
@@ -5870,14 +6880,16 @@
    "model": 9
   },
   "chatgpt": {
+   "sales": 18,
+   "google": 2,
    "nvidia": 4
   },
   "next": {
+   "our": 18,
    "carbon": 17,
    "frontier": 17,
    "gemini": 17,
    "model": 17,
-   "our": 17,
    "nvidia": 3
   },
   "brain": {
@@ -5888,7 +6900,7 @@
    "beyond": 15,
    "code": 17,
    "gpt": 33,
-   "takes": 15,
+   "post": 2,
    "sol": 7,
    "openai": 5,
    "model": 2
@@ -5897,7 +6909,6 @@
    "astra": 15,
    "code": 27,
    "gpt": 15,
-   "takes": 15,
    "openai": 12,
    "work": 12
   },
@@ -5905,14 +6916,18 @@
    "across": 14,
    "gpt": 14,
    "sol": 14,
+   "linux": 2,
    "nvidia": 4,
    "team": 3
   },
   "nvidia": {
-   "adobe": 2,
-   "ceo": 11,
-   "huang": 18,
-   "jensen": 14,
+   "victory": 5,
+   "linux": 2,
+   "open": 2,
+   "source": 2,
+   "huang": 25,
+   "jensen": 17,
+   "sales": 6,
    "chatgpt": 4,
    "security": 4,
    "team": 3,
@@ -5921,56 +6936,56 @@
    "revenue": 2
   },
   "across": {
+   "control": 23,
+   "infrastructure": 23,
+   "model": 23,
+   "our": 23,
+   "research": 23,
+   "room": 23,
+   "stop": 23,
+   "system": 23,
+   "track": 23,
    "gpt": 14,
    "security": 14,
    "sol": 14,
-   "control": 21,
-   "infrastructure": 21,
-   "model": 21,
-   "our": 21,
-   "research": 21,
-   "room": 21,
-   "stop": 21,
-   "system": 21,
-   "track": 21
+   "amazon": 2
   },
   "anthropic": {
+   "openai": 7,
    "anything": 2,
    "training": 2,
    "code": 4,
    "llm": 2,
-   "openai": 2,
-   "ceo": 2,
    "control": 2,
    "source": 2
   },
   "pro": {
+   "llm": 6,
    "apple": 2,
    "level": 2,
-   "gemini": 3,
-   "google": 11,
-   "llm": 4,
+   "google": 10,
    "model": 3,
    "out": 3,
    "claude": 2,
-   "gpt": 2
+   "gpt": 2,
+   "gemini": 2
   },
   "system": {
-   "level": 15,
-   "across": 21,
-   "control": 21,
-   "infrastructure": 21,
-   "model": 21,
-   "our": 21,
-   "research": 21,
-   "room": 21,
-   "stop": 22,
-   "track": 21
+   "across": 23,
+   "control": 23,
+   "infrastructure": 23,
+   "model": 23,
+   "our": 23,
+   "research": 23,
+   "room": 23,
+   "stop": 24,
+   "track": 23,
+   "level": 15
   },
   "turns": {
-   "openai": 18,
-   "discovery": 18,
-   "driven": 18
+   "discovery": 19,
+   "driven": 19,
+   "openai": 18
   },
   "video": {
    "built": 2,
@@ -5980,11 +6995,14 @@
    "codex": 2
   },
   "making": {
-   "easier": 25,
-   "express": 25,
-   "preferences": 25,
-   "training": 25,
-   "work": 2
+   "easier": 26,
+   "express": 26,
+   "preferences": 26,
+   "training": 26,
+   "work": 2,
+   "open": 2,
+   "research": 2,
+   "source": 2
   },
   "api": {
    "build": 15,
@@ -5994,37 +7012,40 @@
    "claude": 2
   },
   "source": {
+   "open": 32,
+   "linux": 2,
+   "nvidia": 2,
+   "room": 4,
+   "rust": 4,
    "built": 3,
-   "open": 21,
-   "room": 3,
    "adobe": 3,
-   "takes": 3,
-   "rust": 3,
    "free": 3,
    "code": 2,
+   "making": 2,
+   "research": 2,
    "anthropic": 2,
    "control": 2
   },
   "work": {
+   "airlines": 24,
+   "openai": 36,
+   "singapore": 24,
+   "travel": 24,
    "beyond": 12,
    "code": 12,
-   "openai": 32,
-   "airlines": 20,
-   "singapore": 20,
-   "travel": 20,
    "making": 2,
    "stop": 2,
    "llm": 2
   },
   "built": {
+   "llm": 3,
+   "model": 6,
    "open": 3,
    "source": 3,
    "track": 2,
-   "model": 5,
    "video": 2,
    "rust": 2,
    "app": 2,
-   "llm": 2,
    "free": 2
   },
   "sol": {
@@ -6049,39 +7070,39 @@
   "microsoft": {
    "revenue": 2,
    "windows": 2,
-   "research": 2,
-   "ceo": 4
+   "research": 2
   },
   "stop": {
+   "across": 23,
+   "control": 23,
+   "infrastructure": 23,
+   "model": 23,
+   "our": 23,
+   "research": 23,
+   "room": 23,
+   "system": 24,
+   "track": 23,
    "open": 2,
-   "across": 21,
-   "control": 21,
-   "infrastructure": 21,
-   "model": 21,
-   "our": 21,
-   "research": 21,
-   "room": 21,
-   "system": 22,
-   "track": 21,
    "work": 2
   },
   "huang": {
-   "ceo": 11,
-   "jensen": 22,
-   "nvidia": 18
+   "jensen": 25,
+   "nvidia": 25,
+   "sales": 4
   },
   "anything": {
    "anthropic": 2,
    "training": 2,
    "model": 5,
    "storytold": 6,
-   "rust": 6
+   "rust": 6,
+   "fast": 6
   },
   "llm": {
+   "pro": 6,
+   "built": 3,
    "anthropic": 2,
    "openai": 2,
-   "pro": 4,
-   "built": 2,
    "work": 2
   },
   "decisions": {
@@ -6106,7 +7127,8 @@
   },
   "vulnerability": {
    "research": 15,
-   "code": 3
+   "code": 3,
+   "linux": 2
   },
   "windows": {
    "microsoft": 2,
@@ -6114,55 +7136,57 @@
    "data": 2
   },
   "codex": {
-   "revenue": 18,
-   "team": 18,
+   "doubles": 22,
+   "revenue": 22,
+   "team": 22,
+   "claude": 6,
    "agent": 2,
-   "claude": 5,
    "code": 5,
+   "sales": 13,
    "video": 2
   },
   "training": {
+   "easier": 26,
+   "express": 26,
+   "making": 26,
+   "preferences": 26,
    "anthropic": 2,
-   "anything": 2,
-   "easier": 25,
-   "express": 25,
-   "making": 25,
-   "preferences": 25
+   "anything": 2
   },
   "control": {
-   "across": 21,
-   "infrastructure": 21,
-   "model": 21,
-   "our": 21,
-   "research": 21,
-   "room": 21,
-   "stop": 21,
-   "system": 21,
-   "track": 21,
+   "across": 23,
+   "infrastructure": 23,
+   "model": 23,
+   "our": 23,
+   "research": 23,
+   "room": 23,
+   "stop": 23,
+   "system": 23,
+   "track": 23,
    "out": 3,
    "anthropic": 2,
    "source": 2
   },
   "jensen": {
-   "ceo": 9,
-   "huang": 22,
-   "nvidia": 14
+   "huang": 25,
+   "nvidia": 17
   },
   "team": {
-   "codex": 18,
-   "revenue": 18,
+   "codex": 22,
+   "doubles": 22,
+   "revenue": 22,
    "nvidia": 3,
    "security": 3,
    "claude": 2,
    "code": 2
   },
   "join": {
-   "asr": 24,
-   "egyptian": 24,
-   "english": 24,
-   "leaderboard": 24,
-   "nigerian": 24,
-   "open": 24
+   "asr": 25,
+   "egyptian": 25,
+   "english": 25,
+   "leaderboard": 25,
+   "nigerian": 25,
+   "open": 25
   },
   "carbon": {
    "frontier": 19,
@@ -6173,26 +7197,120 @@
    "google": 2
   },
   "mac": {
-   "apple": 6,
+   "app": 2,
+   "apple": 7,
    "agent": 4
   },
   "airlines": {
-   "openai": 20,
-   "singapore": 20,
-   "travel": 20,
-   "work": 20
+   "openai": 24,
+   "singapore": 24,
+   "travel": 24,
+   "work": 24
   },
   "preferences": {
-   "easier": 25,
-   "express": 25,
-   "making": 25,
-   "training": 25
+   "easier": 26,
+   "express": 26,
+   "making": 26,
+   "training": 26
   },
   "easier": {
-   "express": 25,
-   "making": 25,
-   "preferences": 25,
-   "training": 25
+   "express": 26,
+   "making": 26,
+   "preferences": 26,
+   "training": 26
+  },
+  "rust": {
+   "linux": 2,
+   "open": 4,
+   "source": 4,
+   "fast": 2,
+   "built": 2,
+   "anything": 6
+  },
+  "amazon": {
+   "model": 5,
+   "open": 5,
+   "fast": 3,
+   "agent": 5,
+   "across": 2
+  },
+  "track": {
+   "across": 23,
+   "control": 23,
+   "infrastructure": 23,
+   "model": 23,
+   "our": 23,
+   "research": 23,
+   "room": 23,
+   "stop": 23,
+   "system": 23,
+   "built": 2
+  },
+  "revenue": {
+   "codex": 22,
+   "doubles": 22,
+   "team": 22,
+   "openai": 3,
+   "microsoft": 2,
+   "nvidia": 2
+  },
+  "room": {
+   "across": 23,
+   "control": 23,
+   "infrastructure": 23,
+   "model": 23,
+   "our": 23,
+   "research": 23,
+   "stop": 23,
+   "system": 23,
+   "track": 23,
+   "open": 4,
+   "source": 4
+  },
+  "post": {
+   "quantum": 16,
+   "astra": 2
+  },
+  "discovery": {
+   "driven": 19,
+   "turns": 19,
+   "openai": 2,
+   "agent": 4
+  },
+  "adobe": {
+   "everyday": 24,
+   "google": 24,
+   "open": 3,
+   "source": 3
+  },
+  "everyday": {
+   "adobe": 24,
+   "google": 24
+  },
+  "singapore": {
+   "airlines": 24,
+   "openai": 24,
+   "travel": 24,
+   "work": 24,
+   "nvidia": 2,
+   "sales": 2
+  },
+  "chief": {
+   "affairs": 25,
+   "appoints": 25,
+   "corporate": 25,
+   "hazelbaker": 25,
+   "jill": 25,
+   "officer": 25,
+   "openai": 25
+  },
+  "english": {
+   "asr": 25,
+   "egyptian": 25,
+   "join": 25,
+   "leaderboard": 25,
+   "nigerian": 25,
+   "open": 25
   }
  },
  "pending": [],
@@ -6207,7 +7325,9 @@
   ],
   "未归类": [
    "across",
+   "adobe",
    "airlines",
+   "amazon",
    "anthropic",
    "anything",
    "apple",
@@ -6219,12 +7339,16 @@
    "built",
    "carbon",
    "chatgpt",
+   "chief",
    "codex",
    "control",
    "data",
    "decisions",
    "deepseek",
+   "discovery",
    "easier",
+   "english",
+   "everyday",
    "free",
    "frontier",
    "gemini",
@@ -6244,16 +7368,22 @@
    "open",
    "our",
    "out",
+   "post",
    "preferences",
    "pro",
    "research",
+   "revenue",
+   "room",
+   "rust",
    "security",
+   "singapore",
    "sol",
    "source",
    "stop",
    "storytold",
    "system",
    "team",
+   "track",
    "training",
    "turns",
    "video",
@@ -6264,7 +7394,7 @@
  },
  "seed_summary": {
   "source": "https://sediment-garden.pages.dev/static/contentIndex.json",
-  "fetched_at": "2026-11-30",
+  "fetched_at": "2026-12-07",
   "articles": 74,
   "tokens": 18
  }

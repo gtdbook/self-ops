@@ -6,7 +6,7 @@ first_week: 2026-W42
 last_week: 2026-W49
 weeks: 5
 hits: 22
-status: 常青
+status: 休眠
 ---
 
 # frontier

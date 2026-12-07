@@ -6,7 +6,7 @@ first_week: 2026-W44
 last_week: 2026-W49
 weeks: 6
 hits: 28
-status: 常青
+status: 休眠
 ---
 
 # training
@@ -37,9 +37,9 @@ status: 常青
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[easier]]（共同出现 25 条）
-- [[express]]（共同出现 25 条）
-- [[making]]（共同出现 25 条）
-- [[preferences]]（共同出现 25 条）
+- [[easier]]（共同出现 26 条）
+- [[express]]（共同出现 26 条）
+- [[making]]（共同出现 26 条）
+- [[preferences]]（共同出现 26 条）
 - [[anthropic]]（共同出现 2 条）
 - [[anything]]（共同出现 2 条）

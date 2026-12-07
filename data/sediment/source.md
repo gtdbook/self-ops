@@ -3,15 +3,15 @@ type: theme
 token: source
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W48
-weeks: 7
-hits: 18
-status: 休眠
+last_week: 2026-W50
+weeks: 9
+hits: 29
+status: 常青
 ---
 
 # source
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W48
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
 
 ## 观察记录
 
@@ -45,14 +45,23 @@ status: 休眠
 
 - [Eclipse Mosquitto – An open source MQTT broker](https://github.com/eclipse-mosquitto/mosquitto) — 飙升榜 · 2026-11-16
 - [All AI-generated code should be Open Source](https://jakub.jankiewicz.org/blog/ai-code-open-source/) — Hacker News 热榜 · 2026-11-16
+### 2026-W49
+
+- [OpenMono: The open-source mono font](https://openmono.com/) — 飙升榜 · 2026-12-02
+- [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) — 博客与技术媒体 · 2026-12-01
+- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver) — Hacker News 热榜 · 2026-12-01
+### 2026-W50
+
+- [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) — 飙升榜 · 2026-12-07
+- [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) — 博客与技术媒体 · 2026-12-07
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[open]]（共同出现 21 条）
+- [[open]]（共同出现 32 条）
+- [[room]]（共同出现 4 条）
+- [[rust]]（共同出现 4 条）
 - [[built]]（共同出现 3 条）
-- [[room]]（共同出现 3 条）
 - [[adobe]]（共同出现 3 条）
-- [[takes]]（共同出现 3 条）
-- [[rust]]（共同出现 3 条）
 - [[free]]（共同出现 3 条）
-- [[code]]（共同出现 2 条）
+- [[linux]]（共同出现 2 条）
+- [[nvidia]]（共同出现 2 条）

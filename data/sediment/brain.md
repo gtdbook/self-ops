@@ -6,7 +6,7 @@ first_week: 2026-W42
 last_week: 2026-W49
 weeks: 4
 hits: 28
-status: 常青
+status: 休眠
 ---
 
 # brain
