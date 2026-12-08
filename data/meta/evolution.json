@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T12:36:38.341664+08:00",
+ "updated_at": "2026-12-08T16:10:26.022343+08:00",
  "entries": [
   {
    "ts": "2026-11-05T08:24:45.610888+08:00",
@@ -714,6 +714,12 @@
    "kind": "sediment_update",
    "target": "openai、claude、open、google、code、model、nvidia、gpt",
    "detail": "追加 2026-W50 周观察记录"
+  },
+  {
+   "ts": "2026-12-08T16:10:26.022343+08:00",
+   "kind": "token_promote",
+   "target": "prefs.tokens",
+   "detail": "open(19次→+3.56)、amazon(17次→+2.67)、ergo(17次→+2.67)、35b(12次→+0.97)、a3b(12次→+0.97)、qwen4(12次→+0.97)、nsa(10次→+0.93)、cryptography(10次→+2.24)"
   }
  ]
 }
