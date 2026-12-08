@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T07:34:54.215021+08:00",
+ "generated_at": "2026-12-08T15:46:59.994474+08:00",
  "sources": {
   "resonance": {
    "title": "多源共振",
@@ -22,6 +22,93 @@
      "summary": "阿里通义千问团队今天开源发布 Qwen4-35B-A3B。参数 35B，但每次推理只激活 3B，原生多模态，支持百万上下文。 官方给的定位是“面向真实世界的生产力”——这句话放在开源公告里有点虚，但后面那些具体设计确实在说明同一件事：让它在普通硬件上跑得动。 先把参数说清楚，因为这个名字有点绕。 主模型参数量 35B，",
      "reason": null,
      "origin_source": "cn_rss"
+    }
+   ]
+  },
+  "rising": {
+   "title": "飙升榜",
+   "emoji": "📈",
+   "errors": [],
+   "items": [
+    {
+     "title": "Ask HN: Is learning a waste of time?",
+     "url": "https://news.ycombinator.com/item?id=50797973",
+     "meta": "+393 分 / 8.2 小时 · 现 ⭐ 604",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Thank You HN: Six Years of Mathematics",
+     "url": "https://news.ycombinator.com/item?id=50798828",
+     "meta": "+360 分 / 8.2 小时 · 现 ⭐ 898",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+     "meta": "+273 分 / 8.2 小时 · 现 ⭐ 563",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+     "url": "https://news.ycombinator.com/item?id=50796504",
+     "meta": "+201 分 / 8.2 小时 · 现 ⭐ 305",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+     "url": "https://cohere.com/blog/transcribe-2",
+     "meta": "+154 分 / 8.2 小时 · 现 ⭐ 343",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "They are vibecoding in the field",
+     "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+     "meta": "+145 分 / 8.2 小时 · 现 ⭐ 531",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+     "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+     "meta": "+145 分 / 8.2 小时 · 现 ⭐ 242",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Small acts of kindness matter more than you think (2023)",
+     "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+     "meta": "+100 分 / 8.2 小时 · 现 ⭐ 347",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+     "meta": "+57 分 / 8.2 小时 · 现 ⭐ 132",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+     "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+     "meta": "+57 分 / 8.2 小时 · 现 ⭐ 540",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
     }
    ]
   },
@@ -158,122 +245,122 @@
    "errors": [],
    "items": [
     {
-     "title": "[分享创造] 做了个墨刀采稿 CLI：macOS 能不用 Chrome 出图了，Windows 候选版求试跑",
-     "url": "https://www.v2ex.com/t/1262923#reply0",
-     "meta": "V2EX · 2026-12-07",
-     "summary": "平时做设计走查，要反复开分享稿、找图层、导图，再核对截图是不是同一版。我做了一个 CLI，把按画板 ID 读取结构、导出设计代码和出图放到同一个流程里。 读取和调度用 Go；像素导出复用 FusionCore 渲染器，放在独立的 Node worker 里。macOS 走离屏 OpenGL 和 ImageIO，Windows 候选版走 ANGLE D3D11（初始化失败时尝试 WARP）和 WIC",
+     "title": "[问与答] 大家现在手里的主力 Ai 是什么？",
+     "url": "https://www.v2ex.com/t/1263079#reply0",
+     "meta": "V2EX · 2026-12-08",
+     "summary": "我是 Gemini+workbuddy 反代",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] secretprobe：利用 Shannon 熵本地检测代码里的密钥, token",
-     "url": "https://www.v2ex.com/t/1262922#reply0",
-     "meta": "V2EX · 2026-12-07",
-     "summary": "为什么要做这个 现在 vibe coding 越来越多，经常在代码 review 的时候发现有密钥、token 等等被 check in 到仓库中了，想要创建一个快速、依赖少、速度快的扫描 CLI 工具，找到疑似被 check in 的密码。 想到了 Shannon 熵的原理：token 或者随机创建的密码熵值更高，但是这可能会有错判，所以加入规则检测和弱密码检测来二次发现。结果从高到低排列，每条",
+     "title": "[推广] Token 福利，留下用户名送 1 刀",
+     "url": "https://www.v2ex.com/t/1263078#reply0",
+     "meta": "V2EX · 2026-12-08",
+     "summary": "网站 https://suhub.work 🔥为什么选择速合 AI？ 原生模型体验：不降智、不掺水，拒绝模型能力阉割，输出质量有保障 国内高速通道：国内节点直连，CDN 智能加速，告别超时、卡顿、连接失败 多模型全覆盖：聚合全球主流大模型，一套接口轻松切换不同模型 💸超值计费方案 计费模式：按量付费，用多少付多少，零闲置成本 价格福利：最高享受 4.5 折优惠，大幅节省调用开支 支付方式：支付宝｜",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[程序员] 我突然发现，Gemini 的 pro，美区 App Store 订阅，前 3 个月优惠价是 5 美元，但是我绑定的 PayPal 实际上没有付钱，不知道为啥，google 是草台班子吗",
-     "url": "https://www.v2ex.com/t/1262921#reply1",
-     "meta": "V2EX · 2026-12-07",
-     "summary": "PayPal 没看到付款通知，我咋感觉首月不会是免费的吧，因为我这个 google 号也有 9 年了，算是老号了，但是没有主号老",
+     "title": "[分享创造] 轻量级跨平台文件对话框与终端路径极速跳转工具，灵感源自 Listary（ctrl+g）。",
+     "url": "https://www.v2ex.com/t/1263077#reply0",
+     "meta": "V2EX · 2026-12-08",
+     "summary": "平时大家应该都有这个痛点： 明明资源管理器（或 Total Commander）里已经打开了目标目录，但软件弹出「打开 / 保存 / 选择文件夹」窗口或者切到终端时，还得重新一层层点过去，或者手动敲一长串 cd 。 受 Listary 的快捷键跳转启发，我用纯 Rust 从零写了一个轻量级、单文件免安装、开源（ GPL-3.0 ）的替代与跨平台实现： FolderHop（文件夹快跳） 。 开源地址",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 从零写了个 iOS 86 五笔输入法「易五笔」，已上架 App Store",
-     "url": "https://www.v2ex.com/t/1262919#reply0",
-     "meta": "V2EX · 2026-12-07",
-     "summary": "市面基于 librime 的输入法已经挺多了，但我自己用下来一直觉得导词库、改 yaml、点部署太折腾，就想要一个装上直接能打的 86 五笔。后来索性没用 librime，纯 Swift 从零让 AI 写了一套五笔引擎和码表工具链，今天 1.0 刚过审。 目前定价 1 刀买断，无内购无订阅，就不发码了。除中国大陆外各区都能下，国区因为纯离线无服务器，刚提交了苹果的 ICP 免备案申请，批下来就同步",
+     "title": "[分享创造] 做了一款开源离线国际象棋复盘 Android App（内置 Stockfish 19），求 Google Play 12 人封闭测试互测",
+     "url": "https://www.v2ex.com/t/1263076#reply0",
+     "meta": "V2EX · 2026-12-08",
+     "summary": "做了一款开源（GPL-3.0）、无广告、无需登录的国际象棋复盘 Android 应用 Chess Review ： 100% 离线分析 ：内置 Stockfish 19 引擎，全程手机本地运行，不收集任何数据。 便捷导入 ：支持粘贴 PGN、打开本地 .pgn 文件、粘贴 Lichess / Chess.com 对局链接，或按用户名拉取公开对局。 互动棋盘与错题训练 ：在关键失误局面亲自试走并用本",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 做了个开源实时语音转文字本地推理，voice agent 相关",
-     "url": "https://www.v2ex.com/t/1262918#reply0",
-     "meta": "V2EX · 2026-12-07",
-     "summary": "最近在做 voice agent，第一个需求就是实时把语音转成文字，whisper 各种相关的运行时特别多，但 whisper 是批处理不是流处理，用 cuda 写了一个 nemotron-3.5-asr-streaming-0.6b 的运行时 https://github.com/voxbel/VoxASR 想问几个问题 各位觉得哪些 asr 模型比较好用 做 voice agent 最大的问题",
+     "title": "[生活] night-ear：监听磨牙的 app，现在加入评注和模型训练了",
+     "url": "https://www.v2ex.com/t/1263075#reply0",
+     "meta": "V2EX · 2026-12-08",
+     "summary": "前两天给老婆做的监听磨牙的 app，用起来挺不错，也有一部分网友 star 了我的项目。真是没想到，随手插柳，成了程序员生涯第一个开源项目。（大佬勿喷，我是菜鸟） 目前发现 app 根据规则判定的结果，大部分不准确，于是想到通过训练模型，参与判定。然后又用 ai 撸了个标注平台，把最近几百段音频进行了人工标注，并且得到了初版的模型，识别率提升了不少，但依然有优化空间。 现在自娱自乐做个工具也挺有意",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 用 Antigravity + Cloudflare 让 AI 上线了一个纯本地邮箱提取工具",
-     "url": "https://www.v2ex.com/t/1262917#reply0",
-     "meta": "V2EX · 2026-12-07",
-     "summary": "上周顺手用 Antigravity 搭了个极简小工具站，直接通过 Cloudflare Workers 部署上线： https://textemailextractor.com 功能很单纯：把杂乱的纯文本或文本文件粘/拖进去，100% 浏览器本地提取邮箱地址（支持去重、按域名过滤和导出），不经过任何后端服务器，解决偶尔要从日志或导出文本里扒邮箱又不想上传隐私数据的痛点。 工具本身不复杂，这次主要也",
+     "title": "[分享创造] 喜欢用 cli / tui 的兄弟们，分享一个开源免费好用的 TUI Agent 会话管理器，终端工具的极速启动和低资源占用是桌面应用无法比拟的",
+     "url": "https://www.v2ex.com/t/1263073#reply0",
+     "meta": "V2EX · 2026-12-08",
+     "summary": "打磨了大半年，Rust 搞出来的性能飞快，喜欢用 tui 工具的可以体验一下下 https://github.com/corral-dev/corral-tui",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[推广] [极搜] 已正式关停！ TG 找群、找频道、查资料平替入口合集 ，建议收藏这 4 个 !",
-     "url": "https://www.v2ex.com/t/1262916#reply0",
-     "meta": "V2EX · 2026-12-07",
-     "summary": "以前常用的中文搜索老大「极搜」已经宣布关闭业务并进入清算阶段，没了搜索机器人电报基本等于半残。平时撸毛、找跨境金融群组和各类资源的，建议立刻把下面这三个主流替代引擎收藏备用 👇 一、四大搜索引擎推荐 1️⃣ 快搜（响应快、资源覆盖全、约 500 万月活用户） 索引更新快，能够挖掘不少冷门频道和优质资源。 👉 https://t.me/kuai?start=a_2TYXHZ6 2️⃣ SOSO 搜搜",
+     "title": "[OpenAI] OpenAI 现在 Pro 20x 周额度就只有 900 多刀了？",
+     "url": "https://www.v2ex.com/t/1263072#reply1",
+     "meta": "V2EX · 2026-12-08",
+     "summary": "pro100 $427 pro200 $952 pro500 $2,126 我看的 codex 雷达站的周额度预估，这比之前缩水太多了，曾经 pro200 到有$3000 多额度，后面掉到 2000，再掉到 1000 多，现在掉到 1000 以内了",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[问与答] 开发瓶颈? 求 Claude 解决方案",
-     "url": "https://www.v2ex.com/t/1262915#reply5",
-     "meta": "V2EX · 2026-12-07",
-     "summary": "RT, 目前的主力开发机是 m5 pro + 48GB +2TB 的配置, 我大概有 3 个 Claude account, 一个 Personal Ultra, 两个 Team 的, 我现在面临以下瓶颈: 本地开发内存经常不够用, RAM 和 SWAP 全满是日常了, 多个 worktree 多个 Claude 账号用不完 我想知道大家有没有什么好的解决方案, 比如在多个 Claude 账号之间",
+     "title": "[求职] [求职贴] 寻找新的工作机会，5 年+开发经验，在 AI 的加持下我感觉很强大",
+     "url": "https://www.v2ex.com/t/1263071#reply0",
+     "meta": "V2EX · 2026-12-08",
+     "summary": "[求职帖] 5 年+开发经验，寻找新的机会，AI 应用 / Agent / 全栈开发 基本信息 工作经验： 5 年+，2021 年开始从事软件开发 坐标： 杭州，支持远程办公（Remote） 求职方向： AI 应用开发、Agent 工程、全栈开发 GitHub： https://github.com/lengsukq 个人优势 具备海内外商业项目研发及交付经验，能够负责从客户需求沟通、架构设计、全",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[推广] 阿里的 HappyWan 上线了，做了个在线生成站，想听听大家对这个模型的想法",
-     "url": "https://www.v2ex.com/t/1262913#reply0",
-     "meta": "V2EX · 2026-12-07",
-     "summary": "阿里这周在百炼上发布了视频模型 HappyWan。官方的说法是「全球首个一次直出 45 秒的视频模型」，我已经接了官方模型，做了个可以直接在网页上用的站： https://happy-wan.tv/ 先说明：这是我个人做的第三方站，和阿里没有关系。 我觉得这次还挺有意思的几个点： 1、一次最长 45 秒，1080p，一镜到底，不用拼 2、声音和画面一起出，台词能说中英日韩等几十种语言 3、据说一次",
+     "title": "[人工智能] 好奇为什么一直没有国产 AI 模型参与数学和密码学的研究的新闻,哪怕复现 oai 或 ant 的成果?",
+     "url": "https://www.v2ex.com/t/1263070#reply1",
+     "meta": "V2EX · 2026-12-08",
+     "summary": "至少密码学还是很有经济价值的吧? 国产 AI 又不受美国法律管制, 为什么不发力这一已经确定存在漏洞的领域.",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] Bone 2D Cloud —— 网页版 2D 骨骼动画编辑器（Spine 替代，MIT 开源）",
-     "url": "https://www.v2ex.com/t/1262912#reply1",
-     "meta": "V2EX · 2026-12-07",
-     "summary": "基于开源 Bone 2D 做了个云端版，浏览器打开就能做骨骼动画，不用装软件，不登录也能体验。 功能： 骨骼绑定、权重网格、IK 与物理、洋葱皮 导出 Spine 4.3 / GIF / 视频 / 雪碧图 注册后云端自动保存、版本历史、分享链接团队审阅 中英双语，内置课程 + 模板商店 Pro ¥99/年（无限项目 + AI 改动画 + 微信小游戏接入包），免费版 3 个项目全功能 链接： 在线体",
+     "title": "[人工智能] Antigravity 里有 Claude 模型，那和直接用 Claude 啥区别",
+     "url": "https://www.v2ex.com/t/1263068#reply5",
+     "meta": "V2EX · 2026-12-08",
+     "summary": "求解",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[宽带症候群] 上海电信精品网不同网段效果区别",
-     "url": "https://www.v2ex.com/t/1262910#reply2",
-     "meta": "V2EX · 2026-12-07",
-     "summary": "都是精品网，58.32 和 218 以及 58.41 网段效果区别很大？ 电信为啥不愿意固定在 58.32 网段？",
+     "title": "[分享创造] Claude Code 里做好的文档、PPT，换个账号或换到 Codex 还能接着改：做了个跨 Agent 的作品插件（免费）",
+     "url": "https://www.v2ex.com/t/1263067#reply0",
+     "meta": "V2EX · 2026-12-08",
+     "summary": "不知道大家有没有遇到过： 花了两个小时，在 Claude Code 里把文档、网页、设计都做好了，正准备改最后一点，额度用完了。换个账号继续，打开却提示没有权限。明明是自己做的东西，换个账号，自己成了外人。 想用 Codex、Pi 接着改？它们根本打不开那份东西。只能复制内容、搬文件，把需求重新讲一遍，再把刚调好的排版重新折腾一遍。只是想接着干活，结果先花半天搬家。 所以做了这个插件：Agent ",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 做了个开源求职工具千里策，简历放本机，想请大家帮忙挑远程岗位筛选里的漏洞",
-     "url": "https://www.v2ex.com/t/1262909#reply0",
-     "meta": "V2EX · 2026-12-07",
-     "summary": "同样写着 Remote，下面三份后端岗位，人在深圳会投哪份？ 每天和美西重叠四小时。 只在美国境内远程办公。 接受全球独立承包人，但入职前三个月必须到办公室。 我会跳过第二份。第一份得先问能在哪些地区签约，第三份要看入职地点和差旅安排。只搜 remote，三份都可能排在前面。 我是千里策（ApplyMentor）的维护者。想把这些没问清的问题留在职位旁边，等收到回复，再决定要不要花一晚上改简历或做",
+     "title": "[分享创造] [iBook 书籍制作器] 3.0.4 更新：AZW3 导出上线，Android 版已发布，iOS 版在 App Store 叫「EPUB 制作」",
+     "url": "https://www.v2ex.com/t/1263066#reply0",
+     "meta": "V2EX · 2026-12-08",
+     "summary": "各位好，我是开发者本人。iBook 书籍制作器是一个把 TXT / Word / PDF / 扫描件整理成带目录 EPUB / MOBI 的本地工具，纯离线、无广告，Windows 版完全免费。今天发 3.0.4，顺便同步一下各端进度。 3.0.4 主要更新（Windows） 新增 Kindle AZW3（KF8）导出 。被问得最多的「MOBI 在 Kindle 上行距调不动」，根源是传统 MOB",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 实现 iOS 隔空投送文件到 Windows--使用 ESP32-C5",
-     "url": "https://www.v2ex.com/t/1262907#reply0",
-     "meta": "V2EX · 2026-12-07",
-     "summary": "多亏了 AI, 才能这么快速的实现, 目前实测速度到达了 800KiB/s, 最初 6.2Astra 的实现只有 200 多, 借助 Neon 优化到了目前的速度。 其实 ESP32-S3 也是可以的, 只不过因为 S3 没有 5G 频段, 速度只有几十 KiB, 所以直接放弃了。 与 LocalSend 方案相比的优点: 手机端无需安装第三方软件、手机和电脑无需连接相同的 WIFI 与网卡方案相",
+     "title": "[程序员] 感觉最近微信输入法增强了啊",
+     "url": "https://www.v2ex.com/t/1263065#reply4",
+     "meta": "V2EX · 2026-12-08",
+     "summary": "我用微信输入法的语音输入的时候，他会自动给我格式化，整理成 有条理的 问题是什么，原因有以下几种 1.xxx 2.xxx 3.xxx 我个人说话确实比较喜欢这样方式，但是以前都是一大段，让人看不明白，现在这样我很惊喜。 总体来说挺有意思的。",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "日本考虑上调高度专门职在留资格的年收入要求",
-     "url": "https://www.solidot.org/story?sid=86105",
-     "meta": "Solidot · 2026-12-07",
-     "summary": "日本考虑提高面向拥有专业知识和技能的外国人发放的“高度专门职”在留资格的门槛。“高度专门职”分为学术、技术、经营三类。各自又有“1 号”、以及“1 号”资格持有者在日本居留一定时期后转为无居留期限的“2 号”。目前学术类没有年收入要求，技术类和经营类的 1 号和 2 号均要求最低年收入达到 300 万日元。入管厅正在讨论把学术类和技术类的 1 号上调至 400 万日元、2号上调至 700 万日元，",
+     "title": "[酷工作] 实在找不到工作了，来这里看看，青岛地区",
+     "url": "https://www.v2ex.com/t/1263064#reply2",
+     "meta": "V2EX · 2026-12-08",
+     "summary": "之前一直在青岛一家私立医院做人力资源管理工作，也算是做到了人力管理岗位。原本以为这份工作可以一直干下去，没想到后来被裁员了。 这一晃，两年过去了。 这两年也没少找工作，投过简历，也面试过不少公司。到了这个年纪，再找人力资源总监这样的岗位，确实越来越难。很多时候不是能力不行，而是企业更愿意选择年轻、成本更低的人。 说实话，现在已经不太敢挑工作了。 之前一直自己缴纳社保和医保，现在连这笔钱都开始有压力",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "巨细胞病毒感染后会终生留在大脑",
-     "url": "https://www.solidot.org/story?sid=86104",
-     "meta": "Solidot · 2026-12-07",
-     "summary": "一旦感染巨细胞病毒，它会终生留在大脑且产生影响。根据发表在《Nature Neuroscience》期刊上的一项针对小鼠的研究，即使巨细胞病毒处于休眠状态且未表现出任何外在症状，其存在也可能导致神经损伤。在美国， 50%-80% 的成年人都携带该病毒。在新生儿和弱免疫系统人群中，巨细胞病毒可能引发危险炎症。在最新针对的小鼠的研究中，研究人员发现，即使巨细胞病毒在大脑中处于休眠状态，它也可能持续激活",
+     "title": "[Claude] 如果组建了苹果美区的家庭组的话，成员是不是可以利用余额支付",
+     "url": "https://www.v2ex.com/t/1263063#reply2",
+     "meta": "V2EX · 2026-12-08",
+     "summary": "",
      "reason": null,
      "origin_source": "cn_rss"
     }
@@ -287,7 +374,7 @@
     {
      "title": "wrong-nebula/sculta",
      "url": "https://github.com/wrong-nebula/sculta",
-     "meta": "⭐ 12674 · Rust",
+     "meta": "⭐ 13167 · Rust",
      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
      "reason": null,
      "origin_source": "github_search"
@@ -295,7 +382,7 @@
     {
      "title": "larpcity/larp",
      "url": "https://github.com/larpcity/larp",
-     "meta": "⭐ 9199 · HLSL",
+     "meta": "⭐ 10045 · HLSL",
      "summary": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
      "reason": null,
      "origin_source": "github_search"
@@ -303,7 +390,7 @@
     {
      "title": "mxhm11cr/WSM",
      "url": "https://github.com/mxhm11cr/WSM",
-     "meta": "⭐ 5048 · C++",
+     "meta": "⭐ 5266 · C++",
      "summary": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
      "reason": null,
      "origin_source": "github_search"
@@ -319,15 +406,23 @@
     {
      "title": "HKUDS/Game-Anything",
      "url": "https://github.com/HKUDS/Game-Anything",
-     "meta": "⭐ 2321 · JavaScript",
+     "meta": "⭐ 2939 · JavaScript",
      "summary": "Game-Anything: Play Games. Learn Anything",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "MiniMax-AI/MFlashKV",
+     "url": "https://github.com/MiniMax-AI/MFlashKV",
+     "meta": "⭐ 1963 · C++",
+     "summary": "",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "luka0x12/Lyra",
      "url": "https://github.com/luka0x12/Lyra",
-     "meta": "⭐ 1812 · Python",
+     "meta": "⭐ 1843 · Python",
      "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
      "reason": null,
      "origin_source": "github_search"
@@ -335,16 +430,16 @@
     {
      "title": "xikhar/pixelcore",
      "url": "https://github.com/xikhar/pixelcore",
-     "meta": "⭐ 1449 · JavaScript",
+     "meta": "⭐ 1644 · JavaScript",
      "summary": "An Agent Skill for making pixel art games and animations",
      "reason": null,
      "origin_source": "github_search"
     },
     {
-     "title": "MiniMax-AI/MFlashKV",
-     "url": "https://github.com/MiniMax-AI/MFlashKV",
-     "meta": "⭐ 1440 · C++",
-     "summary": "",
+     "title": "google-deepmind/formal-papers",
+     "url": "https://github.com/google-deepmind/formal-papers",
+     "meta": "⭐ 1328 · Lean",
+     "summary": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
      "reason": null,
      "origin_source": "github_search"
     },
@@ -353,14 +448,6 @@
      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
      "meta": "⭐ 1351 · HTML",
      "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "google-deepmind/formal-papers",
-     "url": "https://github.com/google-deepmind/formal-papers",
-     "meta": "⭐ 1270 · Lean",
-     "summary": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
      "reason": null,
      "origin_source": "github_search"
     },
@@ -375,7 +462,7 @@
     {
      "title": "MiniMax-AI/MiniMax-M4",
      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-     "meta": "⭐ 1181",
+     "meta": "⭐ 1203",
      "summary": "",
      "reason": null,
      "origin_source": "github_search"
@@ -383,7 +470,7 @@
     {
      "title": "RX-003/g1-multiline-research",
      "url": "https://github.com/RX-003/g1-multiline-research",
-     "meta": "⭐ 1085 · Python",
+     "meta": "⭐ 1129 · Python",
      "summary": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
      "reason": null,
      "origin_source": "github_search"
@@ -391,16 +478,16 @@
     {
      "title": "atomsprout/vphone-windows",
      "url": "https://github.com/atomsprout/vphone-windows",
-     "meta": "⭐ 903 · PowerShell",
+     "meta": "⭐ 1106 · PowerShell",
      "summary": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
      "reason": null,
      "origin_source": "github_search"
     },
     {
-     "title": "DimitriFourny/vibeOS",
-     "url": "https://github.com/DimitriFourny/vibeOS",
-     "meta": "⭐ 862 · Rust",
-     "summary": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+     "title": "datawhalechina/how-agentic",
+     "url": "https://github.com/datawhalechina/how-agentic",
+     "meta": "⭐ 1011 · Python",
+     "summary": "📚 《从零开始设计智能体》",
      "reason": null,
      "origin_source": "github_search"
     }
@@ -414,15 +501,23 @@
     {
      "title": "Thank You HN: Six Years of Mathematics",
      "url": "https://news.ycombinator.com/item?id=50798828",
-     "meta": "⭐ 538 · 💬 72",
+     "meta": "⭐ 898 · 💬 101",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "Critical Vulnerability Chain in TeamViewer Clients",
-     "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-     "meta": "⭐ 513 · 💬 138",
+     "title": "Ask HN: Is learning a waste of time?",
+     "url": "https://news.ycombinator.com/item?id=50797973",
+     "meta": "⭐ 604 · 💬 522",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+     "meta": "⭐ 563 · 💬 133",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -430,7 +525,31 @@
     {
      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-     "meta": "⭐ 483 · 💬 165",
+     "meta": "⭐ 540 · 💬 176",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Critical Vulnerability Chain in TeamViewer Clients",
+     "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+     "meta": "⭐ 547 · 💬 148",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "They are vibecoding in the field",
+     "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+     "meta": "⭐ 531 · 💬 294",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+     "url": "https://cohere.com/blog/transcribe-2",
+     "meta": "⭐ 343 · 💬 103",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -444,9 +563,25 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "They are vibecoding in the field",
-     "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-     "meta": "⭐ 386 · 💬 244",
+     "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+     "url": "https://news.ycombinator.com/item?id=50796504",
+     "meta": "⭐ 305 · 💬 272",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Small acts of kindness matter more than you think (2023)",
+     "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+     "meta": "⭐ 347 · 💬 208",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+     "url": "https://defyallchallenges.com/",
+     "meta": "⭐ 309 · 💬 69",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -460,17 +595,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-     "url": "https://cohere.com/blog/transcribe-2",
-     "meta": "⭐ 189 · 💬 68",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-     "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-     "meta": "⭐ 290 · 💬 53",
+     "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+     "meta": "⭐ 132 · 💬 63",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -484,49 +611,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Lawmakers Probe Data Security at ID Verification Firms",
-     "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-     "meta": "⭐ 162 · 💬 58",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-     "meta": "⭐ 75 · 💬 30",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Small acts of kindness matter more than you think (2023)",
-     "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-     "meta": "⭐ 247 · 💬 155",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Ask HN: Is Learning a Waste of Time?",
-     "url": "https://news.ycombinator.com/item?id=50797973",
-     "meta": "⭐ 211 · 💬 219",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "GitHub needs collective moderation primitives",
-     "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-     "meta": "⭐ 167 · 💬 86",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-     "url": "https://news.ycombinator.com/item?id=50796504",
-     "meta": "⭐ 104 · 💬 89",
+     "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+     "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+     "meta": "⭐ 242 · 💬 76",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"

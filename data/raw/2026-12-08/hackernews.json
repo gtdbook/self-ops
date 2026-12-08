@@ -1,7 +1,7 @@
 {
  "source": "hackernews",
- "updated_at": "2026-12-08T07:34:44.877380+08:00",
- "count": 25,
+ "updated_at": "2026-12-08T15:46:50.223320+08:00",
+ "count": 38,
  "items": [
   {
    "id": "hn-50728495",
@@ -37,17 +37,37 @@
   },
   {
    "id": "hn-50762214",
-   "title": "Dehydrated 'water bears' may be able to survive a millennium on Mars",
+   "title": "Dehydrated tardigrades may be able to survive a millennium on Mars",
    "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
    "hn_url": "https://news.ycombinator.com/item?id=50762214",
-   "score": 30,
-   "comments": 6,
+   "score": 86,
+   "comments": 28,
    "author": "gmays",
    "time_iso": "2026-12-04T15:33:24+00:00",
    "history": [
     {
      "t": "2026-12-08T07:34:44.877380+08:00",
      "score": 30
+    },
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 86
+    }
+   ]
+  },
+  {
+   "id": "hn-50771767",
+   "title": "What kind of facilities does the Internet Archive have and how is it operated?",
+   "url": "https://gigazine.net/gsc_news/en/20260119-web-inside-internet-archives/",
+   "hn_url": "https://news.ycombinator.com/item?id=50771767",
+   "score": 11,
+   "comments": 2,
+   "author": "FrankyHollywood",
+   "time_iso": "2026-12-05T09:26:13+00:00",
+   "history": [
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 11
     }
    ]
   },
@@ -68,18 +88,54 @@
    ]
   },
   {
+   "id": "hn-50776954",
+   "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+   "url": "https://est900.com/writeup",
+   "hn_url": "https://news.ycombinator.com/item?id=50776954",
+   "score": 22,
+   "comments": 1,
+   "author": "titusblair",
+   "time_iso": "2026-12-05T19:27:44+00:00",
+   "history": [
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 22
+    }
+   ]
+  },
+  {
    "id": "hn-50779738",
    "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
    "hn_url": "https://news.ycombinator.com/item?id=50779738",
-   "score": 75,
-   "comments": 30,
+   "score": 132,
+   "comments": 63,
    "author": "luu",
    "time_iso": "2026-12-06T00:55:53+00:00",
    "history": [
     {
      "t": "2026-12-08T07:34:44.877380+08:00",
      "score": 75
+    },
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 132
+    }
+   ]
+  },
+  {
+   "id": "hn-50780079",
+   "title": "First footage of an anglerfish sucking prey into its toothed maw",
+   "url": "https://www.cbc.ca/lite/story/9.7447059",
+   "hn_url": "https://news.ycombinator.com/item?id=50780079",
+   "score": 86,
+   "comments": 22,
+   "author": "colinprince",
+   "time_iso": "2026-12-06T01:50:05+00:00",
+   "history": [
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 86
     }
    ]
   },
@@ -120,14 +176,18 @@
    "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
    "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
    "hn_url": "https://news.ycombinator.com/item?id=50793627",
-   "score": 483,
-   "comments": 165,
+   "score": 540,
+   "comments": 176,
    "author": "quintussss",
    "time_iso": "2026-12-07T10:46:20+00:00",
    "history": [
     {
      "t": "2026-12-08T07:34:44.877380+08:00",
      "score": 483
+    },
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 540
     }
    ]
   },
@@ -136,14 +196,18 @@
    "title": "Critical Vulnerability Chain in TeamViewer Clients",
    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
    "hn_url": "https://news.ycombinator.com/item?id=50793983",
-   "score": 513,
-   "comments": 138,
+   "score": 547,
+   "comments": 148,
    "author": "gaybees",
    "time_iso": "2026-12-07T11:35:17+00:00",
    "history": [
     {
      "t": "2026-12-08T07:34:44.877380+08:00",
      "score": 513
+    },
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 547
     }
    ]
   },
@@ -200,14 +264,18 @@
    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
    "url": "https://news.ycombinator.com/item?id=50796504",
    "hn_url": "https://news.ycombinator.com/item?id=50796504",
-   "score": 104,
-   "comments": 89,
+   "score": 305,
+   "comments": 272,
    "author": "nonethewiser",
    "time_iso": "2026-12-07T15:39:06+00:00",
    "history": [
     {
      "t": "2026-12-08T07:34:44.877380+08:00",
      "score": 104
+    },
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 305
     }
    ]
   },
@@ -232,14 +300,18 @@
    "title": "Small acts of kindness matter more than you think (2023)",
    "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
    "hn_url": "https://news.ycombinator.com/item?id=50797321",
-   "score": 247,
-   "comments": 155,
+   "score": 347,
+   "comments": 208,
    "author": "NaOH",
    "time_iso": "2026-12-07T16:44:34+00:00",
    "history": [
     {
      "t": "2026-12-08T07:34:44.877380+08:00",
      "score": 247
+    },
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 347
     }
    ]
   },
@@ -264,14 +336,18 @@
    "title": "They are vibecoding in the field",
    "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
    "hn_url": "https://news.ycombinator.com/item?id=50797510",
-   "score": 386,
-   "comments": 244,
+   "score": 531,
+   "comments": 294,
    "author": "nathanfig",
    "time_iso": "2026-12-07T17:00:54+00:00",
    "history": [
     {
      "t": "2026-12-08T07:34:44.877380+08:00",
      "score": 386
+    },
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 531
     }
    ]
   },
@@ -293,17 +369,21 @@
   },
   {
    "id": "hn-50797973",
-   "title": "Ask HN: Is Learning a Waste of Time?",
+   "title": "Ask HN: Is learning a waste of time?",
    "url": "https://news.ycombinator.com/item?id=50797973",
    "hn_url": "https://news.ycombinator.com/item?id=50797973",
-   "score": 211,
-   "comments": 219,
+   "score": 604,
+   "comments": 522,
    "author": "dylanhouli",
    "time_iso": "2026-12-07T17:37:36+00:00",
    "history": [
     {
      "t": "2026-12-08T07:34:44.877380+08:00",
      "score": 211
+    },
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 604
     }
    ]
   },
@@ -312,14 +392,18 @@
    "title": "Thank You HN: Six Years of Mathematics",
    "url": "https://news.ycombinator.com/item?id=50798828",
    "hn_url": "https://news.ycombinator.com/item?id=50798828",
-   "score": 538,
-   "comments": 72,
+   "score": 898,
+   "comments": 101,
    "author": "susam",
    "time_iso": "2026-12-07T18:46:09+00:00",
    "history": [
     {
      "t": "2026-12-08T07:34:44.877380+08:00",
      "score": 538
+    },
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 898
     }
    ]
   },
@@ -336,6 +420,22 @@
     {
      "t": "2026-12-08T07:34:44.877380+08:00",
      "score": 55
+    }
+   ]
+  },
+  {
+   "id": "hn-50799160",
+   "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+   "url": "https://defyallchallenges.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50799160",
+   "score": 309,
+   "comments": 69,
+   "author": "blnkhz",
+   "time_iso": "2026-12-07T19:11:24+00:00",
+   "history": [
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 309
     }
    ]
   },
@@ -360,14 +460,18 @@
    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
    "url": "https://cohere.com/blog/transcribe-2",
    "hn_url": "https://news.ycombinator.com/item?id=50799662",
-   "score": 189,
-   "comments": 68,
+   "score": 343,
+   "comments": 103,
    "author": "handfuloflight",
    "time_iso": "2026-12-07T19:49:54+00:00",
    "history": [
     {
      "t": "2026-12-08T07:34:44.877380+08:00",
      "score": 189
+    },
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 343
     }
    ]
   },
@@ -376,30 +480,182 @@
    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
    "hn_url": "https://news.ycombinator.com/item?id=50800677",
-   "score": 290,
-   "comments": 53,
+   "score": 563,
+   "comments": 133,
    "author": "acossta",
    "time_iso": "2026-12-07T21:06:26+00:00",
    "history": [
     {
      "t": "2026-12-08T07:34:44.877380+08:00",
      "score": 290
+    },
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 563
     }
    ]
   },
   {
    "id": "hn-50800830",
-   "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+   "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
    "hn_url": "https://news.ycombinator.com/item?id=50800830",
-   "score": 97,
-   "comments": 17,
+   "score": 242,
+   "comments": 76,
    "author": "talboren",
    "time_iso": "2026-12-07T21:20:41+00:00",
    "history": [
     {
      "t": "2026-12-08T07:34:44.877380+08:00",
      "score": 97
+    },
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 242
+    }
+   ]
+  },
+  {
+   "id": "hn-50802312",
+   "title": "Let's Make a Theremin",
+   "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
+   "hn_url": "https://news.ycombinator.com/item?id=50802312",
+   "score": 36,
+   "comments": 9,
+   "author": "surprisetalk",
+   "time_iso": "2026-12-07T23:45:13+00:00",
+   "history": [
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 36
+    }
+   ]
+  },
+  {
+   "id": "hn-50802361",
+   "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+   "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+   "hn_url": "https://news.ycombinator.com/item?id=50802361",
+   "score": 26,
+   "comments": 20,
+   "author": "comeagain",
+   "time_iso": "2026-12-07T23:50:44+00:00",
+   "history": [
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 26
+    }
+   ]
+  },
+  {
+   "id": "hn-50802424",
+   "title": "Beyond the Theorem Economy",
+   "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+   "hn_url": "https://news.ycombinator.com/item?id=50802424",
+   "score": 85,
+   "comments": 24,
+   "author": "jlev1",
+   "time_iso": "2026-12-07T23:56:19+00:00",
+   "history": [
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 85
+    }
+   ]
+  },
+  {
+   "id": "hn-50802686",
+   "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+   "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+   "hn_url": "https://news.ycombinator.com/item?id=50802686",
+   "score": 69,
+   "comments": 25,
+   "author": "FrickHazard",
+   "time_iso": "2026-12-08T00:30:19+00:00",
+   "history": [
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 69
+    }
+   ]
+  },
+  {
+   "id": "hn-50803168",
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "url": "https://mrbruh.com/zoom/",
+   "hn_url": "https://news.ycombinator.com/item?id=50803168",
+   "score": 160,
+   "comments": 22,
+   "author": "mtlynch",
+   "time_iso": "2026-12-08T01:32:55+00:00",
+   "history": [
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 160
+    }
+   ]
+  },
+  {
+   "id": "hn-50803268",
+   "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+   "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+   "hn_url": "https://news.ycombinator.com/item?id=50803268",
+   "score": 223,
+   "comments": 103,
+   "author": "wglb",
+   "time_iso": "2026-12-08T01:43:08+00:00",
+   "history": [
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 223
+    }
+   ]
+  },
+  {
+   "id": "hn-50803342",
+   "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+   "url": "https://postbirdapp.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50803342",
+   "score": 52,
+   "comments": 14,
+   "author": "pavelevst",
+   "time_iso": "2026-12-08T01:55:52+00:00",
+   "history": [
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 52
+    }
+   ]
+  },
+  {
+   "id": "hn-50803387",
+   "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+   "url": "https://zhoujingyu.com/nedo/",
+   "hn_url": "https://news.ycombinator.com/item?id=50803387",
+   "score": 93,
+   "comments": 11,
+   "author": "lnyan",
+   "time_iso": "2026-12-08T02:03:23+00:00",
+   "history": [
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 93
+    }
+   ]
+  },
+  {
+   "id": "hn-50805124",
+   "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+   "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+   "hn_url": "https://news.ycombinator.com/item?id=50805124",
+   "score": 1,
+   "comments": 0,
+   "author": "mbornstein",
+   "time_iso": "2026-12-08T07:00:38+00:00",
+   "history": [
+    {
+     "t": "2026-12-08T15:46:50.223320+08:00",
+     "score": 1
     }
    ]
   }
