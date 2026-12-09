@@ -1,7 +1,7 @@
 {
  "source": "hackernews",
- "updated_at": "2026-12-09T05:44:09.712763+08:00",
- "count": 25,
+ "updated_at": "2026-12-09T14:25:13.177172+08:00",
+ "count": 34,
  "items": [
   {
    "id": "hn-50729254",
@@ -24,14 +24,34 @@
    "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
    "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
    "hn_url": "https://news.ycombinator.com/item?id=50745221",
-   "score": 60,
-   "comments": 13,
+   "score": 141,
+   "comments": 20,
    "author": "saurabh",
    "time_iso": "2026-12-03T13:21:09+00:00",
    "history": [
     {
      "t": "2026-12-09T05:44:09.712763+08:00",
      "score": 60
+    },
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 141
+    }
+   ]
+  },
+  {
+   "id": "hn-50771154",
+   "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+   "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+   "hn_url": "https://news.ycombinator.com/item?id=50771154",
+   "score": 78,
+   "comments": 12,
+   "author": "tech234a",
+   "time_iso": "2026-12-05T07:26:42+00:00",
+   "history": [
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 78
     }
    ]
   },
@@ -40,14 +60,66 @@
    "title": "Why did big pharmaceutical companies abandon antibiotics?",
    "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
    "hn_url": "https://news.ycombinator.com/item?id=50773150",
-   "score": 30,
-   "comments": 10,
+   "score": 143,
+   "comments": 105,
    "author": "Brajeshwar",
    "time_iso": "2026-12-05T13:10:58+00:00",
    "history": [
     {
      "t": "2026-12-09T05:44:09.712763+08:00",
      "score": 30
+    },
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 143
+    }
+   ]
+  },
+  {
+   "id": "hn-50778583",
+   "title": "Windows Subsystem for macOS",
+   "url": "https://github.com/mxhm11cr/WSM",
+   "hn_url": "https://news.ycombinator.com/item?id=50778583",
+   "score": 34,
+   "comments": 11,
+   "author": "greenchair",
+   "time_iso": "2026-12-05T22:28:39+00:00",
+   "history": [
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 34
+    }
+   ]
+  },
+  {
+   "id": "hn-50780499",
+   "title": "The Impossible Dance: Proving Saari's four-body conjecture after 56 years",
+   "url": "https://saariproject.web.illinois.edu/",
+   "hn_url": "https://news.ycombinator.com/item?id=50780499",
+   "score": 41,
+   "comments": 4,
+   "author": "ayanmitra",
+   "time_iso": "2026-12-06T03:08:48+00:00",
+   "history": [
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 41
+    }
+   ]
+  },
+  {
+   "id": "hn-50782476",
+   "title": "Lapis Lazuli Found in Japan for First Time in Niigata",
+   "url": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/",
+   "hn_url": "https://news.ycombinator.com/item?id=50782476",
+   "score": 43,
+   "comments": 4,
+   "author": "bryanrasmussen",
+   "time_iso": "2026-12-06T09:43:25+00:00",
+   "history": [
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 43
     }
    ]
   },
@@ -56,14 +128,18 @@
    "title": "The War Thunder Forum Closure",
    "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
    "hn_url": "https://news.ycombinator.com/item?id=50800730",
-   "score": 100,
-   "comments": 203,
+   "score": 149,
+   "comments": 245,
    "author": "Doubleguitars",
    "time_iso": "2026-12-07T21:11:10+00:00",
    "history": [
     {
      "t": "2026-12-09T05:44:09.712763+08:00",
      "score": 100
+    },
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 149
     }
    ]
   },
@@ -88,14 +164,18 @@
    "title": "The New Autodidacts",
    "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
    "hn_url": "https://news.ycombinator.com/item?id=50804628",
-   "score": 38,
-   "comments": 14,
+   "score": 157,
+   "comments": 64,
    "author": "samclemens",
    "time_iso": "2026-12-08T05:33:10+00:00",
    "history": [
     {
      "t": "2026-12-09T05:44:09.712763+08:00",
      "score": 38
+    },
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 157
     }
    ]
   },
@@ -120,14 +200,18 @@
    "title": "Local LLM development is here?",
    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
    "hn_url": "https://news.ycombinator.com/item?id=50806994",
-   "score": 156,
-   "comments": 191,
+   "score": 325,
+   "comments": 309,
    "author": "mpweiher",
    "time_iso": "2026-12-08T11:43:29+00:00",
    "history": [
     {
      "t": "2026-12-09T05:44:09.712763+08:00",
      "score": 156
+    },
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 325
     }
    ]
   },
@@ -152,14 +236,18 @@
    "title": "Security Update Regarding HashiCorp CI Systems",
    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
    "hn_url": "https://news.ycombinator.com/item?id=50807594",
-   "score": 725,
-   "comments": 316,
+   "score": 772,
+   "comments": 331,
    "author": "Arqu",
    "time_iso": "2026-12-08T12:57:15+00:00",
    "history": [
     {
      "t": "2026-12-09T05:44:09.712763+08:00",
      "score": 725
+    },
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 772
     }
    ]
   },
@@ -184,14 +272,18 @@
    "title": "Ask HN: I'm burned out",
    "url": "https://news.ycombinator.com/item?id=50808749",
    "hn_url": "https://news.ycombinator.com/item?id=50808749",
-   "score": 458,
-   "comments": 256,
+   "score": 786,
+   "comments": 435,
    "author": "allanmacgregor",
    "time_iso": "2026-12-08T14:25:02+00:00",
    "history": [
     {
      "t": "2026-12-09T05:44:09.712763+08:00",
      "score": 458
+    },
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 786
     }
    ]
   },
@@ -200,14 +292,18 @@
    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
    "hn_url": "https://news.ycombinator.com/item?id=50809071",
-   "score": 518,
-   "comments": 384,
+   "score": 792,
+   "comments": 541,
    "author": "encyclopedism",
    "time_iso": "2026-12-08T14:48:53+00:00",
    "history": [
     {
      "t": "2026-12-09T05:44:09.712763+08:00",
      "score": 518
+    },
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 792
     }
    ]
   },
@@ -232,14 +328,18 @@
    "title": "Life has seven secrets but I can only remember one at a time",
    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
    "hn_url": "https://news.ycombinator.com/item?id=50810573",
-   "score": 125,
-   "comments": 30,
+   "score": 244,
+   "comments": 90,
    "author": "rafaelc",
    "time_iso": "2026-12-08T16:36:12+00:00",
    "history": [
     {
      "t": "2026-12-09T05:44:09.712763+08:00",
      "score": 125
+    },
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 244
     }
    ]
   },
@@ -248,14 +348,18 @@
    "title": "The EU is sneaking Chat Control through the backdoor",
    "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
    "hn_url": "https://news.ycombinator.com/item?id=50810882",
-   "score": 453,
-   "comments": 209,
+   "score": 758,
+   "comments": 294,
    "author": "iamnothere",
    "time_iso": "2026-12-08T16:59:41+00:00",
    "history": [
     {
      "t": "2026-12-09T05:44:09.712763+08:00",
      "score": 453
+    },
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 758
     }
    ]
   },
@@ -264,14 +368,18 @@
    "title": "State of AI, 2026",
    "url": "https://openrouter.ai/state-of-ai/2026",
    "hn_url": "https://news.ycombinator.com/item?id=50810899",
-   "score": 202,
-   "comments": 75,
+   "score": 399,
+   "comments": 139,
    "author": "vinhnx",
    "time_iso": "2026-12-08T17:00:16+00:00",
    "history": [
     {
      "t": "2026-12-09T05:44:09.712763+08:00",
      "score": 202
+    },
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 399
     }
    ]
   },
@@ -280,14 +388,18 @@
    "title": "Nano Banana 3",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
    "hn_url": "https://news.ycombinator.com/item?id=50810966",
-   "score": 666,
-   "comments": 337,
+   "score": 968,
+   "comments": 477,
    "author": "ollin",
    "time_iso": "2026-12-08T17:03:55+00:00",
    "history": [
     {
      "t": "2026-12-09T05:44:09.712763+08:00",
      "score": 666
+    },
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 968
     }
    ]
   },
@@ -312,14 +424,18 @@
    "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
    "hn_url": "https://news.ycombinator.com/item?id=50811208",
-   "score": 50,
-   "comments": 31,
+   "score": 142,
+   "comments": 92,
    "author": "meetpateltech",
    "time_iso": "2026-12-08T17:19:39+00:00",
    "history": [
     {
      "t": "2026-12-09T05:44:09.712763+08:00",
      "score": 50
+    },
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 142
     }
    ]
   },
@@ -340,18 +456,38 @@
    ]
   },
   {
+   "id": "hn-50812260",
+   "title": "I am curious about the anti-AI motivations",
+   "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+   "hn_url": "https://news.ycombinator.com/item?id=50812260",
+   "score": 85,
+   "comments": 122,
+   "author": "tosh",
+   "time_iso": "2026-12-08T18:25:27+00:00",
+   "history": [
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 85
+    }
+   ]
+  },
+  {
    "id": "hn-50813095",
    "title": "Vega",
    "url": "https://www.nianticspatial.com/blog/vega",
    "hn_url": "https://news.ycombinator.com/item?id=50813095",
-   "score": 143,
-   "comments": 27,
+   "score": 362,
+   "comments": 87,
    "author": "lnivlac",
    "time_iso": "2026-12-08T19:19:10+00:00",
    "history": [
     {
      "t": "2026-12-09T05:44:09.712763+08:00",
      "score": 143
+    },
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 362
     }
    ]
   },
@@ -360,14 +496,18 @@
    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
    "hn_url": "https://news.ycombinator.com/item?id=50813672",
-   "score": 31,
-   "comments": 10,
+   "score": 298,
+   "comments": 110,
    "author": "tptacek",
    "time_iso": "2026-12-08T19:57:30+00:00",
    "history": [
     {
      "t": "2026-12-09T05:44:09.712763+08:00",
      "score": 31
+    },
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 298
     }
    ]
   },
@@ -388,18 +528,86 @@
    ]
   },
   {
+   "id": "hn-50814250",
+   "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+   "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+   "hn_url": "https://news.ycombinator.com/item?id=50814250",
+   "score": 138,
+   "comments": 45,
+   "author": "qainsights",
+   "time_iso": "2026-12-08T20:39:37+00:00",
+   "history": [
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 138
+    }
+   ]
+  },
+  {
    "id": "hn-50814491",
    "title": "After the Lead Detonation in Iowa",
    "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
    "hn_url": "https://news.ycombinator.com/item?id=50814491",
-   "score": 70,
-   "comments": 11,
+   "score": 326,
+   "comments": 209,
    "author": "maxall4",
    "time_iso": "2026-12-08T20:58:32+00:00",
    "history": [
     {
      "t": "2026-12-09T05:44:09.712763+08:00",
      "score": 70
+    },
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 326
+    }
+   ]
+  },
+  {
+   "id": "hn-50816784",
+   "title": "GameStop exits its entire Bitcoin position at below purchase price",
+   "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+   "hn_url": "https://news.ycombinator.com/item?id=50816784",
+   "score": 219,
+   "comments": 124,
+   "author": "mrkn1",
+   "time_iso": "2026-12-09T00:32:14+00:00",
+   "history": [
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 219
+    }
+   ]
+  },
+  {
+   "id": "hn-50818064",
+   "title": "Anneal – Formal verification for Rust programs in Lean 4",
+   "url": "https://github.com/google/anneal",
+   "hn_url": "https://news.ycombinator.com/item?id=50818064",
+   "score": 171,
+   "comments": 55,
+   "author": "droidjj",
+   "time_iso": "2026-12-09T03:30:24+00:00",
+   "history": [
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 171
+    }
+   ]
+  },
+  {
+   "id": "hn-50818260",
+   "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+   "url": "https://daemonless.io/",
+   "hn_url": "https://news.ycombinator.com/item?id=50818260",
+   "score": 15,
+   "comments": 0,
+   "author": "mr_person",
+   "time_iso": "2026-12-09T04:05:02+00:00",
+   "history": [
+    {
+     "t": "2026-12-09T14:25:13.177172+08:00",
+     "score": 15
     }
    ]
   }
