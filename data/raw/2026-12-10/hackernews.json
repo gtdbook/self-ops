@@ -1,7 +1,7 @@
 {
  "source": "hackernews",
- "updated_at": "2026-12-10T06:01:55.649333+08:00",
- "count": 25,
+ "updated_at": "2026-12-10T18:33:03.614296+08:00",
+ "count": 45,
  "items": [
   {
    "id": "hn-50774622",
@@ -36,6 +36,86 @@
    ]
   },
   {
+   "id": "hn-50784972",
+   "title": "Ancient islanders ferried wallabies across the open sea",
+   "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
+   "hn_url": "https://news.ycombinator.com/item?id=50784972",
+   "score": 67,
+   "comments": 3,
+   "author": "xqcgrek2",
+   "time_iso": "2026-12-06T16:16:35+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 67
+    }
+   ]
+  },
+  {
+   "id": "hn-50793339",
+   "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
+   "url": "https://causisresearch.com/notes/odes-in-constant-memory/",
+   "hn_url": "https://news.ycombinator.com/item?id=50793339",
+   "score": 22,
+   "comments": 1,
+   "author": "notinvariant",
+   "time_iso": "2026-12-07T10:05:13+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 22
+    }
+   ]
+  },
+  {
+   "id": "hn-50799357",
+   "title": "A better description of LSM trees",
+   "url": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
+   "hn_url": "https://news.ycombinator.com/item?id=50799357",
+   "score": 28,
+   "comments": 2,
+   "author": "aray07",
+   "time_iso": "2026-12-07T19:28:19+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 28
+    }
+   ]
+  },
+  {
+   "id": "hn-50804005",
+   "title": "Toaster – Turns whatever’s playing into live Strudel code",
+   "url": "https://toaster.locust.lol",
+   "hn_url": "https://news.ycombinator.com/item?id=50804005",
+   "score": 96,
+   "comments": 16,
+   "author": "Aryon111",
+   "time_iso": "2026-12-08T03:48:29+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 96
+    }
+   ]
+  },
+  {
+   "id": "hn-50807851",
+   "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+   "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+   "hn_url": "https://news.ycombinator.com/item?id=50807851",
+   "score": 177,
+   "comments": 52,
+   "author": "LaurensBER",
+   "time_iso": "2026-12-08T13:18:55+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 177
+    }
+   ]
+  },
+  {
    "id": "hn-50810026",
    "title": "Solving the K8s-1M Problem",
    "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
@@ -48,6 +128,22 @@
     {
      "t": "2026-12-10T06:01:55.649333+08:00",
      "score": 67
+    }
+   ]
+  },
+  {
+   "id": "hn-50817238",
+   "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+   "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+   "hn_url": "https://news.ycombinator.com/item?id=50817238",
+   "score": 82,
+   "comments": 47,
+   "author": "toomuchtodo",
+   "time_iso": "2026-12-09T01:34:33+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 82
     }
    ]
   },
@@ -152,14 +248,18 @@
    "title": "Theta – A foundation model trained on neural network weights directly",
    "url": "https://weightspacelabs.ai/theta/",
    "hn_url": "https://news.ycombinator.com/item?id=50823377",
-   "score": 427,
-   "comments": 153,
+   "score": 555,
+   "comments": 180,
    "author": "goatley",
    "time_iso": "2026-12-09T14:59:58+00:00",
    "history": [
     {
      "t": "2026-12-10T06:01:55.649333+08:00",
      "score": 427
+    },
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 555
     }
    ]
   },
@@ -184,14 +284,18 @@
    "title": "The internet needs new locks. Don't let NSA pick them",
    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
    "hn_url": "https://news.ycombinator.com/item?id=50826306",
-   "score": 465,
-   "comments": 136,
+   "score": 1095,
+   "comments": 423,
    "author": "charlieok",
    "time_iso": "2026-12-09T18:16:47+00:00",
    "history": [
     {
      "t": "2026-12-10T06:01:55.649333+08:00",
      "score": 465
+    },
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 1095
     }
    ]
   },
@@ -248,14 +352,18 @@
    "title": "GPUI Has Its Own Repository",
    "url": "https://zed.dev/blog/gpui-own-repository",
    "hn_url": "https://news.ycombinator.com/item?id=50827147",
-   "score": 70,
-   "comments": 13,
+   "score": 250,
+   "comments": 74,
    "author": "vquemener",
    "time_iso": "2026-12-09T19:05:35+00:00",
    "history": [
     {
      "t": "2026-12-10T06:01:55.649333+08:00",
      "score": 70
+    },
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 250
     }
    ]
   },
@@ -340,6 +448,22 @@
    ]
   },
   {
+   "id": "hn-50828804",
+   "title": ".NET Framework flaw lets unauthenticated attackers run code",
+   "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+   "hn_url": "https://news.ycombinator.com/item?id=50828804",
+   "score": 247,
+   "comments": 99,
+   "author": "testemailfordg2",
+   "time_iso": "2026-12-09T21:03:04+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 247
+    }
+   ]
+  },
+  {
    "id": "hn-50828826",
    "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
    "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
@@ -376,14 +500,18 @@
    "title": "After Oakland installed classroom air purifiers, kids missed less school",
    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
    "hn_url": "https://news.ycombinator.com/item?id=50828982",
-   "score": 3,
-   "comments": 0,
+   "score": 607,
+   "comments": 293,
    "author": "ceejayoz",
    "time_iso": "2026-12-09T21:16:45+00:00",
    "history": [
     {
      "t": "2026-12-10T06:01:55.649333+08:00",
      "score": 3
+    },
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 607
     }
    ]
   },
@@ -392,14 +520,226 @@
    "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
    "url": "https://olo-desktop.com/",
    "hn_url": "https://news.ycombinator.com/item?id=50829167",
-   "score": 17,
-   "comments": 3,
+   "score": 445,
+   "comments": 220,
    "author": "akka47",
    "time_iso": "2026-12-09T21:29:44+00:00",
    "history": [
     {
      "t": "2026-12-10T06:01:55.649333+08:00",
      "score": 17
+    },
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 445
+    }
+   ]
+  },
+  {
+   "id": "hn-50831338",
+   "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+   "hn_url": "https://news.ycombinator.com/item?id=50831338",
+   "score": 181,
+   "comments": 76,
+   "author": "wondersky",
+   "time_iso": "2026-12-10T00:10:33+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 181
+    }
+   ]
+  },
+  {
+   "id": "hn-50831582",
+   "title": "Oil Wells Hidden in Plain Sight in L.A",
+   "url": "https://lamag.com/technology/hidden-oil-wells/",
+   "hn_url": "https://news.ycombinator.com/item?id=50831582",
+   "score": 82,
+   "comments": 35,
+   "author": "nixass",
+   "time_iso": "2026-12-10T00:34:37+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 82
+    }
+   ]
+  },
+  {
+   "id": "hn-50831882",
+   "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+   "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+   "hn_url": "https://news.ycombinator.com/item?id=50831882",
+   "score": 178,
+   "comments": 38,
+   "author": "wondersky",
+   "time_iso": "2026-12-10T01:10:32+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 178
+    }
+   ]
+  },
+  {
+   "id": "hn-50832741",
+   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "hn_url": "https://news.ycombinator.com/item?id=50832741",
+   "score": 233,
+   "comments": 131,
+   "author": "wondersky",
+   "time_iso": "2026-12-10T02:39:35+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 233
+    }
+   ]
+  },
+  {
+   "id": "hn-50833479",
+   "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "hn_url": "https://news.ycombinator.com/item?id=50833479",
+   "score": 342,
+   "comments": 239,
+   "author": "freakynit",
+   "time_iso": "2026-12-10T04:24:35+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 342
+    }
+   ]
+  },
+  {
+   "id": "hn-50833569",
+   "title": "Run iOS 27 as an App on Android",
+   "url": "https://github.com/tiann/iDroid",
+   "hn_url": "https://news.ycombinator.com/item?id=50833569",
+   "score": 284,
+   "comments": 104,
+   "author": "jeswin",
+   "time_iso": "2026-12-10T04:39:10+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 284
+    }
+   ]
+  },
+  {
+   "id": "hn-50833907",
+   "title": "Show HN: Ultra-wideband pt. 1 – how it works",
+   "url": "https://awill.co/uwb-pt1",
+   "hn_url": "https://news.ycombinator.com/item?id=50833907",
+   "score": 34,
+   "comments": 15,
+   "author": "aaronw122",
+   "time_iso": "2026-12-10T05:26:16+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 34
+    }
+   ]
+  },
+  {
+   "id": "hn-50834275",
+   "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+   "url": "https://github.com/apple-aiml-research/ml-simplefold",
+   "hn_url": "https://news.ycombinator.com/item?id=50834275",
+   "score": 29,
+   "comments": 0,
+   "author": "ai2l",
+   "time_iso": "2026-12-10T06:20:01+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 29
+    }
+   ]
+  },
+  {
+   "id": "hn-50835309",
+   "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+   "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+   "hn_url": "https://news.ycombinator.com/item?id=50835309",
+   "score": 15,
+   "comments": 1,
+   "author": "romania1",
+   "time_iso": "2026-12-10T08:34:00+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 15
+    }
+   ]
+  },
+  {
+   "id": "hn-50835699",
+   "title": "Ask HN: Where Is the AI Productivity?",
+   "url": "https://news.ycombinator.com/item?id=50835699",
+   "hn_url": "https://news.ycombinator.com/item?id=50835699",
+   "score": 11,
+   "comments": 7,
+   "author": "ozgrakkurt",
+   "time_iso": "2026-12-10T09:25:20+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 11
+    }
+   ]
+  },
+  {
+   "id": "hn-50835779",
+   "title": "Stolen ebike recovery, the FLIT way",
+   "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+   "hn_url": "https://news.ycombinator.com/item?id=50835779",
+   "score": 8,
+   "comments": 2,
+   "author": "mark_undoio",
+   "time_iso": "2026-12-10T09:37:38+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 8
+    }
+   ]
+  },
+  {
+   "id": "hn-50835942",
+   "title": "Apple tests locking iPhone apps over missed device payments",
+   "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+   "hn_url": "https://news.ycombinator.com/item?id=50835942",
+   "score": 6,
+   "comments": 3,
+   "author": "walterbell",
+   "time_iso": "2026-12-10T10:00:28+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 6
+    }
+   ]
+  },
+  {
+   "id": "hn-50835970",
+   "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+   "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+   "hn_url": "https://news.ycombinator.com/item?id=50835970",
+   "score": 5,
+   "comments": 0,
+   "author": "tee-es-gee",
+   "time_iso": "2026-12-10T10:04:07+00:00",
+   "history": [
+    {
+     "t": "2026-12-10T18:33:03.614296+08:00",
+     "score": 5
     }
    ]
   }
