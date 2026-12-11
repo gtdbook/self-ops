@@ -1,0 +1,656 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T06:51:49.261992+08:00",
+ "sources": {
+  "resonance": {
+   "title": "多源共振",
+   "emoji": "🔗",
+   "errors": [],
+   "items": [
+    {
+     "title": "Nano Banana 3 上手实测：出图质感差一口气，AI 修图终于能分图层了",
+     "url": "https://www.oschina.net/news/504153",
+     "meta": "中文技术圈 · Product Hunt 新品",
+     "summary": "先说结论 谷歌这次发布的 Nano Banana 3，如果只拿「一句提示词出一张图」去比，它还追不上 ChatGPT Images 2.6：画面偏脏、材质有塑料感、构图不够讲究。 但如果你经常要改图 —— 换一件衣服、挪一盏灯、把产品名换掉、导出一张透明底素材 —— 那 Nano Banana 3 是目前最值得一试的模",
+     "reason": null,
+     "origin_source": "cn_rss"
+    }
+   ]
+  },
+  "blog_rss": {
+   "title": "博客与技术媒体",
+   "emoji": "📰",
+   "errors": [],
+   "items": [
+    {
+     "title": "Introducing GPT‑6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "meta": "OpenAI · 2026-12-11",
+     "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "We may have spotted the first exomoons",
+     "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
+     "meta": "Ars Technica · 2026-12-11",
+     "summary": "We're not sure if the planet they're orbiting orbits a star.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+     "meta": "OpenAI · 2026-12-11",
+     "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+     "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+     "meta": "TechCrunch AI · 2026-12-10",
+     "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Instinct brings its AI agent to Google Messages with RCS support",
+     "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+     "meta": "TechCrunch AI · 2026-12-10",
+     "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+     "meta": "Google DeepMind · 2026-12-10",
+     "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Former product chief at X launches trust infrastructure startup called Foil",
+     "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+     "meta": "TechCrunch AI · 2026-12-09",
+     "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+     "meta": "OpenAI · 2026-12-09",
+     "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+     "url": "https://huggingface.co/blog/recall-eval",
+     "meta": "Hugging Face · 2026-12-09",
+     "summary": "",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+     "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+     "meta": "OpenAI · 2026-12-08",
+     "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+     "meta": "OpenAI · 2026-12-02",
+     "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "State of Open Source on Hugging Face: Fall 2026",
+     "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+     "meta": "Hugging Face · 2026-11-30",
+     "summary": "",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+     "url": "https://huggingface.co/blog/video-trainium3",
+     "meta": "Hugging Face · 2026-11-27",
+     "summary": "",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Introducing ChatGPT for Sales",
+     "url": "https://openai.com/index/introducing-chatgpt-for-sales",
+     "meta": "OpenAI · 2026-11-17",
+     "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Gondola doubles revenue as its team builds more with Codex",
+     "url": "https://openai.com/business/customer-stories/gondola",
+     "meta": "OpenAI · 2026-11-12",
+     "summary": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    }
+   ]
+  },
+  "cn_rss": {
+   "title": "中文技术圈",
+   "emoji": "🏮",
+   "errors": [],
+   "items": [
+    {
+     "title": "[推广] Codex 自建池｜6.3Astra 全线路启用，平价使用企业级线路",
+     "url": "https://www.v2ex.com/t/1264044#reply0",
+     "meta": "V2EX · 2026-12-11",
+     "summary": "• 纯 Pro 池，多线路稳定供应，成功率长期 99.9+ • Codex 全模型可用， 高 RPM / 高并发，适合长时间持续跑 • 超高缓存，整体 95%上下，最高纪录 99% • 按量全场 0.2 ，充值立享 0.17 优惠，月度阶梯最低 0.15 • 充值倍率 1:5，线路倍率 1，模型价格与官方同价 • 包月多档可选，共享官方重置。综合最低 0.13，超值平替 plus • 源头站，可接",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[VXNA] 申请收录个人博客 wwang.tech",
+     "url": "https://www.v2ex.com/t/1264043#reply1",
+     "meta": "V2EX · 2026-12-11",
+     "summary": "站长您好，我申请收录个人博客 • 网站地址： https://wwang.tech/zh/writing/ • RSS 地址： https://wwang.tech/zh/writing/index.xml 谢谢！",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[宽带症候群] 各种光网络(FTTR PON SFP 光电转换器)",
+     "url": "https://www.v2ex.com/t/1264042#reply4",
+     "meta": "V2EX · 2026-12-11",
+     "summary": "各种光网到底有啥区别啊。 以太光网和 FTTR 技术上哪里不一样，直接插光模块到电脑上和用光电转换器连接路由器和电脑有啥区别。 以太网的数据帧能不能在光纤上运行，如果使用了光模块方案，以太网开放（不同品牌的电口以太网设备可以互相通信）的优势还能保留嘛？如果技术规格相同，不同品牌的以太光模块能不能相互通信？ FTTR 就不考虑了，这个和其他方案肯定是不兼容的。 越看光网络人越懵。",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[OpenAI] GPT-6.3 Astra 发布，全面升级",
+     "url": "https://www.v2ex.com/t/1264041#reply5",
+     "meta": "V2EX · 2026-12-11",
+     "summary": "基本信息 刚发布还正在实测，从报告书来看，几乎把之前的问题都解决了 比 Fable 便宜很多，相比 GPT-6.2 Astra，用量增加 3 倍 比 6.2 快 25% 加入了音频和视频理解能力 前端设计风格增强 最重要的，更擅长协作：表达清晰，能有效利用你提供的上下文，也更懂你的意思 内测人员评价 之前狂喷 6.2 的 theo 这次的评价是「They should have called th",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 我做了一个 iOS App，把 Claude、Codex、DeepSeek 等 AI 编程套餐的额度放进一个仪表盘",
+     "url": "https://www.v2ex.com/t/1264040#reply0",
+     "meta": "V2EX · 2026-12-11",
+     "summary": "同时开着 Claude、Codex、DeepSeek 好几个套餐的人应该都懂：额度散落在各个控制台里，5 小时窗口、周窗口、重置时间全不一样，写到一半才发现额度用完最难受。 所以我做了 TokenGauge，一个本地优先的 iOS 仪表盘： Claude、Codex、Gemini、DeepSeek、OpenRouter、Kimi、GLM、阿里百炼、OpenCode Go、自建 New API 网关",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[推广] 我做了个能连 115、PikPak 和光鸭的 Android 播放器",
+     "url": "https://www.v2ex.com/t/1264038#reply0",
+     "meta": "V2EX · 2026-12-11",
+     "summary": "大家好，我是 M1Player 的开发者。以前视频分在几个网盘里，找文件、接着播和找字幕要来回切 App，所以我做了个手机播放器，把这些操作放在同一个地方。 连自己的 115、PikPak 或光鸭，从手机上浏览和播放文件。 扫描文件名和可用资料来整理片库，支持搜索、收藏和续播。 碰到没有字幕的视频，可以下载模型，在手机本地识别对白、翻译成中文。原文和译文可以一起显示。 Android 版目前是 0",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[问与答] 关于 orca 的问题",
+     "url": "https://www.v2ex.com/t/1264037#reply0",
+     "meta": "V2EX · 2026-12-11",
+     "summary": "接/t/1263470 这个帖子 发现与聊天相同不见了，设置了完全允许但是底部还是会弹，而且其实希望让 AI 自己判断，用 cli 调到 auto 都没问题，但是接进来感觉这些设置不生效，求问一下",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] Windows 平台第三方 it 之家新闻客户端，使用 Microsoft.UI.Reactor 构建",
+     "url": "https://www.v2ex.com/t/1264035#reply0",
+     "meta": "V2EX · 2026-12-11",
+     "summary": "一直有在 PC 端看科技新闻的习惯，半年前得到官方 PC 端没有更新计划的消息， 于是诞生了这个项目， 最近重构了一版，赶时髦使用了 rust 做内核+Microsoft.UI.Reactor，不再依赖 XAML（虽然在 ai 时代下其实没啥区别） 放点 UI 照片： GitHub 发布仓： https://github.com/diave971/IThome-For-WinUI",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[Solana] 分享 Fnzero 的 Solana 开源项目：数据订阅、DEX 交易解析和 Program IDL",
+     "url": "https://www.v2ex.com/t/1264034#reply0",
+     "meta": "V2EX · 2026-12-11",
+     "summary": "大家好，我在维护 Fnzero 社区。官网有个开源板块，整理了我们维护的 Solana 项目。这里挑几个跟链上数据接入有关的，想听听大家实际用起来会在哪一步卡住。 sol-parser-sdk 和 sol-parser-sdk-nodejs 用于解析 Solana DEX 交易和事件，分别面向 Rust 和 TypeScript。手上有一笔交易签名、想先看它对应的 swap 事件，可以从这两个项目",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[路由器] 为什么大家这么喜欢旁路由而不是二级路由",
+     "url": "https://www.v2ex.com/t/1264032#reply5",
+     "meta": "V2EX · 2026-12-11",
+     "summary": "我一直很好奇，为什么大家这么喜欢旁路由，明明部署上它带来的问题并不少（非对称转发、IPv6 不受控等)。 为什么很少有人选择把需要科学上网的网关作为二级路由？ 如果是为了避免双重 Nat，对于 IPv4 来说，完全可以把二级路由的 Nat 功能关掉，让二级路由只做三层转发而不做地址转换，然后再在主路由上写一条静态路由回程嘛。而对于 IPv6 来说，则可以直接让二级路由接受上级路由委派的 ULA 地",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[推广] 大厂爆金币 Gemini 订阅号 跑付收量",
+     "url": "https://www.v2ex.com/t/1264031#reply0",
+     "meta": "V2EX · 2026-12-11",
+     "summary": "V2EX 各位坛友 Gemini 20x 反重力 一周额度跑满大概 4000CNY 利润 一手台子代理 收量 量大可开代理权限 📮 联系方式 QQ / VX： MzA4ODA=",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 我真的要吐槽一下这个双 12 活动。涨价 30%。。。",
+     "url": "https://www.v2ex.com/t/1264030#reply0",
+     "meta": "V2EX · 2026-12-11",
+     "summary": "12 月 10 好 加入购物车一个 8 口 2.5g 交换机，购买价格 160 多。今天过了 0 点一看，卧槽 230？？？ 绝了。。",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[问与答] 交通肇事有必要找律师吗？",
+     "url": "https://www.v2ex.com/t/1264029#reply2",
+     "meta": "V2EX · 2026-12-11",
+     "summary": "原则上可以自诉，但原则上保险公司会继续上诉的，二审时再请意义不大，主要是一审中的司法鉴定，比如三期，伤残等基本是固定证据，所以律师如何让你的证据链符合鉴定机构的要求，比较重要。 主要原因是没有医生愿意为了你车祸而刻意将病情和医嘱写的符合鉴定的判责。 常规的静卧，平躺，建议休息，以及“可能”存在关联等，都是很暧昧无法量化的词语。 但还有一个现实的问题，我已经和 2 个律师谈过此事了，第一个法院那边援",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 做了个查电影和剧集在哪看的小站：WatchCue",
+     "url": "https://www.v2ex.com/t/1264028#reply0",
+     "meta": "V2EX · 2026-12-11",
+     "summary": "想重看《肖申克的救赎》时，在不同地区的平台上可能得搜《刺激 1995》《月黑高飞》或英文原名 The Shawshank Redemption。我做了个小站，把常用译名、地区和正规平台入口整理到一起。 页面会区分已有的片源记录和平台搜索入口。搜得到影片，也要在平台上确认自己所在地区能不能播，以及有没有需要的字幕。站内提供查询和导航。 想请大家挑一部最近找过的电影试试。哪个译名搜不到？有没有你所在地",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[问与答] 什么不需要投入大量精力，但是也有很强成就感的角色成长类的手游？",
+     "url": "https://www.v2ex.com/t/1264026#reply0",
+     "meta": "V2EX · 2026-12-11",
+     "summary": "每天大概花 30 分钟～1 小时有参与感就行。",
+     "reason": null,
+     "origin_source": "cn_rss"
+    }
+   ]
+  },
+  "github_search": {
+   "title": "GitHub 新星榜",
+   "emoji": "🚀",
+   "errors": [],
+   "items": [
+    {
+     "title": "larpcity/larp",
+     "url": "https://github.com/larpcity/larp",
+     "meta": "⭐ 16069 · HLSL",
+     "summary": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "tiann/iDroid",
+     "url": "https://github.com/tiann/iDroid",
+     "meta": "⭐ 7957 · C++",
+     "summary": "Open an app. You're in iOS.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "HKUDS/Game-Anything",
+     "url": "https://github.com/HKUDS/Game-Anything",
+     "meta": "⭐ 6208 · JavaScript",
+     "summary": "Game-Anything: Play Games. Learn Anything",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "51bodila/all-uncensored-ai",
+     "url": "https://github.com/51bodila/all-uncensored-ai",
+     "meta": "⭐ 4865 · Python",
+     "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "RitOnchain/awesome-claude-trading",
+     "url": "https://github.com/RitOnchain/awesome-claude-trading",
+     "meta": "⭐ 4346 · Python",
+     "summary": "Curated list of awesome Claude trading resources.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "Covex-Code/covex-neuron",
+     "url": "https://github.com/Covex-Code/covex-neuron",
+     "meta": "⭐ 3372 · Python",
+     "summary": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "51bodila/quant-trading-math",
+     "url": "https://github.com/51bodila/quant-trading-math",
+     "meta": "⭐ 3409 · Python",
+     "summary": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "skuza-oss/vodka",
+     "url": "https://github.com/skuza-oss/vodka",
+     "meta": "⭐ 3342 · HLSL",
+     "summary": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "MiniMax-AI/MFlashKV",
+     "url": "https://github.com/MiniMax-AI/MFlashKV",
+     "meta": "⭐ 2994 · C++",
+     "summary": "",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "Misakago/langcore-live2d-studio",
+     "url": "https://github.com/Misakago/langcore-live2d-studio",
+     "meta": "⭐ 2612 · TypeScript",
+     "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "QwenLM/Qwen-SVG",
+     "url": "https://github.com/QwenLM/Qwen-SVG",
+     "meta": "⭐ 2586",
+     "summary": "",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "sai2fast/zword",
+     "url": "https://github.com/sai2fast/zword",
+     "meta": "⭐ 2505 · Rust",
+     "summary": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "QwinkleTee/fastsh",
+     "url": "https://github.com/QwinkleTee/fastsh",
+     "meta": "⭐ 1988 · Rust",
+     "summary": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "atomsprout/vphone-windows",
+     "url": "https://github.com/atomsprout/vphone-windows",
+     "meta": "⭐ 1980 · Swift",
+     "summary": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "anshpay/simbox",
+     "url": "https://github.com/anshpay/simbox",
+     "meta": "⭐ 1922 · Python",
+     "summary": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+     "reason": null,
+     "origin_source": "github_search"
+    }
+   ]
+  },
+  "hackernews": {
+   "title": "Hacker News 热榜",
+   "emoji": "💬",
+   "errors": [],
+   "items": [
+    {
+     "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+     "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+     "meta": "⭐ 1718 · 💬 843",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "meta": "⭐ 860 · 💬 489",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "OpenFace – A permanent archive for open-source AI models",
+     "url": "https://openface.co/",
+     "meta": "⭐ 819 · 💬 164",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Compromising Global Passport, Visa and Immigration Systems",
+     "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+     "meta": "⭐ 444 · 💬 160",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "DeepSeek weighs $250B IPO, filing by February",
+     "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+     "meta": "⭐ 442 · 💬 433",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "A Statement from Cryptography Researchers",
+     "url": "https://cryptography-letter.ai",
+     "meta": "⭐ 292 · 💬 75",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+     "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+     "meta": "⭐ 383 · 💬 182",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+     "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+     "meta": "⭐ 61 · 💬 19",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Jank is being renamed to ClojureNative",
+     "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+     "meta": "⭐ 210 · 💬 40",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+     "url": "https://arxiv.org/abs/2509.24372",
+     "meta": "⭐ 151 · 💬 35",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "IBM banning communications about HashiCorp incident",
+     "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+     "meta": "⭐ 194 · 💬 54",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "What insurance claims say about Waymo safety",
+     "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+     "meta": "⭐ 164 · 💬 152",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Lean is cool, but have you heard of Dafny?",
+     "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+     "meta": "⭐ 123 · 💬 42",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Crush v1.0.0",
+     "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+     "meta": "⭐ 146 · 💬 96",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",
+     "url": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
+     "meta": "⭐ 73 · 💬 6",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    }
+   ]
+  },
+  "producthunt": {
+   "title": "Product Hunt 新品",
+   "emoji": "🎯",
+   "errors": [],
+   "items": [
+    {
+     "title": "Tavus PAL Portal",
+     "url": "https://www.producthunt.com/products/tavus",
+     "meta": "Product Hunt · 2026-12-09",
+     "summary": "In-person AI kiosk that talks, listens and takes orders",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Context Link",
+     "url": "https://www.producthunt.com/products/context-link",
+     "meta": "Product Hunt · 2026-12-04",
+     "summary": "The AI company brain that works where you work",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Nitrobase",
+     "url": "https://www.producthunt.com/products/nitrobase-2",
+     "meta": "Product Hunt · 2026-12-10",
+     "summary": "Self-host Supabase, n8n and your apps on your own VPS",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "MailManager",
+     "url": "https://www.producthunt.com/products/mailmanager",
+     "meta": "Product Hunt · 2026-12-07",
+     "summary": "AI files old and new mail in Gmail or Outlook",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Cora by Canva",
+     "url": "https://www.producthunt.com/products/canva",
+     "meta": "Product Hunt · 2026-12-08",
+     "summary": "Canva's AI agent that builds whole projects, fully editable",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "PocketRoll 35",
+     "url": "https://www.producthunt.com/products/pocketroll-35",
+     "meta": "Product Hunt · 2026-12-08",
+     "summary": "A 35mm-inspired camera for your phone browser",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Sarastus",
+     "url": "https://www.producthunt.com/products/sarastus",
+     "meta": "Product Hunt · 2026-12-08",
+     "summary": "Time your light, meals and sleep to beat jet lag",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Programmable Tooltip for Mac",
+     "url": "https://www.producthunt.com/products/programmable-tooltip-for-mac",
+     "meta": "Product Hunt · 2026-12-10",
+     "summary": "Select text and instantly run any custom action you created",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Claude Duet",
+     "url": "https://www.producthunt.com/products/claude",
+     "meta": "Product Hunt · 2026-12-11",
+     "summary": "Proactive AI agent for work",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "AirAss",
+     "url": "https://www.producthunt.com/products/airass",
+     "meta": "Product Hunt · 2026-12-08",
+     "summary": "An AI in your AirPods that whispers the answer mid-call",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Vibe Kids",
+     "url": "https://www.producthunt.com/products/vibe-kids",
+     "meta": "Product Hunt · 2026-12-10",
+     "summary": "Vibe coding for kids: make games & teach AI, 5-12 year olds",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Crew Chief",
+     "url": "https://www.producthunt.com/products/crew-chief-2",
+     "meta": "Product Hunt · 2026-12-09",
+     "summary": "Claude Code as a manager that picks the best model per task",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Typist",
+     "url": "https://www.producthunt.com/products/typist-3",
+     "meta": "Product Hunt · 2026-12-08",
+     "summary": "Voice keyboard that types Hinglish the way you text",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Switch for Claude",
+     "url": "https://www.producthunt.com/products/switch-for-claude",
+     "meta": "Product Hunt · 2026-11-18",
+     "summary": "Every Claude account open at once, with live usage limits",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "GrowDesk",
+     "url": "https://www.producthunt.com/products/growdesk",
+     "meta": "Product Hunt · 2026-12-07",
+     "summary": "See what ChatGPT says about your business, then fix it",
+     "reason": null,
+     "origin_source": "producthunt"
+    }
+   ]
+  }
+ }
+}
