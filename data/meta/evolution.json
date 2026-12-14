@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T17:59:17.352950+08:00",
+ "updated_at": "2026-12-14T18:42:05.735430+08:00",
  "entries": [
   {
    "ts": "2026-11-05T08:24:45.610888+08:00",
@@ -750,6 +750,12 @@
    "kind": "token_promote",
    "target": "prefs.tokens",
    "detail": "nano(20次→+1.85)、banana(20次→+1.85)、claude(14次→+2.69)、ask(10次→+1.04)、open(10次→+5.00)、gpt(9次→+3.38)、transcribe(8次→+0.50)、years(6次→+0.80)"
+  },
+  {
+   "ts": "2026-12-14T18:42:05.735430+08:00",
+   "kind": "token_promote",
+   "target": "prefs.tokens",
+   "detail": "nano(20次→+2.26)、banana(20次→+2.26)、ask(14次→+1.49)、gpt(12次→+3.71)、claude(12次→+3.05)、astra(10次→+1.81)、linux(8次→+0.66)、open(8次→+5.00)"
   }
  ]
 }
