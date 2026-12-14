@@ -3,15 +3,15 @@ type: theme
 token: source
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W50
-weeks: 9
-hits: 29
+last_week: 2026-W51
+weeks: 10
+hits: 36
 status: 常青
 ---
 
 # source
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -54,10 +54,14 @@ status: 常青
 
 - [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) — 飙升榜 · 2026-12-07
 - [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) — 博客与技术媒体 · 2026-12-07
+### 2026-W51
+
+- [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) — 博客与技术媒体 · 2026-12-14
+- [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical/) — Hacker News 热榜 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[open]]（共同出现 32 条）
+- [[open]]（共同出现 43 条）
 - [[room]]（共同出现 4 条）
 - [[rust]]（共同出现 4 条）
 - [[built]]（共同出现 3 条）

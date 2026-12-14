@@ -6,7 +6,7 @@ first_week: 2026-W41
 last_week: 2026-W50
 weeks: 6
 hits: 27
-status: 常青
+status: 休眠
 ---
 
 # next
@@ -43,3 +43,4 @@ status: 常青
 - [[gemini]]（共同出现 17 条）
 - [[model]]（共同出现 17 条）
 - [[nvidia]]（共同出现 3 条）
+- [[out]]（共同出现 2 条）

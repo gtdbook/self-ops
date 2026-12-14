@@ -3,15 +3,15 @@ type: theme
 token: google
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W50
-weeks: 9
-hits: 82
+last_week: 2026-W51
+weeks: 10
+hits: 91
 status: 常青
 ---
 
 # google
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -53,14 +53,18 @@ status: 常青
 - [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) — 飙升榜 · 2026-11-30
 - [We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.](https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/) — 博客与技术媒体 · 2026-11-30
 - [[Google] 做了一个监听 Antigravity 以及 Gemini 官方动态的网站](https://www.v2ex.com/t/1260818#reply0) — 中文技术圈 · 2026-11-30
+### 2026-W51
+
+- [Google Fi adds Verizon as a second 5G network](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/) — 飙升榜 · 2026-12-14
+- [Instinct brings its AI agent to Google Messages with RCS support](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/) — 博客与技术媒体 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[adobe]]（共同出现 24 条）
-- [[everyday]]（共同出现 24 条）
-- [[pro]]（共同出现 10 条）
-- [[gemini]]（共同出现 8 条）
-- [[model]]（共同出现 4 条）
-- [[data]]（共同出现 4 条）
-- [[build]]（共同出现 4 条）
-- [[claude]]（共同出现 3 条）
+- [[adobe]]（共同出现 25 条）
+- [[bringing]]（共同出现 25 条）
+- [[closer]]（共同出现 25 条）
+- [[creative]]（共同出现 25 条）
+- [[everyday]]（共同出现 25 条）
+- [[productivity]]（共同出现 25 条）
+- [[pro]]（共同出现 12 条）
+- [[gemini]]（共同出现 10 条）

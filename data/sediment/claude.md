@@ -3,15 +3,15 @@ type: theme
 token: claude
 bed: AI 与智能体
 first_week: 2026-W41
-last_week: 2026-W50
-weeks: 9
-hits: 95
+last_week: 2026-W51
+weeks: 10
+hits: 116
 status: 常青
 ---
 
 # claude
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -56,14 +56,19 @@ status: 常青
 ### 2026-W49
 
 - [Claude-Mem Cloud Sync](https://www.producthunt.com/products/claude-mem) — Product Hunt 新品 · 2026-11-30
+### 2026-W51
+
+- [[程序员] 大家让 Claude Code/Codex 跑长任务时，合上电脑之后怎么办？](https://www.v2ex.com/t/1264613#reply12) — 中文技术圈 · 2026-12-14
+- [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) — GitHub 新星榜 · 2026-12-14
+- [Claude Duet](https://www.producthunt.com/products/claude) — Product Hunt 新品 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[code]]（共同出现 29 条）
-- [[gpt]]（共同出现 7 条）
+- [[code]]（共同出现 31 条）
+- [[gpt]]（共同出现 12 条）
+- [[codex]]（共同出现 8 条）
 - [[open]]（共同出现 7 条）
-- [[codex]]（共同出现 6 条）
-- [[gemini]]（共同出现 4 条）
-- [[ask]]（共同出现 3 条）
-- [[google]]（共同出现 3 条）
-- [[deepseek]]（共同出现 2 条）
+- [[gemini]]（共同出现 6 条）
+- [[pro]]（共同出现 5 条）
+- [[google]]（共同出现 4 条）
+- [[deepseek]]（共同出现 3 条）

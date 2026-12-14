@@ -3,15 +3,15 @@ type: theme
 token: team
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W50
-weeks: 9
-hits: 28
+last_week: 2026-W51
+weeks: 10
+hits: 34
 status: 常青
 ---
 
 # team
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -47,12 +47,16 @@ status: 常青
 ### 2026-W49
 
 - [Gondola doubles revenue as its team builds more with Codex](https://openai.com/business/customer-stories/gondola) — 博客与技术媒体 · 2026-11-30
+### 2026-W51
+
+- [Gondola doubles revenue as its team builds more with Codex](https://openai.com/business/customer-stories/gondola) — 博客与技术媒体 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[codex]]（共同出现 22 条）
-- [[doubles]]（共同出现 22 条）
-- [[revenue]]（共同出现 22 条）
+- [[codex]]（共同出现 29 条）
+- [[doubles]]（共同出现 29 条）
+- [[gondola]]（共同出现 29 条）
+- [[revenue]]（共同出现 29 条）
 - [[nvidia]]（共同出现 3 条）
 - [[security]]（共同出现 3 条）
 - [[claude]]（共同出现 2 条）

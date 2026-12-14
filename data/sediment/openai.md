@@ -3,15 +3,15 @@ type: theme
 token: openai
 bed: AI 与智能体
 first_week: 2026-W41
-last_week: 2026-W50
-weeks: 10
-hits: 119
+last_week: 2026-W51
+weeks: 11
+hits: 123
 status: 常青
 ---
 
 # openai
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -64,14 +64,18 @@ status: 常青
 - [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/) — 博客与技术媒体 · 2026-12-07
 - [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) — 博客与技术媒体 · 2026-12-07
 - [openai/mcpfs](https://github.com/openai/mcpfs) — GitHub 新星榜 · 2026-12-07
+### 2026-W51
+
+- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt) — 博客与技术媒体 · 2026-12-14
+- [[OpenAI] 通过笔轨迹猜字实测，Astra6.4 VS opus5.5 结果很震惊！](https://www.v2ex.com/t/1264623#reply0) — 中文技术圈 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[work]]（共同出现 36 条）
-- [[affairs]]（共同出现 25 条）
-- [[appoints]]（共同出现 25 条）
-- [[chief]]（共同出现 25 条）
-- [[corporate]]（共同出现 25 条）
-- [[hazelbaker]]（共同出现 25 条）
-- [[jill]]（共同出现 25 条）
-- [[officer]]（共同出现 25 条）
+- [[work]]（共同出现 40 条）
+- [[airlines]]（共同出现 28 条）
+- [[elevates]]（共同出现 28 条）
+- [[singapore]]（共同出现 28 条）
+- [[technology]]（共同出现 28 条）
+- [[travel]]（共同出现 28 条）
+- [[build]]（共同出现 27 条）
+- [[cogent]]（共同出现 27 条）

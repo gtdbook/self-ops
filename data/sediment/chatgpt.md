@@ -3,15 +3,15 @@ type: theme
 token: chatgpt
 bed: 未归类
 first_week: 2026-W42
-last_week: 2026-W50
-weeks: 8
-hits: 29
+last_week: 2026-W51
+weeks: 9
+hits: 32
 status: 常青
 ---
 
 # chatgpt
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -48,9 +48,12 @@ status: 常青
 
 - [Introducing ChatGPT for Sales](https://openai.com/index/introducing-chatgpt-for-sales) — 博客与技术媒体 · 2026-11-30
 - [[推广] 🎁 ChatGPT Plus/Pro 稳定代充，欢迎 v 友咨询](https://www.v2ex.com/t/1260806#reply0) — 中文技术圈 · 2026-11-30
+### 2026-W51
+
+- [Introducing ChatGPT for Sales](https://openai.com/index/introducing-chatgpt-for-sales) — 博客与技术媒体 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[sales]]（共同出现 18 条）
+- [[introducing]]（共同出现 25 条）
 - [[nvidia]]（共同出现 4 条）
 - [[google]]（共同出现 2 条）

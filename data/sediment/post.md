@@ -3,15 +3,15 @@ type: theme
 token: post
 bed: 未归类
 first_week: 2026-W42
-last_week: 2026-W50
-weeks: 6
-hits: 28
+last_week: 2026-W51
+weeks: 7
+hits: 33
 status: 常青
 ---
 
 # post
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -35,8 +35,12 @@ status: 常青
 ### 2026-W50
 
 - [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography) — 博客与技术媒体 · 2026-12-07
+### 2026-W51
+
+- [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography) — 博客与技术媒体 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[quantum]]（共同出现 16 条）
+- [[quantum]]（共同出现 24 条）
+- [[cryptography]]（共同出现 17 条）
 - [[astra]]（共同出现 2 条）

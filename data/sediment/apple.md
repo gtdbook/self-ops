@@ -3,15 +3,15 @@ type: theme
 token: apple
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W50
-weeks: 9
-hits: 28
+last_week: 2026-W51
+weeks: 10
+hits: 29
 status: 常青
 ---
 
 # apple
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -48,13 +48,17 @@ status: 常青
 ### 2026-W50
 
 - [[分享创造] 离音 1.7.6 本地的音乐播放器（ iPhone / iPad / Apple 芯片 Mac）无内嵌广告、无订阅、无追踪，Wi-Fi 拖歌、APE/FLAC/DSD 10 段均衡器，再送一波永久会员码](https://www.v2ex.com/t/1262604#reply8) — 中文技术圈 · 2026-12-07
+### 2026-W51
+
+- [Apple's password reset is offline with error 503](https://iforgot.apple.com/) — Hacker News 热榜 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
 - [[mac]]（共同出现 7 条）
 - [[agent]]（共同出现 4 条）
+- [[found]]（共同出现 3 条）
 - [[app]]（共同出现 3 条）
 - [[level]]（共同出现 2 条）
 - [[pro]]（共同出现 2 条）
 - [[human]]（共同出现 2 条）
-- [[openai]]（共同出现 2 条）
+- [[old]]（共同出现 2 条）

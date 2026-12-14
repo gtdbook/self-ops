@@ -3,15 +3,15 @@ type: theme
 token: ask
 bed: 未归类
 first_week: 2026-W43
-last_week: 2026-W50
-weeks: 4
-hits: 26
+last_week: 2026-W51
+weeks: 5
+hits: 31
 status: 常青
 ---
 
 # ask
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -32,8 +32,14 @@ status: 常青
 
 - [AI agents ask better questions than KPMG accountants in audit trial](https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/) — 飙升榜 · 2026-11-19
 - [Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?](https://news.ycombinator.com/item?id=50583761) — Hacker News 热榜 · 2026-11-22
+### 2026-W51
+
+- [Ask HN: Best podcasts of 2026?](https://news.ycombinator.com/item?id=50876124) — 飙升榜 · 2026-12-14
+- [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426) — 飙升榜 · 2026-12-14
+- [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798) — Hacker News 热榜 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
 - [[code]]（共同出现 5 条）
 - [[claude]]（共同出现 3 条）
+- [[out]]（共同出现 2 条）

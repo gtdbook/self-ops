@@ -3,15 +3,15 @@ type: theme
 token: revenue
 bed: 未归类
 first_week: 2026-W44
-last_week: 2026-W50
-weeks: 7
-hits: 30
+last_week: 2026-W51
+weeks: 8
+hits: 35
 status: 常青
 ---
 
 # revenue
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -39,12 +39,16 @@ status: 常青
 ### 2026-W50
 
 - [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) — 博客与技术媒体 · 2026-12-07
+### 2026-W51
+
+- [Gondola doubles revenue as its team builds more with Codex](https://openai.com/business/customer-stories/gondola) — 博客与技术媒体 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[codex]]（共同出现 22 条）
-- [[doubles]]（共同出现 22 条）
-- [[team]]（共同出现 22 条）
-- [[openai]]（共同出现 3 条）
+- [[codex]]（共同出现 29 条）
+- [[doubles]]（共同出现 29 条）
+- [[gondola]]（共同出现 29 条）
+- [[team]]（共同出现 29 条）
+- [[openai]]（共同出现 4 条）
 - [[microsoft]]（共同出现 2 条）
 - [[nvidia]]（共同出现 2 条）

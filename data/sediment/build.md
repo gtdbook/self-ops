@@ -3,15 +3,15 @@ type: theme
 token: build
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W50
-weeks: 9
-hits: 33
+last_week: 2026-W51
+weeks: 10
+hits: 30
 status: 常青
 ---
 
 # build
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -51,13 +51,18 @@ status: 常青
 
 - [Gondola doubles revenue as its team builds more with Codex](https://openai.com/business/customer-stories/gondola) — 博客与技术媒体 · 2026-11-30
 - [Cogent and OpenAI build cyber defense factories for enterprises](https://openai.com/index/cogent-security) — 博客与技术媒体 · 2026-11-30
+### 2026-W51
+
+- [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) — 博客与技术媒体 · 2026-12-14
+- [Gondola doubles revenue as its team builds more with Codex](https://openai.com/business/customer-stories/gondola) — 博客与技术媒体 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[cyber]]（共同出现 24 条）
-- [[openai]]（共同出现 24 条）
+- [[cogent]]（共同出现 27 条）
+- [[cyber]]（共同出现 27 条）
+- [[defense]]（共同出现 27 条）
+- [[factories]]（共同出现 27 条）
+- [[openai]]（共同出现 27 条）
 - [[api]]（共同出现 15 条）
 - [[decisions]]（共同出现 15 条）
 - [[google]]（共同出现 4 条）
-- [[model]]（共同出现 3 条）
-- [[data]]（共同出现 2 条）

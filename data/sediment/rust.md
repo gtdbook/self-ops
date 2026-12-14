@@ -3,15 +3,15 @@ type: theme
 token: rust
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W50
-weeks: 8
-hits: 36
+last_week: 2026-W51
+weeks: 9
+hits: 37
 status: 常青
 ---
 
 # rust
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -46,6 +46,9 @@ status: 常青
 - [两天内连发 Go 和 Rust 版，Laravel 押注 AI 写代码的未来](https://www.oschina.net/news/504036/laravel-for-rust-golang) — 多源共振 · 2026-12-05
 - [Why not rewrite ESLint in Rust?](https://github.com/eslint/eslint/discussions/21626) — 飙升榜 · 2026-12-06
 - [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver) — Hacker News 热榜 · 2026-12-01
+### 2026-W51
+
+- [Rust Needs to Decentralize](https://jyn.dev/rust-needs-to-decentralize/) — 飙升榜 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
@@ -53,5 +56,6 @@ status: 常青
 - [[open]]（共同出现 4 条）
 - [[source]]（共同出现 4 条）
 - [[linux]]（共同出现 2 条）
-- [[fast]]（共同出现 2 条）
 - [[built]]（共同出现 2 条）
+- [[found]]（共同出现 2 条）
+- [[old]]（共同出现 2 条）

@@ -3,15 +3,15 @@ type: theme
 token: llm
 bed: AI 与智能体
 first_week: 2026-W42
-last_week: 2026-W49
-weeks: 7
-hits: 23
-status: 休眠
+last_week: 2026-W51
+weeks: 8
+hits: 29
+status: 常青
 ---
 
 # llm
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -42,6 +42,11 @@ status: 休眠
 ### 2026-W49
 
 - [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) — GitHub 新星榜 · 2026-11-30
+### 2026-W50
+
+- [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) — 飙升榜 · 2026-12-07
+- [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) — 飙升榜 · 2026-12-09
+- [Local LLM development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/) — 飙升榜 · 2026-12-09
 
 ## 相关页（真实共同出现 ≥2 条）
 
@@ -50,3 +55,5 @@ status: 休眠
 - [[anthropic]]（共同出现 2 条）
 - [[openai]]（共同出现 2 条）
 - [[work]]（共同出现 2 条）
+- [[cryptography]]（共同出现 2 条）
+- [[research]]（共同出现 2 条）

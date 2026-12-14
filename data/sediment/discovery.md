@@ -6,7 +6,7 @@ first_week: 2026-W45
 last_week: 2026-W50
 weeks: 5
 hits: 27
-status: 常青
+status: 休眠
 ---
 
 # discovery
@@ -36,7 +36,6 @@ status: 常青
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[driven]]（共同出现 19 条）
 - [[turns]]（共同出现 19 条）
 - [[agent]]（共同出现 4 条）
 - [[openai]]（共同出现 2 条）

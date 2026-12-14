@@ -3,15 +3,15 @@ type: theme
 token: anthropic
 bed: 未归类
 first_week: 2026-W42
-last_week: 2026-W50
+last_week: 2026-W51
 weeks: 7
-hits: 39
+hits: 42
 status: 常青
 ---
 
 # anthropic
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -45,10 +45,11 @@ status: 常青
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[openai]]（共同出现 7 条）
+- [[cryptography]]（共同出现 8 条）
+- [[openai]]（共同出现 8 条）
 - [[code]]（共同出现 4 条）
+- [[training]]（共同出现 3 条）
+- [[claude]]（共同出现 3 条）
 - [[anything]]（共同出现 2 条）
-- [[training]]（共同出现 2 条）
 - [[llm]]（共同出现 2 条）
 - [[control]]（共同出现 2 条）
-- [[source]]（共同出现 2 条）

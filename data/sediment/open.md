@@ -3,15 +3,15 @@ type: theme
 token: open
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W50
-weeks: 10
-hits: 82
+last_week: 2026-W51
+weeks: 11
+hits: 101
 status: 常青
 ---
 
 # open
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -60,14 +60,19 @@ status: 常青
 
 - [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) — 飙升榜 · 2026-12-07
 - [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) — 博客与技术媒体 · 2026-12-07
+### 2026-W51
+
+- [I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/) — 飙升榜 · 2026-12-14
+- [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) — 博客与技术媒体 · 2026-12-14
+- [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) — GitHub 新星榜 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[source]]（共同出现 32 条）
-- [[asr]]（共同出现 25 条）
-- [[egyptian]]（共同出现 25 条）
-- [[english]]（共同出现 25 条）
-- [[join]]（共同出现 25 条）
-- [[leaderboard]]（共同出现 25 条）
-- [[nigerian]]（共同出现 25 条）
+- [[source]]（共同出现 43 条）
+- [[english]]（共同出现 26 条）
+- [[join]]（共同出现 26 条）
 - [[model]]（共同出现 12 条）
+- [[claude]]（共同出现 7 条）
+- [[amazon]]（共同出现 5 条）
+- [[room]]（共同出现 4 条）
+- [[rust]]（共同出现 4 条）

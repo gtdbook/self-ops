@@ -3,15 +3,15 @@ type: theme
 token: astra
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W50
-weeks: 5
-hits: 39
+last_week: 2026-W51
+weeks: 6
+hits: 44
 status: 常青
 ---
 
 # astra
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -32,13 +32,18 @@ status: 常青
 ### 2026-W46
 
 - [Greptile takes bug detection beyond code review with GPT-6 Astra](https://openai.com/index/greptile-code-review-codex-astra) — 博客与技术媒体 · 2026-11-09
+### 2026-W51
+
+- [刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7](https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign) — 多源共振 · 2026-12-14
+- [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — 博客与技术媒体 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[gpt]]（共同出现 33 条）
+- [[gpt]]（共同出现 44 条）
 - [[code]]（共同出现 17 条）
 - [[beyond]]（共同出现 15 条）
 - [[sol]]（共同出现 7 条）
-- [[openai]]（共同出现 5 条）
+- [[openai]]（共同出现 7 条）
+- [[introducing]]（共同出现 3 条）
+- [[claude]]（共同出现 3 条）
 - [[post]]（共同出现 2 条）
-- [[model]]（共同出现 2 条）

@@ -3,15 +3,15 @@ type: theme
 token: jensen
 bed: 未归类
 first_week: 2026-W45
-last_week: 2026-W50
-weeks: 5
-hits: 31
+last_week: 2026-W51
+weeks: 6
+hits: 34
 status: 常青
 ---
 
 # jensen
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -35,8 +35,12 @@ status: 常青
 ### 2026-W50
 
 - [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/) — 博客与技术媒体 · 2026-12-07
+### 2026-W51
+
+- [Here is Jensen Huang’s plan to stop Nvidia chip diversion](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/) — 博客与技术媒体 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[huang]]（共同出现 25 条）
-- [[nvidia]]（共同出现 17 条）
+- [[huang]]（共同出现 30 条）
+- [[nvidia]]（共同出现 22 条）
+- [[stop]]（共同出现 4 条）

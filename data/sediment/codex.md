@@ -3,15 +3,15 @@ type: theme
 token: codex
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W50
-weeks: 10
-hits: 34
+last_week: 2026-W51
+weeks: 11
+hits: 50
 status: 常青
 ---
 
 # codex
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -51,14 +51,19 @@ status: 常青
 ### 2026-W50
 
 - [[分享创造] 文科生为爱勇闯 codex 之写了一个东西帮助内向的人更好地表达情绪和需求](https://www.v2ex.com/t/1262598#reply10) — 中文技术圈 · 2026-12-07
+### 2026-W51
+
+- [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) — 博客与技术媒体 · 2026-12-14
+- [Gondola doubles revenue as its team builds more with Codex](https://openai.com/business/customer-stories/gondola) — 博客与技术媒体 · 2026-12-14
+- [[程序员] 大家让 Claude Code/Codex 跑长任务时，合上电脑之后怎么办？](https://www.v2ex.com/t/1264613#reply12) — 中文技术圈 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[doubles]]（共同出现 22 条）
-- [[revenue]]（共同出现 22 条）
-- [[team]]（共同出现 22 条）
-- [[sales]]（共同出现 13 条）
-- [[claude]]（共同出现 6 条）
-- [[code]]（共同出现 5 条）
-- [[agent]]（共同出现 2 条）
+- [[doubles]]（共同出现 29 条）
+- [[gondola]]（共同出现 29 条）
+- [[revenue]]（共同出现 29 条）
+- [[team]]（共同出现 29 条）
+- [[claude]]（共同出现 8 条）
+- [[code]]（共同出现 7 条）
+- [[agent]]（共同出现 3 条）
 - [[video]]（共同出现 2 条）

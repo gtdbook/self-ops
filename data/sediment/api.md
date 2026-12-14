@@ -6,7 +6,7 @@ first_week: 2026-W41
 last_week: 2026-W50
 weeks: 5
 hits: 25
-status: 常青
+status: 休眠
 ---
 
 # api
@@ -39,5 +39,8 @@ status: 常青
 - [[decisions]]（共同出现 19 条）
 - [[build]]（共同出现 15 条）
 - [[gemini]]（共同出现 4 条）
+- [[claude]]（共同出现 3 条）
 - [[data]]（共同出现 2 条）
-- [[claude]]（共同出现 2 条）
+- [[code]]（共同出现 2 条）
+- [[codex]]（共同出现 2 条）
+- [[gpt]]（共同出现 2 条）

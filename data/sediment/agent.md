@@ -3,15 +3,15 @@ type: theme
 token: agent
 bed: AI 与智能体
 first_week: 2026-W41
-last_week: 2026-W50
-weeks: 9
-hits: 60
+last_week: 2026-W51
+weeks: 10
+hits: 73
 status: 常青
 ---
 
 # agent
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -56,13 +56,19 @@ status: 常青
 - [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) — 飙升榜 · 2026-11-30
 - [Where scientists draw the line on AI agents](https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents) — 博客与技术媒体 · 2026-11-30
 - [Amazon and Meta reportedly in talks to lift blockade on AI agent Muse](https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/) — 博客与技术媒体 · 2026-11-30
+### 2026-W51
+
+- [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/) — 飙升榜 · 2026-12-14
+- [Instinct brings its AI agent to Google Messages with RCS support](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/) — 博客与技术媒体 · 2026-12-14
+- [Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval) — 博客与技术媒体 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
+- [[google]]（共同出现 5 条）
+- [[introducing]]（共同出现 5 条）
 - [[amazon]]（共同出现 5 条）
+- [[muse]]（共同出现 5 条）
 - [[discovery]]（共同出现 4 条）
 - [[apple]]（共同出现 4 条）
 - [[mac]]（共同出现 4 条）
-- [[codex]]（共同出现 2 条）
-- [[code]]（共同出现 2 条）
-- [[claude]]（共同出现 2 条）
+- [[codex]]（共同出现 3 条）

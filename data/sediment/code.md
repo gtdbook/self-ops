@@ -3,15 +3,15 @@ type: theme
 token: code
 bed: AI 与智能体
 first_week: 2026-W41
-last_week: 2026-W50
-weeks: 10
-hits: 69
+last_week: 2026-W51
+weeks: 11
+hits: 62
 status: 常青
 ---
 
 # code
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -57,14 +57,17 @@ status: 常青
 ### 2026-W50
 
 - [2026 Year in Code](https://www.producthunt.com/products/2026-year-in-code) — Product Hunt 新品 · 2026-12-07
+### 2026-W51
+
+- [[程序员] 大家让 Claude Code/Codex 跑长任务时，合上电脑之后怎么办？](https://www.v2ex.com/t/1264613#reply12) — 中文技术圈 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[claude]]（共同出现 29 条）
+- [[claude]]（共同出现 31 条）
 - [[beyond]]（共同出现 27 条）
-- [[gpt]]（共同出现 18 条）
+- [[gpt]]（共同出现 19 条）
 - [[astra]]（共同出现 17 条）
 - [[openai]]（共同出现 12 条）
 - [[work]]（共同出现 12 条）
+- [[codex]]（共同出现 7 条）
 - [[ask]]（共同出现 5 条）
-- [[codex]]（共同出现 5 条）

@@ -3,15 +3,15 @@ type: theme
 token: model
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W50
-weeks: 10
-hits: 69
+last_week: 2026-W51
+weeks: 11
+hits: 63
 status: 常青
 ---
 
 # model
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -56,14 +56,17 @@ status: 常青
 
 - [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) — 飙升榜 · 2026-12-07
 - [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now) — Hacker News 热榜 · 2026-12-07
+### 2026-W51
+
+- [Deterministic BitTorrent Infohashes for Open-Weight Models](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md) — Hacker News 热榜 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[our]]（共同出现 44 条）
-- [[across]]（共同出现 23 条）
-- [[control]]（共同出现 23 条）
-- [[infrastructure]]（共同出现 23 条）
-- [[research]]（共同出现 23 条）
-- [[room]]（共同出现 23 条）
-- [[stop]]（共同出现 23 条）
-- [[system]]（共同出现 23 条）
+- [[our]]（共同出现 46 条）
+- [[across]]（共同出现 25 条）
+- [[central]]（共同出现 25 条）
+- [[control]]（共同出现 25 条）
+- [[infrastructure]]（共同出现 25 条）
+- [[research]]（共同出现 25 条）
+- [[room]]（共同出现 25 条）
+- [[stop]]（共同出现 25 条）

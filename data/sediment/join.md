@@ -6,7 +6,7 @@ first_week: 2026-W44
 last_week: 2026-W50
 weeks: 6
 hits: 25
-status: 常青
+status: 休眠
 ---
 
 # join
@@ -36,9 +36,5 @@ status: 常青
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[asr]]（共同出现 25 条）
-- [[egyptian]]（共同出现 25 条）
-- [[english]]（共同出现 25 条）
-- [[leaderboard]]（共同出现 25 条）
-- [[nigerian]]（共同出现 25 条）
-- [[open]]（共同出现 25 条）
+- [[english]]（共同出现 26 条）
+- [[open]]（共同出现 26 条）

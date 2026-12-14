@@ -3,15 +3,15 @@ type: theme
 token: stop
 bed: 未归类
 first_week: 2026-W44
-last_week: 2026-W50
-weeks: 6
-hits: 42
+last_week: 2026-W51
+weeks: 7
+hits: 49
 status: 常青
 ---
 
 # stop
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W50
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
 
 ## 观察记录
 
@@ -36,14 +36,17 @@ status: 常青
 ### 2026-W50
 
 - [Chrome will stop trusting popular HTTPS certificates in March](https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/) — 博客与技术媒体 · 2026-12-07
+### 2026-W51
+
+- [Here is Jensen Huang’s plan to stop Nvidia chip diversion](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/) — 博客与技术媒体 · 2026-12-14
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[system]]（共同出现 24 条）
-- [[across]]（共同出现 23 条）
-- [[control]]（共同出现 23 条）
-- [[infrastructure]]（共同出现 23 条）
-- [[model]]（共同出现 23 条）
-- [[our]]（共同出现 23 条）
-- [[research]]（共同出现 23 条）
-- [[room]]（共同出现 23 条）
+- [[system]]（共同出现 26 条）
+- [[across]]（共同出现 25 条）
+- [[central]]（共同出现 25 条）
+- [[control]]（共同出现 25 条）
+- [[infrastructure]]（共同出现 25 条）
+- [[model]]（共同出现 25 条）
+- [[our]]（共同出现 25 条）
+- [[research]]（共同出现 25 条）
