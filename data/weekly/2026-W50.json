@@ -1,0 +1,378 @@
+{
+ "week": "2026-W50",
+ "days": [
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-12",
+  "2026-12-13"
+ ],
+ "generated_at": "2026-12-14T18:59:06.789602+08:00",
+ "themes": [
+  {
+   "token": "claude",
+   "weight": 37,
+   "days": 7,
+   "samples": [
+    {
+     "title": "[Claude] claude 的 explore 大家都用了吗？",
+     "url": "https://www.v2ex.com/t/1263835#reply2"
+    },
+    {
+     "title": "[Claude] 有人用过 claude duet 吗？",
+     "url": "https://www.v2ex.com/t/1263820#reply3"
+    }
+   ]
+  },
+  {
+   "token": "open",
+   "weight": 25,
+   "days": 7,
+   "samples": [
+    {
+     "title": "Making open-source models reliable research assistants for mathematicians",
+     "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+    },
+    {
+     "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+     "url": "https://github.com/matu6968/open-mt7601u-fw"
+    }
+   ]
+  },
+  {
+   "token": "gpt",
+   "weight": 25,
+   "days": 6,
+   "samples": [
+    {
+     "title": "GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+     "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d"
+    }
+   ]
+  },
+  {
+   "token": "openai",
+   "weight": 22,
+   "days": 7,
+   "samples": [
+    {
+     "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+     "url": "https://math.mit.edu/~drew/erh/"
+    },
+    {
+     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    }
+   ]
+  },
+  {
+   "token": "banana",
+   "weight": 21,
+   "days": 5,
+   "samples": [
+    {
+     "title": "Nano Banana 3",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+     "title": "[推广] Nano Banana 3 上线！生图圈这下炸了吧",
+     "url": "https://www.v2ex.com/t/1263435#reply0"
+    }
+   ]
+  },
+  {
+   "token": "nano",
+   "weight": 21,
+   "days": 5,
+   "samples": [
+    {
+     "title": "Nano Banana 3",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+     "title": "[推广] Nano Banana 3 上线！生图圈这下炸了吧",
+     "url": "https://www.v2ex.com/t/1263435#reply0"
+    }
+   ]
+  },
+  {
+   "token": "cryptography",
+   "weight": 18,
+   "days": 7,
+   "samples": [
+    {
+     "title": "NSA weighing restrictions on AI-powered cryptography work",
+     "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+    },
+    {
+     "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+     "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+    }
+   ]
+  },
+  {
+   "token": "agent",
+   "weight": 17,
+   "days": 7,
+   "samples": [
+    {
+     "title": "[分享创造] 写了一个 Freebuddy 微信小程序端，国内直连远程管理 codex, agy, cc, cursor, dsh 等 14 家主流 agent",
+     "url": "https://www.v2ex.com/t/1262823#reply0"
+    },
+    {
+     "title": "微软开源 Freehand，把 Agent 运行框架砍到只剩一个 bash",
+     "url": "https://www.oschina.net/news/504114"
+    }
+   ]
+  },
+  {
+   "token": "codex",
+   "weight": 16,
+   "days": 7,
+   "samples": [
+    {
+     "title": "[分享创造] 写了一个 Freebuddy 微信小程序端，国内直连远程管理 codex, agy, cc, cursor, dsh 等 14 家主流 agent",
+     "url": "https://www.v2ex.com/t/1262823#reply0"
+    },
+    {
+     "title": "Gondola doubles revenue as its team builds more with Codex",
+     "url": "https://openai.com/business/customer-stories/gondola"
+    }
+   ]
+  },
+  {
+   "token": "google",
+   "weight": 15,
+   "days": 7,
+   "samples": [
+    {
+     "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+     "url": "https://sspai.com/post/120249"
+    },
+    {
+     "title": "[程序员] 想从年付 Google AI Pro 改为月付 Ultra，原来的订阅费会退吗？有人试过吗？",
+     "url": "https://www.v2ex.com/t/1262827#reply4"
+    }
+   ]
+  },
+  {
+   "token": "ask",
+   "weight": 15,
+   "days": 4,
+   "samples": [
+    {
+     "title": "Ask HN: Is learning a waste of time?",
+     "url": "https://news.ycombinator.com/item?id=50797973"
+    },
+    {
+     "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+     "url": "https://news.ycombinator.com/item?id=50796504"
+    }
+   ]
+  },
+  {
+   "token": "source",
+   "weight": 14,
+   "days": 7,
+   "samples": [
+    {
+     "title": "Making open-source models reliable research assistants for mathematicians",
+     "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+    },
+    {
+     "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+     "url": "https://github.com/matu6968/open-mt7601u-fw"
+    }
+   ]
+  }
+ ],
+ "top_items": [
+  {
+   "title": "Making open-source models reliable research assistants for mathematicians",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "meta": "本周出现 1 天 · +453 分 / 15.0 小时 · 现 ⭐ 907",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "url": "https://twitter.com/game00dev/status/2129709935953076495",
+   "meta": "本周出现 1 天 · +310 分 / 8.6 小时 · 现 ⭐ 401",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "meta": "本周出现 1 天 · +250 分 / 8.6 小时 · 现 ⭐ 317",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "meta": "本周出现 1 天 · +172 分 / 10.2 小时 · 现 ⭐ 361",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "meta": "本周出现 1 天 · +274 分 / 8.7 小时 · 现 ⭐ 792",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "meta": "本周出现 1 天 · +267 分 / 8.7 小时 · 现 ⭐ 298",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Theta – A foundation model trained on neural network weights directly",
+   "url": "https://weightspacelabs.ai/theta/",
+   "meta": "本周出现 1 天 · +128 分 / 13.0 小时 · 现 ⭐ 555",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "meta": "本周出现 1 天 · +588 分 / 7.9 小时 · 现 ⭐ 652",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+   "meta": "本周出现 1 天 · +216 分 / 7.9 小时 · 现 ⭐ 244",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Grafana introduces open-weight models for Observability",
+   "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+   "meta": "本周出现 1 天 · +114 分 / 7.9 小时 · 现 ⭐ 301",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  }
+ ],
+ "stats": {
+  "blog_rss": {
+   "mean": 2544.4,
+   "prev_mean": 2522.6,
+   "delta": 21.9,
+   "error_days": 0
+  },
+  "cn_rss": {
+   "mean": 237.3,
+   "prev_mean": 238.4,
+   "delta": -1.1,
+   "error_days": 0
+  },
+  "github_search": {
+   "mean": 23.6,
+   "prev_mean": 25.6,
+   "delta": -2.0,
+   "error_days": 0
+  },
+  "hackernews": {
+   "mean": 41.7,
+   "prev_mean": 48.0,
+   "delta": -6.3,
+   "error_days": 0
+  },
+  "producthunt": {
+   "mean": 101.3,
+   "prev_mean": 101.0,
+   "delta": 0.3,
+   "error_days": 0
+  }
+ },
+ "evolution_lines": [
+  "chief：跨 5 周重现，沉淀入「未归类」圃",
+  "english：跨 5 周重现，沉淀入「未归类」圃",
+  "openai、claude、open、google、code、model、nvidia、gpt：追加 2026-W50 周观察记录",
+  "prefs.tokens：open(19次→+3.56)、amazon(17次→+2.67)、ergo(17次→+2.67)、35b(12次→+0.97)、a3b(12次→+0.97)、qwen4(12次→+0.97)、nsa(10次→+0.93)、cryptography(10次→+2.24)",
+  "prefs.tokens：cryptography(12次→+2.63)、35b(12次→+1.43)、a3b(12次→+1.43)、qwen4(12次→+1.43)、open(12次→+3.88)、nsa(10次→+1.38)、llm(9次→+0.50)、ergo(9次→+3.04)",
+  "prefs.tokens：a3b(12次→+1.85)、qwen4(12次→+1.85)、35b(12次→+1.85)、open(12次→+4.18)、banana(11次→+0.50)、nano(11次→+0.50)、nsa(9次→+1.81)、llm(9次→+0.97)",
+  "prefs.tokens：claude(14次→+1.90)、banana(14次→+0.97)、nano(14次→+0.97)、open(10次→+4.47)、llm(9次→+1.43)、qwen4(9次→+2.26)、35b(9次→+2.26)、a3b(9次→+2.26)",
+  "prefs.tokens：banana(17次→+1.43)、nano(17次→+1.43)、claude(14次→+2.30)、open(10次→+4.75)、gpt(9次→+3.03)、llm(9次→+1.85)、a3b(9次→+2.65)、35b(9次→+2.65)",
+  "prefs.tokens：nano(20次→+1.85)、banana(20次→+1.85)、claude(14次→+2.69)、ask(10次→+1.04)、open(10次→+5.00)、gpt(9次→+3.38)、transcribe(8次→+0.50)、years(6次→+0.80)",
+  "prefs.tokens：nano(20次→+2.26)、banana(20次→+2.26)、ask(14次→+1.49)、gpt(12次→+3.71)、claude(12次→+3.05)、astra(10次→+1.81)、linux(8次→+0.66)、open(8次→+5.00)"
+ ],
+ "garden": {
+  "total_themes": 40,
+  "evergreen": 10,
+  "new_this_week": 3,
+  "top": [
+   "🌸 openai（追踪 6 周 · 累计 163 次）",
+   "🌸 claude（追踪 6 周 · 累计 132 次）",
+   "🌸 open（追踪 5 周 · 累计 111 次）",
+   "🌸 gpt（追踪 4 周 · 累计 107 次）",
+   "🌸 code（追踪 3 周 · 累计 91 次）",
+   "🌸 google（追踪 5 周 · 累计 88 次）",
+   "🌸 model（追踪 3 周 · 累计 77 次）",
+   "🌸 our（追踪 3 周 · 累计 71 次）",
+   "gemini（追踪 2 周 · 累计 66 次）",
+   "astra（追踪 2 周 · 累计 56 次）",
+   "🌸 nvidia（追踪 3 周 · 累计 46 次）",
+   "🌸 agent（追踪 3 周 · 累计 46 次）",
+   "research（追踪 1 周 · 累计 40 次）",
+   "cryptography（追踪 2 周 · 累计 39 次）",
+   "ask（追踪 2 周 · 累计 32 次）",
+   "carbon（追踪 1 周 · 累计 30 次）",
+   "amazon（追踪 1 周 · 累计 28 次）",
+   "codex（追踪 2 周 · 累计 27 次）",
+   "scale（追踪 1 周 · 累计 26 次）",
+   "weights（追踪 1 周 · 累计 26 次）",
+   "quantum（追踪 1 周 · 累计 24 次）",
+   "ergo（追踪 1 周 · 累计 24 次）",
+   "post（追踪 1 周 · 累计 21 次）",
+   "banana（追踪 1 周 · 累计 21 次）",
+   "nano（追踪 1 周 · 累计 21 次）",
+   "windows（追踪 1 周 · 累计 20 次）",
+   "huang（追踪 1 周 · 累计 17 次）",
+   "victory（追踪 1 周 · 累计 17 次）",
+   "sol（追踪 1 周 · 累计 16 次）",
+   "jensen（追踪 1 周 · 累计 14 次）",
+   "stop（追踪 1 周 · 累计 14 次）",
+   "work（追踪 1 周 · 累计 14 次）",
+   "source（追踪 1 周 · 累计 14 次）",
+   "brain（追踪 1 周 · 累计 13 次）",
+   "microsoft（追踪 1 周 · 累计 13 次）",
+   "api（追踪 1 周 · 累计 12 次）",
+   "models（追踪 1 周 · 累计 12 次）",
+   "security（追踪 1 周 · 累计 11 次）",
+   "send（追踪 1 周 · 累计 11 次）",
+   "apps（追踪 1 周 · 累计 10 次）"
+  ]
+ }
+}
