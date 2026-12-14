@@ -1,7 +1,109 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-14T04:54:22.849902+08:00",
+ "generated_at": "2026-12-14T17:21:09.218604+08:00",
  "sources": {
+  "resonance": {
+   "title": "多源共振",
+   "emoji": "🔗",
+   "errors": [],
+   "items": [
+    {
+     "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
+     "url": "https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign",
+     "meta": "中文技术圈 · Product Hunt 新品",
+     "summary": "当智商不再稀缺，审美就是生产力。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+     "reason": null,
+     "origin_source": "cn_rss"
+    }
+   ]
+  },
+  "rising": {
+   "title": "飙升榜",
+   "emoji": "📈",
+   "errors": [],
+   "items": [
+    {
+     "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+     "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+     "meta": "+495 分 / 12.4 小时 · 现 ⭐ 591",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+     "url": "https://gravitylinux.org/blog/m4-release/",
+     "meta": "+462 分 / 12.4 小时 · 现 ⭐ 529",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+     "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+     "meta": "+245 分 / 12.4 小时 · 现 ⭐ 355",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "First steps on a new server",
+     "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+     "meta": "+243 分 / 12.4 小时 · 现 ⭐ 521",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: Best podcasts of 2026?",
+     "url": "https://news.ycombinator.com/item?id=50876124",
+     "meta": "+239 分 / 12.4 小时 · 现 ⭐ 336",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: What are you working on? (December 2026)",
+     "url": "https://news.ycombinator.com/item?id=50880426",
+     "meta": "+236 分 / 12.4 小时 · 现 ⭐ 273",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Google Fi adds Verizon as a second 5G network",
+     "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+     "meta": "+166 分 / 12.4 小时 · 现 ⭐ 240",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Rust Needs to Decentralize",
+     "url": "https://jyn.dev/rust-needs-to-decentralize/",
+     "meta": "+143 分 / 12.4 小时 · 现 ⭐ 231",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "A guide through civil court for people who show up alone",
+     "url": "https://free.law/justice-initiatives/litigant-portal/",
+     "meta": "+140 分 / 12.4 小时 · 现 ⭐ 167",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+     "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+     "meta": "+115 分 / 12.4 小时 · 现 ⭐ 358",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    }
+   ]
+  },
   "blog_rss": {
    "title": "博客与技术媒体",
    "emoji": "📰",
@@ -135,122 +237,122 @@
    "errors": [],
    "items": [
     {
-     "title": "[推广] 「开源推广」T3 Code CLI 编排+ Orca Bot+ Rust 重写 + Vibe = 开源轻量的本地 Agent 编排工作台 Kivio Desktop",
-     "url": "https://www.v2ex.com/t/1264381#reply0",
-     "meta": "V2EX · 2026-12-13",
-     "summary": "正如标题所言，本项目的多 CLI 编排实现是参考 T3 Code 的工具模式，Bot 的思路是参考 Orca，然后经过 Rust 重新实现，整体比较轻量。不说 WebView 的话，安装包在 20～30 MB 左右，Tauri 2 + Rust 实际用起来还是比较丝滑的。 1. 多 CLI 编排 平时 Claude Code、Codex、OpenCode 轮着用，终端开了一堆，想让另一个帮忙看一遍",
+     "title": "[人工智能] 用同一条 prompt 在不同平台做浏览器赛车",
+     "url": "https://www.v2ex.com/t/1264624#reply0",
+     "meta": "V2EX · 2026-12-14",
+     "summary": "我把同一份赛车需求发给了 6 个 AI 工具，每家只试一次。就是个浏览器里的 3D 赛车，开一辆橙色车，按顺序过两个检查点，跑完两圈出成绩。最后有 5 段录像拍到了车在开，还有一次点生成就弹了付费提示。 评分只看起步之后的 12 秒。Playdrop 的录像拉到 00:14，车正沿着海边拐弯，车速、圈数和小地图都在。我看得出车在哪儿，但屏幕上没写下一个检查点是哪一个。Rosebud 倒是给了检查点",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 开源了一个 Google Antigravity 2.0 极简侧边栏任务启动台 agy-run（零配置支持 12+ 语言生态 + IDEA / VS Code，0 依赖 / 空闲 0 Token）",
-     "url": "https://www.v2ex.com/t/1264380#reply0",
-     "meta": "V2EX · 2026-12-13",
-     "summary": "用 Google Antigravity 2.0 做日常开发时，一直缺一个类似 IDEA Services / VS Code Tasks 的轻量启动面板，同时又不想塞一堆 MCP 和全局 Rules 拖慢上下文。 写了个纯 Node.js 零运行期依赖的 Sidecar 插件 agy-run（v0.6.0） ： 零配置自动发现 ：静态解析根目录 package.json （自动识别 pnpm /",
+     "title": "[OpenAI] 通过笔轨迹猜字实测，Astra6.4 VS opus5.5 结果很震惊！",
+     "url": "https://www.v2ex.com/t/1264623#reply0",
+     "meta": "V2EX · 2026-12-14",
+     "summary": "今天有很多朋友刷到在抖音等平台的测试 Astra6.3 的通过笔的运动轨迹来猜写的字。我是一个比较较真的人，且不认为目前的大模型的视觉能力可以达到这种高度，我便拍摄了视频，交给了 astra6.3 去做。结果差强人意，完全猜错了。 我同时抱着猎奇的心态扔给了 opus5.5，结果完全猜对了，我当时感觉浑身颤抖。模型差距还是巨大的。感兴趣的 可以看我的抖音作品 https://v.douyin.co",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[问与答] 突然发现 Firefox 的字体渲染远好与 chrome",
-     "url": "https://www.v2ex.com/t/1264379#reply5",
-     "meta": "V2EX · 2026-12-13",
-     "summary": "我在 Firefox 和 chrome 上都安装了篡改猴+\"字体渲染\"脚本，但是我发现 firefox 的字体显示非常锐利清晰，非常类似 MacType 一样的渲染效果，但是 chrome 的扩展生态更强一点，请问有必要把主力浏览器换成 Firefox 吗？",
+     "title": "从性能优化到内核调试：我的 PostgreSQL 19 六项开源贡献",
+     "url": "https://my.oschina.net/u/5729420/blog/19835617",
+     "meta": "OSCHINA · 2026-12-14",
+     "summary": "在 PostgreSQL 19 的开发周期中，瀚高共有 49 位贡献者获得官方致谢，占全球获致谢贡献者总数的约 7.5%。其中，瀚高研发工程师厉超在官方 Release Notes 的 6 条功能改进中署名，涉及数据库性能优化、优化器统计信息、字符编码、内核调试及客户端工具等多个技术方向。",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[Google Play] [出] 美区 Google Play 礼品卡 $25，自己账号区域不对兑不了，9 折出 ¥150",
-     "url": "https://www.v2ex.com/t/1264378#reply0",
-     "meta": "V2EX · 2026-12-13",
-     "summary": "手里有张美区 Google Play 礼品卡，面值 $25，自己 Google 账号区域不对兑不进去（节点里好几位朋友同款遭遇），9 折出给需要的朋友。 面值/区服：$25 / 美区 价格：¥150（原价按今日汇率约 ¥167，9 折出，可小刀） 适合谁：有美区 Google 账号、能正常兑换的朋友（兑换需美区账号+对应网络环境） 交易：为双方放心，可「你先拿兑换码、兑换成功再转支付宝/微信」，或",
+     "title": "[小米] REDMI Book Pro 14 2025 发现待机时每隔 36 秒重复唤醒",
+     "url": "https://www.v2ex.com/t/1264621#reply0",
+     "meta": "V2EX · 2026-12-14",
+     "summary": "有用 REDMI Book Pro 14 2025 的朋友遇到过这个问题吗？ 通过一根 USB-C 线连接小米显示器（XMI3001），同时供电和传输视频。 Windows 11 进入待机约 20 秒后，外接供电反复断开、恢复，充电指示灯闪烁，笔记本屏幕被唤醒，每隔 36 秒循环一次。 多台同款笔记本均可复现，换显示器、换线、换接口、升级显卡驱动均无效。 怀疑是现代待机与 USB-C PD 供电的",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[生活] 我想问下现在还有人在玩健身环的吗？坚持了多久？有什么变化？",
-     "url": "https://www.v2ex.com/t/1264377#reply1",
-     "meta": "V2EX · 2026-12-13",
-     "summary": "",
+     "title": "[新站] 上线了一个面向美国金融入门资格证 FINRA SIE 的免费备考工具站",
+     "url": "https://www.v2ex.com/t/1264620#reply0",
+     "meta": "V2EX · 2026-12-14",
+     "summary": "最近在研究海外垂直考证类的工具站，上线了一个面向美国金融入门资格证 FINRA SIE（Securities Industry Essentials）的免费备考工具站： https://seriesexam.com/ 做之前翻了不少 Reddit 上考生的吐槽，发现现有备考资源有几个挺明显的痛点： 免费刷题站大多只有题和干巴巴的一句答案，不讲为什么其他三个选项是错的； 很多老攻略和题库还停留在旧的",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[OpenAI] GPT Astra 6.3 你没事吧。花了我二天建模，动画做成这样？",
-     "url": "https://www.v2ex.com/t/1264376#reply8",
-     "meta": "V2EX · 2026-12-13",
-     "summary": "https://imgur.com/a/d2i92So 原型图都还可以。我是搞不明白怎么会吹成这样？？？3D 建模 生成一个打招呼的动画啊。 不会上传视频。先不放视频了。脸都会变脸的程度。。。",
+     "title": "[推广] Plus 掉订阅这事，质保口径比价格重要",
+     "url": "https://www.v2ex.com/t/1264619#reply0",
+     "meta": "V2EX · 2026-12-14",
+     "summary": "用了十几天掉回免费版是最烦的。问了一圈，质保分三档：首登只保证能登，开通只保证充上，这两种掉了都不管；质保 30 天才是掉订阅补发或按天退。 我自己开了个小店 ernestai.top，店主本人，Plus 直充 138、Gemini Pro 代充 158，质保 30 天写商品页了。新客首单券到 12 月 31 日，满 100 减 15（FIRST15）、满 300 减 40（FIRST40），老客",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 好记性不如烂笔头",
-     "url": "https://www.v2ex.com/t/1264375#reply0",
-     "meta": "V2EX · 2026-12-13",
-     "summary": "大家有没有觉得，有了 agent 协助编程和办公以后，信息的带宽大了很多，每天脑子都处于过热状态？很多事跟 agent 聊过，虽然还在它的上下文里，可是一多起来就忘了。虽然事后可以问 agent 要回来，但本质上人脑子里还是要有一个简单的备份 —— 正所谓好记性不如烂笔头。 这里介绍一个简单的“烂笔头”应用： https://inkstub.app/ 产品上： 一个支持主流 agent 工具的 a",
+     "title": "[程序员] 推广一下自己开发的 mac 文件管理器",
+     "url": "https://www.v2ex.com/t/1264618#reply1",
+     "meta": "V2EX · 2026-12-14",
+     "summary": "https://github.com/liceal/maple/releases 开源免费，初衷是做一个访达的扩展。 因为平时 windows 和 mac 都用，还是觉得 windows 的文件管理器好用，就融合了一下。 希望能得到大家的建议，我都会积极更新。",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 做了个网页，让几张照片里的脑袋排排站，轮流卡点点头",
-     "url": "https://www.v2ex.com/t/1264374#reply0",
-     "meta": "V2EX · 2026-12-13",
-     "summary": "做了个小玩具，叫 HeadBop。放几张人像、宠物照或者透明贴纸进去，网页就会把它们排成一队，跟着节拍轮流点头。最后一拍，整排脑袋一起凑到镜头前。 这个玩法最有意思的地方是，单看一个脑袋点头没什么，排成一队就像在等谁先憋不住。尤其是表情越严肃的照片，放进去越好笑。 怎么玩 打开网页就有四个示例角色，可以先点一下播放节拍看看效果。然后点任意一个头像换成自己的照片，最多能放六个。宠物照如果抠得不准，可",
+     "title": "[macOS] 类 yazi 的 macos 文件管理器",
+     "url": "https://www.v2ex.com/t/1264617#reply1",
+     "meta": "V2EX · 2026-12-14",
+     "summary": "很多年以前，还是我使用 Windows 的时候，我每天使用最多的软件就是 TotalCommander。 它是我整个工作流程的主控方，文件预览、文件的管理、还有就是文件夹的快速定位功能，然后将文件交个各个应用软件。最让我如痴如醉的就是 TotalCommander 里的快速搜索功能，配合上拼音首字字母匹配的插件，简直是如虎添翼。 可自从转移到 MacOS 后。 再也找不到这样的使用起来酣畅淋漓的文",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[生活] 手机存储要爆了，里面有大量孩子的视频，已经上传到家里的备份硬盘，不想删除，各位大佬，你们是怎么处理的",
-     "url": "https://www.v2ex.com/t/1264373#reply6",
-     "meta": "V2EX · 2026-12-13",
-     "summary": "我的想法 1 删除，缺点，要看孩子的视频，要去家里的硬盘翻查很麻烦 2 人工视频剪辑，缺点，没有这个经验，剪辑能力有限 3 ai 视频剪辑，我对这一方面没有啥研究，不知道什么下手 请问各位大佬，你们是怎么处理的",
+     "title": "[分享创造] 给《Block Puzzle Torture》做了个攻略站，第一关填满 16 格还不算过",
+     "url": "https://www.v2ex.com/t/1264616#reply0",
+     "meta": "V2EX · 2026-12-14",
+     "summary": "《Block Puzzle Torture》第一关给你五块长着脸的方块，木盘里只有三块的位置。你把 16 格填满，以为过关了，结果桌上剩下的方块还得丢进回收桶。最有意思的是，你拿起剪刀时，方块会露出惊恐的表情。 我给这个游戏做了个独立攻略站。原作是 Hyeomgyu 做的，站里保留了原作入口，也可以直接在网页里玩。攻略按关卡配图，卡住时可以只看当前那一步。比如剪开的方块没法用撤销拼回去，这事知道得",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享发现] AI 搜索时代的 GEO 内容结构化实战：如何让技术文章同时被大模型引用与搜索引擎收录",
-     "url": "https://www.v2ex.com/t/1264372#reply0",
-     "meta": "V2EX · 2026-12-13",
-     "summary": "为什么传统 SEO 写法在 AI 搜索里越来越难拿到曝光 过去写技术文章或产品实践总结，核心目标往往围绕搜索引擎的网页排名展开：在标题和首段反复铺陈关键词、通过长篇背景铺垫拉长停留时间、再靠外链和目录页争夺前十名点击。 但当用户开始直接向 Perplexity、ChatGPT Search、秘塔、Kimi 或百度 AI 搜索提问时，内容被消费的方式发生了根本变化—— 大模型并不是按整页把文章展示给",
+     "title": "[程序员] 习惯使用 GPT 的话，再买 GPT Plus 还是买 Gemini 混着用",
+     "url": "https://www.v2ex.com/t/1264615#reply8",
+     "meta": "V2EX · 2026-12-14",
+     "summary": "之前一直都用 GPT，即使前段时间不讲人话。现在感觉 Plus 额度不够用了，我是应该再买一个 Plus 账号呢，还是买 Gemini 呢？主要是没用过 Gemini，一个项目如果用两个 AI，会不会有点问题？",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "当遇到无法解决的问题时狗比猫更早寻求人类的帮助",
-     "url": "https://www.solidot.org/story?sid=86156",
-     "meta": "Solidot · 2026-12-13",
-     "summary": "家犬和家猫是人类最亲密的动物伴侣，但它们的演化历史和社会组织结构都存在显著差异。犬是从一个高度社会化的祖先驯化而来，而猫的祖先则是独居物种，它们与人类的互动关系存在显著差异。研究人员训练了 68 只犬和 65 只猫，学会从一个装置中获取食物，随后又将装置设为无法获取食物的状态，观察它们如何做出反应。结果显示，犬和猫首先都会自己试图解决问题，但当无法解决时，它们会转向人类求助。家犬和家猫在尝试解决问",
+     "title": "[生活] 快过年了，新的一年大家有什么心愿吗都",
+     "url": "https://www.v2ex.com/t/1264614#reply11",
+     "meta": "V2EX · 2026-12-14",
+     "summary": "最近下了大雪，今年又要过去了，真快阿 接下来就是聚餐，元旦，年会，过年了！！！ 新的一年我希望瘦下来，无副作用挣个 100w，然后心想事成，最后 V2 可以获得一个金币。 你们的是啥，看看有没有能帮我实现的，或者我能帮你实现的。",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] Chrome 那只断网小恐龙，做了个持械版",
-     "url": "https://www.v2ex.com/t/1264371#reply2",
-     "meta": "V2EX · 2026-12-13",
-     "summary": "小恐龙游戏持械版，Chrome 断网那只的改造版。 26 种武器掉在跑道上，捡到自动开火。手枪、猎枪、加特林、光剑、火箭筒、激光炮，还有龙息炮这种传说货。一把只够打四五秒，打完就没了，中间那段还是得自己跳。 障碍加了落石和翼龙。翼龙最烦，后期会在三个高度出现，还会自己上下摆，背高度没用，得看节奏。仙人掌还是那样，单棵、双连、三连。 天色会变，白昼黄昏星空。好看是好看，但跑到星空那段基本已经手忙脚乱",
+     "title": "[程序员] 大家让 Claude Code/Codex 跑长任务时，合上电脑之后怎么办？",
+     "url": "https://www.v2ex.com/t/1264613#reply12",
+     "meta": "V2EX · 2026-12-14",
+     "summary": "最近搞了好多长任务，后台一跑就是几个小时。主要是下班走的时候要带走笔记本，一合上任务就断了，等再想起来还得一个一个去找自己干过啥 试过好几种办法，效果都不太好： 1.搞台电脑一直不关机，但是 vpn 容易断 2.弄台海外云机，但是需要用远程软件去链接，一些操作又卡的要死 3.干脆住公司了，不回家就不用合上:) 所以想问下大家，有没有除了住公司以外的方法救救我，有没有成熟的 skill 能让后台长任",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] [分享创造] 做了个专门帮人“钓马斯克”的 AI，每条帖子先让 AI 扮马斯克面试一遍",
-     "url": "https://www.v2ex.com/t/1264370#reply0",
-     "meta": "V2EX · 2026-12-13",
-     "summary": "“钓鱼马斯克”在 AI 圈是个梗。我们觉得这活人干太累，就做了个 AI 来干。刚上线，还没有成功案例，主要来讲讲怎么做的，欢迎拍砖。 盯 ：每 90 秒拉一次他的动态，只接刚发不久的新帖，保留最近几天的帖子当“他的口味”。 写 ：用 Claude 写两种东西：每天一条发在用户自己主页的帖子（常常配梗图）；他发了合适的帖子时，再写回复草稿。 面试（最好玩的部分） ：直接问模型“马斯克会不会回这条”，",
+     "title": "[随想] 戒烟 17 年，今年我又点上了",
+     "url": "https://www.v2ex.com/t/1264612#reply1",
+     "meta": "V2EX · 2026-12-14",
+     "summary": "2009 年 4 月 1 号，那天午饭后，去公司厕所撒了泡尿 出来以后，对自己说：烟以后不抽了 晚上同事们一起吃饭，有人递烟给我，我说戒了 他不信，跟我打赌：你真戒，我输 100 块 我说：好 他离职那天，真掏了 100 块给我 这 100 块，一直夹在我那个旧钱包里面，算算已经 17 年了 刚开始的几天，心里痒痒的，总是想点上 但内心死磕，不停对自己说：不要、千万不要，自己说过的话要算数 就是这",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 做了个网页表格转 Excel 的 Chrome 扩展，保留 SKU 前导零和长订单号，想找库存/采购场景实测",
-     "url": "https://www.v2ex.com/t/1264369#reply0",
-     "meta": "V2EX · 2026-12-13",
-     "summary": "开发者自荐：GridSail 是我做的一个小工具，主要面向需要从网页整理库存、供应商价格表、研究数据的人。当前扩展功能免费，无需账号，表格在本机处理。 想解决的具体问题 000042 这样的 SKU 导出后变成 42 ； 长订单号进 Excel 后被科学计数法显示或改写； 每次都要重新挑列、改列名和整理顺序。 GridSail 可以读取已显示的 HTML / ARIA 表格，在侧栏选择、重排列、筛",
+     "title": "[分享创造] 你会把 skill 或者知识库 全交给公司吗？",
+     "url": "https://www.v2ex.com/t/1264611#reply4",
+     "meta": "V2EX · 2026-12-14",
+     "summary": "很多公司都在鼓励员工上传知识库到公共文档，还鼓励大家多写 skill，把自己的经验沉淀下来，离职的时候新人可以快速接手。 但，我觉得这很反人性。这些资料是我花了很多时间整理的，都共享出去，我还剩下什么？ 我能接受的做法是：公司别收我的知识了，直接问我的 Agent。它运行在我自己的电脑上，能读什么我来定，回答我先看一遍再发出去。 你们公司也这样吗？大家真的会交吗，还是慢慢就没人管了？ （说明一下：",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[宽带症候群] 在黄鱼买了个外国品牌随身 WiFi (Inseego M3200)，花了两个周末用开源项目拿到 ssh root、解锁了 部份 4G 5G 频段限制，不算完美，不适合移动、广电，但至少覆盖到电信、联通",
-     "url": "https://www.v2ex.com/t/1264367#reply3",
-     "meta": "V2EX · 2026-12-13",
-     "summary": "今年夏天的时候曾经买了个 USB 4G/5G 网卡（传送门： /t/1229746 ），由于启动速度实在太慢，只适合笔记本电脑使用，于是又买了个电池容量堪比充电宝的随身 WiFi。 到手后查了下产品信息，原来它的完整名称是 MiFi X PRO 5G ，制造商根据不同的运营商要求制作出多种变种型号，区别在于频段的限制不一样。 从开机画面来看，M3200 是澳洲版。按照制造商的描述，M3200 属于",
+     "title": "[分享发现] 大佬们来自荐一下自己开发应用",
+     "url": "https://www.v2ex.com/t/1264610#reply8",
+     "meta": "V2EX · 2026-12-14",
+     "summary": "最近在 v 站发现不少好的应用，不专门去找真的很难发现这些好 app。 所以有没有大佬来自荐一下，本帖作为一个收集贴，收集一些好的 app，不限平台。",
      "reason": null,
      "origin_source": "cn_rss"
     }
@@ -264,7 +366,7 @@
     {
      "title": "tiann/iDroid",
      "url": "https://github.com/tiann/iDroid",
-     "meta": "⭐ 11398 · C++",
+     "meta": "⭐ 12180 · C++",
      "summary": "Open an app. You're in iOS.",
      "reason": null,
      "origin_source": "github_search"
@@ -272,7 +374,7 @@
     {
      "title": "51bodila/all-uncensored-ai",
      "url": "https://github.com/51bodila/all-uncensored-ai",
-     "meta": "⭐ 6174 · Python",
+     "meta": "⭐ 6429 · Python",
      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
      "reason": null,
      "origin_source": "github_search"
@@ -280,7 +382,7 @@
     {
      "title": "RitOnchain/awesome-claude-trading",
      "url": "https://github.com/RitOnchain/awesome-claude-trading",
-     "meta": "⭐ 4508 · Python",
+     "meta": "⭐ 4541 · Python",
      "summary": "Curated list of awesome Claude trading resources.",
      "reason": null,
      "origin_source": "github_search"
@@ -288,15 +390,23 @@
     {
      "title": "51bodila/quant-trading-math",
      "url": "https://github.com/51bodila/quant-trading-math",
-     "meta": "⭐ 3768 · Python",
+     "meta": "⭐ 3843 · Python",
      "summary": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "Misakago/banana-live2d-studio",
+     "url": "https://github.com/Misakago/banana-live2d-studio",
+     "meta": "⭐ 3178 · TypeScript",
+     "summary": "Banana Live2D Studio · Open-source WebGL2 avatar studio with local face tracking, physics, character packs and creation tools.",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "anshpay/simbox",
      "url": "https://github.com/anshpay/simbox",
-     "meta": "⭐ 3110 · Python",
+     "meta": "⭐ 3236 · Python",
      "summary": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
      "reason": null,
      "origin_source": "github_search"
@@ -304,16 +414,16 @@
     {
      "title": "QwenLM/Qwen-SVG",
      "url": "https://github.com/QwenLM/Qwen-SVG",
-     "meta": "⭐ 3081",
+     "meta": "⭐ 3168",
      "summary": "",
      "reason": null,
      "origin_source": "github_search"
     },
     {
-     "title": "Misakago/langcore-live2d-studio",
-     "url": "https://github.com/Misakago/langcore-live2d-studio",
-     "meta": "⭐ 3078 · TypeScript",
-     "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+     "title": "RitOnchain/awesome-free-ai-apis",
+     "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+     "meta": "⭐ 2790 · Python",
+     "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
      "reason": null,
      "origin_source": "github_search"
     },
@@ -326,17 +436,9 @@
      "origin_source": "github_search"
     },
     {
-     "title": "RitOnchain/awesome-free-ai-apis",
-     "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-     "meta": "⭐ 2712 · Python",
-     "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
      "title": "ACE-Music/ACE-Music-V1-Flash",
      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-     "meta": "⭐ 1913 · Python",
+     "meta": "⭐ 2180 · Python",
      "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
      "reason": null,
      "origin_source": "github_search"
@@ -344,8 +446,16 @@
     {
      "title": "anomalyco/tear",
      "url": "https://github.com/anomalyco/tear",
-     "meta": "⭐ 1736 · TypeScript",
+     "meta": "⭐ 1754 · TypeScript",
      "summary": "Deterministic simulation and model-based testing. Verify your code.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "anomalyco/blood",
+     "url": "https://github.com/anomalyco/blood",
+     "meta": "⭐ 1664",
+     "summary": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
      "reason": null,
      "origin_source": "github_search"
     },
@@ -360,24 +470,16 @@
     {
      "title": "facebookresearch/universal-brain",
      "url": "https://github.com/facebookresearch/universal-brain",
-     "meta": "⭐ 1539 · Jupyter Notebook",
+     "meta": "⭐ 1573 · Jupyter Notebook",
      "summary": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
      "reason": null,
      "origin_source": "github_search"
     },
     {
-     "title": "anomalyco/blood",
-     "url": "https://github.com/anomalyco/blood",
-     "meta": "⭐ 1503",
-     "summary": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "liebridunin1973/meshmuse",
-     "url": "https://github.com/liebridunin1973/meshmuse",
-     "meta": "⭐ 1440",
-     "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+     "title": "warpdotdev/open-factory-spec",
+     "url": "https://github.com/warpdotdev/open-factory-spec",
+     "meta": "⭐ 1271",
+     "summary": "Open Factory Spec is an open, declarative specification for building software factories.",
      "reason": null,
      "origin_source": "github_search"
     }
@@ -397,9 +499,41 @@
      "origin_source": "hackernews"
     },
     {
+     "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+     "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+     "meta": "⭐ 591 · 💬 188",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+     "url": "https://vurt.org/articles/leaving-canonical/",
+     "meta": "⭐ 393 · 💬 90",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
      "title": "Ask HN: What are you optimistic about?",
      "url": "https://news.ycombinator.com/item?id=50872798",
      "meta": "⭐ 538 · 💬 1049",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+     "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+     "meta": "⭐ 358 · 💬 150",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "First steps on a new server",
+     "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+     "meta": "⭐ 521 · 💬 240",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -413,9 +547,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-     "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-     "meta": "⭐ 243 · 💬 113",
+     "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+     "url": "https://gravitylinux.org/blog/m4-release/",
+     "meta": "⭐ 529 · 💬 226",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -423,7 +557,15 @@
     {
      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-     "meta": "⭐ 189 · 💬 32",
+     "meta": "⭐ 298 · 💬 42",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: Best podcasts of 2026?",
+     "url": "https://news.ycombinator.com/item?id=50876124",
+     "meta": "⭐ 336 · 💬 385",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -432,6 +574,14 @@
      "title": "Apple's password reset is offline with error 503",
      "url": "https://iforgot.apple.com/",
      "meta": "⭐ 343 · 💬 193",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+     "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+     "meta": "⭐ 355 · 💬 149",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -453,57 +603,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "First steps on a new server",
-     "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-     "meta": "⭐ 278 · 💬 140",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "An FSK radio on a tiny open-source chip",
-     "url": "https://zerotoasiccourse.com/fsk-radio/",
-     "meta": "⭐ 39 · 💬 3",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-     "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-     "meta": "⭐ 206 · 💬 98",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "AI is writing the equivalent of the public internet every 15 days",
-     "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-     "meta": "⭐ 150 · 💬 132",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Ask HN: Best Podcasts of 2026?",
-     "url": "https://news.ycombinator.com/item?id=50876124",
-     "meta": "⭐ 97 · 💬 152",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-     "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-     "meta": "⭐ 96 · 💬 22",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-     "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-     "meta": "⭐ 110 · 💬 55",
+     "title": "Ask HN: What are you working on? (December 2026)",
+     "url": "https://news.ycombinator.com/item?id=50880426",
+     "meta": "⭐ 273 · 💬 881",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -560,6 +662,14 @@
      "url": "https://www.producthunt.com/products/floodlight",
      "meta": "Product Hunt · 2026-12-06",
      "summary": "Free, on-device photo and video search",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Satellite",
+     "url": "https://www.producthunt.com/products/satellite-4",
+     "meta": "Product Hunt · 2026-12-11",
+     "summary": "The development environment for coding agents",
      "reason": null,
      "origin_source": "producthunt"
     },
@@ -624,14 +734,6 @@
      "url": "https://www.producthunt.com/products/brewping",
      "meta": "Product Hunt · 2026-12-07",
      "summary": "Control coding agents from your phone over your LAN",
-     "reason": null,
-     "origin_source": "producthunt"
-    },
-    {
-     "title": "Crew Chief",
-     "url": "https://www.producthunt.com/products/crew-chief-2",
-     "meta": "Product Hunt · 2026-12-09",
-     "summary": "Claude Code as a manager that picks the best model per task",
      "reason": null,
      "origin_source": "producthunt"
     }
