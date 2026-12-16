@@ -1,7 +1,7 @@
 {
  "source": "hackernews",
- "updated_at": "2026-12-16T00:06:22.185761+08:00",
- "count": 25,
+ "updated_at": "2026-12-16T11:27:43.278930+08:00",
+ "count": 49,
  "items": [
   {
    "id": "hn-50854178",
@@ -69,17 +69,53 @@
   },
   {
    "id": "hn-50872035",
-   "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+   "title": "Owl attacks persist outside Boston, despite capture of top suspect",
    "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
    "hn_url": "https://news.ycombinator.com/item?id=50872035",
-   "score": 8,
-   "comments": 1,
+   "score": 155,
+   "comments": 111,
    "author": "bookofjoe",
    "time_iso": "2026-12-13T01:53:21+00:00",
    "history": [
     {
      "t": "2026-12-16T00:06:22.185761+08:00",
      "score": 8
+    },
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 155
+    }
+   ]
+  },
+  {
+   "id": "hn-50873534",
+   "title": "Reverse Engineering an USB mouse (2024)",
+   "url": "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/",
+   "hn_url": "https://news.ycombinator.com/item?id=50873534",
+   "score": 3,
+   "comments": 1,
+   "author": "germanrabbit",
+   "time_iso": "2026-12-13T07:09:40+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "id": "hn-50877143",
+   "title": "I found a bird in Gaussian primes",
+   "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+   "hn_url": "https://news.ycombinator.com/item?id=50877143",
+   "score": 71,
+   "comments": 8,
+   "author": "garyrob",
+   "time_iso": "2026-12-13T14:57:56+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 71
     }
    ]
   },
@@ -144,6 +180,22 @@
     {
      "t": "2026-12-16T00:06:22.185761+08:00",
      "score": 690
+    }
+   ]
+  },
+  {
+   "id": "hn-50889673",
+   "title": "Understanding the limits of Python function inspection",
+   "url": "https://dhruvahuja.me/posts/python-function-inspection/",
+   "hn_url": "https://news.ycombinator.com/item?id=50889673",
+   "score": 7,
+   "comments": 1,
+   "author": "dhruv_ahuja",
+   "time_iso": "2026-12-14T13:32:02+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 7
     }
    ]
   },
@@ -324,6 +376,22 @@
    ]
   },
   {
+   "id": "hn-50901760",
+   "title": "Why scientists can't recreate the sound of Stradivarius violins",
+   "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50901760",
+   "score": 87,
+   "comments": 154,
+   "author": "1659447091",
+   "time_iso": "2026-12-15T06:54:54+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 87
+    }
+   ]
+  },
+  {
    "id": "hn-50903429",
    "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
    "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
@@ -356,6 +424,22 @@
    ]
   },
   {
+   "id": "hn-50905666",
+   "title": "Go Contributions in the LLM Era",
+   "url": "https://go.dev/blog/llm-era",
+   "hn_url": "https://news.ycombinator.com/item?id=50905666",
+   "score": 353,
+   "comments": 120,
+   "author": "technics256",
+   "time_iso": "2026-12-15T14:53:47+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 353
+    }
+   ]
+  },
+  {
    "id": "hn-50905672",
    "title": "This Weight Does Not Spark Joy",
    "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
@@ -368,6 +452,22 @@
     {
      "t": "2026-12-16T00:06:22.185761+08:00",
      "score": 14
+    }
+   ]
+  },
+  {
+   "id": "hn-50905886",
+   "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+   "url": "https://news.ycombinator.com/item?id=50905886",
+   "hn_url": "https://news.ycombinator.com/item?id=50905886",
+   "score": 102,
+   "comments": 52,
+   "author": "windsor",
+   "time_iso": "2026-12-15T15:10:39+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 102
     }
    ]
   },
@@ -400,6 +500,294 @@
     {
      "t": "2026-12-16T00:06:22.185761+08:00",
      "score": 19
+    }
+   ]
+  },
+  {
+   "id": "hn-50906148",
+   "title": "ZRuby: A Ruby Implementation in Zig",
+   "url": "https://github.com/tenderlove/zruby",
+   "hn_url": "https://news.ycombinator.com/item?id=50906148",
+   "score": 213,
+   "comments": 40,
+   "author": "ksec",
+   "time_iso": "2026-12-15T15:31:05+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 213
+    }
+   ]
+  },
+  {
+   "id": "hn-50906571",
+   "title": "Researcher releases iOS zero-day after no response from Apple",
+   "url": "https://github.com/lostfnm/hotd0g",
+   "hn_url": "https://news.ycombinator.com/item?id=50906571",
+   "score": 1862,
+   "comments": 954,
+   "author": "edent",
+   "time_iso": "2026-12-15T16:03:32+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 1862
+    }
+   ]
+  },
+  {
+   "id": "hn-50906767",
+   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "url": "https://jo3-l.dev/posts/chonky-sdk/",
+   "hn_url": "https://news.ycombinator.com/item?id=50906767",
+   "score": 175,
+   "comments": 105,
+   "author": "jo3_l",
+   "time_iso": "2026-12-15T16:19:24+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 175
+    }
+   ]
+  },
+  {
+   "id": "hn-50906969",
+   "title": "Sprites 2",
+   "url": "https://docs.fly.io/sprites/sprites-2/overview",
+   "hn_url": "https://news.ycombinator.com/item?id=50906969",
+   "score": 116,
+   "comments": 78,
+   "author": "tosh",
+   "time_iso": "2026-12-15T16:32:53+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 116
+    }
+   ]
+  },
+  {
+   "id": "hn-50907779",
+   "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+   "url": "https://github.com/rfgplk/fibmalloc",
+   "hn_url": "https://news.ycombinator.com/item?id=50907779",
+   "score": 151,
+   "comments": 44,
+   "author": "rfgplk",
+   "time_iso": "2026-12-15T17:26:23+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 151
+    }
+   ]
+  },
+  {
+   "id": "hn-50908326",
+   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+   "url": "https://news.ycombinator.com/item?id=50908326",
+   "hn_url": "https://news.ycombinator.com/item?id=50908326",
+   "score": 249,
+   "comments": 227,
+   "author": "ex-aws-dude",
+   "time_iso": "2026-12-15T18:02:09+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 249
+    }
+   ]
+  },
+  {
+   "id": "hn-50908817",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+   "hn_url": "https://news.ycombinator.com/item?id=50908817",
+   "score": 80,
+   "comments": 80,
+   "author": "aanet",
+   "time_iso": "2026-12-15T18:36:08+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 80
+    }
+   ]
+  },
+  {
+   "id": "hn-50909348",
+   "title": "OpenPilot 1.0",
+   "url": "https://blog.comma.ai/openpilot1.0/",
+   "hn_url": "https://news.ycombinator.com/item?id=50909348",
+   "score": 638,
+   "comments": 243,
+   "author": "aghuang",
+   "time_iso": "2026-12-15T19:14:36+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 638
+    }
+   ]
+  },
+  {
+   "id": "hn-50910525",
+   "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+   "url": "https://www.health100.com/phr_privacy_policy",
+   "hn_url": "https://news.ycombinator.com/item?id=50910525",
+   "score": 342,
+   "comments": 100,
+   "author": "sklargh",
+   "time_iso": "2026-12-15T20:48:44+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 342
+    }
+   ]
+  },
+  {
+   "id": "hn-50910683",
+   "title": "Ask HN: Is Hacker News getting slower?",
+   "url": "https://news.ycombinator.com/item?id=50910683",
+   "hn_url": "https://news.ycombinator.com/item?id=50910683",
+   "score": 205,
+   "comments": 115,
+   "author": "ijidak",
+   "time_iso": "2026-12-15T21:02:43+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 205
+    }
+   ]
+  },
+  {
+   "id": "hn-50910904",
+   "title": "Statement on Blacklight Findings",
+   "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+   "hn_url": "https://news.ycombinator.com/item?id=50910904",
+   "score": 77,
+   "comments": 21,
+   "author": "nradov",
+   "time_iso": "2026-12-15T21:21:36+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 77
+    }
+   ]
+  },
+  {
+   "id": "hn-50911359",
+   "title": "AI was cheap until we couldn't work without it",
+   "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+   "hn_url": "https://news.ycombinator.com/item?id=50911359",
+   "score": 107,
+   "comments": 156,
+   "author": "syntheticheart",
+   "time_iso": "2026-12-15T21:57:34+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 107
+    }
+   ]
+  },
+  {
+   "id": "hn-50911482",
+   "title": "Gemini Decision 2",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "hn_url": "https://news.ycombinator.com/item?id=50911482",
+   "score": 244,
+   "comments": 84,
+   "author": "ravenical",
+   "time_iso": "2026-12-15T22:07:20+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 244
+    }
+   ]
+  },
+  {
+   "id": "hn-50912733",
+   "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+   "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+   "hn_url": "https://news.ycombinator.com/item?id=50912733",
+   "score": 54,
+   "comments": 46,
+   "author": "brandonb",
+   "time_iso": "2026-12-16T00:03:43+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 54
+    }
+   ]
+  },
+  {
+   "id": "hn-50912948",
+   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+   "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+   "hn_url": "https://news.ycombinator.com/item?id=50912948",
+   "score": 257,
+   "comments": 49,
+   "author": "zdw",
+   "time_iso": "2026-12-16T00:26:59+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 257
+    }
+   ]
+  },
+  {
+   "id": "hn-50913048",
+   "title": "We call upon Congress to protect open source and open-weight A.I.",
+   "url": "https://openintelligence.foundation/protect-open-models/",
+   "hn_url": "https://news.ycombinator.com/item?id=50913048",
+   "score": 398,
+   "comments": 182,
+   "author": "blueSky1989",
+   "time_iso": "2026-12-16T00:36:57+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 398
+    }
+   ]
+  },
+  {
+   "id": "hn-50913292",
+   "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+   "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+   "hn_url": "https://news.ycombinator.com/item?id=50913292",
+   "score": 37,
+   "comments": 33,
+   "author": "jonbaer",
+   "time_iso": "2026-12-16T01:02:34+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 37
+    }
+   ]
+  },
+  {
+   "id": "hn-50913660",
+   "title": "Way faster lossless compression with LLMs",
+   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+   "hn_url": "https://news.ycombinator.com/item?id=50913660",
+   "score": 29,
+   "comments": 7,
+   "author": "fzliu",
+   "time_iso": "2026-12-16T01:42:12+00:00",
+   "history": [
+    {
+     "t": "2026-12-16T11:27:43.278930+08:00",
+     "score": 29
     }
    ]
   }
