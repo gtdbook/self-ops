@@ -1,7 +1,7 @@
 {
  "source": "blog_rss",
- "updated_at": "2026-12-18T00:16:26.081932+08:00",
- "count": 2573,
+ "updated_at": "2026-12-18T04:56:40.571357+08:00",
+ "count": 2576,
  "items": [
   {
    "id": "rss-0011e7d2e2f3e9c5",
@@ -182,6 +182,15 @@
    "published": "Thu, 17 Dec 2026 15:21:16 +0000",
    "published_iso": "2026-12-17T15:21:16+00:00",
    "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
+  },
+  {
+   "id": "rss-02f8206eb57303cd",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "feed_name": "Hugging Face",
+   "published": "Thu, 17 Dec 2026 00:00:00 GMT",
+   "published_iso": "2026-12-17T00:00:00+00:00",
+   "summary": ""
   },
   {
    "id": "rss-030f9965b8638044",
@@ -2236,6 +2245,15 @@
    "summary": ""
   },
   {
+   "id": "rss-18966823ae066f6b",
+   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "feed_name": "TechCrunch AI",
+   "published": "Thu, 17 Dec 2026 19:55:41 +0000",
+   "published_iso": "2026-12-17T19:55:41+00:00",
+   "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+  },
+  {
    "id": "rss-18ab2ec4f8de9bf2",
    "title": "Separating signal from noise in coding evaluations",
    "url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations",
@@ -2684,24 +2702,6 @@
    "published": "Wed, 21 Oct 2026 16:04:43 GMT",
    "published_iso": "2026-10-21T16:04:43+00:00",
    "summary": ""
-  },
-  {
-   "id": "rss-1cb4adf2904f62e2",
-   "title": "Creating with Sora Safely",
-   "url": "https://openai.com/index/creating-with-sora-safely",
-   "feed_name": "OpenAI",
-   "published": "Mon, 23 Mar 2026 00:00:00 GMT",
-   "published_iso": "2026-03-23T00:00:00+00:00",
-   "summary": "To address the novel safety challenges posed by a state-of-the-art video model as well as a new social creation platform, we’ve built Sora 2 and the Sora app with safety at the foundation. Our approach is anchored in con"
-  },
-  {
-   "id": "rss-1cce41005fd04988",
-   "title": "Introducing OpenAI o3 and o4-mini",
-   "url": "https://openai.com/index/introducing-o3-and-o4-mini",
-   "feed_name": "OpenAI",
-   "published": "Wed, 16 Apr 2025 10:00:00 GMT",
-   "published_iso": "2025-04-16T10:00:00+00:00",
-   "summary": "Our smartest and most capable models to date with full tool access"
   }
  ]
 }

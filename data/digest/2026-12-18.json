@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T00:16:36.299938+08:00",
+ "generated_at": "2026-12-18T04:56:48.482074+08:00",
  "sources": {
   "resonance": {
    "title": "多源共振",
@@ -33,16 +33,95 @@
     }
    ]
   },
+  "rising": {
+   "title": "飙升榜",
+   "emoji": "📈",
+   "errors": [],
+   "items": [
+    {
+     "title": "Bill C-22's passage is a generational mistake",
+     "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+     "meta": "+582 分 / 4.7 小时 · 现 ⭐ 1010",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Goodbye Electron: Native desktop and web on Rune",
+     "url": "https://opencode.ai/changelog/v2.6.0",
+     "meta": "+503 分 / 4.7 小时 · 现 ⭐ 674",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+     "url": "https://news.ycombinator.com/item?id=50936177",
+     "meta": "+289 分 / 4.7 小时 · 现 ⭐ 525",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "USB Lidar",
+     "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+     "meta": "+136 分 / 4.7 小时 · 现 ⭐ 150",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+     "url": "https://news.ycombinator.com/item?id=50933107",
+     "meta": "+131 分 / 4.7 小时 · 现 ⭐ 638",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Evolving a Coding Font for Astigmatism",
+     "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+     "meta": "+102 分 / 4.7 小时 · 现 ⭐ 115",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+     "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+     "meta": "+91 分 / 4.7 小时 · 现 ⭐ 199",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    }
+   ]
+  },
   "blog_rss": {
    "title": "博客与技术媒体",
    "emoji": "📰",
    "errors": [],
    "items": [
     {
+     "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+     "meta": "TechCrunch AI · 2026-12-17",
+     "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
      "meta": "TechCrunch AI · 2026-12-17",
      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+     "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+     "meta": "Hugging Face · 2026-12-17",
+     "summary": "",
      "reason": null,
      "origin_source": "blog_rss"
     },
@@ -141,22 +220,6 @@
      "summary": "",
      "reason": null,
      "origin_source": "blog_rss"
-    },
-    {
-     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-     "url": "https://huggingface.co/blog/video-trainium3",
-     "meta": "Hugging Face · 2026-11-27",
-     "summary": "",
-     "reason": null,
-     "origin_source": "blog_rss"
-    },
-    {
-     "title": "Introducing ChatGPT for Sales",
-     "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-     "meta": "OpenAI · 2026-11-17",
-     "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
-     "reason": null,
-     "origin_source": "blog_rss"
     }
    ]
   },
@@ -165,6 +228,62 @@
    "emoji": "🏮",
    "errors": [],
    "items": [
+    {
+     "title": "[分享发现] Anna's Archive 倒闭了！",
+     "url": "https://www.v2ex.com/t/1265582#reply0",
+     "meta": "V2EX · 2026-12-17",
+     "summary": "没想到还是没逃过无形的大手，最初的互联网精神又少了一点。网站通告如下： The end of Anna's Archive. Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[Apple] 不同地区账号的 app 怎么替换",
+     "url": "https://www.v2ex.com/t/1265581#reply0",
+     "meta": "V2EX · 2026-12-17",
+     "summary": "比如现在 iPhone 上装着微信的账号是国区账号 我新注册一个美区账号，下载微信，会替换国区账号的 vx？还是怎么样",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[OpenAI] deepseek 豆包 kimi 千问多久能追上 gpt6.3？",
+     "url": "https://www.v2ex.com/t/1265579#reply1",
+     "meta": "V2EX · 2026-12-17",
+     "summary": "gpt6.3 这么火，deepseek 豆包 kimi 千问多久能追上?",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 32MB 四端 ！我开源了一个全原生播放器 NTV：手机/平板/电视/Windows 通吃，200+ 编码、蓝光原盘、磁力秒播、全景声直通等",
+     "url": "https://www.v2ex.com/t/1265577#reply0",
+     "meta": "V2EX · 2026-12-17",
+     "summary": "大家好，分享一个最近上线开源的跨端影音播放器 —— NTV ，刚刚发布 v1.3.0 ！ 做它的原因很简单，因为我自身有观影需求 所以我干脆自己写了一个， 完全开源免费（Apache-2.0）、0 广告、0 会员、0 赞助、不套壳 只有 32.6 MB（手机）/ 36.3 MB（Windows） ：不套臃肿网页壳， 手机、平板、电视盒子、Windows 电脑 4 端全原生 ，打开秒进、丝滑到不像跨",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[Apple] Apple 账号怎么分家好",
+     "url": "https://www.v2ex.com/t/1265576#reply0",
+     "meta": "V2EX · 2026-12-17",
+     "summary": "我是转区用户，常驻港区，因为可以 Alipay hk 付款，需要时偶尔去国区美区 新政策，涉及国区转区有 90 天限制，天塌了，主要以前不需要担心哪个 app 在哪个账号，而且很少转区 看政策，港美转区似乎不受 90 天限制 那我现在该咋怎么分家好？现在的账号做主用好呢还是当国区账号用好，在注册过国外的当主用？",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[推广] [送 60 枚码] Wink 1.0：原生轻量级 macOS 键盘流工作区工具（按窗秒切 / 固定槽位 / 局部盯屏）",
+     "url": "https://www.v2ex.com/t/1265575#reply3",
+     "meta": "V2EX · 2026-12-17",
+     "summary": "之前在 V2EX 发过早期预览帖（ https://v2ex.com/t/1261817 ），收到了不少 V 友很实在的反馈。过去半个月结合大家的建议把工作集、快捷键、Peek 实时预览、性能和稳定性全部重新打磨了一遍，现在正式发布了 1.0 版本，回来汇报一下，顺便抽送 60 枚激活码。 官网与下载（中英双语）： https://runwink.link/zh/ 仅支持 Apple Silico",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[推广] 抽奖：送一个 +1 美国🇺🇸 Telegram 账号，今天下午 6 点开奖",
+     "url": "https://www.v2ex.com/t/1265574#reply5",
+     "meta": "V2EX · 2026-12-17",
+     "summary": "送一个 +1 美国🇺🇸的 Telegram 账号，抽 1 位。 参加方式：本帖随意回复即可，不限制账号。 开奖时间：12 月 18 日下午 18:00，用官方抽奖工具抽取。 领奖方式：中奖后站内私信我，或联系 TG：@zfyfvx。 祝大家好运！",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
     {
      "title": "[分享创造] 做了个「会说话的水果」AI 短视频工具，单镜头和多场景剧场都能做",
      "url": "https://www.v2ex.com/t/1265573#reply0",
@@ -191,9 +310,25 @@
     },
     {
      "title": "[分享创造] 最近捏捏好火啊，看来大家都很焦虑",
+     "url": "https://www.v2ex.com/t/1265570#reply1",
+     "meta": "V2EX · 2026-12-17",
+     "summary": "自己 vibe 了一个脆皮捏捏，可以来玩玩～",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 最近捏捏好火啊，看来大家都很焦虑",
      "url": "https://www.v2ex.com/t/1265570#reply0",
      "meta": "V2EX · 2026-12-17",
      "summary": "自己 vibe 了一个脆皮捏捏，可以来玩玩～",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] [分享创造] 两年前提的 Obsidian 需求，后来我把自己的便签排版也做成了插件",
+     "url": "https://www.v2ex.com/t/1265569#reply1",
+     "meta": "V2EX · 2026-12-17",
+     "summary": "2024 年我在 Export Image 的 Issue #77 里提过一个需求，选中文字后直接复制图片，省掉每次打开设置的步骤。原作者很快就支持了，先谢谢他。 我还有一套以前在 Figma 画的便签，一直想把它真正用起来。最近把文字测量、断行、分页和绘制放到一套共享代码里，接到了小红书小工具、macOS 命令行和 Obsidian 桌面插件。插件叫 Xiaozhitiao。 我用得最多的是从一",
      "reason": null,
      "origin_source": "cn_rss"
     },
@@ -212,78 +347,6 @@
      "summary": "订阅了一个 GPT Pro100，没用太久就降智了，但是用中转好久都没有降智。中转站是怎么能够保证自己不降智的，还是他们有办法恢复？",
      "reason": null,
      "origin_source": "cn_rss"
-    },
-    {
-     "title": "[推广] GPT6.3Astra 上线 plus139",
-     "url": "https://www.v2ex.com/t/1265567#reply1",
-     "meta": "V2EX · 2026-12-17",
-     "summary": "",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "中国团队在高压下观测到 270 K 及以上的超导转变",
-     "url": "https://www.solidot.org/story?sid=86198",
-     "meta": "Solidot · 2026-12-17",
-     "summary": "吉林大学两个科研团队在氢基超导研究领域取得新进展，均在高压条件下观测到 270K(约-3℃)及以上的超导转变，刷新了美德联合研究团队在 250K(约-23℃)温度下实现的 LaH10 超导纪录。超导材料能够实现电阻为零的电流传输，在能源输送、医疗设备和交通运输等领域具有重要应用价值。长期以来，科学家致力于提高超导转变温度，使材料摆脱对极低温环境的依赖。两个团队分别从理论设计和实验探索入手，在三元 ",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[分享创造] [摸鱼向] 宇宙探索挂机摸鱼游戏",
-     "url": "https://www.v2ex.com/t/1265566#reply0",
-     "meta": "V2EX · 2026-12-17",
-     "summary": "用 6.3 借助前人的开源纯文字版本，搓了一个 UI 版本的宇宙探索挂机游戏，欢迎大家来试试 https://spacegame.relaxing-game.com/zh/ 支持在线挂机，离线挂机 游戏内容就是不断的升级，探索，最后星辰大海",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[分享创造] 可以在浏览器里面玩模拟飞行了！效果非常惊艳，代码已开源",
-     "url": "https://www.v2ex.com/t/1265565#reply2",
-     "meta": "V2EX · 2026-12-17",
-     "summary": "项目源码： https://github.com/felixpy/tailfin ，喜欢可以点个赞！ 使用 GPT-6.3 Astra 基于 Three.js 做了一个浏览器模拟飞行，支持飞往全球任意角落，实时流式渲染真实地球、3D 城市和体积云、全天候天气；目前已经内置 Cirrus SR22T G7、Airbus A350-1000、C-17 Globemaster III 三款机型，包含真实",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[问与答] 既然写代码越来越靠 AI，为什么大厂不搞一门专门给 AI 用的编程语言？",
-     "url": "https://www.v2ex.com/t/1265563#reply0",
-     "meta": "V2EX · 2026-12-17",
-     "summary": "用 AI 写项目时间长了，发现现在的编程语言（Python/TS/Go/Java 这些）对 AI 来说其实很别扭。 日常几个很具体的痛点： 改代码全靠文本 Diff，经常因为缩进、括号、上下文匹配不上直接改坏，或者改了这里漏了那里。 各种样板代码、import、类型声明、配置文件太占上下文，Token 烧在废话上，文件一多 AI 就开始失忆。 第三方库版本混乱，AI 经常拿旧版本的 API 写新项",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[问与答] Gemini 开始卡了？",
-     "url": "https://www.v2ex.com/t/1265561#reply0",
-     "meta": "V2EX · 2026-12-17",
-     "summary": "干不动活了。",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[程序员] 得烧多少 token 才能开的起迈巴赫",
-     "url": "https://www.v2ex.com/t/1265560#reply3",
-     "meta": "V2EX · 2026-12-17",
-     "summary": "",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[宽带症候群] 这两天国际访问是不是又炸了。",
-     "url": "https://www.v2ex.com/t/1265559#reply1",
-     "meta": "V2EX · 2026-12-17",
-     "summary": "家里两条宽带联通和电信原来总有一条到机场的速度很棒，现在两条宽带都炸了。你们也是一样吗",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[程序员] 开源了一个有记忆、懂气氛的 TG AI 机器人：能发语音，百变人设与情感音色，自动切入群聊，可曲线接入微信",
-     "url": "https://www.v2ex.com/t/1265558#reply0",
-     "meta": "V2EX · 2026-12-17",
-     "summary": "先放链接： Github: https://github.com/Code2qing/Chimey 写在前面 这个项目最开始是写给自己用的，两个月多来陆陆续续迭代优化，目前对一个群聊机器人来说该有的功能基本都有了，长期记忆、语音、网络搜索、自动切入等，部署和配置也力求简洁， 一键部署脚本 直接就能拉起来，目前自己数据库中已经积攒了五百多万条聊天记录没啥问题。想着自己写了这么多年代码还从来没有做过开",
-     "reason": null,
-     "origin_source": "cn_rss"
     }
    ]
   },
@@ -295,7 +358,7 @@
     {
      "title": "walidboulanouar/freefall",
      "url": "https://github.com/walidboulanouar/freefall",
-     "meta": "⭐ 24153 · Python",
+     "meta": "⭐ 25219 · Python",
      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
      "reason": null,
      "origin_source": "github_search"
@@ -303,7 +366,7 @@
     {
      "title": "saadkamal/opensky",
      "url": "https://github.com/saadkamal/opensky",
-     "meta": "⭐ 4433 · JavaScript",
+     "meta": "⭐ 4657 · JavaScript",
      "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
      "reason": null,
      "origin_source": "github_search"
@@ -311,7 +374,7 @@
     {
      "title": "ACE-Music/ACE-Music-V1-Flash",
      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-     "meta": "⭐ 3705 · Python",
+     "meta": "⭐ 3738 · Python",
      "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
      "reason": null,
      "origin_source": "github_search"
@@ -319,7 +382,7 @@
     {
      "title": "anomalyco/blood",
      "url": "https://github.com/anomalyco/blood",
-     "meta": "⭐ 2336",
+     "meta": "⭐ 2368",
      "summary": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
      "reason": null,
      "origin_source": "github_search"
@@ -327,7 +390,7 @@
     {
      "title": "lostfnm/hotd0g",
      "url": "https://github.com/lostfnm/hotd0g",
-     "meta": "⭐ 2276 · Objective-C",
+     "meta": "⭐ 2296 · Objective-C",
      "summary": "",
      "reason": null,
      "origin_source": "github_search"
@@ -335,7 +398,7 @@
     {
      "title": "petergpt/cpp-3d-styles",
      "url": "https://github.com/petergpt/cpp-3d-styles",
-     "meta": "⭐ 2177 · C++",
+     "meta": "⭐ 2193 · C++",
      "summary": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
      "reason": null,
      "origin_source": "github_search"
@@ -343,7 +406,7 @@
     {
      "title": "lymvista/DeskDive",
      "url": "https://github.com/lymvista/DeskDive",
-     "meta": "⭐ 1996 · Rust",
+     "meta": "⭐ 2152 · Rust",
      "summary": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
      "reason": null,
      "origin_source": "github_search"
@@ -351,7 +414,7 @@
     {
      "title": "azakhary/humanoit",
      "url": "https://github.com/azakhary/humanoit",
-     "meta": "⭐ 1410 · JavaScript",
+     "meta": "⭐ 1529 · JavaScript",
      "summary": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
      "reason": null,
      "origin_source": "github_search"
@@ -359,7 +422,7 @@
     {
      "title": "SirilLM/siri-llm",
      "url": "https://github.com/SirilLM/siri-llm",
-     "meta": "⭐ 1349 · JavaScript",
+     "meta": "⭐ 1457 · JavaScript",
      "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
      "reason": null,
      "origin_source": "github_search"
@@ -367,7 +430,7 @@
     {
      "title": "zhenbai123/GPT-code-video-skills",
      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
-     "meta": "⭐ 1064 · Python",
+     "meta": "⭐ 1071 · Python",
      "summary": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
      "reason": null,
      "origin_source": "github_search"
@@ -375,7 +438,7 @@
     {
      "title": "huami1314/Facet",
      "url": "https://github.com/huami1314/Facet",
-     "meta": "⭐ 1251 · Swift",
+     "meta": "⭐ 1262 · Swift",
      "summary": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
      "reason": null,
      "origin_source": "github_search"
@@ -383,7 +446,7 @@
     {
      "title": "51bodila/awesome-chatgpt-trading",
      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-     "meta": "⭐ 1157 · Python",
+     "meta": "⭐ 1159 · Python",
      "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v",
      "reason": null,
      "origin_source": "github_search"
@@ -391,7 +454,7 @@
     {
      "title": "ShintoKosei/Opusetta",
      "url": "https://github.com/ShintoKosei/Opusetta",
-     "meta": "⭐ 1052 · Kotlin",
+     "meta": "⭐ 1053 · Kotlin",
      "summary": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
      "reason": null,
      "origin_source": "github_search"
@@ -399,7 +462,7 @@
     {
      "title": "cayden970207/nb3-pixel-character-craft",
      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-     "meta": "⭐ 1034 · Python",
+     "meta": "⭐ 1053 · Python",
      "summary": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au",
      "reason": null,
      "origin_source": "github_search"
@@ -407,7 +470,7 @@
     {
      "title": "nexu-io/opentv",
      "url": "https://github.com/nexu-io/opentv",
-     "meta": "⭐ 910 · TypeScript",
+     "meta": "⭐ 986 · TypeScript",
      "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
      "reason": null,
      "origin_source": "github_search"
@@ -444,9 +507,49 @@
      "origin_source": "hackernews"
     },
     {
+     "title": "Internet Friends",
+     "url": "https://xkcd.com/3338/",
+     "meta": "⭐ 1054 · 💬 224",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Bill C-22's passage is a generational mistake",
+     "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+     "meta": "⭐ 1010 · 💬 274",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
      "title": "Windscribe Is Leaving Canada",
      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
      "meta": "⭐ 728 · 💬 153",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+     "url": "https://news.ycombinator.com/item?id=50933107",
+     "meta": "⭐ 638 · 💬 299",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Goodbye Electron: Native desktop and web on Rune",
+     "url": "https://opencode.ai/changelog/v2.6.0",
+     "meta": "⭐ 674 · 💬 369",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+     "url": "https://news.ycombinator.com/item?id=50936177",
+     "meta": "⭐ 525 · 💬 203",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -460,6 +563,14 @@
      "origin_source": "hackernews"
     },
     {
+     "title": "Mistral 5 Nano and Flash",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "meta": "⭐ 446 · 💬 166",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
      "meta": "⭐ 548 · 💬 150",
@@ -468,17 +579,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-     "url": "https://news.ycombinator.com/item?id=50933107",
-     "meta": "⭐ 507 · 💬 235",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Bill C-22's passage is a generational mistake",
-     "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-     "meta": "⭐ 428 · 💬 77",
+     "title": "Claude Conjectures",
+     "url": "https://www.anthropic.com/conjectures",
+     "meta": "⭐ 331 · 💬 181",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -495,46 +598,6 @@
      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
      "meta": "⭐ 406 · 💬 101",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-     "url": "https://news.ycombinator.com/item?id=50936177",
-     "meta": "⭐ 236 · 💬 94",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-     "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-     "meta": "⭐ 273 · 💬 80",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "2027 is prime year",
-     "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
-     "meta": "⭐ 258 · 💬 62",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "FreeBSD 15.2",
-     "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
-     "meta": "⭐ 213 · 💬 62",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-     "url": "https://opencode.ai/changelog/v2.6.0",
-     "meta": "⭐ 171 · 💬 93",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -559,6 +622,14 @@
      "url": "https://www.producthunt.com/products/yoob",
      "meta": "Product Hunt · 2026-12-08",
      "summary": "Siri reimagined: a live avatar that runs your Mac by voice",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Agent Max by Animaker",
+     "url": "https://www.producthunt.com/products/animaker",
+     "meta": "Product Hunt · 2026-12-11",
+     "summary": "An entire animation studio, packed into one AI agent",
      "reason": null,
      "origin_source": "producthunt"
     },
@@ -599,6 +670,14 @@
      "url": "https://www.producthunt.com/products/superset-5",
      "meta": "Product Hunt · 2026-12-09",
      "summary": "Run your coding agents in cloud workspaces",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Claude Widgets",
+     "url": "https://www.producthunt.com/products/claude",
+     "meta": "Product Hunt · 2026-12-15",
+     "summary": "Ask Claude for a custom Home Screen widget on your phone",
      "reason": null,
      "origin_source": "producthunt"
     },
@@ -647,22 +726,6 @@
      "url": "https://www.producthunt.com/products/loosn",
      "meta": "Product Hunt · 2026-12-14",
      "summary": "13-minute AI physical therapy, backed by licensed PTs",
-     "reason": null,
-     "origin_source": "producthunt"
-    },
-    {
-     "title": "GoSearch GoAI Proactive Intelligence",
-     "url": "https://www.producthunt.com/products/gosearch",
-     "meta": "Product Hunt · 2026-12-14",
-     "summary": "Your proactive AI assistant built for the enterprise",
-     "reason": null,
-     "origin_source": "producthunt"
-    },
-    {
-     "title": "Madiroom Studio",
-     "url": "https://www.producthunt.com/products/madiroom-studio",
-     "meta": "Product Hunt · 2026-12-11",
-     "summary": "AI multitrack MIDI studio for DAWs, Synth V & Suno Cover",
      "reason": null,
      "origin_source": "producthunt"
     }
