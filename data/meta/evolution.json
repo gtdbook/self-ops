@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T18:11:30.970082+08:00",
+ "updated_at": "2026-12-17T11:13:47.474771+08:00",
  "entries": [
   {
    "ts": "2026-11-05T08:24:45.610888+08:00",
@@ -852,6 +852,12 @@
    "kind": "token_promote",
    "target": "prefs.tokens",
    "detail": "banana(15次→+3.15)、nano(15次→+3.15)、gpt(13次→+4.53)、astra(13次→+2.72)、ask(10次→+2.41)、claude(10次→+3.90)、weight(6次→+0.50)"
+  },
+  {
+   "ts": "2026-12-17T11:13:47.474771+08:00",
+   "kind": "token_promote",
+   "target": "prefs.tokens",
+   "detail": "astra(13次→+3.08)、gpt(13次→+4.80)、chatgpt(12次→+0.50)、open(10次→+5.00)、claude(10次→+4.21)、banana(9次→+3.49)、nano(9次→+3.49)、skydive(8次→+0.50)"
   }
  ]
 }
