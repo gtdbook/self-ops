@@ -1,8 +1,24 @@
 {
  "source": "hackernews",
- "updated_at": "2026-12-19T02:37:54.961470+08:00",
- "count": 25,
+ "updated_at": "2026-12-19T06:38:03.114098+08:00",
+ "count": 40,
  "items": [
+  {
+   "id": "hn-50903730",
+   "title": "I Love APL and Tacit Programming [video]",
+   "url": "https://www.youtube.com/watch?v=qE5JRyqj7Ck",
+   "hn_url": "https://news.ycombinator.com/item?id=50903730",
+   "score": 22,
+   "comments": 6,
+   "author": "surprisetalk",
+   "time_iso": "2026-12-15T12:00:26+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 22
+    }
+   ]
+  },
   {
    "id": "hn-50931799",
    "title": "Gmail \"Send as\" for third-party accounts is staying",
@@ -16,6 +32,22 @@
     {
      "t": "2026-12-19T02:37:54.961470+08:00",
      "score": 450
+    }
+   ]
+  },
+  {
+   "id": "hn-50931992",
+   "title": "Once a year, millions of marine worms rise from American Samoa's reefs",
+   "url": "https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4",
+   "hn_url": "https://news.ycombinator.com/item?id=50931992",
+   "score": 4,
+   "comments": 0,
+   "author": "1659447091",
+   "time_iso": "2026-12-17T07:04:24+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 4
     }
    ]
   },
@@ -168,14 +200,18 @@
    "title": "Lies, Damned Lies, and AI Benchmarks",
    "url": "https://hamel.dev/blog/posts/benchmarks/",
    "hn_url": "https://news.ycombinator.com/item?id=50948647",
-   "score": 377,
-   "comments": 143,
+   "score": 443,
+   "comments": 167,
    "author": "matt_d",
    "time_iso": "2026-12-18T08:44:07+00:00",
    "history": [
     {
      "t": "2026-12-19T02:37:54.961470+08:00",
      "score": 377
+    },
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 443
     }
    ]
   },
@@ -216,14 +252,18 @@
    "title": "Ask HN: Should HN have its own /meet page?",
    "url": "https://news.ycombinator.com/item?id=50950472",
    "hn_url": "https://news.ycombinator.com/item?id=50950472",
-   "score": 219,
-   "comments": 109,
+   "score": 298,
+   "comments": 131,
    "author": "sirobg",
    "time_iso": "2026-12-18T12:25:18+00:00",
    "history": [
     {
      "t": "2026-12-19T02:37:54.961470+08:00",
      "score": 219
+    },
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 298
     }
    ]
   },
@@ -232,14 +272,18 @@
    "title": "Long Live Anna's Archive",
    "url": "https://murugappan.com/long-live-annas-archive/",
    "hn_url": "https://news.ycombinator.com/item?id=50951237",
-   "score": 858,
-   "comments": 239,
+   "score": 1075,
+   "comments": 291,
    "author": "illo",
    "time_iso": "2026-12-18T13:33:32+00:00",
    "history": [
     {
      "t": "2026-12-19T02:37:54.961470+08:00",
      "score": 858
+    },
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 1075
     }
    ]
   },
@@ -280,14 +324,18 @@
    "title": "The Future of Libjpeg-Turbo",
    "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
    "hn_url": "https://news.ycombinator.com/item?id=50951802",
-   "score": 115,
-   "comments": 51,
+   "score": 223,
+   "comments": 104,
    "author": "Y-bar",
    "time_iso": "2026-12-18T14:18:32+00:00",
    "history": [
     {
      "t": "2026-12-19T02:37:54.961470+08:00",
      "score": 115
+    },
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 223
     }
    ]
   },
@@ -296,14 +344,18 @@
    "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
    "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
    "hn_url": "https://news.ycombinator.com/item?id=50952346",
-   "score": 58,
-   "comments": 16,
+   "score": 144,
+   "comments": 36,
    "author": "xnx",
    "time_iso": "2026-12-18T14:57:47+00:00",
    "history": [
     {
      "t": "2026-12-19T02:37:54.961470+08:00",
      "score": 58
+    },
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 144
     }
    ]
   },
@@ -312,14 +364,18 @@
    "title": "GPT‑Live‑1.2 with full-duplex video",
    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
    "hn_url": "https://news.ycombinator.com/item?id=50953208",
-   "score": 222,
-   "comments": 82,
+   "score": 355,
+   "comments": 162,
    "author": "ilkkao",
    "time_iso": "2026-12-18T16:04:39+00:00",
    "history": [
     {
      "t": "2026-12-19T02:37:54.961470+08:00",
      "score": 222
+    },
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 355
     }
    ]
   },
@@ -328,14 +384,34 @@
    "title": "Anthropic's Rattle Language",
    "url": "https://github.com/anthropics/rattle",
    "hn_url": "https://news.ycombinator.com/item?id=50953345",
-   "score": 267,
-   "comments": 201,
+   "score": 487,
+   "comments": 330,
    "author": "guybedo",
    "time_iso": "2026-12-18T16:15:01+00:00",
    "history": [
     {
      "t": "2026-12-19T02:37:54.961470+08:00",
      "score": 267
+    },
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 487
+    }
+   ]
+  },
+  {
+   "id": "hn-50953555",
+   "title": "Ask HN: Intentional Typos on HN?",
+   "url": "https://news.ycombinator.com/item?id=50953555",
+   "hn_url": "https://news.ycombinator.com/item?id=50953555",
+   "score": 38,
+   "comments": 79,
+   "author": "dw1014",
+   "time_iso": "2026-12-18T16:31:04+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 38
     }
    ]
   },
@@ -344,30 +420,54 @@
    "title": "Gemini Helium",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "hn_url": "https://news.ycombinator.com/item?id=50953587",
-   "score": 292,
-   "comments": 250,
+   "score": 525,
+   "comments": 436,
    "author": "_hmj",
    "time_iso": "2026-12-18T16:33:12+00:00",
    "history": [
     {
      "t": "2026-12-19T02:37:54.961470+08:00",
      "score": 292
+    },
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 525
+    }
+   ]
+  },
+  {
+   "id": "hn-50953837",
+   "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+   "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50953837",
+   "score": 64,
+   "comments": 47,
+   "author": "jruohonen",
+   "time_iso": "2026-12-18T16:48:29+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 64
     }
    ]
   },
   {
    "id": "hn-50954030",
-   "title": "Ask HN: What is the point of LICENCE in AI age?",
+   "title": "Ask HN: What is the point of LICENCE in the AI age?",
    "url": "https://news.ycombinator.com/item?id=50954030",
    "hn_url": "https://news.ycombinator.com/item?id=50954030",
-   "score": 43,
-   "comments": 35,
+   "score": 112,
+   "comments": 164,
    "author": "p-o",
    "time_iso": "2026-12-18T16:59:32+00:00",
    "history": [
     {
      "t": "2026-12-19T02:37:54.961470+08:00",
      "score": 43
+    },
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 112
     }
    ]
   },
@@ -388,18 +488,198 @@
    ]
   },
   {
+   "id": "hn-50954980",
+   "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+   "url": "https://github.com/emberian/swarmholler",
+   "hn_url": "https://news.ycombinator.com/item?id=50954980",
+   "score": 156,
+   "comments": 8,
+   "author": "rendx",
+   "time_iso": "2026-12-18T18:04:36+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 156
+    }
+   ]
+  },
+  {
    "id": "hn-50955002",
    "title": "Anna's Archive Torrent Swarm Triage",
    "url": "https://project-elyx.github.io/ATor/",
    "hn_url": "https://news.ycombinator.com/item?id=50955002",
-   "score": 126,
-   "comments": 34,
+   "score": 708,
+   "comments": 224,
    "author": "rendx",
    "time_iso": "2026-12-18T18:06:01+00:00",
    "history": [
     {
      "t": "2026-12-19T02:37:54.961470+08:00",
      "score": 126
+    },
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 708
+    }
+   ]
+  },
+  {
+   "id": "hn-50955223",
+   "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "hn_url": "https://news.ycombinator.com/item?id=50955223",
+   "score": 272,
+   "comments": 57,
+   "author": "dp-hackernews",
+   "time_iso": "2026-12-18T18:20:59+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 272
+    }
+   ]
+  },
+  {
+   "id": "hn-50955630",
+   "title": "M 7.1 – East of Hokkaido, Japan",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+   "hn_url": "https://news.ycombinator.com/item?id=50955630",
+   "score": 135,
+   "comments": 24,
+   "author": "mikhael",
+   "time_iso": "2026-12-18T18:48:12+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 135
+    }
+   ]
+  },
+  {
+   "id": "hn-50956530",
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "hn_url": "https://news.ycombinator.com/item?id=50956530",
+   "score": 133,
+   "comments": 50,
+   "author": "V3sr",
+   "time_iso": "2026-12-18T19:57:18+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 133
+    }
+   ]
+  },
+  {
+   "id": "hn-50957123",
+   "title": "New versions of CockroachDB are going to be closed source",
+   "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+   "hn_url": "https://news.ycombinator.com/item?id=50957123",
+   "score": 112,
+   "comments": 75,
+   "author": "aghuang",
+   "time_iso": "2026-12-18T20:50:26+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 112
+    }
+   ]
+  },
+  {
+   "id": "hn-50957129",
+   "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+   "url": "https://subjective.work/blog/piskuit/en.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50957129",
+   "score": 9,
+   "comments": 0,
+   "author": "hyproxia",
+   "time_iso": "2026-12-18T20:51:03+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 9
+    }
+   ]
+  },
+  {
+   "id": "hn-50957204",
+   "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+   "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+   "hn_url": "https://news.ycombinator.com/item?id=50957204",
+   "score": 92,
+   "comments": 21,
+   "author": "MadrasThorn",
+   "time_iso": "2026-12-18T20:56:56+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 92
+    }
+   ]
+  },
+  {
+   "id": "hn-50957468",
+   "title": "Muse Glimmer 1.5",
+   "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+   "hn_url": "https://news.ycombinator.com/item?id=50957468",
+   "score": 18,
+   "comments": 2,
+   "author": "acossta",
+   "time_iso": "2026-12-18T21:21:31+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 18
+    }
+   ]
+  },
+  {
+   "id": "hn-50957517",
+   "title": "Muse Glimmer 30B",
+   "url": "https://dev.meta.ai/models/muse-glimmer",
+   "hn_url": "https://news.ycombinator.com/item?id=50957517",
+   "score": 95,
+   "comments": 25,
+   "author": "giancarlostoro",
+   "time_iso": "2026-12-18T21:24:54+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 95
+    }
+   ]
+  },
+  {
+   "id": "hn-50957790",
+   "title": "GTA VI Now Playable at 30 FPS on Linux",
+   "url": "https://portwatch-vi.xyz/",
+   "hn_url": "https://news.ycombinator.com/item?id=50957790",
+   "score": 23,
+   "comments": 8,
+   "author": "notfried",
+   "time_iso": "2026-12-18T21:47:17+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 23
+    }
+   ]
+  },
+  {
+   "id": "hn-50957839",
+   "title": "Immich v4.0 Release",
+   "url": "https://immich.app/blog/v4.0.0-release",
+   "hn_url": "https://news.ycombinator.com/item?id=50957839",
+   "score": 10,
+   "comments": 1,
+   "author": "crtasm",
+   "time_iso": "2026-12-18T21:51:46+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T06:38:03.114098+08:00",
+     "score": 10
     }
    ]
   }

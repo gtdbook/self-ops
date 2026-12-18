@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19T02:38:04.390519+08:00",
+ "generated_at": "2026-12-19T06:38:09.947315+08:00",
  "sources": {
   "resonance": {
    "title": "多源共振",
@@ -17,11 +17,114 @@
     }
    ]
   },
+  "rising": {
+   "title": "飙升榜",
+   "emoji": "📈",
+   "errors": [],
+   "items": [
+    {
+     "title": "Anna's Archive Torrent Swarm Triage",
+     "url": "https://project-elyx.github.io/ATor/",
+     "meta": "+582 分 / 4.0 小时 · 现 ⭐ 708",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Gemini Helium",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "meta": "+233 分 / 4.0 小时 · 现 ⭐ 525",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Anthropic's Rattle Language",
+     "url": "https://github.com/anthropics/rattle",
+     "meta": "+220 分 / 4.0 小时 · 现 ⭐ 487",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Long Live Anna's Archive",
+     "url": "https://murugappan.com/long-live-annas-archive/",
+     "meta": "+217 分 / 4.0 小时 · 现 ⭐ 1075",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "GPT‑Live‑1.2 with full-duplex video",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+     "meta": "+133 分 / 4.0 小时 · 现 ⭐ 355",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "The Future of Libjpeg-Turbo",
+     "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+     "meta": "+108 分 / 4.0 小时 · 现 ⭐ 223",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+     "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+     "meta": "+86 分 / 4.0 小时 · 现 ⭐ 144",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: Should HN have its own /meet page?",
+     "url": "https://news.ycombinator.com/item?id=50950472",
+     "meta": "+79 分 / 4.0 小时 · 现 ⭐ 298",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: What is the point of LICENCE in the AI age?",
+     "url": "https://news.ycombinator.com/item?id=50954030",
+     "meta": "+69 分 / 4.0 小时 · 现 ⭐ 112",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Lies, Damned Lies, and AI Benchmarks",
+     "url": "https://hamel.dev/blog/posts/benchmarks/",
+     "meta": "+66 分 / 4.0 小时 · 现 ⭐ 443",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    }
+   ]
+  },
   "blog_rss": {
    "title": "博客与技术媒体",
    "emoji": "📰",
    "errors": [],
    "items": [
+    {
+     "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+     "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+     "meta": "Ars Technica · 2026-12-18",
+     "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+     "meta": "TechCrunch AI · 2026-12-18",
+     "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
     {
      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
@@ -39,6 +142,14 @@
      "origin_source": "blog_rss"
     },
     {
+     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+     "meta": "Google AI Blog · 2026-12-18",
+     "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
      "meta": "Ars Technica · 2026-12-18",
@@ -50,7 +161,7 @@
      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
      "meta": "TechCrunch AI · 2026-12-17",
-     "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+     "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
      "reason": null,
      "origin_source": "blog_rss"
     },
@@ -66,7 +177,7 @@
      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
      "meta": "TechCrunch AI · 2026-12-17",
-     "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+     "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
      "reason": null,
      "origin_source": "blog_rss"
     },
@@ -117,30 +228,6 @@
      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
      "reason": null,
      "origin_source": "blog_rss"
-    },
-    {
-     "title": "How Gemini 4 is helping scientists accelerate their research",
-     "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-     "meta": "Google DeepMind · 2026-12-15",
-     "summary": "",
-     "reason": null,
-     "origin_source": "blog_rss"
-    },
-    {
-     "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-     "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-     "meta": "OpenAI · 2026-12-14",
-     "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-     "reason": null,
-     "origin_source": "blog_rss"
-    },
-    {
-     "title": "Introducing GPT‑6.3 Astra",
-     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-     "meta": "OpenAI · 2026-12-11",
-     "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-     "reason": null,
-     "origin_source": "blog_rss"
     }
    ]
   },
@@ -149,6 +236,38 @@
    "emoji": "🏮",
    "errors": [],
    "items": [
+    {
+     "title": "[Claude] A/ 发钱了",
+     "url": "https://www.v2ex.com/t/1265844#reply0",
+     "meta": "V2EX · 2026-12-18",
+     "summary": "刚点进 Claude 看到这个",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[生活] 被淘宝客服误导，求问怎么有效投诉和升级处理",
+     "url": "https://www.v2ex.com/t/1265843#reply0",
+     "meta": "V2EX · 2026-12-18",
+     "summary": "刚刚就是淘宝买点东西，480-60 的满减券，一会才发现有一个买了两件，随后联系商家，商家可能休息了，然后趁着等客服的时候在网上搜了搜，到货之后明确是可以退单件的，我就想着要不问问客服吧，然后联系 88 客服，客服说可以退单件，然后按照他的指引操作，弹出来一个售后申请卡，点进去之后，我以为价格那里写单件的商品价格就可以了，但是价格那里无法编辑，只有备注可以编辑，感觉不对，于是询问客服，这个卡片是不",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[程序员] 牛马开始干活了",
+     "url": "https://www.v2ex.com/t/1265842#reply0",
+     "meta": "V2EX · 2026-12-18",
+     "summary": "原图预览",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 灵驭 (Lingyu)：Windows 版国内最强开源语音 AI 控电脑，对标 Skydive，180ms 极速响应 + 0 额度本地中文识别",
+     "url": "https://www.v2ex.com/t/1265841#reply1",
+     "meta": "V2EX · 2026-12-18",
+     "summary": "项目地址： https://github.com/zejazefugob456-ctrl/lingyu 协议：MIT（基于 saadkamal/opensky v0.9.1 做了一轮面向 Windows 的重构与扩展） 为什么做这个 平时在 Windows 上用语音控电脑的 AI 工具时，遇到几个比较影响日常使用的痛点： 说完话要等 1 秒多才反应，中文识别慢且偶尔抽风。 反复点同一个按钮（比如确",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
     {
      "title": "[分享创造] 灵驭 (Lingyu)：Windows 版国内最强开源语音 AI 控电脑，对标 Skydive，180ms 极速响应 + 0 额度本地中文识别",
      "url": "https://www.v2ex.com/t/1265841#reply0",
@@ -178,6 +297,14 @@
      "url": "https://www.v2ex.com/t/1265838#reply0",
      "meta": "V2EX · 2026-12-18",
      "summary": "迁移已购项目时，只迁移当前已购项目列表内显示的吗？包含已隐藏的 app 吗？",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[程序员] agent 开发就跟最开始的提示词工程一样搞笑",
+     "url": "https://www.v2ex.com/t/1265837#reply3",
+     "meta": "V2EX · 2026-12-18",
+     "summary": "RT,大模型发展这么快这种快餐职业真的能长久吗",
      "reason": null,
      "origin_source": "cn_rss"
     },
@@ -228,46 +355,6 @@
      "summary": "代号为 Adrien 的 Linux Mint 27 释出，它是一个长期支持版本，将一直支持到 2031 年。主要变化包括：新日历应用 Clockenstein，一系列新的系统管理工具，恢复休眠模式，桌面环境 Cinnamon 6.8，等等。更多可查看官方公告。",
      "reason": null,
      "origin_source": "cn_rss"
-    },
-    {
-     "title": "[分享创造] 开源了一个无向量库、单文件 SQLite 的 AI Agent 长期记忆 MCP 引擎 HaroMemory（Rust / 支持 iCloud 多机同步）",
-     "url": "https://www.v2ex.com/t/1265833#reply0",
-     "meta": "V2EX · 2026-12-18",
-     "summary": "受够了每次新开对话、换台电脑，Claude Code / Cursor / Codex 就彻底失忆，而且市面上常见的 Agent 记忆方案动不动就要起 Docker + 向量库 + Embedding 服务（甚至还要图数据库），对本地和端侧实在太重了。 所以最近用纯 Rust 从零写了一个长期记忆引擎 HaroMemory （名字来自高达里人手一个的小球机器人 Haro），Apache-2.0 协",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[奇思妙想] 分享一个(可能)市场需求量巨大且目前没什么人做的创业点子",
-     "url": "https://www.v2ex.com/t/1265832#reply3",
-     "meta": "V2EX · 2026-12-18",
-     "summary": "最近看到拓竹新出的 H3C，已经可以实现九色、多材料自动切换打印了，突然想到一件事。 现在个人创造者做软件有 AI，做机械结构有 3D 打印机 也有家用 CNC 了，做数字电路有可反复编程的 FPGA 单片机，就差一个足够好用的消费级家用 PCB 制造设备了。 希望有人成为 PCB 领域的拓竹，把制板、钻孔、贴片、焊接集成到一台桌面设备上，再配一个类似拓竹 AMS 的元器件自动供料系统。 导入电路",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[酷工作] [内推][深圳留仙洞]Momcozy 路特-中高级数据库工程师（DBA）",
-     "url": "https://www.v2ex.com/t/1265829#reply0",
-     "meta": "V2EX · 2026-12-18",
-     "summary": "帮朋友发一个内推, 简历直接给面试官 坐标：深圳留仙洞 公司：Momcozy 路特创新 岗位：P5-P6 DBA 岗，onsite 不支持远程 简历发：aXRrY2MyMDE1QG91dGxvb2suY29t 邮箱主题：{姓名}-{Momcozy DBA}-{手机号码} 下面是 JD 内容： # 中高级数据库工程师（DBA） ### 岗位职责 1. 负责 MySQL、MongoDB、Postgre",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[Apple] 现在新注册的国区号转区可以吗",
-     "url": "https://www.v2ex.com/t/1265828#reply2",
-     "meta": "V2EX · 2026-12-18",
-     "summary": "就是现在新注册一个国区号，下载完了过去独有 app 后转去港区和美区，有 90 天限制吗？ 主要为了让大部分过去独有 app 继续出现在港区/美区已购列表内",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[宽带症候群] 家里有一个 AP 的网线有问题咋办",
-     "url": "https://www.v2ex.com/t/1265826#reply5",
-     "meta": "V2EX · 2026-12-18",
-     "summary": "家里总共放了三个 AP，但是有一个 AP 的无线测速只有一百多兆，其他的 2 两个 AP 都能无线测速到六百兆左右，怀疑是网线的问题，后来确认了确实是网线的问题，但是这个当时走的是墙内的，这个还有救吗",
-     "reason": null,
-     "origin_source": "cn_rss"
     }
    ]
   },
@@ -279,31 +366,31 @@
     {
      "title": "walidboulanouar/freefall",
      "url": "https://github.com/walidboulanouar/freefall",
-     "meta": "⭐ 29917 · Python",
+     "meta": "⭐ 30411 · Python",
      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "saadkamal/opensky",
-     "url": "https://github.com/saadkamal/opensky",
-     "meta": "⭐ 5553 · JavaScript",
-     "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "anthropics/rattle",
      "url": "https://github.com/anthropics/rattle",
-     "meta": "⭐ 3198 · Rust",
+     "meta": "⭐ 6953 · Rust",
      "summary": "",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "saadkamal/opensky",
+     "url": "https://github.com/saadkamal/opensky",
+     "meta": "⭐ 5644 · JavaScript",
+     "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "lymvista/DeskDive",
      "url": "https://github.com/lymvista/DeskDive",
-     "meta": "⭐ 3098 · Rust",
+     "meta": "⭐ 3232 · Rust",
      "summary": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
      "reason": null,
      "origin_source": "github_search"
@@ -311,23 +398,15 @@
     {
      "title": "anomalyco/blood",
      "url": "https://github.com/anomalyco/blood",
-     "meta": "⭐ 2459",
+     "meta": "⭐ 2479",
      "summary": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "SirilLM/siri-llm",
-     "url": "https://github.com/SirilLM/siri-llm",
-     "meta": "⭐ 2004 · JavaScript",
-     "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "azakhary/humanoit",
      "url": "https://github.com/azakhary/humanoit",
-     "meta": "⭐ 2040 · JavaScript",
+     "meta": "⭐ 2136 · JavaScript",
      "summary": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
      "reason": null,
      "origin_source": "github_search"
@@ -335,15 +414,23 @@
     {
      "title": "jonathanmuller/NoModem",
      "url": "https://github.com/jonathanmuller/NoModem",
-     "meta": "⭐ 1608 · C",
+     "meta": "⭐ 2118 · C",
      "summary": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "SirilLM/siri-llm",
+     "url": "https://github.com/SirilLM/siri-llm",
+     "meta": "⭐ 2022 · JavaScript",
+     "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "nexu-io/opentv",
      "url": "https://github.com/nexu-io/opentv",
-     "meta": "⭐ 1430 · TypeScript",
+     "meta": "⭐ 1455 · TypeScript",
      "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
      "reason": null,
      "origin_source": "github_search"
@@ -351,7 +438,7 @@
     {
      "title": "huami1314/Facet",
      "url": "https://github.com/huami1314/Facet",
-     "meta": "⭐ 1320 · Swift",
+     "meta": "⭐ 1324 · Swift",
      "summary": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
      "reason": null,
      "origin_source": "github_search"
@@ -359,7 +446,7 @@
     {
      "title": "zhenbai123/GPT-code-video-skills",
      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
-     "meta": "⭐ 1115 · Python",
+     "meta": "⭐ 1118 · Python",
      "summary": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
      "reason": null,
      "origin_source": "github_search"
@@ -367,7 +454,7 @@
     {
      "title": "cayden970207/nb3-pixel-character-craft",
      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-     "meta": "⭐ 1170 · Python",
+     "meta": "⭐ 1180 · Python",
      "summary": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au",
      "reason": null,
      "origin_source": "github_search"
@@ -375,7 +462,7 @@
     {
      "title": "51bodila/101-percent-of-astra-6.3",
      "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
-     "meta": "⭐ 908 · PowerShell",
+     "meta": "⭐ 978 · PowerShell",
      "summary": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
      "reason": null,
      "origin_source": "github_search"
@@ -391,7 +478,7 @@
     {
      "title": "11charts/11charts-app",
      "url": "https://github.com/11charts/11charts-app",
-     "meta": "⭐ 994",
+     "meta": "⭐ 993",
      "summary": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
      "reason": null,
      "origin_source": "github_search"
@@ -420,17 +507,17 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Goodbye Electron: Native desktop and web on Rune",
-     "url": "https://opencode.ai/changelog/v2.6.0",
-     "meta": "⭐ 1004 · 💬 599",
+     "title": "Long Live Anna's Archive",
+     "url": "https://murugappan.com/long-live-annas-archive/",
+     "meta": "⭐ 1075 · 💬 291",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "Long Live Anna's Archive",
-     "url": "https://murugappan.com/long-live-annas-archive/",
-     "meta": "⭐ 858 · 💬 239",
+     "title": "Goodbye Electron: Native desktop and web on Rune",
+     "url": "https://opencode.ai/changelog/v2.6.0",
+     "meta": "⭐ 1004 · 💬 599",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -444,9 +531,41 @@
      "origin_source": "hackernews"
     },
     {
+     "title": "Anna's Archive Torrent Swarm Triage",
+     "url": "https://project-elyx.github.io/ATor/",
+     "meta": "⭐ 708 · 💬 224",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
      "url": "https://github.com/jonathanmuller/NoModem",
      "meta": "⭐ 563 · 💬 154",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Gemini Helium",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "meta": "⭐ 525 · 💬 436",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "GPT‑Live‑1.2 with full-duplex video",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+     "meta": "⭐ 355 · 💬 162",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Anthropic's Rattle Language",
+     "url": "https://github.com/anthropics/rattle",
+     "meta": "⭐ 487 · 💬 330",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -460,17 +579,17 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-     "url": "https://github.com/web-casa/divemakeup",
-     "meta": "⭐ 233 · 💬 110",
+     "title": "Lies, Damned Lies, and AI Benchmarks",
+     "url": "https://hamel.dev/blog/posts/benchmarks/",
+     "meta": "⭐ 443 · 💬 167",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "GPT‑Live‑1.2 with full-duplex video",
-     "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-     "meta": "⭐ 222 · 💬 82",
+     "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+     "url": "https://github.com/web-casa/divemakeup",
+     "meta": "⭐ 233 · 💬 110",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -484,41 +603,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Lies, Damned Lies, and AI Benchmarks",
-     "url": "https://hamel.dev/blog/posts/benchmarks/",
-     "meta": "⭐ 377 · 💬 143",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Gemini Helium",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-     "meta": "⭐ 292 · 💬 250",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
      "title": "Ask HN: Should HN have its own /meet page?",
      "url": "https://news.ycombinator.com/item?id=50950472",
-     "meta": "⭐ 219 · 💬 109",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Anthropic's Rattle Language",
-     "url": "https://github.com/anthropics/rattle",
-     "meta": "⭐ 267 · 💬 201",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "My first hardware project in Shenzhen",
-     "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-     "meta": "⭐ 254 · 💬 111",
+     "meta": "⭐ 298 · 💬 131",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
