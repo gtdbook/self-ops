@@ -1,7 +1,7 @@
 {
  "source": "github_search",
- "updated_at": "2026-12-18T04:56:39.852894+08:00",
- "count": 20,
+ "updated_at": "2026-12-18T08:15:43.814730+08:00",
+ "count": 27,
  "items": [
   {
    "id": "gh-1492178819",
@@ -140,7 +140,7 @@
    "id": "gh-1493371032",
    "title": "anomalyco/blood",
    "url": "https://github.com/anomalyco/blood",
-   "stars": 2368,
+   "stars": 2388,
    "language": "",
    "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
    "created_at": "2026-12-12T01:26:58Z",
@@ -152,6 +152,25 @@
     {
      "t": "2026-12-18T04:56:39.852894+08:00",
      "score": 2368
+    },
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 2388
+    }
+   ]
+  },
+  {
+   "id": "gh-1493413738",
+   "title": "flowith-ai/awesome-gpt-6.3-astra",
+   "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+   "stars": 646,
+   "language": "JavaScript",
+   "description": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+   "created_at": "2026-12-12T02:31:50Z",
+   "history": [
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 646
     }
    ]
   },
@@ -159,7 +178,7 @@
    "id": "gh-1493468849",
    "title": "hejingzhouai/geminidock",
    "url": "https://github.com/hejingzhouai/geminidock",
-   "stars": 886,
+   "stars": 887,
    "language": "Python",
    "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
    "created_at": "2026-12-12T03:51:51Z",
@@ -171,6 +190,10 @@
     {
      "t": "2026-12-18T04:56:39.852894+08:00",
      "score": 886
+    },
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 887
     }
    ]
   },
@@ -178,7 +201,7 @@
    "id": "gh-1493660300",
    "title": "zhenbai123/GPT-code-video-skills",
    "url": "https://github.com/zhenbai123/GPT-code-video-skills",
-   "stars": 1071,
+   "stars": 1073,
    "language": "Python",
    "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
    "created_at": "2026-12-12T08:03:30Z",
@@ -190,6 +213,25 @@
     {
      "t": "2026-12-18T04:56:39.852894+08:00",
      "score": 1071
+    },
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 1073
+    }
+   ]
+  },
+  {
+   "id": "gh-1493713699",
+   "title": "xsser/agx",
+   "url": "https://github.com/xsser/agx",
+   "stars": 738,
+   "language": "Python",
+   "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+   "created_at": "2026-12-12T09:11:12Z",
+   "history": [
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 738
     }
    ]
   },
@@ -197,7 +239,7 @@
    "id": "gh-1493835409",
    "title": "huami1314/Facet",
    "url": "https://github.com/huami1314/Facet",
-   "stars": 1262,
+   "stars": 1268,
    "language": "Swift",
    "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
    "created_at": "2026-12-12T11:38:12Z",
@@ -209,6 +251,25 @@
     {
      "t": "2026-12-18T04:56:39.852894+08:00",
      "score": 1262
+    },
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 1268
+    }
+   ]
+  },
+  {
+   "id": "gh-1493860624",
+   "title": "Exploit-Garbage/Plumb",
+   "url": "https://github.com/Exploit-Garbage/Plumb",
+   "stars": 818,
+   "language": "Python",
+   "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+   "created_at": "2026-12-12T12:06:44Z",
+   "history": [
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 818
     }
    ]
   },
@@ -216,7 +277,7 @@
    "id": "gh-1494133523",
    "title": "11charts/11charts-app",
    "url": "https://github.com/11charts/11charts-app",
-   "stars": 831,
+   "stars": 832,
    "language": "",
    "description": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
    "created_at": "2026-12-12T16:47:27Z",
@@ -228,6 +289,10 @@
     {
      "t": "2026-12-18T04:56:39.852894+08:00",
      "score": 831
+    },
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 832
     }
    ]
   },
@@ -235,7 +300,7 @@
    "id": "gh-1494194672",
    "title": "lovisdotio/cloud-lab",
    "url": "https://github.com/lovisdotio/cloud-lab",
-   "stars": 860,
+   "stars": 863,
    "language": "JavaScript",
    "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
    "created_at": "2026-12-12T17:49:42Z",
@@ -247,6 +312,10 @@
     {
      "t": "2026-12-18T04:56:39.852894+08:00",
      "score": 860
+    },
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 863
     }
    ]
   },
@@ -254,7 +323,7 @@
    "id": "gh-1494579297",
    "title": "cayden970207/nb3-pixel-character-craft",
    "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-   "stars": 1053,
+   "stars": 1061,
    "language": "Python",
    "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
    "created_at": "2026-12-13T03:00:55Z",
@@ -266,6 +335,40 @@
     {
      "t": "2026-12-18T04:56:39.852894+08:00",
      "score": 1053
+    },
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 1061
+    }
+   ]
+  },
+  {
+   "id": "gh-1495844566",
+   "title": "ds-kimi/keytremor",
+   "url": "https://github.com/ds-kimi/keytremor",
+   "stars": 695,
+   "language": "Python",
+   "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+   "created_at": "2026-12-14T05:09:41Z",
+   "history": [
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 695
+    }
+   ]
+  },
+  {
+   "id": "gh-1496311588",
+   "title": "vanwayplus/open_solved_jepa",
+   "url": "https://github.com/vanwayplus/open_solved_jepa",
+   "stars": 747,
+   "language": "Python",
+   "description": "Open 'Solved JEPA'",
+   "created_at": "2026-12-14T12:38:15Z",
+   "history": [
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 747
     }
    ]
   },
@@ -273,7 +376,7 @@
    "id": "gh-1496612577",
    "title": "nexu-io/opentv",
    "url": "https://github.com/nexu-io/opentv",
-   "stars": 986,
+   "stars": 1023,
    "language": "TypeScript",
    "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view &",
    "created_at": "2026-12-14T16:35:31Z",
@@ -285,6 +388,10 @@
     {
      "t": "2026-12-18T04:56:39.852894+08:00",
      "score": 986
+    },
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 1023
     }
    ]
   },
@@ -292,7 +399,7 @@
    "id": "gh-1496974666",
    "title": "saadkamal/opensky",
    "url": "https://github.com/saadkamal/opensky",
-   "stars": 4657,
+   "stars": 4795,
    "language": "JavaScript",
    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
    "created_at": "2026-12-14T22:23:08Z",
@@ -304,6 +411,10 @@
     {
      "t": "2026-12-18T04:56:39.852894+08:00",
      "score": 4657
+    },
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 4795
     }
    ]
   },
@@ -311,7 +422,7 @@
    "id": "gh-1497050842",
    "title": "walidboulanouar/freefall",
    "url": "https://github.com/walidboulanouar/freefall",
-   "stars": 25219,
+   "stars": 25778,
    "language": "Python",
    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "created_at": "2026-12-15T00:03:35Z",
@@ -323,6 +434,25 @@
     {
      "t": "2026-12-18T04:56:39.852894+08:00",
      "score": 25219
+    },
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 25778
+    }
+   ]
+  },
+  {
+   "id": "gh-1497081023",
+   "title": "IdentityCop/car-negotiation-skill",
+   "url": "https://github.com/IdentityCop/car-negotiation-skill",
+   "stars": 676,
+   "language": "",
+   "description": "",
+   "created_at": "2026-12-15T00:43:49Z",
+   "history": [
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 676
     }
    ]
   },
@@ -330,7 +460,7 @@
    "id": "gh-1497571407",
    "title": "lymvista/DeskDive",
    "url": "https://github.com/lymvista/DeskDive",
-   "stars": 2152,
+   "stars": 2256,
    "language": "Rust",
    "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "created_at": "2026-12-15T09:45:49Z",
@@ -342,6 +472,10 @@
     {
      "t": "2026-12-18T04:56:39.852894+08:00",
      "score": 2152
+    },
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 2256
     }
    ]
   },
@@ -349,7 +483,7 @@
    "id": "gh-1498030094",
    "title": "azakhary/humanoit",
    "url": "https://github.com/azakhary/humanoit",
-   "stars": 1529,
+   "stars": 1598,
    "language": "JavaScript",
    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
    "created_at": "2026-12-15T16:09:30Z",
@@ -361,6 +495,25 @@
     {
      "t": "2026-12-18T04:56:39.852894+08:00",
      "score": 1529
+    },
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 1598
+    }
+   ]
+  },
+  {
+   "id": "gh-1498578373",
+   "title": "naklecha/caramel-2",
+   "url": "https://github.com/naklecha/caramel-2",
+   "stars": 677,
+   "language": "Python",
+   "description": "Caramel-2, a voice model that runs on your MacBook",
+   "created_at": "2026-12-16T01:37:29Z",
+   "history": [
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 677
     }
    ]
   },
@@ -368,7 +521,7 @@
    "id": "gh-1499319429",
    "title": "SirilLM/siri-llm",
    "url": "https://github.com/SirilLM/siri-llm",
-   "stars": 1457,
+   "stars": 1508,
    "language": "JavaScript",
    "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "created_at": "2026-12-16T14:01:50Z",
@@ -380,6 +533,10 @@
     {
      "t": "2026-12-18T04:56:39.852894+08:00",
      "score": 1457
+    },
+    {
+     "t": "2026-12-18T08:15:43.814730+08:00",
+     "score": 1508
     }
    ]
   }
