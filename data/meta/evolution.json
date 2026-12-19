@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T10:14:44.078750+08:00",
+ "updated_at": "2026-12-19T10:05:07.704210+08:00",
  "entries": [
   {
    "ts": "2026-11-05T08:24:45.610888+08:00",
@@ -864,6 +864,12 @@
    "kind": "token_promote",
    "target": "prefs.tokens",
    "detail": "chatgpt(18次→+0.97)、astra(13次→+3.43)、gpt(13次→+5.00)、signups(9次→+0.50)、agents(9次→+0.50)、overflow(9次→+0.50)、triples(9次→+0.50)、stack(9次→+0.50)"
+  },
+  {
+   "ts": "2026-12-19T10:05:07.704210+08:00",
+   "kind": "token_promote",
+   "target": "prefs.tokens",
+   "detail": "chatgpt(18次→+1.43)、live(13次→+0.70)、gemini(13次→+1.22)、anna(12次→+0.50)、archive(12次→+0.50)、duplex(11次→+0.50)、triples(9次→+0.97)、plugin(9次→+0.50)"
   }
  ]
 }
