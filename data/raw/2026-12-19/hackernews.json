@@ -1,7 +1,7 @@
 {
  "source": "hackernews",
- "updated_at": "2026-12-19T09:53:21.478093+08:00",
- "count": 49,
+ "updated_at": "2026-12-19T15:27:21.951849+08:00",
+ "count": 58,
  "items": [
   {
    "id": "hn-50903730",
@@ -20,18 +20,54 @@
    ]
   },
   {
+   "id": "hn-50913514",
+   "title": "Paper Simulation for Robotics",
+   "url": "https://github.com/leanmcp/papersolver",
+   "hn_url": "https://news.ycombinator.com/item?id=50913514",
+   "score": 18,
+   "comments": 1,
+   "author": "dheerajmp",
+   "time_iso": "2026-12-16T01:26:33+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 18
+    }
+   ]
+  },
+  {
+   "id": "hn-50914222",
+   "title": "1970s Houseplants",
+   "url": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50914222",
+   "score": 56,
+   "comments": 17,
+   "author": "techteach00",
+   "time_iso": "2026-12-16T02:56:19+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 56
+    }
+   ]
+  },
+  {
    "id": "hn-50915620",
    "title": "Ultrasonic Investigations in Shopping Centres (2024)",
    "url": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
    "hn_url": "https://news.ycombinator.com/item?id=50915620",
-   "score": 6,
-   "comments": 1,
+   "score": 59,
+   "comments": 13,
    "author": "_Microft",
    "time_iso": "2026-12-16T06:12:51+00:00",
    "history": [
     {
      "t": "2026-12-19T09:53:21.478093+08:00",
      "score": 6
+    },
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 59
     }
    ]
   },
@@ -64,6 +100,22 @@
     {
      "t": "2026-12-19T09:53:21.478093+08:00",
      "score": 11
+    }
+   ]
+  },
+  {
+   "id": "hn-50924182",
+   "title": "The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck",
+   "url": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
+   "hn_url": "https://news.ycombinator.com/item?id=50924182",
+   "score": 14,
+   "comments": 7,
+   "author": "NaOH",
+   "time_iso": "2026-12-16T18:57:19+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 14
     }
    ]
   },
@@ -376,8 +428,8 @@
    "title": "The Future of Libjpeg-Turbo",
    "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
    "hn_url": "https://news.ycombinator.com/item?id=50951802",
-   "score": 252,
-   "comments": 116,
+   "score": 282,
+   "comments": 122,
    "author": "Y-bar",
    "time_iso": "2026-12-18T14:18:32+00:00",
    "history": [
@@ -392,6 +444,10 @@
     {
      "t": "2026-12-19T09:53:21.478093+08:00",
      "score": 252
+    },
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 282
     }
    ]
   },
@@ -400,8 +456,8 @@
    "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
    "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
    "hn_url": "https://news.ycombinator.com/item?id=50952346",
-   "score": 175,
-   "comments": 38,
+   "score": 202,
+   "comments": 40,
    "author": "xnx",
    "time_iso": "2026-12-18T14:57:47+00:00",
    "history": [
@@ -416,6 +472,10 @@
     {
      "t": "2026-12-19T09:53:21.478093+08:00",
      "score": 175
+    },
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 202
     }
    ]
   },
@@ -424,8 +484,8 @@
    "title": "GPT‑Live‑1.2 with full-duplex video",
    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
    "hn_url": "https://news.ycombinator.com/item?id=50953208",
-   "score": 400,
-   "comments": 172,
+   "score": 429,
+   "comments": 195,
    "author": "ilkkao",
    "time_iso": "2026-12-18T16:04:39+00:00",
    "history": [
@@ -440,6 +500,10 @@
     {
      "t": "2026-12-19T09:53:21.478093+08:00",
      "score": 400
+    },
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 429
     }
    ]
   },
@@ -448,8 +512,8 @@
    "title": "Anthropic's Rattle Language",
    "url": "https://github.com/anthropics/rattle",
    "hn_url": "https://news.ycombinator.com/item?id=50953345",
-   "score": 577,
-   "comments": 358,
+   "score": 633,
+   "comments": 372,
    "author": "guybedo",
    "time_iso": "2026-12-18T16:15:01+00:00",
    "history": [
@@ -464,6 +528,10 @@
     {
      "t": "2026-12-19T09:53:21.478093+08:00",
      "score": 577
+    },
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 633
     }
    ]
   },
@@ -488,8 +556,8 @@
    "title": "Gemini Helium",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "hn_url": "https://news.ycombinator.com/item?id=50953587",
-   "score": 615,
-   "comments": 488,
+   "score": 663,
+   "comments": 551,
    "author": "_hmj",
    "time_iso": "2026-12-18T16:33:12+00:00",
    "history": [
@@ -504,6 +572,10 @@
     {
      "t": "2026-12-19T09:53:21.478093+08:00",
      "score": 615
+    },
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 663
     }
    ]
   },
@@ -568,8 +640,8 @@
    "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
    "url": "https://github.com/emberian/swarmholler",
    "hn_url": "https://news.ycombinator.com/item?id=50954980",
-   "score": 204,
-   "comments": 14,
+   "score": 276,
+   "comments": 19,
    "author": "rendx",
    "time_iso": "2026-12-18T18:04:36+00:00",
    "history": [
@@ -580,6 +652,10 @@
     {
      "t": "2026-12-19T09:53:21.478093+08:00",
      "score": 204
+    },
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 276
     }
    ]
   },
@@ -588,8 +664,8 @@
    "title": "Anna's Archive Torrent Swarm Triage",
    "url": "https://project-elyx.github.io/ATor/",
    "hn_url": "https://news.ycombinator.com/item?id=50955002",
-   "score": 877,
-   "comments": 279,
+   "score": 1046,
+   "comments": 303,
    "author": "rendx",
    "time_iso": "2026-12-18T18:06:01+00:00",
    "history": [
@@ -604,6 +680,10 @@
     {
      "t": "2026-12-19T09:53:21.478093+08:00",
      "score": 877
+    },
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 1046
     }
    ]
   },
@@ -648,8 +728,8 @@
    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
    "url": "https://github.com/V3sr/chonk.cpp",
    "hn_url": "https://news.ycombinator.com/item?id=50956530",
-   "score": 204,
-   "comments": 75,
+   "score": 276,
+   "comments": 86,
    "author": "V3sr",
    "time_iso": "2026-12-18T19:57:18+00:00",
    "history": [
@@ -660,6 +740,10 @@
     {
      "t": "2026-12-19T09:53:21.478093+08:00",
      "score": 204
+    },
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 276
     }
    ]
   },
@@ -668,14 +752,18 @@
    "title": "Bongo Cat",
    "url": "https://bongo.cat/",
    "hn_url": "https://news.ycombinator.com/item?id=50956647",
-   "score": 137,
-   "comments": 16,
+   "score": 250,
+   "comments": 41,
    "author": "colejohnson66",
    "time_iso": "2026-12-18T20:06:49+00:00",
    "history": [
     {
      "t": "2026-12-19T09:53:21.478093+08:00",
      "score": 137
+    },
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 250
     }
    ]
   },
@@ -684,8 +772,8 @@
    "title": "New versions of CockroachDB are going to be closed source",
    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
    "hn_url": "https://news.ycombinator.com/item?id=50957123",
-   "score": 214,
-   "comments": 137,
+   "score": 315,
+   "comments": 196,
    "author": "aghuang",
    "time_iso": "2026-12-18T20:50:26+00:00",
    "history": [
@@ -696,6 +784,10 @@
     {
      "t": "2026-12-19T09:53:21.478093+08:00",
      "score": 214
+    },
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 315
     }
    ]
   },
@@ -720,8 +812,8 @@
    "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
    "hn_url": "https://news.ycombinator.com/item?id=50957204",
-   "score": 172,
-   "comments": 68,
+   "score": 241,
+   "comments": 96,
    "author": "MadrasThorn",
    "time_iso": "2026-12-18T20:56:56+00:00",
    "history": [
@@ -732,6 +824,10 @@
     {
      "t": "2026-12-19T09:53:21.478093+08:00",
      "score": 172
+    },
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 241
     }
    ]
   },
@@ -756,8 +852,8 @@
    "title": "Muse Glimmer 1.5",
    "url": "https://dev.meta.ai/models/muse-glimmer",
    "hn_url": "https://news.ycombinator.com/item?id=50957517",
-   "score": 306,
-   "comments": 96,
+   "score": 475,
+   "comments": 147,
    "author": "giancarlostoro",
    "time_iso": "2026-12-18T21:24:54+00:00",
    "history": [
@@ -768,6 +864,10 @@
     {
      "t": "2026-12-19T09:53:21.478093+08:00",
      "score": 306
+    },
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 475
     }
    ]
   },
@@ -816,14 +916,18 @@
    "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
    "url": "https://arxiv.org/abs/2612.28930",
    "hn_url": "https://news.ycombinator.com/item?id=50958326",
-   "score": 34,
-   "comments": 1,
+   "score": 79,
+   "comments": 3,
    "author": "Betelbuddy",
    "time_iso": "2026-12-18T22:32:29+00:00",
    "history": [
     {
      "t": "2026-12-19T09:53:21.478093+08:00",
      "score": 34
+    },
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 79
     }
    ]
   },
@@ -848,14 +952,18 @@
    "title": "Three bugs in Anthropic's verified Rattle parser",
    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
    "hn_url": "https://news.ycombinator.com/item?id=50958822",
-   "score": 226,
-   "comments": 56,
+   "score": 428,
+   "comments": 102,
    "author": "modulovalue",
    "time_iso": "2026-12-18T23:17:24+00:00",
    "history": [
     {
      "t": "2026-12-19T09:53:21.478093+08:00",
      "score": 226
+    },
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 428
     }
    ]
   },
@@ -880,14 +988,114 @@
    "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
    "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
    "hn_url": "https://news.ycombinator.com/item?id=50960211",
-   "score": 13,
-   "comments": 6,
+   "score": 177,
+   "comments": 92,
    "author": "cwaffles",
    "time_iso": "2026-12-19T01:31:44+00:00",
    "history": [
     {
      "t": "2026-12-19T09:53:21.478093+08:00",
      "score": 13
+    },
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 177
+    }
+   ]
+  },
+  {
+   "id": "hn-50960304",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "hn_url": "https://news.ycombinator.com/item?id=50960304",
+   "score": 435,
+   "comments": 415,
+   "author": "surprisetalk",
+   "time_iso": "2026-12-19T01:45:19+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 435
+    }
+   ]
+  },
+  {
+   "id": "hn-50960603",
+   "title": "Pomona College, once a great academic institution, is now run by zombies",
+   "url": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/",
+   "hn_url": "https://news.ycombinator.com/item?id=50960603",
+   "score": 27,
+   "comments": 0,
+   "author": "barry-cotter",
+   "time_iso": "2026-12-19T02:24:14+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 27
+    }
+   ]
+  },
+  {
+   "id": "hn-50960937",
+   "title": "Ask HN: How can one help improve open models?",
+   "url": "https://news.ycombinator.com/item?id=50960937",
+   "hn_url": "https://news.ycombinator.com/item?id=50960937",
+   "score": 164,
+   "comments": 48,
+   "author": "qwertyforce",
+   "time_iso": "2026-12-19T03:07:18+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 164
+    }
+   ]
+  },
+  {
+   "id": "hn-50961089",
+   "title": "Gitlab.com now supports post-quantum SSH keys",
+   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+   "hn_url": "https://news.ycombinator.com/item?id=50961089",
+   "score": 30,
+   "comments": 2,
+   "author": "kuahyeow",
+   "time_iso": "2026-12-19T03:32:27+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 30
+    }
+   ]
+  },
+  {
+   "id": "hn-50961743",
+   "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+   "url": "https://opendingo.com/research/2026-11-popular-websites",
+   "hn_url": "https://news.ycombinator.com/item?id=50961743",
+   "score": 76,
+   "comments": 23,
+   "author": "ravipatib",
+   "time_iso": "2026-12-19T05:17:10+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 76
+    }
+   ]
+  },
+  {
+   "id": "hn-50962090",
+   "title": "The internet didn't get worse, you just got old",
+   "url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+   "hn_url": "https://news.ycombinator.com/item?id=50962090",
+   "score": 22,
+   "comments": 7,
+   "author": "Brajeshwar",
+   "time_iso": "2026-12-19T06:11:26+00:00",
+   "history": [
+    {
+     "t": "2026-12-19T15:27:21.951849+08:00",
+     "score": 22
     }
    ]
   }
