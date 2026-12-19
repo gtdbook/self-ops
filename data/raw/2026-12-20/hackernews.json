@@ -1,7 +1,7 @@
 {
  "source": "hackernews",
- "updated_at": "2026-12-20T02:05:22.796210+08:00",
- "count": 25,
+ "updated_at": "2026-12-20T05:52:43.264685+08:00",
+ "count": 45,
  "items": [
   {
    "id": "hn-50905771",
@@ -16,6 +16,38 @@
     {
      "t": "2026-12-20T02:05:22.796210+08:00",
      "score": 5
+    }
+   ]
+  },
+  {
+   "id": "hn-50908720",
+   "title": "The law of leaky abstractions (2002)",
+   "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+   "hn_url": "https://news.ycombinator.com/item?id=50908720",
+   "score": 58,
+   "comments": 14,
+   "author": "jxmorris12",
+   "time_iso": "2026-12-15T18:30:12+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 58
+    }
+   ]
+  },
+  {
+   "id": "hn-50908800",
+   "title": "The Core Math Behind Transformers Was Invented in Soviet Georgia",
+   "url": "https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01",
+   "hn_url": "https://news.ycombinator.com/item?id=50908800",
+   "score": 6,
+   "comments": 1,
+   "author": "ibobev",
+   "time_iso": "2026-12-15T18:34:52+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 6
     }
    ]
   },
@@ -148,18 +180,70 @@
    ]
   },
   {
+   "id": "hn-50945868",
+   "title": "FLAME: Modified LAME MP3 encoder",
+   "url": "https://github.com/marcoarment/flame",
+   "hn_url": "https://news.ycombinator.com/item?id=50945868",
+   "score": 27,
+   "comments": 12,
+   "author": "josephduffy",
+   "time_iso": "2026-12-18T01:47:45+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 27
+    }
+   ]
+  },
+  {
+   "id": "hn-50950740",
+   "title": "The Resurrection of StaLIn",
+   "url": "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt",
+   "hn_url": "https://news.ycombinator.com/item?id=50950740",
+   "score": 14,
+   "comments": 4,
+   "author": "frostbyte7",
+   "time_iso": "2026-12-18T12:51:37+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 14
+    }
+   ]
+  },
+  {
+   "id": "hn-50951469",
+   "title": "Notes from atop the A.I. summit",
+   "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+   "hn_url": "https://news.ycombinator.com/item?id=50951469",
+   "score": 21,
+   "comments": 16,
+   "author": "jashkenas",
+   "time_iso": "2026-12-18T13:52:39+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 21
+    }
+   ]
+  },
+  {
    "id": "hn-50952429",
-   "title": "Lisperati 1000 DIY handheld computer",
+   "title": "Lisperati 1000 DIY handheld computer (2021)",
    "url": "https://github.com/drcode/lisperati-1000-diy",
    "hn_url": "https://news.ycombinator.com/item?id=50952429",
-   "score": 60,
-   "comments": 9,
+   "score": 102,
+   "comments": 14,
    "author": "clircle",
    "time_iso": "2026-12-18T15:05:23+00:00",
    "history": [
     {
      "t": "2026-12-20T02:05:22.796210+08:00",
      "score": 60
+    },
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 102
     }
    ]
   },
@@ -196,6 +280,22 @@
    ]
   },
   {
+   "id": "hn-50955613",
+   "title": "City Wikis could make the internet kinda fun again",
+   "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+   "hn_url": "https://news.ycombinator.com/item?id=50955613",
+   "score": 34,
+   "comments": 7,
+   "author": "cookmeplox",
+   "time_iso": "2026-12-18T18:47:10+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 34
+    }
+   ]
+  },
+  {
    "id": "hn-50957517",
    "title": "Muse Glimmer 1.5",
    "url": "https://dev.meta.ai/models/muse-glimmer",
@@ -224,6 +324,38 @@
     {
      "t": "2026-12-20T02:05:22.796210+08:00",
      "score": 646
+    }
+   ]
+  },
+  {
+   "id": "hn-50957838",
+   "title": "Show HN: Assert – A new way to review software",
+   "url": "https://news.ycombinator.com/item?id=50957838",
+   "hn_url": "https://news.ycombinator.com/item?id=50957838",
+   "score": 15,
+   "comments": 12,
+   "author": "devinplumb",
+   "time_iso": "2026-12-18T21:51:21+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 15
+    }
+   ]
+  },
+  {
+   "id": "hn-50958165",
+   "title": "Digital Watercolors Postcards",
+   "url": "https://postcards.olup.me/windward-point",
+   "hn_url": "https://news.ycombinator.com/item?id=50958165",
+   "score": 18,
+   "comments": 0,
+   "author": "olup",
+   "time_iso": "2026-12-18T22:19:41+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 18
     }
    ]
   },
@@ -260,18 +392,54 @@
    ]
   },
   {
+   "id": "hn-50961166",
+   "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+   "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+   "hn_url": "https://news.ycombinator.com/item?id=50961166",
+   "score": 52,
+   "comments": 10,
+   "author": "thunderbong",
+   "time_iso": "2026-12-19T03:48:35+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 52
+    }
+   ]
+  },
+  {
    "id": "hn-50962809",
    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
    "url": "https://news.ycombinator.com/item?id=50962809",
    "hn_url": "https://news.ycombinator.com/item?id=50962809",
-   "score": 803,
-   "comments": 243,
+   "score": 987,
+   "comments": 295,
    "author": "0-day",
    "time_iso": "2026-12-19T08:04:59+00:00",
    "history": [
     {
      "t": "2026-12-20T02:05:22.796210+08:00",
      "score": 803
+    },
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 987
+    }
+   ]
+  },
+  {
+   "id": "hn-50964485",
+   "title": "Pwning the Wii: Contentbomb",
+   "url": "https://layle.me/posts/contentbomb/",
+   "hn_url": "https://news.ycombinator.com/item?id=50964485",
+   "score": 28,
+   "comments": 2,
+   "author": "msephton",
+   "time_iso": "2026-12-19T12:47:13+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 28
     }
    ]
   },
@@ -312,14 +480,50 @@
    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
    "url": "https://twitter.com/mark_k/status/2134189805395120497",
    "hn_url": "https://news.ycombinator.com/item?id=50965083",
-   "score": 885,
-   "comments": 354,
+   "score": 1634,
+   "comments": 622,
    "author": "fauigerzigerk",
    "time_iso": "2026-12-19T14:06:24+00:00",
    "history": [
     {
      "t": "2026-12-20T02:05:22.796210+08:00",
      "score": 885
+    },
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 1634
+    }
+   ]
+  },
+  {
+   "id": "hn-50965110",
+   "title": "What code looks like when you're blind",
+   "url": "https://quin.fyi/posts/what-code-looks-like.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50965110",
+   "score": 59,
+   "comments": 7,
+   "author": "mwcampbell",
+   "time_iso": "2026-12-19T14:10:05+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 59
+    }
+   ]
+  },
+  {
+   "id": "hn-50965782",
+   "title": "1Password to stop using Linux devices after fake job interview led to breach",
+   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+   "hn_url": "https://news.ycombinator.com/item?id=50965782",
+   "score": 192,
+   "comments": 167,
+   "author": "taubek",
+   "time_iso": "2026-12-19T15:15:45+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 192
     }
    ]
   },
@@ -341,17 +545,21 @@
   },
   {
    "id": "hn-50966598",
-   "title": "Mitnc – MIT for everyone except Anthropic license",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
    "url": "https://github.com/the-shop/mitnc",
    "hn_url": "https://news.ycombinator.com/item?id=50966598",
-   "score": 522,
-   "comments": 174,
+   "score": 1427,
+   "comments": 373,
    "author": "grej",
    "time_iso": "2026-12-19T16:14:51+00:00",
    "history": [
     {
      "t": "2026-12-20T02:05:22.796210+08:00",
      "score": 522
+    },
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 1427
     }
    ]
   },
@@ -360,14 +568,18 @@
    "title": "Low Tech Webring Directory",
    "url": "https://emreed.net/LowTech_Directory",
    "hn_url": "https://news.ycombinator.com/item?id=50966622",
-   "score": 37,
-   "comments": 6,
+   "score": 80,
+   "comments": 24,
    "author": "ohjeez",
    "time_iso": "2026-12-19T16:16:56+00:00",
    "history": [
     {
      "t": "2026-12-20T02:05:22.796210+08:00",
      "score": 37
+    },
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 80
     }
    ]
   },
@@ -388,6 +600,38 @@
    ]
   },
   {
+   "id": "hn-50967415",
+   "title": "Precision Clock XL",
+   "url": "https://mitxela.com/projects/precision_clock_xl",
+   "hn_url": "https://news.ycombinator.com/item?id=50967415",
+   "score": 11,
+   "comments": 0,
+   "author": "Brajeshwar",
+   "time_iso": "2026-12-19T17:15:26+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 11
+    }
+   ]
+  },
+  {
+   "id": "hn-50967788",
+   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+   "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+   "hn_url": "https://news.ycombinator.com/item?id=50967788",
+   "score": 44,
+   "comments": 3,
+   "author": "taubek",
+   "time_iso": "2026-12-19T17:41:33+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 44
+    }
+   ]
+  },
+  {
    "id": "hn-50967791",
    "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
    "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
@@ -400,6 +644,102 @@
     {
      "t": "2026-12-20T02:05:22.796210+08:00",
      "score": 13
+    }
+   ]
+  },
+  {
+   "id": "hn-50967977",
+   "title": "Brilliant computer chip Diné weaving",
+   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50967977",
+   "score": 101,
+   "comments": 15,
+   "author": "todsacerdoti",
+   "time_iso": "2026-12-19T17:58:06+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 101
+    }
+   ]
+  },
+  {
+   "id": "hn-50968353",
+   "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "hn_url": "https://news.ycombinator.com/item?id=50968353",
+   "score": 696,
+   "comments": 252,
+   "author": "f6v",
+   "time_iso": "2026-12-19T18:29:30+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 696
+    }
+   ]
+  },
+  {
+   "id": "hn-50968901",
+   "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+   "url": "https://news.ycombinator.com/item?id=50968901",
+   "hn_url": "https://news.ycombinator.com/item?id=50968901",
+   "score": 219,
+   "comments": 34,
+   "author": "neya",
+   "time_iso": "2026-12-19T19:18:21+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 219
+    }
+   ]
+  },
+  {
+   "id": "hn-50969015",
+   "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+   "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+   "hn_url": "https://news.ycombinator.com/item?id=50969015",
+   "score": 83,
+   "comments": 18,
+   "author": "pilingual",
+   "time_iso": "2026-12-19T19:26:41+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 83
+    }
+   ]
+  },
+  {
+   "id": "hn-50969462",
+   "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+   "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50969462",
+   "score": 8,
+   "comments": 0,
+   "author": "embedding-shape",
+   "time_iso": "2026-12-19T20:02:01+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 8
+    }
+   ]
+  },
+  {
+   "id": "hn-50970379",
+   "title": "You can't stop us all",
+   "url": "https://dumpclaude.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50970379",
+   "score": 9,
+   "comments": 1,
+   "author": "xains",
+   "time_iso": "2026-12-19T21:29:21+00:00",
+   "history": [
+    {
+     "t": "2026-12-20T05:52:43.264685+08:00",
+     "score": 9
     }
    ]
   }
