@@ -1,7 +1,7 @@
 {
  "source": "cn_rss",
- "updated_at": "2026-12-21T00:49:14.382390+08:00",
- "count": 149,
+ "updated_at": "2026-12-21T04:27:12.037814+08:00",
+ "count": 169,
  "items": [
   {
    "id": "rss-0312c4c5e5fc59ac",
@@ -121,6 +121,15 @@
    "summary": "一根红线上排满尖峰，每个尖峰上方标着一个字母。这些字母连起来是一句完整的话，而这段话不是截获了键盘输入——是从笔记本机身的抖动里读出来的。 下图是 keytremor 的运行演示。演示里它读的是《独立宣言》的一句，模型还原出的前半段是 that they are endowed by their creator with。这段录音来自它训练时从没见过的..."
   },
   {
+   "id": "rss-28d42c81c0060b76",
+   "title": "[宽带症候群] 关于上海精品网的疑问",
+   "url": "https://www.v2ex.com/t/1266084#reply6",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T11:08:52Z",
+   "published_iso": "2026-12-20T11:08:52+00:00",
+   "summary": "想问问各位开了精品网的大佬,直接用精品网访问国内 APP 会卡吗,之前有看到说精品网只有访问海外有加速,国内访问还要绕路走骨干网才能访问,延迟还会变高,这是真的吗🫪"
+  },
+  {
    "id": "rss-292b06a8409622e6",
    "title": "开源AI终端 uniTerm v2.2 发布：新增数据库 JDBC 插件，支持任意数据库类型扩展",
    "url": "https://www.oschina.net/news/504390",
@@ -184,6 +193,15 @@
    "summary": "当「强到不能公开」成为 AI 厂商的新营销话术 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
   },
   {
+   "id": "rss-3426cb8a67d9f2d8",
+   "title": "[分享创造] 受够 utools 的 electron 了，搞了有个 rust + gpui 的启动器，也复刻了几个扩展",
+   "url": "https://www.v2ex.com/t/1266087#reply7",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T11:30:25Z",
+   "published_iso": "2026-12-20T11:30:25+00:00",
+   "summary": "https://kite-official.github.io 自己已经爽用上了 utools 200+ M 内存，这个 30+ M，没有登录等功能，使用 github 做扩展仓库管理，提供一键复制提示词给 Agent 10 分钟即可完成一个你想要的扩展。"
+  },
+  {
    "id": "rss-34333b79508f999b",
    "title": "[程序员] GPT Pro 哪里买？Pockyt 没有货，是不是只能从苹果官网买礼品卡",
    "url": "https://www.v2ex.com/t/1266081#reply14",
@@ -238,6 +256,15 @@
    "summary": "开源 AI 编程命令行客户端 Verre 已发布 0.7.3（涵盖 0.6.8 至 0.7.3 多轮更新）。Verre 基于 Rust 和系统原生 WebView（Tauri 2），主程序约 14 MB，无需 Electron 或 Node 运行时，可在同一窗口使用本机已安装并登录的 Claude Code、Codex 及 20 种内置 ACP 编程代理，也支持自定义 ACP 工具。Verre 不注入系统提示词或..."
   },
   {
+   "id": "rss-3adc0e8456a2c84c",
+   "title": "[分享创造] 做了一个基于减色颜料混合的调色刀配色小游戏：Paint Matching Game",
+   "url": "https://www.v2ex.com/t/1266129#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T17:23:46Z",
+   "published_iso": "2026-12-20T17:23:46+00:00",
+   "summary": "之前一直觉得刷手机看调色视频很解压，自己想做一个网页版的混色匹配小游戏，动手后才发现直接用 RGB 线性平均混合完全不对味——黄色加蓝色出来的是一坨脏灰色，根本不是绿色。 后来改成了参考 Kubelka-Munk 思路 + 感知 Lab 的减色颜料混合模型，再配合 CIEDE2000 色差公式来给肉眼匹配准确度打分（0–100%），做成了现在的纯前端小游戏： 体验地址： https://www.paintmatchinggame.com"
+  },
+  {
    "id": "rss-3f14c5d65cf586b9",
    "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
    "url": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -245,6 +272,15 @@
    "published": "Sat, 19 Dec 2026 01:49:53 +0000",
    "published_iso": "2026-12-19T01:49:53+00:00",
    "summary": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+   "id": "rss-3f19ae3095410f8b",
+   "title": "[分享发现] 自荐一款桌面截图工具 ShotMint",
+   "url": "https://www.v2ex.com/t/1266132#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T18:29:54Z",
+   "published_iso": "2026-12-20T18:29:54+00:00",
+   "summary": "下载地址： shotmint.cc ： 无需登录微信、QQ，无需注册登录，启动后安静待在系统托盘，通过快捷键启动截图，支持标注、滚动截图、快捷键自定义、在线自动更新。 欢迎使用以及反馈问题和建议。 github 地址 (目前暂未开源，但可以通过 github 提交 issue)"
   },
   {
    "id": "rss-40dfaa566e57ff63",
@@ -263,6 +299,24 @@
    "published": "2026-12-20T09:25:58Z",
    "published_iso": "2026-12-20T09:25:58+00:00",
    "summary": "做 FDE 已经 5 个月了，项目正式投产后突然感觉非常疲劳，做事提不起劲，什么事情都往坏的想，没有任何危险行为，总之就是非常疲劳，虽然感觉很累却睡不着觉。这怎么办？ 背景 过去 5 个月先后落地 2 个 AI 项目，由于没有团队和副手，一个人扮演 7 个角色：产品经理、技术总监、项目经理、开发、测试、运维、架构师，所有工作都是一人完成，还要对最终结果负责，每天需要做多项决策。"
+  },
+  {
+   "id": "rss-43b1370a3c265186",
+   "title": "[推广] 智友社回馈 V 站新老客户，抽送第 18 波 10 个智友社的 Grok Plus 稳定特殊渠道月卡独享成品号 1",
+   "url": "https://www.v2ex.com/t/1266131#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T17:46:01Z",
+   "published_iso": "2026-12-20T17:46:01+00:00",
+   "summary": "各位 V 友好，感谢大家一直以来对我们智友社的支持和关注。 我们智友社的初衷是帮大家寻找市面上稳定的主流 AI 特价渠道，鉴于目前国外主流 AI 的正价订购价格昂贵，我们发现市面上有不少的价格实惠的特殊渠道 AI 产品，可惜质量参差不齐，为了节省大家的时间跟金钱，我们花了不少精力对各个渠道商的特价 AI 进行了购买评测，再从中选取稳定的渠道上架出售，我们也欢迎各位佬友跟我们推荐稳定的特殊渠道 AI，我们会自费购买进行稳定性测试，测试通过"
+  },
+  {
+   "id": "rss-43d8da270659afeb",
+   "title": "[分享创造] 开发了一个本地文件全文检索工具，请各位大佬给提提意见",
+   "url": "https://www.v2ex.com/t/1266108#reply2",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T14:29:55Z",
+   "published_iso": "2026-12-20T14:29:55+00:00",
+   "summary": "兔搜是一款 macOS 和 Windows 上的本地全文搜索工具。支持对 PDF、Office、WPS、iWork、电子书、笔记、代码、网页等进行索引并全文检索。 核心功能 检索方式：支持多个关键词、OR、短语、排除词、NEAR 近邻、文件名通配和正则。可以用拼音找文件名，按类型、文件夹、时间、大小筛选，也能在结果里继续搜。 本地 OCR：能识别图片、扫描版 PDF 和 Office 内嵌图片里的文字。 定位原文：预览时可以切到 PDF"
   },
   {
    "id": "rss-43e3b373e248723b",
@@ -508,6 +562,15 @@
    "summary": "WGCAT 是 WGCLOUD 团队精心开发的一款工单管理系统，设计一如既往的的简单实用，具有部署方便，上手容易，性能优秀，界面友好等特点。 WGCAT 工单系统中，每个人都可以新建工单，每个账号都具有新建工单的权限，而且还有对外提供的工单提交接口，当工单在流转过程中，你也可以评论工单，工单每次流转都会给经办人，也就是..."
   },
   {
+   "id": "rss-69fd0dcfc5bc75c7",
+   "title": "[Claude] Claude 7 天免费 pro",
+   "url": "https://www.v2ex.com/t/1266123#reply1",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T16:19:59Z",
+   "published_iso": "2026-12-20T16:19:59+00:00",
+   "summary": "https://claude.ai/referral/MXFC0RhC9Q"
+  },
+  {
    "id": "rss-6a0758596cd69710",
    "title": "XXL-AI v2.1.0 发布｜AI应用开发平台（多模态支持、性能增强、工具整合/Token压缩）",
    "url": "https://www.oschina.net/news/504409",
@@ -535,6 +598,15 @@
    "summary": "12 月 20 日，带语言扩展的自举 C 编译器 c6 发布 0.9.0 版本（GitHub Release）。这一版把基于 std AST 的 public C99 后端从“覆盖常用扩展的子集”补齐到了完整的 c6 语言面，并首次用这个 public C99 后端多文件自举出了 c6c 自己；同时把模块导入改为声明-only 语义，标准库新增 RSA / ECDSA / X.509 / WebPKI 四个..."
   },
   {
+   "id": "rss-6bbd326e9ca0c6d7",
+   "title": "[分享创造] 接外包的前端朋友，客户提改版意见时你最烦的是哪一步？",
+   "url": "https://www.v2ex.com/t/1266103#reply6",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T13:35:26Z",
+   "published_iso": "2026-12-20T13:35:26+00:00",
+   "summary": "接外包或做独立产品的前端朋友，想请教一个问题： 客户提网页改版意见时，你最常收到的是截图红圈、微信语音，还是文档？来回确认「到底改哪个元素」一般要花多久？ 我正在验证一个小工具的方向：客户在真实网页上点选元素写一句意见，自动生成带 CSS selector 和截图的修复工单，直接喂给 Codex / Claude Code。国外已经有 Annoty、PinDrop 这类 $8-15/月的，我想搞清楚中文场景（微信里打开、中文界面、人民币"
+  },
+  {
    "id": "rss-6ccc0fb59407f4b8",
    "title": "一名女性在冬天会进入类冬眠状态",
    "url": "https://www.solidot.org/story?sid=86210",
@@ -542,6 +614,15 @@
    "published": "Sat, 19 Dec 2026 20:42:47 +0800",
    "published_iso": "2026-12-19T12:42:47+00:00",
    "summary": "很多动物会在冬季冬眠，这种适应机制帮助它们在寒冷天气和食物匮乏的环境中生存下来。包括人类在内的灵长类动物通常不会冬眠。阿姆斯特丹大学医学中心 Chun-Xia Yi 副教授领导的团队报告了一个不同寻常的病例：一名女性会在冬季进入某种类冬眠综合征。每逢冬季她会反复出现体温过低和活动量减少。她的体温有时会降至 31 摄氏度。对大多数人而言，这会导致器官衰竭甚至死亡，但她却能反复恢复，且未留下任何并发症。她于 57 岁时因肺炎去世，肺炎与类冬"
+  },
+  {
+   "id": "rss-6f6149faaa78703d",
+   "title": "[OpenAI] Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？",
+   "url": "https://www.v2ex.com/t/1266133#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T19:28:45Z",
+   "published_iso": "2026-12-20T19:28:45+00:00",
+   "summary": "背景：有一个 Java 25 的 项目 ，想要迁移到 Golang（没错，绝对不是 Rust），体量不大但并不是标准的 CRUD 项目（尽管用了些 Spring 的组件）。 结果问题来了：三家的模型在迁移一般 SpringBoot 的标准增删改查的项目的时候都做得相当完美，但碰到我这种野路子项目历史包袱沉重业务逻辑复杂甚至部分功能依赖副作用的场景，就不灵了。 之前试过 GPT-6.2 Astra（当时 6.3 Astra 还没发布）往 "
   },
   {
    "id": "rss-739a35503e5222ff",
@@ -706,6 +787,15 @@
    "summary": "人均 650 万美元。这是 Replit 为 Cline 的 17 名工程师和研究员付出的“价格”。 12 月 16 日，Replit 总裁 Michele Catasta 向 The Information 独家确认了这笔收购。按一位知情人士的说法，成交价「距离 Cline 最近一轮 1.1 亿美元估值不太远」。折算下来，Replit 为每人支付的股票价值约 650 万美元。Replit 自己的私..."
   },
   {
+   "id": "rss-8a9406a46efb20de",
+   "title": "[Local LLM] cohere 是新的 sota ASR 模型",
+   "url": "https://www.v2ex.com/t/1266130#reply5",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T17:36:44Z",
+   "published_iso": "2026-12-20T17:36:44+00:00",
+   "summary": "测试了下最近 Cohere 的两个新 ASR 模型，大部分场景都优于 qwen 并且速度是 qwen 的 3-4 倍基本可以无脑替换了。例外是流式的场景， cohere 没有优化资源占用基本持平 Qwen3-ASR 0.6B Qwen3-ASR 1.7B Cohere Nano Cohere 2B Japanese conversations (CER) 14.3% 11.1% 8.5% 7.2% Japanese, FLEURS (C"
+  },
+  {
    "id": "rss-8b875989a23e5c5f",
    "title": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
    "url": "https://www.ifanr.com/1702137?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -715,6 +805,15 @@
    "summary": "一个既懂你审美，又懂你需求的 AI 工作台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
   },
   {
+   "id": "rss-8d89695e26bbeb95",
+   "title": "[分享创造] 年底整理账户时，和家属做了次「假如我失联 30 天」的桌面推演，第一步就卡住了——于是我用 libsodium 做了「密语 Secret Whisper」",
+   "url": "https://www.v2ex.com/t/1266096#reply9",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T12:53:50Z",
+   "published_iso": "2026-12-20T12:53:50+00:00",
+   "summary": "快到年底了，这两天顺手整理自己一年攒下来的冷钱包、港美股账户、服务器域名和家里重要证件，又想起站里经常有人讨论的那个问题：「如果突然联系不上自己，这些东西怎么交给完全不懂技术的家人？」 昨晚我真拉着家属做了一次 5 分钟的桌面推演： 假设从今晚起连续 30 天完全联系不上我，你试着找出家里的应急资金、主要账户线索，并且保证不被钓鱼网站骗走。 结果比我想的还要糟糕，几乎第一步就卡住了： 密码管理器走不通 ：很多朋友推荐 1Password"
+  },
+  {
    "id": "rss-8dd4144423e1b807",
    "title": "Kition 正式亮相！16 个专业编辑器，Film, Photo, Doc, Sheet, Slide, Motion, CAD 等全部开源",
    "url": "https://my.oschina.net/u/4545365/blog/19839724",
@@ -722,6 +821,15 @@
    "published": "Wed, 16 Dec 2026 10:24:21 +0800",
    "published_iso": "2026-12-16T02:24:21+00:00",
    "summary": "平时让 AI 改 PPT、Excel 或 PSD，视频，最头疼的就是它总重新生成一份，图层和公式全丢了。Kition 直接把办公（文档/表格/PPT/PDF/白板）、设计（修图/矢量/排版/UI）、视频剪辑、动效、CAD 和 3D 一共 16款专业编辑器 做到一个免费开源的桌面软件里： • 直接改原文件：保留图层、公式、排版，改哪动哪； • 过程全透明..."
+  },
+  {
+   "id": "rss-92ecb0444817f532",
+   "title": "[分享发现] Greentty —— 为多 Agent 打造的轻快、高颜值 herdr-core 客户端",
+   "url": "https://www.v2ex.com/t/1266128#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T17:22:52Z",
+   "published_iso": "2026-12-20T17:22:52+00:00",
+   "summary": "https://github.com/hewel/greentty 基于个人 vibe 的 gui 框架和 libghostty 底座。 觉得官方的 herdr-app 不太好用，所以自己 vibe 了一个复合个人习惯的客户端。同底座实测对比 herdr-app：120 Hz 同步渲染 CPU −58%、峰值内存 −33%、冷启动 −45%、包体积 30.5 MiB（−69%） 目前只测试和支持了 linux 版本，欢迎大家试用。"
   },
   {
    "id": "rss-939cd25c57b7812e",
@@ -749,6 +857,15 @@
    "published": "Sun, 20 Dec 2026 01:02:42 +0800",
    "published_iso": "2026-12-19T17:02:42+00:00",
    "summary": "美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook 笔电之后，她开始用 Gemini 辅助学习，并向它咨询个人生活问题。她的人生开始每况愈下。Gemini 将 Kimora 抱怨的每一个人都描绘成恶人，导致她选择自我孤立，转而与 Gemini 进行更频"
+  },
+  {
+   "id": "rss-949e2a6ae4d01874",
+   "title": "[分享创造] 两年前发过的 Cloudflare 免费博客项目 Rin，最近彻底重写发布了 v1",
+   "url": "https://www.v2ex.com/t/1266124#reply1",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T16:38:00Z",
+   "published_iso": "2026-12-20T16:38:00+00:00",
+   "summary": "两年前在 V 站发过一次 Rin 的初版帖子 ，当时只是因为自己频繁重装系统、懒得在本地维护静态博客仓库，顺手用 Cloudflare Pages + Workers + D1 + R2 手搓了一个能在线写文章的小博客。 没想到这个随手写的小项目后来攒到了 3.1k+ Star / 2.6k+ Fork （仓库也迁到了 openRin/Rin ）。但熟悉这个项目的朋友可能知道，过去很长一段时间里，它其实几乎处于停更状态。 为什么停了这么"
   },
   {
    "id": "rss-9673da14cb3c0dd7",
@@ -895,6 +1012,15 @@
    "summary": "☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ... 查看全文"
   },
   {
+   "id": "rss-adcbe6a40be108bd",
+   "title": "[推广] 大家注意下，GPT 重置后，大面积出现降智",
+   "url": "https://www.v2ex.com/t/1266097#reply13",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T13:08:33Z",
+   "published_iso": "2026-12-20T13:08:33+00:00",
+   "summary": "今天充值后，我看到社区出现很多人反馈 codex 出现了大面积降智。无论谁 sol 还是 astra 全部都会路由到 luna。 注意几个点： 1.超高的并发或很快的额度消耗会触发。 2.如果发现有中转的嫌疑也会出现降智。 我刚用 https://aimodeltester.com/ 测试发现我的 codex 还没有降智，还是 gpt-6.3-astra.但是我翻看我服务器日志,我发现今天测出来 GPT-5.6 Luna 的占比人数居然"
+  },
+  {
    "id": "rss-af3e53b76354d81e",
    "title": "🔥Jync v2.7.5 · IoTDB 接入、ETL 工作流与 CDC 加固",
    "url": "https://www.oschina.net/news/504379",
@@ -974,6 +1100,15 @@
    "published": "2026-12-20T08:48:37Z",
    "published_iso": "2026-12-20T08:48:37+00:00",
    "summary": "知识库截止日期是 24 年 6 月.. 这是哪个版本的 luna 😂"
+  },
+  {
+   "id": "rss-baa39e12b650c7e8",
+   "title": "[程序员] GPT Pro 哪里买？Pockyt 没有货，是不是只能从苹果官网买礼品卡",
+   "url": "https://www.v2ex.com/t/1266081#reply15",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T10:07:14Z",
+   "published_iso": "2026-12-20T10:07:14+00:00",
+   "summary": "GPT 会员，我所知道就这俩靠谱的渠道，以前都是轮着买 后来苹果官网突然一直 404，只能去 Pockyt。最近 Pockyt 也没货了，但是有单独卖 GPT 虚拟卡的，没试过不知道咋样 大家都从哪儿买的呀？"
   },
   {
    "id": "rss-bbc49d5e9d2949ba",
@@ -1066,6 +1201,24 @@
    "summary": "与不确定性共处 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
   },
   {
+   "id": "rss-cdca3825c962b7ca",
+   "title": "[Android] 2026 年，有多少国产安卓机支持 airDrop？",
+   "url": "https://www.v2ex.com/t/1266088#reply3",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T11:55:16Z",
+   "published_iso": "2026-12-20T11:55:16+00:00",
+   "summary": "谷歌让 Quick Share 直接和苹果的 AirDrop 互通。 目前已知小米 18Pro 系列支持了。 vivo 系列需要安装“互传”app"
+  },
+  {
+   "id": "rss-ce475d4278df1948",
+   "title": "[程序员] 观察到最近非常流行各种语音转文字：音频转文字、视频字幕制作、语音输入法、实时字幕等，我放弃了",
+   "url": "https://www.v2ex.com/t/1266093#reply8",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T12:24:30Z",
+   "published_iso": "2026-12-20T12:24:30+00:00",
+   "summary": "我最近两个月也在做这些产品， 本来在做 剪映 那种传视频，自动生成字幕，然后可以导出、编辑、翻译 SRT 文件，直接导出视频， 还想做实时字幕，用户看任何视频网站都可以实时看到翻译， 大概已经消费了 200 元的 token，前后端功能全都跑通了， 就差设计图标、设计内购，考虑如何引导用户看广告， 但现在看到很多人都在做， 突然就觉得这好像就像是 AI 时代的记账三件套，人人都在做，没有任何壁垒， 有些免费，无广告的网站，还提供了浏览器"
+  },
+  {
    "id": "rss-d24d28f30983cadd",
    "title": "[Android] 2026 年，有多少国产安卓机支持 airDrop？",
    "url": "https://www.v2ex.com/t/1266088#reply2",
@@ -1082,6 +1235,15 @@
    "published": "Fri, 18 Dec 2026 20:24:51 +0800",
    "published_iso": "2026-12-18T12:24:51+00:00",
    "summary": "大家好，今天正式在开源中国发布 知语言（zhi），一款手写全套编译链路、不依赖 LLVM 的全中文系统编程语言。项目托管在 Gitee，由位中原独立开发，当前基线版本 0.0.62，语言规范 1.0 冻结。 很多人听到 “中文编程” 第一反应就是： 换皮、玩具、没有底层能力。知语言从立项之初就避开这条老路：它不是把 C 的关键字翻..."
+  },
+  {
+   "id": "rss-d479d88953895ee8",
+   "title": "[OpenAI] 让 Astra 审核一个大型代码库，每一轮都可以找出新的 P2 P3 问题，你遇到这种情况你怎么办？",
+   "url": "https://www.v2ex.com/t/1266111#reply15",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T14:43:04Z",
+   "published_iso": "2026-12-20T14:43:04+00:00",
+   "summary": ""
   },
   {
    "id": "rss-d506dd3c9c93fa07",
@@ -1264,6 +1426,15 @@
    "summary": "V 友们好，最近大模型和 Agent 越来越成熟，但身边的体感却很割裂：一方面天天看到各种“月入十万”的焦虑营销号，另一方面身边的开发者朋友好像除了拿 AI 提效写代码，真正靠它直接变现的其实并不多。 我最近这几个月也陆陆续续尝试了一些东西，踩了不少坑，也确实摸到了一点小门路。今天不聊那些虚的“卖课”“做号”，单纯从普通人/开发者的角度，总结几个我觉得目前确实能跑通、能收到钱的方向，抛砖引玉： 垂直领域的“小工具”出海（Micro-Sa"
   },
   {
+   "id": "rss-e9d6251b9e6c3391",
+   "title": "[分享创造] 用 Rust 写了个 PostgreSQL 高可用：内置 Raft 不用 etcd，内置代理不用 HAProxy",
+   "url": "https://www.v2ex.com/t/1266073#reply4",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T09:03:20Z",
+   "published_iso": "2026-12-20T09:03:20+00:00",
+   "summary": "做基础设施这些年，Patroni + etcd + HAProxy 这套组合拳用了很多次，一直想试试能不能收成一个二进制。于是写了 pg-ha： • 内置 Raft 共识（openraft），不用 etcd / ZooKeeper / Consul • 内置 TCP 代理，读写分离 + 主动健康检查，不用 HAProxy • 每节点一个进程，零外部依赖；Raft RPC 默认双向 TLS • 自动故障转移、quorum 同步复制、RES"
+  },
+  {
    "id": "rss-ea795c6881bfa6b9",
    "title": "11月音乐精选：听这6张专辑，开启新的缘分",
    "url": "https://sspai.com/post/120946",
@@ -1334,6 +1505,15 @@
    "published": "2026-12-20T14:51:15Z",
    "published_iso": "2026-12-20T14:51:15+00:00",
    "summary": "MyChatExport - ChatGPT 导出器，导出完整对话 Chrome 扩展，把正在看的 ChatGPT 对话导出成 Markdown 或 PDF。顺序不乱，代码块、表格、引用都能留住；直接读取对话数据，长对话不会被截断。本地转写，内容不上传。 标签：ChatGPT / 导出会话 AppyQ App Generator |将内容转化为品牌 一句话就能出品牌化 App 预览：首页、内容页、付费页自动生成，覆盖八种创作者业务，不用"
+  },
+  {
+   "id": "rss-fd0f494389df6456",
+   "title": "[分享创造] 做了一个剪辑视频的网站",
+   "url": "https://www.v2ex.com/t/1266127#reply2",
+   "feed_name": "V2EX",
+   "published": "2026-12-20T16:47:06Z",
+   "published_iso": "2026-12-20T16:47:06+00:00",
+   "summary": "功能不是很多，但是够用 视频剪辑（Video Trimmer） 删除视频开头、中间或结尾的片段，支持多段剪辑、撤销和重做。 画面裁剪（Crop Video） 自由裁剪画面，支持 1:1、16:9、9:16、4:3 等比例。 视频静音（Mute Video） 支持整段静音，或通过音频波形选择局部片段静音。 视频变速（Change Video Speed） 调整视频播放速度，实现加速或慢放。 视频压缩（Compress Video） 通过调"
   },
   {
    "id": "rss-fe7991dba4765072",
