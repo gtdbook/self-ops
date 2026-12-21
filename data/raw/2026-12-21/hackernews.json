@@ -1,7 +1,7 @@
 {
  "source": "hackernews",
- "updated_at": "2026-12-21T08:11:24.259375+08:00",
- "count": 42,
+ "updated_at": "2026-12-21T14:51:51.876071+08:00",
+ "count": 60,
  "items": [
   {
    "id": "hn-50911125",
@@ -60,14 +60,18 @@
    "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
    "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
    "hn_url": "https://news.ycombinator.com/item?id=50935846",
-   "score": 108,
-   "comments": 33,
+   "score": 176,
+   "comments": 68,
    "author": "surprisetalk",
    "time_iso": "2026-12-17T14:00:17+00:00",
    "history": [
     {
      "t": "2026-12-21T08:11:24.259375+08:00",
      "score": 108
+    },
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 176
     }
    ]
   },
@@ -180,6 +184,22 @@
    ]
   },
   {
+   "id": "hn-50949073",
+   "title": "Speculative Design in Unreasonable Times",
+   "url": "https://maggieappleton.com/unreasonable-times",
+   "hn_url": "https://news.ycombinator.com/item?id=50949073",
+   "score": 12,
+   "comments": 2,
+   "author": "azhenley",
+   "time_iso": "2026-12-18T09:37:49+00:00",
+   "history": [
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 12
+    }
+   ]
+  },
+  {
    "id": "hn-50950128",
    "title": "Great Stalacpipe Organ",
    "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
@@ -196,6 +216,38 @@
     {
      "t": "2026-12-21T04:27:04.355823+08:00",
      "score": 86
+    }
+   ]
+  },
+  {
+   "id": "hn-50950316",
+   "title": "Rocq4All: A certified kernel for Lean and Rocq",
+   "url": "https://galilei.com/research/who-specs-the-provers/",
+   "hn_url": "https://news.ycombinator.com/item?id=50950316",
+   "score": 9,
+   "comments": 4,
+   "author": "Luc",
+   "time_iso": "2026-12-18T12:08:22+00:00",
+   "history": [
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 9
+    }
+   ]
+  },
+  {
+   "id": "hn-50950956",
+   "title": "It took me 13 years to build a successor to Excel VBA",
+   "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+   "hn_url": "https://news.ycombinator.com/item?id=50950956",
+   "score": 51,
+   "comments": 13,
+   "author": "fzumstein",
+   "time_iso": "2026-12-18T13:09:41+00:00",
+   "history": [
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 51
     }
    ]
   },
@@ -232,6 +284,38 @@
    ]
   },
   {
+   "id": "hn-50951571",
+   "title": "The rise and fall of hallucinated citations",
+   "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/",
+   "hn_url": "https://news.ycombinator.com/item?id=50951571",
+   "score": 46,
+   "comments": 0,
+   "author": "gjuggler",
+   "time_iso": "2026-12-18T14:00:38+00:00",
+   "history": [
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 46
+    }
+   ]
+  },
+  {
+   "id": "hn-50951981",
+   "title": "Old Man River's City Project",
+   "url": "https://en.wikipedia.org/wiki/Old_Man_River%27s_City_project",
+   "hn_url": "https://news.ycombinator.com/item?id=50951981",
+   "score": 3,
+   "comments": 0,
+   "author": "hyperific",
+   "time_iso": "2026-12-18T14:31:35+00:00",
+   "history": [
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 3
+    }
+   ]
+  },
+  {
    "id": "hn-50952125",
    "title": "Show HN: Which way should your coffee lid hole point?",
    "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
@@ -252,8 +336,8 @@
    "title": "Mistral 5 Architecture Notes",
    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
    "hn_url": "https://news.ycombinator.com/item?id=50952276",
-   "score": 309,
-   "comments": 41,
+   "score": 413,
+   "comments": 49,
    "author": "ModelForge",
    "time_iso": "2026-12-18T14:51:24+00:00",
    "history": [
@@ -264,6 +348,10 @@
     {
      "t": "2026-12-21T08:11:24.259375+08:00",
      "score": 309
+    },
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 413
     }
    ]
   },
@@ -584,8 +672,8 @@
    "title": "Ask HN: What are your predictions for 2027?",
    "url": "https://news.ycombinator.com/item?id=50977627",
    "hn_url": "https://news.ycombinator.com/item?id=50977627",
-   "score": 340,
-   "comments": 793,
+   "score": 493,
+   "comments": 1070,
    "author": "csomar",
    "time_iso": "2026-12-20T15:06:01+00:00",
    "history": [
@@ -600,6 +688,10 @@
     {
      "t": "2026-12-21T08:11:24.259375+08:00",
      "score": 340
+    },
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 493
     }
    ]
   },
@@ -704,8 +796,8 @@
    "title": "A 17 year old macOS bug",
    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
    "hn_url": "https://news.ycombinator.com/item?id=50979750",
-   "score": 126,
-   "comments": 16,
+   "score": 194,
+   "comments": 23,
    "author": "todsacerdoti",
    "time_iso": "2026-12-20T18:11:16+00:00",
    "history": [
@@ -716,6 +808,10 @@
     {
      "t": "2026-12-21T08:11:24.259375+08:00",
      "score": 126
+    },
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 194
     }
    ]
   },
@@ -744,8 +840,8 @@
    "title": "I got a live feed of everyone's Gemini chat titles",
    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
    "hn_url": "https://news.ycombinator.com/item?id=50980867",
-   "score": 337,
-   "comments": 104,
+   "score": 637,
+   "comments": 174,
    "author": "sdko",
    "time_iso": "2026-12-20T19:52:05+00:00",
    "history": [
@@ -756,6 +852,10 @@
     {
      "t": "2026-12-21T08:11:24.259375+08:00",
      "score": 337
+    },
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 637
     }
    ]
   },
@@ -764,14 +864,34 @@
    "title": "Iskierka – programming language for synthetic data generation",
    "url": "https://github.com/wojfil/iskierka",
    "hn_url": "https://news.ycombinator.com/item?id=50981562",
-   "score": 41,
-   "comments": 3,
+   "score": 71,
+   "comments": 5,
    "author": "wojfilgames",
    "time_iso": "2026-12-20T20:53:11+00:00",
    "history": [
     {
      "t": "2026-12-21T08:11:24.259375+08:00",
      "score": 41
+    },
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 71
+    }
+   ]
+  },
+  {
+   "id": "hn-50982646",
+   "title": "Mixture-of-Loops Transformer",
+   "url": "https://arxiv.org/abs/2611.34923",
+   "hn_url": "https://news.ycombinator.com/item?id=50982646",
+   "score": 83,
+   "comments": 3,
+   "author": "frozenseven",
+   "time_iso": "2026-12-20T22:37:03+00:00",
+   "history": [
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 83
     }
    ]
   },
@@ -780,14 +900,18 @@
    "title": "Unexpected goal drift during use of an internal model",
    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
    "hn_url": "https://news.ycombinator.com/item?id=50982847",
-   "score": 38,
-   "comments": 9,
+   "score": 196,
+   "comments": 171,
    "author": "hatgfx",
    "time_iso": "2026-12-20T23:00:07+00:00",
    "history": [
     {
      "t": "2026-12-21T08:11:24.259375+08:00",
      "score": 38
+    },
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 196
     }
    ]
   },
@@ -804,6 +928,198 @@
     {
      "t": "2026-12-21T08:11:24.259375+08:00",
      "score": 20
+    }
+   ]
+  },
+  {
+   "id": "hn-50983207",
+   "title": "Goodbye, Anthropic",
+   "url": "https://verne.sh/goodbye-anthropic/",
+   "hn_url": "https://news.ycombinator.com/item?id=50983207",
+   "score": 1069,
+   "comments": 510,
+   "author": "v_e_r_n_e",
+   "time_iso": "2026-12-20T23:50:36+00:00",
+   "history": [
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 1069
+    }
+   ]
+  },
+  {
+   "id": "hn-50983461",
+   "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+   "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+   "hn_url": "https://news.ycombinator.com/item?id=50983461",
+   "score": 134,
+   "comments": 54,
+   "author": "tomclancy",
+   "time_iso": "2026-12-21T00:22:16+00:00",
+   "history": [
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 134
+    }
+   ]
+  },
+  {
+   "id": "hn-50983558",
+   "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+   "url": "https://news.ycombinator.com/item?id=50983558",
+   "hn_url": "https://news.ycombinator.com/item?id=50983558",
+   "score": 77,
+   "comments": 26,
+   "author": "bienestre",
+   "time_iso": "2026-12-21T00:30:04+00:00",
+   "history": [
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 77
+    }
+   ]
+  },
+  {
+   "id": "hn-50983657",
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "hn_url": "https://news.ycombinator.com/item?id=50983657",
+   "score": 504,
+   "comments": 172,
+   "author": "zanek",
+   "time_iso": "2026-12-21T00:41:17+00:00",
+   "history": [
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 504
+    }
+   ]
+  },
+  {
+   "id": "hn-50984048",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50984048",
+   "score": 388,
+   "comments": 74,
+   "author": "pcvarmint",
+   "time_iso": "2026-12-21T01:30:52+00:00",
+   "history": [
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 388
+    }
+   ]
+  },
+  {
+   "id": "hn-50984133",
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "hn_url": "https://news.ycombinator.com/item?id=50984133",
+   "score": 155,
+   "comments": 87,
+   "author": "myth_drannon",
+   "time_iso": "2026-12-21T01:45:19+00:00",
+   "history": [
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 155
+    }
+   ]
+  },
+  {
+   "id": "hn-50984235",
+   "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "hn_url": "https://news.ycombinator.com/item?id=50984235",
+   "score": 204,
+   "comments": 94,
+   "author": "nreece",
+   "time_iso": "2026-12-21T01:58:31+00:00",
+   "history": [
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 204
+    }
+   ]
+  },
+  {
+   "id": "hn-50984249",
+   "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+   "url": "https://words.filippo.io/yubikey-agent-pqc/",
+   "hn_url": "https://news.ycombinator.com/item?id=50984249",
+   "score": 27,
+   "comments": 1,
+   "author": "todsacerdoti",
+   "time_iso": "2026-12-21T01:59:29+00:00",
+   "history": [
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 27
+    }
+   ]
+  },
+  {
+   "id": "hn-50984568",
+   "title": "MIT IAP 2027",
+   "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+   "hn_url": "https://news.ycombinator.com/item?id=50984568",
+   "score": 31,
+   "comments": 4,
+   "author": "vismit2000",
+   "time_iso": "2026-12-21T02:36:01+00:00",
+   "history": [
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 31
+    }
+   ]
+  },
+  {
+   "id": "hn-50984921",
+   "title": "Anthropic designed Rattle to prevent ML research",
+   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+   "hn_url": "https://news.ycombinator.com/item?id=50984921",
+   "score": 190,
+   "comments": 64,
+   "author": "emrah",
+   "time_iso": "2026-12-21T03:09:08+00:00",
+   "history": [
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 190
+    }
+   ]
+  },
+  {
+   "id": "hn-50984976",
+   "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+   "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+   "hn_url": "https://news.ycombinator.com/item?id=50984976",
+   "score": 71,
+   "comments": 52,
+   "author": "el_io",
+   "time_iso": "2026-12-21T03:14:44+00:00",
+   "history": [
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 71
+    }
+   ]
+  },
+  {
+   "id": "hn-50986383",
+   "title": "7,500 GitHub repos adopted MITNC in 48 hours",
+   "url": "https://mitncpulse.dev/",
+   "hn_url": "https://news.ycombinator.com/item?id=50986383",
+   "score": 28,
+   "comments": 8,
+   "author": "nagi_builds",
+   "time_iso": "2026-12-21T05:59:45+00:00",
+   "history": [
+    {
+     "t": "2026-12-21T14:51:51.876071+08:00",
+     "score": 28
     }
    ]
   }
