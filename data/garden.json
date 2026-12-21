@@ -30,9 +30,10 @@
     "2026-W45",
     "2026-W47",
     "2026-W48",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "hits": 107,
+   "hits": 136,
    "samples": [
     {
      "title": "GPT-5.6 Sol can beat Factorio on peaceful mode",
@@ -47,15 +48,16 @@
      "url": "https://openai.com/index/greptile-code-review-codex-astra"
     }
    ],
-   "last_week": "2026-W50"
+   "last_week": "2026-W51"
   },
   "gemini": {
    "first_week": "2026-W45",
    "weeks": [
     "2026-W45",
-    "2026-W46"
+    "2026-W46",
+    "2026-W51"
    ],
-   "hits": 66,
+   "hits": 100,
    "samples": [
     {
      "title": "Gemini 4 Carbon",
@@ -70,7 +72,7 @@
      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
     }
    ],
-   "last_week": "2026-W46"
+   "last_week": "2026-W51"
   },
   "carbon": {
    "first_week": "2026-W45",
@@ -140,9 +142,10 @@
     "2026-W47",
     "2026-W48",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "hits": 163,
+   "hits": 185,
    "samples": [
     {
      "title": "OpenAI's agents talked to each other through the CPU Cache",
@@ -157,7 +160,7 @@
      "url": "https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/"
     }
    ],
-   "last_week": "2026-W50"
+   "last_week": "2026-W51"
   },
   "our": {
    "first_week": "2026-W45",
@@ -187,9 +190,10 @@
    "first_week": "2026-W45",
    "weeks": [
     "2026-W45",
-    "2026-W47"
+    "2026-W47",
+    "2026-W51"
    ],
-   "hits": 56,
+   "hits": 74,
    "samples": [
     {
      "title": "Astra can read and write weights to improve Qwen",
@@ -204,7 +208,7 @@
      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
     }
    ],
-   "last_week": "2026-W47"
+   "last_week": "2026-W51"
   },
   "weights": {
    "first_week": "2026-W45",
@@ -280,9 +284,10 @@
     "2026-W47",
     "2026-W48",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
    ],
-   "hits": 132,
+   "hits": 157,
    "samples": [
     {
      "title": "Claude Code sends your email address to websites",
@@ -297,7 +302,7 @@
      "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers"
     }
    ],
-   "last_week": "2026-W50"
+   "last_week": "2026-W51"
   },
   "ask": {
    "first_week": "2026-W45",
@@ -819,8 +824,134 @@
     }
    ],
    "last_week": "2026-W50"
+  },
+  "chatgpt": {
+   "first_week": "2026-W51",
+   "weeks": [
+    "2026-W51"
+   ],
+   "hits": 36,
+   "samples": [
+    {
+     "title": "ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
+     "url": "https://www.ifanr.com/1701296?utm_source=rss&utm_medium=rss&utm_campaign"
+    },
+    {
+     "title": "Stack Overflow for Agents triples signups with ChatGPT plugin",
+     "url": "https://openai.com/index/stack-overflow-chatgpt-plugin"
+    }
+   ],
+   "last_week": "2026-W51"
+  },
+  "live": {
+   "first_week": "2026-W51",
+   "weeks": [
+    "2026-W51"
+   ],
+   "hits": 27,
+   "samples": [
+    {
+     "title": "Gemini Live 1 and Gemini Live Duplex 1",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    }
+   ],
+   "last_week": "2026-W51"
+  },
+  "linux": {
+   "first_week": "2026-W51",
+   "weeks": [
+    "2026-W51"
+   ],
+   "hits": 18,
+   "samples": [
+    {
+     "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+     "url": "https://gravitylinux.org/blog/m4-release/"
+    },
+    {
+     "title": "Linux privilege escalation on every kernel from v4.20",
+     "url": "https://seclists.org/oss-sec/2026/q4/1214"
+    }
+   ],
+   "last_week": "2026-W51"
+  },
+  "video": {
+   "first_week": "2026-W51",
+   "weeks": [
+    "2026-W51"
+   ],
+   "hits": 18,
+   "samples": [
+    {
+     "title": "OpenAI adds live video chat to ChatGPT",
+     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    },
+    {
+     "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+     "url": "https://www.youtube.com/watch?v=1Lka-hNXP74"
+    }
+   ],
+   "last_week": "2026-W51"
+  },
+  "anna": {
+   "first_week": "2026-W51",
+   "weeks": [
+    "2026-W51"
+   ],
+   "hits": 18,
+   "samples": [
+    {
+     "title": "The end of Anna's Archive",
+     "url": "https://annas-archive.gl/"
+    },
+    {
+     "title": "Anna's Archive Torrent Swarm Triage",
+     "url": "https://project-elyx.github.io/ATor/"
+    }
+   ],
+   "last_week": "2026-W51"
+  },
+  "archive": {
+   "first_week": "2026-W51",
+   "weeks": [
+    "2026-W51"
+   ],
+   "hits": 18,
+   "samples": [
+    {
+     "title": "The end of Anna's Archive",
+     "url": "https://annas-archive.gl/"
+    },
+    {
+     "title": "Anna's Archive Torrent Swarm Triage",
+     "url": "https://project-elyx.github.io/ATor/"
+    }
+   ],
+   "last_week": "2026-W51"
+  },
+  "duplex": {
+   "first_week": "2026-W51",
+   "weeks": [
+    "2026-W51"
+   ],
+   "hits": 18,
+   "samples": [
+    {
+     "title": "Gemini Live 1 and Gemini Live Duplex 1",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    }
+   ],
+   "last_week": "2026-W51"
   }
  },
- "updated_at": "2026-12-14T18:59:06.847471+08:00",
- "week": "2026-W50"
+ "updated_at": "2026-12-21T10:39:14.192397+08:00",
+ "week": "2026-W51"
 }
