@@ -3,15 +3,15 @@ type: theme
 token: code
 bed: AI 与智能体
 first_week: 2026-W41
-last_week: 2026-W51
-weeks: 11
-hits: 62
+last_week: 2026-W52
+weeks: 12
+hits: 67
 status: 常青
 ---
 
 # code
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
 
 ## 观察记录
 
@@ -60,14 +60,19 @@ status: 常青
 ### 2026-W51
 
 - [[程序员] 大家让 Claude Code/Codex 跑长任务时，合上电脑之后怎么办？](https://www.v2ex.com/t/1264613#reply12) — 中文技术圈 · 2026-12-14
+### 2026-W52
+
+- [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) — 飙升榜 · 2026-12-21
+- [[Google] 打算从 Claude Code 主力换回 Antigravity CLI 了](https://www.v2ex.com/t/1266136#reply0) — 中文技术圈 · 2026-12-21
+- [[推广] [产品自荐] XClaude 圣诞特价：Claude Code 独享 VPS 套餐 ¥238/月起，12 月 26 日截止](https://www.v2ex.com/t/1266134#reply0) — 中文技术圈 · 2026-12-21
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[claude]]（共同出现 31 条）
+- [[claude]]（共同出现 37 条）
 - [[beyond]]（共同出现 27 条）
-- [[gpt]]（共同出现 19 条）
+- [[gpt]]（共同出现 23 条）
 - [[astra]]（共同出现 17 条）
+- [[work]]（共同出现 16 条）
 - [[openai]]（共同出现 12 条）
-- [[work]]（共同出现 12 条）
-- [[codex]]（共同出现 7 条）
-- [[ask]]（共同出现 5 条）
+- [[codex]]（共同出现 9 条）
+- [[video]]（共同出现 6 条）

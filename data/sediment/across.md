@@ -6,7 +6,7 @@ first_week: 2026-W42
 last_week: 2026-W51
 weeks: 7
 hits: 28
-status: 常青
+status: 休眠
 ---
 
 # across
@@ -42,11 +42,11 @@ status: 常青
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[central]]（共同出现 25 条）
-- [[control]]（共同出现 25 条）
-- [[infrastructure]]（共同出现 25 条）
-- [[model]]（共同出现 25 条）
-- [[our]]（共同出现 25 条）
-- [[research]]（共同出现 25 条）
-- [[room]]（共同出现 25 条）
-- [[stop]]（共同出现 25 条）
+- [[control]]（共同出现 26 条）
+- [[infrastructure]]（共同出现 26 条）
+- [[model]]（共同出现 26 条）
+- [[our]]（共同出现 26 条）
+- [[research]]（共同出现 26 条）
+- [[room]]（共同出现 26 条）
+- [[stop]]（共同出现 26 条）
+- [[system]]（共同出现 26 条）

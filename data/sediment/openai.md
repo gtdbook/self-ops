@@ -3,15 +3,15 @@ type: theme
 token: openai
 bed: AI 与智能体
 first_week: 2026-W41
-last_week: 2026-W51
-weeks: 11
-hits: 123
+last_week: 2026-W52
+weeks: 12
+hits: 132
 status: 常青
 ---
 
 # openai
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
 
 ## 观察记录
 
@@ -68,14 +68,19 @@ status: 常青
 
 - [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt) — 博客与技术媒体 · 2026-12-14
 - [[OpenAI] 通过笔轨迹猜字实测，Astra6.4 VS opus5.5 结果很震惊！](https://www.v2ex.com/t/1264623#reply0) — 中文技术圈 · 2026-12-14
+### 2026-W52
+
+- [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) — 多源共振 · 2026-12-21
+- [[OpenAI] Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？](https://www.v2ex.com/t/1266133#reply0) — 中文技术圈 · 2026-12-21
+- [[OpenAI] Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？](https://www.v2ex.com/t/1266133#reply3) — 中文技术圈 · 2026-12-21
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[work]]（共同出现 40 条）
-- [[airlines]]（共同出现 28 条）
-- [[elevates]]（共同出现 28 条）
-- [[singapore]]（共同出现 28 条）
-- [[technology]]（共同出现 28 条）
-- [[travel]]（共同出现 28 条）
-- [[build]]（共同出现 27 条）
-- [[cogent]]（共同出现 27 条）
+- [[work]]（共同出现 43 条）
+- [[airlines]]（共同出现 30 条）
+- [[elevates]]（共同出现 30 条）
+- [[singapore]]（共同出现 30 条）
+- [[technology]]（共同出现 30 条）
+- [[travel]]（共同出现 30 条）
+- [[build]]（共同出现 28 条）
+- [[cogent]]（共同出现 28 条）

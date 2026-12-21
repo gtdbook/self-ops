@@ -3,15 +3,15 @@ type: theme
 token: frontier
 bed: 未归类
 first_week: 2026-W42
-last_week: 2026-W49
-weeks: 5
-hits: 22
-status: 休眠
+last_week: 2026-W52
+weeks: 8
+hits: 35
+status: 常青
 ---
 
 # frontier
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
 
 ## 观察记录
 
@@ -34,12 +34,26 @@ status: 休眠
 ### 2026-W46
 
 - [Gemini 4 Carbon: Our next frontier model](https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/) — 博客与技术媒体 · 2026-11-12
+### 2026-W50
+
+- [US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241) — 飙升榜 · 2026-12-11
+- [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog) — 博客与技术媒体 · 2026-12-07
+- [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/) — Hacker News 热榜 · 2026-12-07
+### 2026-W51
+
+- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) — 多源共振 · 2026-12-20
+- [Frontier labs aren’t opening up AI chatbots for user safety testing](https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/) — 博客与技术媒体 · 2026-12-20
+### 2026-W52
+
+- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) — 博客与技术媒体 · 2026-12-21
 
 ## 相关页（真实共同出现 ≥2 条）
 
+- [[gemini]]（共同出现 27 条）
 - [[model]]（共同出现 21 条）
 - [[carbon]]（共同出现 19 条）
-- [[gemini]]（共同出现 19 条）
 - [[next]]（共同出现 17 条）
 - [[our]]（共同出现 17 条）
-- [[google]]（共同出现 2 条）
+- [[live]]（共同出现 8 条）
+- [[muse]]（共同出现 2 条）
+- [[open]]（共同出现 2 条）

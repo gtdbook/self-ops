@@ -3,15 +3,15 @@ type: theme
 token: anything
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W49
-weeks: 6
-hits: 28
-status: 休眠
+last_week: 2026-W52
+weeks: 9
+hits: 24
+status: 常青
 ---
 
 # anything
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W49
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
 
 ## 观察记录
 
@@ -37,12 +37,20 @@ status: 休眠
 
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) — GitHub 新星榜 · 2026-11-23
 - [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) — GitHub 新星榜 · 2026-11-23
+### 2026-W50
+
+- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — GitHub 新星榜 · 2026-12-11
+### 2026-W51
+
+- [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) — GitHub 新星榜 · 2026-12-20
+### 2026-W52
+
+- [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) — GitHub 新星榜 · 2026-12-21
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[storytold]]（共同出现 6 条）
 - [[rust]]（共同出现 6 条）
-- [[fast]]（共同出现 6 条）
+- [[storytold]]（共同出现 6 条）
 - [[model]]（共同出现 5 条）
 - [[anthropic]]（共同出现 2 条）
 - [[training]]（共同出现 2 条）

@@ -3,15 +3,15 @@ type: theme
 token: making
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W51
+last_week: 2026-W52
 weeks: 9
-hits: 31
+hits: 24
 status: 常青
 ---
 
 # making
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
 
 ## 观察记录
 
@@ -53,8 +53,7 @@ status: 常青
 - [[easier]]（共同出现 26 条）
 - [[preferences]]（共同出现 26 条）
 - [[training]]（共同出现 26 条）
-- [[old]]（共同出现 2 条）
-- [[work]]（共同出现 2 条）
 - [[open]]（共同出现 2 条）
 - [[research]]（共同出现 2 条）
 - [[source]]（共同出现 2 条）
+- [[work]]（共同出现 2 条）

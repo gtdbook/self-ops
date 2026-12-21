@@ -3,15 +3,15 @@ type: theme
 token: rust
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W51
-weeks: 9
-hits: 37
+last_week: 2026-W52
+weeks: 10
+hits: 36
 status: 常青
 ---
 
 # rust
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
 
 ## 观察记录
 
@@ -49,6 +49,9 @@ status: 常青
 ### 2026-W51
 
 - [Rust Needs to Decentralize](https://jyn.dev/rust-needs-to-decentralize/) — 飙升榜 · 2026-12-14
+### 2026-W52
+
+- [[分享创造] 使用 rust 开发的极致压缩解压软件（HyperZip）](https://www.v2ex.com/t/1266138#reply1) — 中文技术圈 · 2026-12-21
 
 ## 相关页（真实共同出现 ≥2 条）
 
@@ -57,5 +60,3 @@ status: 常青
 - [[source]]（共同出现 4 条）
 - [[linux]]（共同出现 2 条）
 - [[built]]（共同出现 2 条）
-- [[found]]（共同出现 2 条）
-- [[old]]（共同出现 2 条）

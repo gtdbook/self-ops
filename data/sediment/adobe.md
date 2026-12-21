@@ -6,7 +6,7 @@ first_week: 2026-W41
 last_week: 2026-W51
 weeks: 5
 hits: 28
-status: 常青
+status: 休眠
 ---
 
 # adobe
@@ -35,11 +35,7 @@ status: 常青
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[bringing]]（共同出现 25 条）
-- [[closer]]（共同出现 25 条）
-- [[creative]]（共同出现 25 条）
 - [[everyday]]（共同出现 25 条）
 - [[google]]（共同出现 25 条）
-- [[productivity]]（共同出现 25 条）
 - [[open]]（共同出现 3 条）
 - [[source]]（共同出现 3 条）

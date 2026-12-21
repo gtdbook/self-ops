@@ -3,15 +3,15 @@ type: theme
 token: cryptography
 bed: 未归类
 first_week: 2026-W49
-last_week: 2026-W51
+last_week: 2026-W52
 weeks: 3
-hits: 40
+hits: 44
 status: 常青
 ---
 
 # cryptography
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
 
 ## 观察记录
 
@@ -31,8 +31,9 @@ status: 常青
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[post]]（共同出现 17 条）
-- [[quantum]]（共同出现 17 条）
+- [[post]]（共同出现 21 条）
+- [[quantum]]（共同出现 21 条）
+- [[transition]]（共同出现 21 条）
 - [[anthropic]]（共同出现 8 条）
 - [[openai]]（共同出现 5 条）
 - [[work]]（共同出现 2 条）

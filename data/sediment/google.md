@@ -3,15 +3,15 @@ type: theme
 token: google
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W51
-weeks: 10
-hits: 91
+last_week: 2026-W52
+weeks: 11
+hits: 85
 status: 常青
 ---
 
 # google
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
 
 ## 观察记录
 
@@ -57,14 +57,18 @@ status: 常青
 
 - [Google Fi adds Verizon as a second 5G network](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/) — 飙升榜 · 2026-12-14
 - [Instinct brings its AI agent to Google Messages with RCS support](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/) — 博客与技术媒体 · 2026-12-14
+### 2026-W52
+
+- [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — 博客与技术媒体 · 2026-12-21
+- [[Google] 打算从 Claude Code 主力换回 Antigravity CLI 了](https://www.v2ex.com/t/1266136#reply0) — 中文技术圈 · 2026-12-21
 
 ## 相关页（真实共同出现 ≥2 条）
 
 - [[adobe]]（共同出现 25 条）
-- [[bringing]]（共同出现 25 条）
-- [[closer]]（共同出现 25 条）
-- [[creative]]（共同出现 25 条）
 - [[everyday]]（共同出现 25 条）
-- [[productivity]]（共同出现 25 条）
-- [[pro]]（共同出现 12 条）
-- [[gemini]]（共同出现 10 条）
+- [[pro]]（共同出现 13 条）
+- [[gemini]]（共同出现 12 条）
+- [[agent]]（共同出现 5 条）
+- [[claude]]（共同出现 5 条）
+- [[out]]（共同出现 4 条）
+- [[model]]（共同出现 4 条）

@@ -3,7 +3,7 @@ type: theme
 token: agent
 bed: AI 与智能体
 first_week: 2026-W41
-last_week: 2026-W51
+last_week: 2026-W52
 weeks: 10
 hits: 73
 status: 常青
@@ -11,7 +11,7 @@ status: 常青
 
 # agent
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
 
 ## 观察记录
 
@@ -64,11 +64,11 @@ status: 常青
 
 ## 相关页（真实共同出现 ≥2 条）
 
+- [[introducing]]（共同出现 9 条）
 - [[google]]（共同出现 5 条）
-- [[introducing]]（共同出现 5 条）
 - [[amazon]]（共同出现 5 条）
 - [[muse]]（共同出现 5 条）
-- [[discovery]]（共同出现 4 条）
 - [[apple]]（共同出现 4 条）
 - [[mac]]（共同出现 4 条）
+- [[discovery]]（共同出现 4 条）
 - [[codex]]（共同出现 3 条）

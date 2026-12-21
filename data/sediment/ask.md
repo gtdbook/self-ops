@@ -3,15 +3,15 @@ type: theme
 token: ask
 bed: 未归类
 first_week: 2026-W43
-last_week: 2026-W51
-weeks: 5
-hits: 31
+last_week: 2026-W52
+weeks: 6
+hits: 36
 status: 常青
 ---
 
 # ask
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
 
 ## 观察记录
 
@@ -37,9 +37,13 @@ status: 常青
 - [Ask HN: Best podcasts of 2026?](https://news.ycombinator.com/item?id=50876124) — 飙升榜 · 2026-12-14
 - [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426) — 飙升榜 · 2026-12-14
 - [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798) — Hacker News 热榜 · 2026-12-14
+### 2026-W52
+
+- [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) — 飙升榜 · 2026-12-21
 
 ## 相关页（真实共同出现 ≥2 条）
 
 - [[code]]（共同出现 5 条）
+- [[out]]（共同出现 4 条）
 - [[claude]]（共同出现 3 条）
-- [[out]]（共同出现 2 条）
+- [[google]]（共同出现 2 条）

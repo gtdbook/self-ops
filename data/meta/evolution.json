@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T10:00:43.746903+08:00",
+ "updated_at": "2026-12-21T10:39:29.575941+08:00",
  "entries": [
   {
    "ts": "2026-11-05T08:24:45.610888+08:00",
@@ -882,6 +882,90 @@
    "kind": "token_promote",
    "target": "prefs.tokens",
    "detail": "chatgpt(24次→+2.26)、live(22次→+1.61)、gemini(21次→+2.07)、duplex(12次→+1.43)、archive(12次→+1.43)、anna(12次→+1.43)、pushing(9次→+0.50)、frontier(9次→+0.97)"
+  },
+  {
+   "ts": "2026-12-21T10:39:29.575941+08:00",
+   "kind": "sediment_seed",
+   "target": "prefs.seed_tokens",
+   "detail": "导入沉淀园 74 篇，植入 18 个稳定兴趣词"
+  },
+  {
+   "ts": "2026-12-21T10:39:29.575941+08:00",
+   "kind": "sediment_new",
+   "target": "live",
+   "detail": "跨 12 周重现，沉淀入「未归类」圃"
+  },
+  {
+   "ts": "2026-12-21T10:39:29.575941+08:00",
+   "kind": "sediment_new",
+   "target": "victory",
+   "detail": "跨 2 周重现，沉淀入「未归类」圃"
+  },
+  {
+   "ts": "2026-12-21T10:39:29.575941+08:00",
+   "kind": "sediment_new",
+   "target": "muse",
+   "detail": "跨 9 周重现，沉淀入「未归类」圃"
+  },
+  {
+   "ts": "2026-12-21T10:39:29.575941+08:00",
+   "kind": "sediment_new",
+   "target": "flash",
+   "detail": "跨 10 周重现，沉淀入「未归类」圃"
+  },
+  {
+   "ts": "2026-12-21T10:39:29.575941+08:00",
+   "kind": "sediment_new",
+   "target": "transition",
+   "detail": "跨 3 周重现，沉淀入「未归类」圃"
+  },
+  {
+   "ts": "2026-12-21T10:39:29.575941+08:00",
+   "kind": "sediment_new",
+   "target": "nano",
+   "detail": "跨 2 周重现，沉淀入「未归类」圃"
+  },
+  {
+   "ts": "2026-12-21T10:39:29.575941+08:00",
+   "kind": "sediment_new",
+   "target": "mcp",
+   "detail": "跨 5 周重现，沉淀入「未归类」圃"
+  },
+  {
+   "ts": "2026-12-21T10:39:29.575941+08:00",
+   "kind": "sediment_new",
+   "target": "generating",
+   "detail": "跨 4 周重现，沉淀入「未归类」圃"
+  },
+  {
+   "ts": "2026-12-21T10:39:29.575941+08:00",
+   "kind": "sediment_new",
+   "target": "state",
+   "detail": "跨 8 周重现，沉淀入「未归类」圃"
+  },
+  {
+   "ts": "2026-12-21T10:39:29.575941+08:00",
+   "kind": "sediment_new",
+   "target": "taking",
+   "detail": "跨 7 周重现，沉淀入「未归类」圃"
+  },
+  {
+   "ts": "2026-12-21T10:39:29.575941+08:00",
+   "kind": "sediment_new",
+   "target": "defense",
+   "detail": "跨 6 周重现，沉淀入「未归类」圃"
+  },
+  {
+   "ts": "2026-12-21T10:39:29.575941+08:00",
+   "kind": "sediment_new",
+   "target": "cogent",
+   "detail": "跨 6 周重现，沉淀入「未归类」圃"
+  },
+  {
+   "ts": "2026-12-21T10:39:29.575941+08:00",
+   "kind": "sediment_update",
+   "target": "openai、claude、open、gpt、google、agent、chatgpt、gemini",
+   "detail": "追加 2026-W52 周观察记录"
   }
  ]
 }

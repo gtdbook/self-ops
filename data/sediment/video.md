@@ -3,15 +3,15 @@ type: theme
 token: video
 bed: 未归类
 first_week: 2026-W42
-last_week: 2026-W48
-weeks: 6
-hits: 26
-status: 休眠
+last_week: 2026-W52
+weeks: 10
+hits: 30
+status: 常青
 ---
 
 # video
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W48
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
 
 ## 观察记录
 
@@ -42,11 +42,30 @@ status: 休眠
 
 - [Claude Code and Codex reverse engineered my 1994 Jeep's ECU over a $3 Arduino [video]](https://www.youtube.com/watch?v=WPj3aQ-xxpI) — 飙升榜 · 2026-11-16
 - [A short explainer on how El Niño works [video]](https://www.youtube.com/watch?v=7_JF3etiAv8) — 飙升榜 · 2026-11-16
+### 2026-W49
+
+- [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3) — 博客与技术媒体 · 2026-12-01
+- [nocta1554/windows-video-downloader-gui](https://github.com/nocta1554/windows-video-downloader-gui) — GitHub 新星榜 · 2026-12-02
+### 2026-W50
+
+- [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3) — 博客与技术媒体 · 2026-12-11
+- [[推广] I built a little tool for making “One Day, Little Viking” videos](https://www.v2ex.com/t/1262825#reply0) — 中文技术圈 · 2026-12-07
+### 2026-W51
+
+- [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) — 多源共振 · 2026-12-20
+- [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) — 飙升榜 · 2026-12-16
+- [stefaniaeth2/uncensored-ai-photo-video-generator](https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator) — GitHub 新星榜 · 2026-12-20
+### 2026-W52
+
+- [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) — 多源共振 · 2026-12-21
 
 ## 相关页（真实共同出现 ≥2 条）
 
+- [[gpt]]（共同出现 7 条）
+- [[live]]（共同出现 6 条）
+- [[code]]（共同出现 6 条）
+- [[chat]]（共同出现 5 条）
+- [[chatgpt]]（共同出现 5 条）
+- [[openai]]（共同出现 5 条）
+- [[astra]]（共同出现 2 条）
 - [[built]]（共同出现 2 条）
-- [[free]]（共同出现 2 条）
-- [[claude]]（共同出现 2 条）
-- [[code]]（共同出现 2 条）
-- [[codex]]（共同出现 2 条）

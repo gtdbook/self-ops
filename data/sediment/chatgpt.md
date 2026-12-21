@@ -3,15 +3,15 @@ type: theme
 token: chatgpt
 bed: 未归类
 first_week: 2026-W42
-last_week: 2026-W51
-weeks: 9
-hits: 32
+last_week: 2026-W52
+weeks: 10
+hits: 72
 status: 常青
 ---
 
 # chatgpt
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
 
 ## 观察记录
 
@@ -51,9 +51,19 @@ status: 常青
 ### 2026-W51
 
 - [Introducing ChatGPT for Sales](https://openai.com/index/introducing-chatgpt-for-sales) — 博客与技术媒体 · 2026-12-14
+### 2026-W52
+
+- [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) — 多源共振 · 2026-12-21
+- [[OpenAI] Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？](https://www.v2ex.com/t/1266133#reply0) — 中文技术圈 · 2026-12-21
+- [[OpenAI] Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？](https://www.v2ex.com/t/1266133#reply3) — 中文技术圈 · 2026-12-21
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[introducing]]（共同出现 25 条）
+- [[introducing]]（共同出现 28 条）
+- [[openai]]（共同出现 11 条）
+- [[chat]]（共同出现 6 条）
+- [[live]]（共同出现 5 条）
+- [[video]]（共同出现 5 条）
+- [[claude]]（共同出现 4 条）
 - [[nvidia]]（共同出现 4 条）
-- [[google]]（共同出现 2 条）
+- [[codex]]（共同出现 3 条）

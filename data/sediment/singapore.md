@@ -3,15 +3,15 @@ type: theme
 token: singapore
 bed: 未归类
 first_week: 2026-W46
-last_week: 2026-W51
+last_week: 2026-W52
 weeks: 4
-hits: 31
+hits: 28
 status: 常青
 ---
 
 # singapore
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
 
 ## 观察记录
 
@@ -31,10 +31,10 @@ status: 常青
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[airlines]]（共同出现 28 条）
-- [[elevates]]（共同出现 28 条）
-- [[openai]]（共同出现 28 条）
-- [[technology]]（共同出现 28 条）
-- [[travel]]（共同出现 28 条）
-- [[work]]（共同出现 28 条）
+- [[airlines]]（共同出现 30 条）
+- [[elevates]]（共同出现 30 条）
+- [[openai]]（共同出现 30 条）
+- [[technology]]（共同出现 30 条）
+- [[travel]]（共同出现 30 条）
+- [[work]]（共同出现 30 条）
 - [[nvidia]]（共同出现 2 条）

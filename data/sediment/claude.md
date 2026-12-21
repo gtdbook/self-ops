@@ -3,15 +3,15 @@ type: theme
 token: claude
 bed: AI 与智能体
 first_week: 2026-W41
-last_week: 2026-W51
-weeks: 10
+last_week: 2026-W52
+weeks: 11
 hits: 116
 status: 常青
 ---
 
 # claude
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W51
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
 
 ## 观察记录
 
@@ -61,14 +61,19 @@ status: 常青
 - [[程序员] 大家让 Claude Code/Codex 跑长任务时，合上电脑之后怎么办？](https://www.v2ex.com/t/1264613#reply12) — 中文技术圈 · 2026-12-14
 - [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) — GitHub 新星榜 · 2026-12-14
 - [Claude Duet](https://www.producthunt.com/products/claude) — Product Hunt 新品 · 2026-12-14
+### 2026-W52
+
+- [[Google] 打算从 Claude Code 主力换回 Antigravity CLI 了](https://www.v2ex.com/t/1266136#reply0) — 中文技术圈 · 2026-12-21
+- [[推广] [产品自荐] XClaude 圣诞特价：Claude Code 独享 VPS 套餐 ¥238/月起，12 月 26 日截止](https://www.v2ex.com/t/1266134#reply0) — 中文技术圈 · 2026-12-21
+- [[OpenAI] Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？](https://www.v2ex.com/t/1266133#reply0) — 中文技术圈 · 2026-12-21
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[code]]（共同出现 31 条）
+- [[code]]（共同出现 37 条）
 - [[gpt]]（共同出现 12 条）
-- [[codex]]（共同出现 8 条）
+- [[codex]]（共同出现 10 条）
+- [[gemini]]（共同出现 8 条）
 - [[open]]（共同出现 7 条）
-- [[gemini]]（共同出现 6 条）
-- [[pro]]（共同出现 5 条）
-- [[google]]（共同出现 4 条）
-- [[deepseek]]（共同出现 3 条）
+- [[api]]（共同出现 6 条）
+- [[pro]]（共同出现 6 条）
+- [[google]]（共同出现 5 条）
