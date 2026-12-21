@@ -1,12 +1,114 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T00:37:43.917541+08:00",
+ "generated_at": "2026-12-22T07:27:27.434202+08:00",
  "sources": {
+  "resonance": {
+   "title": "多源共振",
+   "emoji": "🔗",
+   "errors": [],
+   "items": [
+    {
+     "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+     "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+     "meta": "Hacker News 热榜 · 博客与技术媒体",
+     "summary": "另见：Frontier Model Forum",
+     "reason": null,
+     "origin_source": "hackernews"
+    }
+   ]
+  },
+  "rising": {
+   "title": "飙升榜",
+   "emoji": "📈",
+   "errors": [],
+   "items": [
+    {
+     "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+     "meta": "+200 分 / 6.8 小时 · 现 ⭐ 250",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "OpenAI Voyager",
+     "url": "https://openai.com/index/voyager/",
+     "meta": "+184 分 / 6.8 小时 · 现 ⭐ 496",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+     "url": "https://openai.com/index/gpt-ada-physics/",
+     "meta": "+158 分 / 6.8 小时 · 现 ⭐ 315",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Darktable 5.8",
+     "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+     "meta": "+156 分 / 6.8 小时 · 现 ⭐ 253",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+     "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+     "meta": "+119 分 / 6.8 小时 · 现 ⭐ 300",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "A protein-folding expert would like a word with mathematicians",
+     "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+     "meta": "+106 分 / 6.8 小时 · 现 ⭐ 202",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    }
+   ]
+  },
   "blog_rss": {
    "title": "博客与技术媒体",
    "emoji": "📰",
    "errors": [],
    "items": [
+    {
+     "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+     "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+     "meta": "Ars Technica · 2026-12-21",
+     "summary": "Developers are turning free data export into shareable cards.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+     "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+     "meta": "Ars Technica · 2026-12-21",
+     "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+     "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+     "meta": "Hugging Face · 2026-12-21",
+     "summary": "",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Earendil releases Pi Roam, an open source agentic operating system",
+     "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+     "meta": "TechCrunch AI · 2026-12-21",
+     "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
     {
      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
      "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
@@ -16,10 +118,18 @@
      "origin_source": "blog_rss"
     },
     {
+     "title": "70 of our most helpful tips and prompts of 2026",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+     "meta": "Google AI Blog · 2026-12-21",
+     "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
      "meta": "TechCrunch AI · 2026-12-21",
-     "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+     "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
      "reason": null,
      "origin_source": "blog_rss"
     },
@@ -86,46 +196,6 @@
      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
      "reason": null,
      "origin_source": "blog_rss"
-    },
-    {
-     "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-     "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-     "meta": "TechCrunch AI · 2026-12-17",
-     "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-     "reason": null,
-     "origin_source": "blog_rss"
-    },
-    {
-     "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-     "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-     "meta": "TechCrunch AI · 2026-12-17",
-     "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-     "reason": null,
-     "origin_source": "blog_rss"
-    },
-    {
-     "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-     "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-     "meta": "Hugging Face · 2026-12-17",
-     "summary": "",
-     "reason": null,
-     "origin_source": "blog_rss"
-    },
-    {
-     "title": "SmolSwarm: learning to collaborate through self-distillation",
-     "url": "https://huggingface.co/blog/smolswarm",
-     "meta": "Hugging Face · 2026-12-17",
-     "summary": "",
-     "reason": null,
-     "origin_source": "blog_rss"
-    },
-    {
-     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-     "meta": "Google DeepMind · 2026-12-16",
-     "summary": "",
-     "reason": null,
-     "origin_source": "blog_rss"
     }
    ]
   },
@@ -135,122 +205,122 @@
    "errors": [],
    "items": [
     {
-     "title": "[分享创造] 做了个能抄平底锅砸人和垫底掀桌的 3D 网页立直麻将「雀拳」（Three.js + WebSocket 好友房）",
-     "url": "https://www.v2ex.com/t/1266467#reply0",
-     "meta": "V2EX · 2026-12-21",
-     "summary": "平时打立直麻将，遇到被碰牌断一发、连续摸切、或者点大炮被飞的时候，经常真想隔着网线给对面一平底锅。于是做了个能真正抄家伙打人和掀桌的 3D 网页日麻，叫《雀拳》（Jong Fu）。 在线试玩（免费、免登录，电脑和手机横屏都能直接打）： https://majo.day/?from=V2EX 核心玩法： 牌局规则对标雀魂四人立直麻将（完整算符、振听、包牌、途中流局、赤宝牌），胜负依然由麻将决定； 怒",
+     "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+     "url": "https://www.ifanr.com/1703387?utm_source=rss&utm_medium=rss&utm_campaign",
+     "meta": "爱范儿 · 2026-12-21",
+     "summary": "卓绝智慧，禁止使用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[程序员] Claude Code 和 Codex 跑完自动弹 Mac 通知：两段配置，复制就能用",
-     "url": "https://www.v2ex.com/t/1266465#reply0",
+     "title": "[VXNA] 申请收录个人博客：元否 https://happyfou.com",
+     "url": "https://www.v2ex.com/t/1266478#reply0",
      "meta": "V2EX · 2026-12-21",
-     "summary": "让 AI 跑一个长任务，切去看别的，回来发现它十分钟前就停在那等我授权了。这种事遇到几次之后，我给 Claude Code 和 Codex 都配了跑完提醒。下面两段配置都对过官方文档（12 月 20 日），在 macOS 上用系统自带的 osascript 弹通知，不用装任何东西。 一、Claude Code：用 hooks Claude Code 能在特定事件发生时执行一条命令。用两个事件就够了",
+     "summary": "个人博客，主要分享 AI 实践、独立开发和投资理财经验。 网站地址： https://happyfou.com/ RSS 地址： https://happyfou.com/index.xml 感谢收录！",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 做了个专门把文字和漫画分镜做成动漫短片的小工具",
-     "url": "https://www.v2ex.com/t/1266464#reply0",
+     "title": "[程序员] Opus 5.6 出了，真给我整有点破防了",
+     "url": "https://www.v2ex.com/t/1266477#reply2",
      "meta": "V2EX · 2026-12-21",
-     "summary": "大家好，最近顺手做了一个垂直做 AI 动漫视频的小站。 最近在测 Kling 4.5 的动漫效果，发现做漫画转动画和自带音效已经挺可用了。但综合大站模型太杂，大多还强制月付订阅，就自己做了个只聚焦动漫场景的小工具。 底层接的是 Kling 4.5 Preview API，支持 3–45 秒、带原生立体声： 文生动漫视频：输入分镜提示词，自选画幅和时长直接出片。 漫画转动画：传 1 张图，或传首尾两",
+     "summary": "就在几周前，我还以为自己在 UI/UX 上还有点优势，至少靠着审美和对交互的直觉，做出来的东西能去 AI 味，或是让产品有些独特的地方，跟那些一眼就能看出是模板或純 ai 生成的拉开点差距，也算是能吸引到真正喜欢的受众来用我的产品或服务。 结果 5.6 一出来，直接把这层窗户纸捅破了。 现在基本上就是一句话的事，就能产出几乎能直接上线的纯前端稿，后端也就多几句话的事，不管是视觉质感还是布局合理性，",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 自己写了一套可以私有部署的云手机系统，支持多开、群控、可视化自动化，源码已公开",
-     "url": "https://www.v2ex.com/t/1266463#reply2",
+     "title": "[奇思妙想] 背单词实在太枯燥了，于是我用 AI+Godot 做了个背单词打怪的游戏",
+     "url": "https://www.v2ex.com/t/1266476#reply0",
      "meta": "V2EX · 2026-12-21",
-     "summary": "最近自己折腾了一套云手机系统，叫 KILORAY（千曜）。 只需要一台 Linux 服务器，就可以搭建属于自己的云手机平台，闲置的电脑也可以利用起来。 目前支持： x86 和 ARM 架构 云手机多开、投屏、群控 可视化拖拽自动化工作流 自定义系统镜像 插件市场、镜像市场 多台服务器集中管理 服务端支持一键安装，客户端支持 macOS 和 Windows。 项目还在持续完善中，欢迎各位 V 友体验",
+     "summary": "之前一直想好好背背英语单词，百词斩、不背单词这些 App 也都用过。 刚开始还挺有动力的，每天坚持打卡，过几天就不想打开了。可能也是我自己比较懒，总觉得每天翻来覆去地背单词，实在是有点枯燥。 最近看 V 站上好多老哥都在自己开发游戏，突然想到，既然我打游戏能一打几个小时，背单词却坚持不了十分钟，那能不能把这两件事结合起来？ 于是就折腾出了这么一个游戏，叫《单词斩怪大作战》。 用 Godot 开发的",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享发现] 做了个无广告、免登录的 Android 阅读器 Reebo（1.1.3）：打开就能搜公版书并去广告一键导入",
-     "url": "https://www.v2ex.com/t/1266462#reply0",
+     "title": "[分享创造] [开源] 顺手避个坑：为什么有的 Claude 体检把 Clash 198.18.0.1 误报成泄漏？我补了真实分流直测与 DNS 排查",
+     "url": "https://www.v2ex.com/t/1266475#reply1",
      "meta": "V2EX · 2026-12-21",
-     "summary": "一直想在 Android 上用一款打开就能看书的纯净阅读器——不要书城弹窗、不要广告、不要强制注册登录，也不用花半小时折腾几十层菜单。于是自己做了 Reebo ，今天刚在 Google Play 上线 1.1.3 （换了更清晰的新版深梅紫书房之窗图标）。 和普通本地阅读器最不一样的地方：打开就有书读 新装即读 ：首次打开会按系统语言自动放入《Reebo 读书指南》和鲁迅先生的公版经典《呐喊》（英文",
+     "summary": "这两天排查代理分流时踩到一个挺有意思的坑，顺手分享出来： 很多朋友开着 Clash / Mihomo Tun 模式去第三方检测站跑 Claude 环境自检，经常看到一条红色告警：** 198.18.0.1 -> CN 真实 IP 暴露 **，吓得以为节点漏了。 其实 198.18.0.0/15 是 RFC 2544 基准测试保留段，Clash / Mihomo 开 Fake-IP 时本地虚拟网卡返",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[OpenAI] 用 astra 做浏览器自动化真好呀，基本不出错",
-     "url": "https://www.v2ex.com/t/1266460#reply0",
+     "title": "[Claude] Opus 5.6 和 Sonnet 5.6 发布了",
+     "url": "https://www.v2ex.com/t/1266474#reply1",
      "meta": "V2EX · 2026-12-21",
-     "summary": "最近高强度使用 ego browser+astra low，让 Agent 帮我操作浏览器。比起之前那种做几步就打转的模型，这一代 astra 真是稳如老狗。 目前用得比较多的几个场景： 各类账号的矩阵运营 产品冷启动时，自动撰写并发送个性化私信 去各种 SaaS 后台配置 API Key 大家还有什么好玩的场景吗",
+     "summary": "有没有在用的分享下感受",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享发现] 独立开发者产品发布站实测：一晚上提交了 10 个，哪些真免费、要排多久（2026 年 12 月）",
-     "url": "https://www.v2ex.com/t/1266459#reply0",
+     "title": "[推广] Pink Card 的第二帖：会不会跑路？到底贵不贵？",
+     "url": "https://www.v2ex.com/t/1266473#reply1",
      "meta": "V2EX · 2026-12-21",
-     "summary": "前几天给自己的 Mac 小工具做冷启动，把各种「产品发布站合集」里常被推荐的站挨个注册、提交了一遍。不少合集是一两年前写的，价格和规则已经变了。下面是我 12 月 19 日提交时实际看到的情况，给准备发产品的朋友省点时间。 先说结论： 当天就能上线：Indie Hackers 产品页，以及 dev.to 、Hashnode、Medium 这三个写文章的站 免费但要排很久：Uneed（排到 2027",
+     "summary": "这号注册这么多年，第一次在 V2EX 发帖，没想到评论热度还挺高，指出了我很多不足。也有网友说让我该去推广节点，那我现在来推广节点试一试。 上一帖主要是说我作为产品经理加入了一家公司做 Pink Card，我自己是比较自信地把这个产品分享给大家，但受到了一些质疑。毕竟是金融产品嘛，非常理解。 大家主要担心的就两点，一个是跑路，一个是贵。我现在都一一回答一下吧。 Pink Card 是 Pink W",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "日本智能手机竞争法生效一年之后佣金下降",
-     "url": "https://www.solidot.org/story?sid=86225",
+     "title": "[推广] [台灣站長不跑路] 評論送 5 刀，不降智 GPT 6.3，高穩定 Claude 中轉，1 元=1 刀",
+     "url": "https://www.v2ex.com/t/1266472#reply0",
+     "meta": "V2EX · 2026-12-21",
+     "summary": "前字節開發的中轉 台灣站長 https://shenwenai.com/ 收費： 1 cny = 1 usd 。 領 5 刀試用： 註冊 https://shenwenai.com/ ，下方評論 email or uuid （去個人頁面複製） 我每晚 12 點或下午 2 點手動充值。 進 QQ 群： https://qm.qq.com/q/mH23cZnkdO 模型： GPT 0.09, 0.22",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 即页，AI 时代，不定义页面，只定义工作",
+     "url": "https://www.v2ex.com/t/1266471#reply0",
+     "meta": "V2EX · 2026-12-21",
+     "summary": "以前，我想给系统添一个页面，通常得找程序员。哪怕只用一次，也得把需求讲清楚，等人把界面做出来、把数据接上。 现在，我更愿意直接告诉 AI 这件事要怎么办。 “最好今天能用。”短片里，租车门店临时要做五一预订登记。把车型、取车时间和联系方式说清楚，平板上就有了带门店标志的预订表。 《这么快？》 · 20 秒 · 普通话对白，中英字幕。AI 生成画面，使用模拟预订数据。 片里要收集的是预订信息。我自己",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[推广] 越南胡志明市 Claude 实地直击！",
+     "url": "https://www.v2ex.com/t/1266470#reply2",
+     "meta": "V2EX · 2026-12-21",
+     "summary": "越南胡志明市 Claude 实地直击！。越南胡志明市实地直击！这才是真正稳到离谱的 Claude 远程号 🇻🇳 还在天天担心封号、卡顿、弹人机验证？ 我们直接把环境搬到了海外——物理原生节点 + 独立专线 IP，一人一号，拒绝虚拟机和批量群控号！ ✅ Claude 3.5 Sonnet / Opus 独享账号 ✅ 物理独立 IP，纯净原生环境 ✅ 远程协助一键登录，电脑/手机全设备通用 ✅ 24H",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] Live Face Swap 网页端实时换脸",
+     "url": "https://www.v2ex.com/t/1266469#reply0",
+     "meta": "V2EX · 2026-12-21",
+     "summary": "网页实时小工具，打开网页就能用的摄像头实时换脸 Live Face Swap",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
+     "url": "https://www.ifanr.com/1703355?utm_source=rss&utm_medium=rss&utm_campaign",
+     "meta": "爱范儿 · 2026-12-21",
+     "summary": "爱情、诗歌与纪念 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+     "url": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
+     "meta": "爱范儿 · 2026-12-21",
+     "summary": "什么叫机械降神，这就叫机械降神 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[推广] 终于找到了不封号的 claude！省心又增效！",
+     "url": "https://www.v2ex.com/t/1266468#reply1",
+     "meta": "V2EX · 2026-12-21",
+     "summary": "🚀 Mac Claude 小时租赁正式开启公测！ 佬们好，我是皮特！ 针对目前 Mac 租赁价格高、强制包月、虚拟机冒充等问题，我们推出了全新的 Mac 小时租赁服务！ 💻 真实 Mac 硬件，原生使用环境 ⏱️ 按小时计费，随借随还 💰 公测体验低至 15 元/小时，甚至更低！ 🎁 首轮限量招募 公测资格需要人工审核，并非人人都能获得。审核通过后发放专属测试链接。 不买设备、不用包月，按需使用，",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "darktable 5.8.0 释出",
+     "url": "https://www.solidot.org/story?sid=86226",
      "meta": "Solidot · 2026-12-21",
-     "summary": "日本智能手机竞争法于 2025 年 12 月 18 日生效，至今已实施一年。日本公平贸易委员会（JFTC）公布报告称应用商店的应用内购买佣金出现了下降，但很少有用户会切换浏览器。苹果的应用内购买佣金目前为 26%，替代支付方案佣金为 21%；Google 从 2026 年 9 月 30 日起将 Google Play 佣金从 30% 降至 25%，替代支付方案佣金为 20%。iOS 平台上已涌现多",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[推广] 现在还有企业需要定制自己的 IM 系统吗？",
-     "url": "https://www.v2ex.com/t/1266457#reply2",
-     "meta": "V2EX · 2026-12-21",
-     "summary": "各位 V 友们好，最近在研究 IM 定制开发这个方向，想了解一下目前大家在这方面还有哪些实际需求，也希望能找到一些有合作意向的企业和团队。 现在市面上的 IM 解决方案已经挺多了，飞书、钉钉...还有各种开源方案，理论上大部分基础聊天需求都能满足。 但有些场景可能还是需要深度定制，比如： 公司希望拥有一套独立的内部通讯系统，支持私有化部署，数据完全由自己掌控。 已有 App 或 SaaS 产品需要",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[程序员] 开发安卓 app，哪个模型对生成的效果图还原最好？",
-     "url": "https://www.v2ex.com/t/1266456#reply0",
-     "meta": "V2EX · 2026-12-21",
-     "summary": "最近尝试做一些安卓应用，感觉 ai 对 kotlin 还原出效果图的理解不够好",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[OpenWrt] Openwrt 25.12.7 来了，大量安全更新。",
-     "url": "https://www.v2ex.com/t/1266455#reply0",
-     "meta": "V2EX · 2026-12-21",
-     "summary": "Linux kernel：从 6.12.112 更新到 6.12.122 OpenSSL：从 3.5.9 更新到 3.5.10（多个安全修复） mbed TLS：从 3.6.7 更新到 3.6.8（多个安全修复） dropbear：2025.89 更新至 2026.95 zlib：从 1.3.1 更新到 1.3.2 mac80211：从 6.18.55 更新到 6.18.67 linux-firm",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[推广] 做了个会\"掉血\"的待办清单：今天的事没做完，英雄半夜扣血",
-     "url": "https://www.v2ex.com/t/1266454#reply0",
-     "meta": "V2EX · 2026-12-21",
-     "summary": "地址： https://grindlore.com/zh 叫凡人史诗（GrindLore），就是把待办清单做成了一个打怪升级的小游戏。 起因很简单：打卡 App 下过不少，大部分都太\"客气\"了，一天没打卡啥事没有，于是过两周就不打开了。所以这个反过来，拖着不做是要付出点代价的。 大概是这么玩的： 一个页面写三层目标：这个月、这一周、今天要做的几件事 每件事都要开专注计时做，15 / 25 / 50",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[分享发现] 开源了一个 15KB 零依赖的前端/Node 图片隐私清洗库，不重编码像素还能扒出渐进式 JPEG 夹层",
-     "url": "https://www.v2ex.com/t/1266452#reply1",
-     "meta": "V2EX · 2026-12-21",
-     "summary": "平时做网页图片工具或分享原图时发现个问题：很多前端“去 EXIF”做法是拿 Canvas 重绘一遍再 toBlob，不仅丢画质、丢 HDR 色彩空间，还可能破坏动图或重新压缩体积。 最近顺手把我们自己端侧工具里的底层解析器拆成了独立的 MIT 开源库 malette-exif-cleaner（压缩后约 15KB，零第三方依赖，浏览器和 Node.js 20+ 通用），直接操作二进制容器字节流，一比",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[Apple] macOS 27.3 的 Bug 是不是有点多，苹果也 vibe coding 干崩了？",
-     "url": "https://www.v2ex.com/t/1266451#reply0",
-     "meta": "V2EX · 2026-12-21",
-     "summary": "最近给 Apple Support 报了三个问题： 全系统突然打不了字。 按键只会「哒哒」响，内置键盘、蓝牙键盘、屏幕键盘都不行，切到 ABC 也没用。最后按 F3 打开调度中心，再点回原窗口，居然好了。 切换用户登录后黑屏。 MacBook Pro 和 MacBook Air 上都遇到过。有时还能用快捷键强制注销，有时连强制注销都不行。 屏幕使用时间不报数。 孩子的账号里明明能看到使用时长，家长",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[跑步] 5 小时 41 分，和一个大哥走完了广州全马",
-     "url": "https://www.v2ex.com/t/1266450#reply0",
-     "meta": "V2EX · 2026-12-21",
-     "summary": "昨天，和一个长沙大哥，走完了全马，真是太艰难了，大哥刚开始还一直开玩笑，要带我一起逃赛... 但是最后，我们一起坚持走完剩下的 20km 本来准备好了图文粘贴到 V2，但 v2 好像出了问题，问了 codex 也没解决，所以附上图文链接吧～ 阅读原文 https://mp.weixin.qq.com/s/qJL9vxyWpGhUNcr011PaYw",
+     "summary": "照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；Windows 打印功能支持打印视图；Wayland 支持广色域和 HDR 显示；",
      "reason": null,
      "origin_source": "cn_rss"
     }
@@ -264,7 +334,7 @@
     {
      "title": "walidboulanouar/freefall",
      "url": "https://github.com/walidboulanouar/freefall",
-     "meta": "⭐ 38028 · Python",
+     "meta": "⭐ 38476 · Python",
      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
      "reason": null,
      "origin_source": "github_search"
@@ -272,7 +342,7 @@
     {
      "title": "anthropics/rattle",
      "url": "https://github.com/anthropics/rattle",
-     "meta": "⭐ 28629 · Rust",
+     "meta": "⭐ 29596 · Rust",
      "summary": "",
      "reason": null,
      "origin_source": "github_search"
@@ -280,7 +350,7 @@
     {
      "title": "the-shop/mitnc",
      "url": "https://github.com/the-shop/mitnc",
-     "meta": "⭐ 18718",
+     "meta": "⭐ 19435",
      "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
      "reason": null,
      "origin_source": "github_search"
@@ -288,7 +358,7 @@
     {
      "title": "jonathanmuller/NoModem",
      "url": "https://github.com/jonathanmuller/NoModem",
-     "meta": "⭐ 9053 · C",
+     "meta": "⭐ 9471 · C",
      "summary": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
      "reason": null,
      "origin_source": "github_search"
@@ -296,7 +366,7 @@
     {
      "title": "azakhary/humanoit",
      "url": "https://github.com/azakhary/humanoit",
-     "meta": "⭐ 6065 · JavaScript",
+     "meta": "⭐ 6217 · JavaScript",
      "summary": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
      "reason": null,
      "origin_source": "github_search"
@@ -304,7 +374,7 @@
     {
      "title": "lymvista/DeskDive",
      "url": "https://github.com/lymvista/DeskDive",
-     "meta": "⭐ 4860 · Rust",
+     "meta": "⭐ 4964 · Rust",
      "summary": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
      "reason": null,
      "origin_source": "github_search"
@@ -312,56 +382,56 @@
     {
      "title": "Bndrwe/bob",
      "url": "https://github.com/Bndrwe/bob",
-     "meta": "⭐ 2717 · Python",
-     "summary": "3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "SirilLM/siri-llm",
-     "url": "https://github.com/SirilLM/siri-llm",
-     "meta": "⭐ 2482 · JavaScript",
-     "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+     "meta": "⭐ 2808 · Python",
+     "summary": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-     "meta": "⭐ 2454 · C++",
+     "meta": "⭐ 2586 · C++",
      "summary": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
      "reason": null,
      "origin_source": "github_search"
     },
     {
-     "title": "emberian/swarmholler",
-     "url": "https://github.com/emberian/swarmholler",
-     "meta": "⭐ 2237 · Python",
-     "summary": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+     "title": "SirilLM/siri-llm",
+     "url": "https://github.com/SirilLM/siri-llm",
+     "meta": "⭐ 2502 · JavaScript",
+     "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "julianpatrick73/Anime-AI-Image-Video-Generator",
      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
-     "meta": "⭐ 2097 · Python",
+     "meta": "⭐ 2334 · Python",
      "summary": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
      "reason": null,
      "origin_source": "github_search"
     },
     {
-     "title": "kesnsandi/Uncensored-AI-Image-Video-Generator",
-     "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
-     "meta": "⭐ 1897",
-     "summary": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.i",
+     "title": "emberian/swarmholler",
+     "url": "https://github.com/emberian/swarmholler",
+     "meta": "⭐ 2293 · Python",
+     "summary": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "khanhduytran0/3uFPSync",
      "url": "https://github.com/khanhduytran0/3uFPSync",
-     "meta": "⭐ 1910 · Python",
+     "meta": "⭐ 1956 · Python",
      "summary": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+     "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
+     "meta": "⭐ 1898",
+     "summary": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.i",
      "reason": null,
      "origin_source": "github_search"
     },
@@ -376,7 +446,7 @@
     {
      "title": "TiElixir/blender-anything",
      "url": "https://github.com/TiElixir/blender-anything",
-     "meta": "⭐ 1807 · Python",
+     "meta": "⭐ 1849 · Python",
      "summary": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
      "reason": null,
      "origin_source": "github_search"
@@ -397,9 +467,33 @@
      "origin_source": "hackernews"
     },
     {
+     "title": "Opus 5.6 and Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "meta": "⭐ 834 · 💬 943",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
      "title": "Ask HN: What are your predictions for 2027?",
      "url": "https://news.ycombinator.com/item?id=50977627",
      "meta": "⭐ 710 · 💬 1485",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Pi Roam",
+     "url": "https://pi.dev/roam",
+     "meta": "⭐ 622 · 💬 183",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Don't cancel your subscriptions, open-source your traces",
+     "url": "https://www.jonat.li/writing/share-your-traces",
+     "meta": "⭐ 409 · 💬 107",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -421,6 +515,22 @@
      "origin_source": "hackernews"
     },
     {
+     "title": "OpenAI Voyager",
+     "url": "https://openai.com/index/voyager/",
+     "meta": "⭐ 496 · 💬 366",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+     "url": "https://openai.com/index/gpt-ada-physics/",
+     "meta": "⭐ 315 · 💬 145",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
      "title": "Anthropic Wants to End Humanity's Good Fortunes",
      "url": "https://simmsreeve.com/blog/lucky/",
      "meta": "⭐ 461 · 💬 186",
@@ -429,17 +539,17 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-     "url": "https://openai.com/index/gpt-ada-physics/",
-     "meta": "⭐ 157 · 💬 43",
+     "title": "Upload your agent logs to accelerate open-source LLM research",
+     "url": "https://commontraces.org/",
+     "meta": "⭐ 233 · 💬 30",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "OpenAI Voyager announced",
-     "url": "https://openai.com/index/voyager/",
-     "meta": "⭐ 312 · 💬 241",
+     "title": "Google Antigravity on Android and iOS",
+     "url": "https://antigravity.google/blog/antigravity-mobile/",
+     "meta": "⭐ 317 · 💬 111",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -453,57 +563,17 @@
      "origin_source": "hackernews"
     },
     {
+     "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+     "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+     "meta": "⭐ 300 · 💬 117",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
      "url": "https://words.filippo.io/yubikey-agent-pqc/",
      "meta": "⭐ 176 · 💬 33",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Formal Methods Theater",
-     "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-     "meta": "⭐ 286 · 💬 106",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-     "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-     "meta": "⭐ 267 · 💬 106",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Meta Spies on Muse Conversations",
-     "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-     "meta": "⭐ 258 · 💬 96",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-     "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-     "meta": "⭐ 181 · 💬 61",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
-     "url": "https://actionmeshv2.rsabathier.com/",
-     "meta": "⭐ 102 · 💬 17",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Free the Firmware",
-     "url": "https://freethefirmware.org/",
-     "meta": "⭐ 97 · 💬 32",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -520,6 +590,14 @@
      "url": "https://www.producthunt.com/products/pitch",
      "meta": "Product Hunt · 2026-11-20",
      "summary": "Pull context from your tools and generate on-brand decks",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Suzu Transcribe",
+     "url": "https://www.producthunt.com/products/suzu-transcribe",
+     "meta": "Product Hunt · 2026-12-18",
+     "summary": "Turn a song into sheet music for every instrument",
      "reason": null,
      "origin_source": "producthunt"
     },
@@ -596,6 +674,14 @@
      "origin_source": "producthunt"
     },
     {
+     "title": "Ichi Go",
+     "url": "https://www.producthunt.com/products/ichi-go",
+     "meta": "Product Hunt · 2026-12-18",
+     "summary": "From a prompt to a 3D house and permit plans",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
      "title": "Foremerge",
      "url": "https://www.producthunt.com/products/foremerge",
      "meta": "Product Hunt · 2026-10-19",
@@ -616,22 +702,6 @@
      "url": "https://www.producthunt.com/products/revolte",
      "meta": "Product Hunt · 2026-12-18",
      "summary": "Your always-on software factory. You approve what ships.",
-     "reason": null,
-     "origin_source": "producthunt"
-    },
-    {
-     "title": "Fish Audio Realtime1-Mini",
-     "url": "https://www.producthunt.com/products/fish-speech",
-     "meta": "Product Hunt · 2026-12-14",
-     "summary": "Open-weight full-duplex voice agent with 77 ms latency",
-     "reason": null,
-     "origin_source": "producthunt"
-    },
-    {
-     "title": "Helmo",
-     "url": "https://www.producthunt.com/products/helmo",
-     "meta": "Product Hunt · 2026-12-14",
-     "summary": "Your coding agents, in the MacBook notch",
      "reason": null,
      "origin_source": "producthunt"
     }
