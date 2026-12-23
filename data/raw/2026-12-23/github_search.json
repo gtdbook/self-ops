@@ -1,7 +1,7 @@
 {
  "source": "github_search",
- "updated_at": "2026-12-23T04:12:15.247151+08:00",
- "count": 20,
+ "updated_at": "2026-12-23T09:01:22.875213+08:00",
+ "count": 26,
  "items": [
   {
    "id": "gh-1498891528",
@@ -97,7 +97,7 @@
    "id": "gh-1500150563",
    "title": "web-casa/divemakeup",
    "url": "https://github.com/web-casa/divemakeup",
-   "stars": 1334,
+   "stars": 1342,
    "language": "Go",
    "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
    "created_at": "2026-12-17T04:27:51Z",
@@ -105,6 +105,25 @@
     {
      "t": "2026-12-23T04:12:15.247151+08:00",
      "score": 1334
+    },
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 1342
+    }
+   ]
+  },
+  {
+   "id": "gh-1500215143",
+   "title": "jd-opensource/AnyDive",
+   "url": "https://github.com/jd-opensource/AnyDive",
+   "stars": 742,
+   "language": "JavaScript",
+   "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+   "created_at": "2026-12-17T05:47:05Z",
+   "history": [
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 742
     }
    ]
   },
@@ -112,7 +131,7 @@
    "id": "gh-1500399727",
    "title": "jonathanmuller/NoModem",
    "url": "https://github.com/jonathanmuller/NoModem",
-   "stars": 10489,
+   "stars": 10597,
    "language": "C",
    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
    "created_at": "2026-12-17T08:51:46Z",
@@ -120,6 +139,10 @@
     {
      "t": "2026-12-23T04:12:15.247151+08:00",
      "score": 10489
+    },
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 10597
     }
    ]
   },
@@ -127,7 +150,7 @@
    "id": "gh-1500835946",
    "title": "anthropics/rattle",
    "url": "https://github.com/anthropics/rattle",
-   "stars": 31365,
+   "stars": 31527,
    "language": "Rust",
    "description": "",
    "created_at": "2026-12-17T15:10:54Z",
@@ -135,6 +158,10 @@
     {
      "t": "2026-12-23T04:12:15.247151+08:00",
      "score": 31365
+    },
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 31527
     }
    ]
   },
@@ -142,7 +169,7 @@
    "id": "gh-1501017030",
    "title": "51bodila/101-percent-of-astra-6.3",
    "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
-   "stars": 1537,
+   "stars": 1538,
    "language": "PowerShell",
    "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
    "created_at": "2026-12-17T17:43:09Z",
@@ -150,6 +177,10 @@
     {
      "t": "2026-12-23T04:12:15.247151+08:00",
      "score": 1537
+    },
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 1538
     }
    ]
   },
@@ -157,7 +188,7 @@
    "id": "gh-1501052455",
    "title": "arkanapatrick/AI-Waifu-Generator",
    "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
-   "stars": 1294,
+   "stars": 1295,
    "language": "Python",
    "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
    "created_at": "2026-12-17T18:14:39Z",
@@ -165,6 +196,10 @@
     {
      "t": "2026-12-23T04:12:15.247151+08:00",
      "score": 1294
+    },
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 1295
     }
    ]
   },
@@ -180,6 +215,10 @@
     {
      "t": "2026-12-23T04:12:15.247151+08:00",
      "score": 1301
+    },
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 1301
     }
    ]
   },
@@ -187,7 +226,7 @@
    "id": "gh-1501091344",
    "title": "julianpatrick73/Anime-AI-Image-Video-Generator",
    "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
-   "stars": 2233,
+   "stars": 2234,
    "language": "Python",
    "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
    "created_at": "2026-12-17T18:51:24Z",
@@ -195,6 +234,10 @@
     {
      "t": "2026-12-23T04:12:15.247151+08:00",
      "score": 2233
+    },
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 2234
     }
    ]
   },
@@ -202,7 +245,7 @@
    "id": "gh-1502267087",
    "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
    "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
-   "stars": 1446,
+   "stars": 1447,
    "language": "",
    "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
    "created_at": "2026-12-18T16:12:00Z",
@@ -210,6 +253,10 @@
     {
      "t": "2026-12-23T04:12:15.247151+08:00",
      "score": 1446
+    },
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 1447
     }
    ]
   },
@@ -217,7 +264,7 @@
    "id": "gh-1502548912",
    "title": "Bndrwe/bob",
    "url": "https://github.com/Bndrwe/bob",
-   "stars": 3020,
+   "stars": 3056,
    "language": "Python",
    "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
    "created_at": "2026-12-18T20:56:48Z",
@@ -225,6 +272,25 @@
     {
      "t": "2026-12-23T04:12:15.247151+08:00",
      "score": 3020
+    },
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 3056
+    }
+   ]
+  },
+  {
+   "id": "gh-1502681567",
+   "title": "shellus/phonelink",
+   "url": "https://github.com/shellus/phonelink",
+   "stars": 704,
+   "language": "Java",
+   "description": "用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM。Self-hosted Android calls and SMS over WebRTC.",
+   "created_at": "2026-12-18T23:54:43Z",
+   "history": [
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 704
     }
    ]
   },
@@ -232,7 +298,7 @@
    "id": "gh-1503106147",
    "title": "khanhduytran0/3uFPSync",
    "url": "https://github.com/khanhduytran0/3uFPSync",
-   "stars": 2035,
+   "stars": 2040,
    "language": "Python",
    "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
    "created_at": "2026-12-19T10:07:18Z",
@@ -240,6 +306,10 @@
     {
      "t": "2026-12-23T04:12:15.247151+08:00",
      "score": 2035
+    },
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 2040
     }
    ]
   },
@@ -247,7 +317,7 @@
    "id": "gh-1503277210",
    "title": "the-shop/mitnc",
    "url": "https://github.com/the-shop/mitnc",
-   "stars": 21744,
+   "stars": 22031,
    "language": "",
    "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
    "created_at": "2026-12-19T13:24:49Z",
@@ -255,6 +325,10 @@
     {
      "t": "2026-12-23T04:12:15.247151+08:00",
      "score": 21744
+    },
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 22031
     }
    ]
   },
@@ -262,7 +336,7 @@
    "id": "gh-1503565304",
    "title": "RitOnchain/opentick",
    "url": "https://github.com/RitOnchain/opentick",
-   "stars": 1346,
+   "stars": 1354,
    "language": "HTML",
    "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
    "created_at": "2026-12-19T18:23:00Z",
@@ -270,6 +344,25 @@
     {
      "t": "2026-12-23T04:12:15.247151+08:00",
      "score": 1346
+    },
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 1354
+    }
+   ]
+  },
+  {
+   "id": "gh-1503632356",
+   "title": "soci-art/3uFPSync-iOS",
+   "url": "https://github.com/soci-art/3uFPSync-iOS",
+   "stars": 952,
+   "language": "Swift",
+   "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
+   "created_at": "2026-12-19T19:41:53Z",
+   "history": [
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 952
     }
    ]
   },
@@ -277,7 +370,7 @@
    "id": "gh-1503702522",
    "title": "Sudhendra/pretrain-index",
    "url": "https://github.com/Sudhendra/pretrain-index",
-   "stars": 1729,
+   "stars": 1733,
    "language": "TypeScript",
    "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
    "created_at": "2026-12-19T21:14:14Z",
@@ -285,6 +378,40 @@
     {
      "t": "2026-12-23T04:12:15.247151+08:00",
      "score": 1729
+    },
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 1733
+    }
+   ]
+  },
+  {
+   "id": "gh-1504282385",
+   "title": "LEXUGE/robotic",
+   "url": "https://github.com/LEXUGE/robotic",
+   "stars": 861,
+   "language": "",
+   "description": "Block known Anthropic source networks",
+   "created_at": "2026-12-20T11:23:33Z",
+   "history": [
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 861
+    }
+   ]
+  },
+  {
+   "id": "gh-1504593201",
+   "title": "qybaihe/skyphone",
+   "url": "https://github.com/qybaihe/skyphone",
+   "stars": 789,
+   "language": "Rust",
+   "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+   "created_at": "2026-12-20T16:38:28Z",
+   "history": [
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 789
     }
    ]
   },
@@ -292,7 +419,7 @@
    "id": "gh-1505220364",
    "title": "21ar/open-ui",
    "url": "https://github.com/21ar/open-ui",
-   "stars": 2467,
+   "stars": 2711,
    "language": "Swift",
    "description": "",
    "created_at": "2026-12-21T06:15:06Z",
@@ -300,6 +427,25 @@
     {
      "t": "2026-12-23T04:12:15.247151+08:00",
      "score": 2467
+    },
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 2711
+    }
+   ]
+  },
+  {
+   "id": "gh-1505450793",
+   "title": "whstudio123/ChipCell",
+   "url": "https://github.com/whstudio123/ChipCell",
+   "stars": 934,
+   "language": "C",
+   "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+   "created_at": "2026-12-21T10:00:52Z",
+   "history": [
+    {
+     "t": "2026-12-23T09:01:22.875213+08:00",
+     "score": 934
     }
    ]
   }
