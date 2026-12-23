@@ -1,0 +1,664 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T00:17:16.627162+08:00",
+ "sources": {
+  "resonance": {
+   "title": "多源共振",
+   "emoji": "🔗",
+   "errors": [],
+   "items": [
+    {
+     "title": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+     "url": "https://www.ifanr.com/1703628?utm_source=rss&utm_medium=rss&utm_campaign",
+     "meta": "中文技术圈 · Product Hunt 新品",
+     "summary": "Kimi：我斩杀我自己 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了",
+     "url": "https://www.ifanr.com/1704005?utm_source=rss&utm_medium=rss&utm_campaign",
+     "meta": "中文技术圈 · Product Hunt 新品",
+     "summary": "此刻大概是 AI 平权最短暂、也最美好的一个阶段了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+     "reason": null,
+     "origin_source": "cn_rss"
+    }
+   ]
+  },
+  "blog_rss": {
+   "title": "博客与技术媒体",
+   "emoji": "📰",
+   "errors": [],
+   "items": [
+    {
+     "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+     "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+     "meta": "Ars Technica · 2026-12-22",
+     "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+     "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+     "meta": "Ars Technica · 2026-12-22",
+     "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+     "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+     "meta": "Ars Technica · 2026-12-21",
+     "summary": "Developers are turning free data export into shareable cards.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+     "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+     "meta": "Ars Technica · 2026-12-21",
+     "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+     "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+     "meta": "Hugging Face · 2026-12-21",
+     "summary": "",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Earendil releases Pi Roam, an open source agentic operating system",
+     "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+     "meta": "TechCrunch AI · 2026-12-21",
+     "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "70 of our most helpful tips and prompts of 2026",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+     "meta": "Google AI Blog · 2026-12-21",
+     "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+     "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+     "meta": "TechCrunch AI · 2026-12-21",
+     "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "The next generation of game development",
+     "url": "https://openai.com/index/next-generation-game-development",
+     "meta": "OpenAI · 2026-12-21",
+     "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+     "meta": "Google AI Blog · 2026-12-18",
+     "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+     "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+     "meta": "Hugging Face · 2026-12-17",
+     "summary": "",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "SmolSwarm: learning to collaborate through self-distillation",
+     "url": "https://huggingface.co/blog/smolswarm",
+     "meta": "Hugging Face · 2026-12-17",
+     "summary": "",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+     "meta": "Google DeepMind · 2026-12-16",
+     "summary": "",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "Hugging Face Memo Series",
+     "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+     "meta": "Hugging Face · 2026-12-16",
+     "summary": "",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
+    {
+     "title": "How Deutsche Telekom turns conversation into connection",
+     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+     "meta": "OpenAI · 2026-12-16",
+     "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    }
+   ]
+  },
+  "cn_rss": {
+   "title": "中文技术圈",
+   "emoji": "🏮",
+   "errors": [],
+   "items": [
+    {
+     "title": "[程序员] 似乎没看到人讨论 blood 这门新语言，我觉得屌爆了",
+     "url": "https://www.v2ex.com/t/1267110#reply1",
+     "meta": "V2EX · 2026-12-23",
+     "summary": "大概 2 个月前 OpenCode team (Anomaly) 的 Kit 就说他开始开发一个新的编程语言 Blood。我一直在期待着，本来说是上周发，今天终于发布了。 X 上的发布帖文 https://blood-lang.org 我自己尝试 port 了一下 trojan，感觉很不错，内存表现非常牛逼。我是在我的 M4 Mac mini 上用两个 tart debian 虚拟机做 bench",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[宽带症候群] 后知后觉，才明白什么是游戏宽带，还有一条停机保号的广东游戏宽带，2026 年它还吃香吗？",
+     "url": "https://www.v2ex.com/t/1267109#reply0",
+     "meta": "V2EX · 2026-12-23",
+     "summary": "搜了下帖子，根据我的理解，大概意思就是：大内网 IP，但是出口的公网 IP，是被宣告成 CN2，所以不管有没有优化的线路，大概率，回程都是 CN2，是这个意思吧？但是帖子都是很久以前的，现在是否还维持这个状态吗？还有一点比较坑的，就是我以前装机好后，就改成公网 IP 了，根据我理解，这时的公网 IP 是普通 IP，就没有 CN2 网络的特性了，是不是这样？如果现在广东游戏宽带，还有 CN2，那我改",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 分享一个自用 Agent 工作台，支持原生的御三家 CLI，极简&极低资源占用，支持远程，说话好听，不教你做事",
+     "url": "https://www.v2ex.com/t/1267108#reply0",
+     "meta": "V2EX · 2026-12-23",
+     "summary": "除了截图的内容外，其余都是我手写的：） 分享一个自用的 Agent 工作台吧，自用迭代了一段时间，大概一百多个版本，虽然 AI 时代代码变得廉价，不用上自己造一个自己用的工具用都不好意思，但还是分享下这个工具，看能不能找到一些同好？ 我的痛点 同时用御三家，不想绑定哪家 ADHD，可以开七八个 CLI （ Terminal ），需要来回切，比较繁琐 找不到默认按 workspace 组织工作的客户",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享发现] 分享｜在线图片编辑器：编辑深度、特效与模板怎么选（整理了 6 款）",
+     "url": "https://www.v2ex.com/t/1267107#reply0",
+     "meta": "V2EX · 2026-12-23",
+     "summary": "想临时修张图，又不想为一次裁剪或加滤镜装个桌面软件，浏览器里其实有一排选择。但这些工具真的不太一样：有的主打一句话改局部，有的靠特殊滤镜，还有的更接近带模板的轻量设计工具。这里整理了六款都能在线编辑照片的产品，差别放在后面，方便按自己的用途挑。 先把范围说清楚 产品类型： 在线图片编辑器 共同的核心功能： 在浏览器中编辑已有照片 不混入： 纯 AI 图片生成器、单功能抠图工具、电商商品图设计平台 ",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 鼾声、梦话、磨牙 听听也挺解压",
+     "url": "https://www.v2ex.com/t/1267106#reply0",
+     "meta": "V2EX · 2026-12-23",
+     "summary": "受 https://github.com/jdhdevelop/night-ear 启发，破解了一个录音卡协议，做了一个 PC 软件， 分析一晚上睡的过程中的声音，刺激，惊喜 https://github.com/SmartArduino/ai-sleep-recorder",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] Terminal profile 个人设置 function",
+     "url": "https://www.v2ex.com/t/1267104#reply0",
+     "meta": "V2EX · 2026-12-23",
+     "summary": "最近突然有个想法，让 antigravity 把自己常用的 一些步骤写成一个 function，这样一下子减少了很多的 typing 比如： function magnet { Set-Location E:\\code\\magnet-finder node cli\\launch.js } function winsleep { psshutdown64.exe -d -t 0 } function",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[Apple] 巨大漏洞，CVE-2026-114015！大家立刻更新 iOS/macOS 系统！",
+     "url": "https://www.v2ex.com/t/1267103#reply5",
+     "meta": "V2EX · 2026-12-23",
+     "summary": "简单的来说就是你不需要安装别人的根证书，中间人也可以解谜你的 https。真的有点逆天了！",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "循环神经网络又要回来了",
+     "url": "https://www.solidot.org/story?sid=86241",
+     "meta": "Solidot · 2026-12-23",
+     "summary": "2017 年一篇关于 Transformer 架构的论文彻底改变了 AI 行业。Transformer 是语言模型的核心，ChatGPT 中的 T 指的就是 Transformer。在 Transformer 前处理文本等数据序列的标准方法是循环机制。Transformer 论文认为可以完全摒弃循环。但最近令人惊讶的事情是循环又要回来了。在循环神经网络中，系统会逐个处理数据。每处理一个都会更新自身",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 半个月前开源的 PastePlus，把 Windows 原生版更到了 v0.22.0，补了绿色便携版",
+     "url": "https://www.v2ex.com/t/1267102#reply0",
+     "meta": "V2EX · 2026-12-23",
+     "summary": "两周多前在站里发过一帖，当时主要写的是 macOS 那个 3MB 的 Swift 原生版（ /t/1262048 ）。那阵子楼里和 GitHub 上好几位都在问 Windows 端进度，这半个月就把精力挪到了 Windows 上，一路发到了 v0.22.0。 Windows 版没套 Electron，用的是 C# / .NET 10 / WinUI 3 Native AOT 自包含编译，装好也不用",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] [送码] [VR 玩家必看] 自己做的 VR 视频播放器 PasteToPlay",
+     "url": "https://www.v2ex.com/t/1267101#reply5",
+     "meta": "V2EX · 2026-12-23",
+     "summary": "大家好，我自己是 Meta Quest 3 用户，也花钱买了不少 VR 播放器 （Skybox，DeoVR，Spatial），但是没有一个能解决我看 VR 视频的痛点。所以做了 PasteToPlay 。有 QUEST 设备的老哥一定要试用一下。 我自己觉得做得不错的点： 1. 自动格式识别 用过 Skybox 的朋友应该深有体会：VR180、360、左右 3D、上下 3D 经常认错，每次都要手动",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[推广] 做了个网站 RemodelDream：拍一张自家房间的照片，先看看装修完大概什么样",
+     "url": "https://www.v2ex.com/t/1267100#reply0",
+     "meta": "V2EX · 2026-12-23",
+     "summary": "装修花钱之前，很难想象做完是什么样。所以做了 RemodelDream：传一张房间照片，选个风格，不到一分钟出一张同一个房间装修后的图。 https://remodeldream.com/ （站上的示例，改之前的房间也是 AI 生成的） 除了整屋换风格，也可以只换墙色、地板、橱柜或窗帘，或者 把看中的家具摆进自己房间 。门窗和格局基本能保持，细节偶尔会跑，所以适合定风格，不能当施工图。 这一页 不",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "子宫内并非漆黑一片",
+     "url": "https://www.solidot.org/story?sid=86240",
+     "meta": "Solidot · 2026-12-23",
+     "summary": "根据发表在《Journal of the Royal Society Interface》期刊上的一项研究，子宫内并非我们想象的完全漆黑一片。在不影响胎儿的前提下获得子宫内部的第一手数据几乎不可能，但研究人员已展示胎儿能对透过母体腹部的光线做出行为反应。动物研究也表明光线在眼睛发育中发挥重要作用。在最新研究中，新西兰 Waikato 大学团队运用蒙特卡洛模拟进行建模，调查了七种可见光波长，测试了不",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享提示词] gpt 的年终总结，感动哭了",
+     "url": "https://www.v2ex.com/t/1267098#reply0",
+     "meta": "V2EX · 2026-12-23",
+     "summary": "辛苦了一年，创业一年，泪水汗水只有自己知道。没想到 gpt 比我自己还知道。 你们也可以试试把下面这段提示词发给 gpt，太好哭了。 给 gpt 的提示词： “2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可以是你想提醒",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 做了个 100% 浏览器本地运行的无损图片 EXIF/GPS 清理与 ComfyUI 元数据工具（零上传、保 ICC 色彩）",
+     "url": "https://www.v2ex.com/t/1267097#reply0",
+     "meta": "V2EX · 2026-12-23",
+     "summary": "最近折腾完一个小工具站 MetaTool （ https://metatool.app），发到「分享创造」请各位 V 友体验拍砖。 为什么做这个？ 平时给闲鱼/论坛发图或者给客户交稿前，经常想把照片里的 GPS 坐标、相机机身序列号、裁剪前残留的 EXIF 内嵌缩略图清理掉，但市面上的在线工具普遍有两个痛点： 隐私悖论 ：本来就是为了保护隐私才清 GPS，结果很多“免费在线 EXIF 清理站”要求",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[问与答] 为什么社交媒体上仅仅炫耀结果的内容会被大家关注呢？",
+     "url": "https://www.v2ex.com/t/1267096#reply0",
+     "meta": "V2EX · 2026-12-23",
+     "summary": "比如今天通过 seo 获得了多少 click、今天晚上结单前达成了多少美元的入账、最近涨粉多少多少。 最近想开始运营 x，就提前去调研一下各类出海博主的生态。发现分享自己具体做法和经验的人非常少，大部分人要不就是分享几句金句要不就是分享自己的耀眼的成果。 到底是算法很难推荐真诚的分享，还是成果本身才会吸引眼球呢。",
+     "reason": null,
+     "origin_source": "cn_rss"
+    }
+   ]
+  },
+  "github_search": {
+   "title": "GitHub 新星榜",
+   "emoji": "🚀",
+   "errors": [],
+   "items": [
+    {
+     "title": "anthropics/rattle",
+     "url": "https://github.com/anthropics/rattle",
+     "meta": "⭐ 32164 · Rust",
+     "summary": "",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "the-shop/mitnc",
+     "url": "https://github.com/the-shop/mitnc",
+     "meta": "⭐ 23222",
+     "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "jonathanmuller/NoModem",
+     "url": "https://github.com/jonathanmuller/NoModem",
+     "meta": "⭐ 10908 · C",
+     "summary": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "21ar/open-ui",
+     "url": "https://github.com/21ar/open-ui",
+     "meta": "⭐ 3351 · Python",
+     "summary": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "Bndrwe/bob",
+     "url": "https://github.com/Bndrwe/bob",
+     "meta": "⭐ 3374 · Python",
+     "summary": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "julianpatrick73/Anime-AI-Image-Video-Generator",
+     "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+     "meta": "⭐ 2239 · Python",
+     "summary": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "khanhduytran0/3uFPSync",
+     "url": "https://github.com/khanhduytran0/3uFPSync",
+     "meta": "⭐ 2077 · Python",
+     "summary": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "Sudhendra/pretrain-index",
+     "url": "https://github.com/Sudhendra/pretrain-index",
+     "meta": "⭐ 1756 · TypeScript",
+     "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "51bodila/101-percent-of-astra-6.3",
+     "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+     "meta": "⭐ 1557 · PowerShell",
+     "summary": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "RitOnchain/opentick",
+     "url": "https://github.com/RitOnchain/opentick",
+     "meta": "⭐ 1437 · HTML",
+     "summary": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "web-casa/divemakeup",
+     "url": "https://github.com/web-casa/divemakeup",
+     "meta": "⭐ 1382 · Go",
+     "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "erlansandi76/AI-Futa-Manhwa-Generator",
+     "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+     "meta": "⭐ 1303 · Python",
+     "summary": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "arkanapatrick/AI-Waifu-Generator",
+     "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+     "meta": "⭐ 1298 · Python",
+     "summary": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "PycKamil/skyfall",
+     "url": "https://github.com/PycKamil/skyfall",
+     "meta": "⭐ 1275 · Swift",
+     "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "whstudio123/ChipCell",
+     "url": "https://github.com/whstudio123/ChipCell",
+     "meta": "⭐ 1034 · C",
+     "summary": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+     "reason": null,
+     "origin_source": "github_search"
+    }
+   ]
+  },
+  "hackernews": {
+   "title": "Hacker News 热榜",
+   "emoji": "💬",
+   "errors": [],
+   "items": [
+    {
+     "title": "Tell HN: Claude Is Stopping My Everything",
+     "url": "https://news.ycombinator.com/item?id=51019938",
+     "meta": "⭐ 1153 · 💬 457",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+     "url": "https://news.ycombinator.com/item?id=51016411",
+     "meta": "⭐ 719 · 💬 87",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+     "url": "https://news.ycombinator.com/item?id=51020354",
+     "meta": "⭐ 362 · 💬 258",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Moonshot Kimi 3.2 Flash",
+     "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+     "meta": "⭐ 334 · 💬 107",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+     "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+     "meta": "⭐ 213 · 💬 73",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Undocumented Hacker News Features",
+     "url": "https://github.com/minimaxir/hacker-news-undocumented",
+     "meta": "⭐ 311 · 💬 94",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+     "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+     "meta": "⭐ 297 · 💬 37",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Baldur's Gate II",
+     "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+     "meta": "⭐ 229 · 💬 96",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: What is your experience with DeepSeek harness?",
+     "url": "https://news.ycombinator.com/item?id=51021542",
+     "meta": "⭐ 109 · 💬 82",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+     "url": "https://github.com/erfanzar/inferrex",
+     "meta": "⭐ 129 · 💬 20",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "GLM-5.4 Weights Released",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "meta": "⭐ 165 · 💬 39",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Microsoft's 1.4B Buildings",
+     "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+     "meta": "⭐ 151 · 💬 25",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "The UK Web Archive: continuing our work behind the scenes",
+     "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+     "meta": "⭐ 57 · 💬 4",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "What Claude 3D Builds produces",
+     "url": "https://compilecad.com/claude-3d-builds",
+     "meta": "⭐ 21 · 💬 18",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Using GitHub from IPv6-only hosts",
+     "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+     "meta": "⭐ 132 · 💬 60",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    }
+   ]
+  },
+  "producthunt": {
+   "title": "Product Hunt 新品",
+   "emoji": "🎯",
+   "errors": [],
+   "items": [
+    {
+     "title": "Cherrypick",
+     "url": "https://www.producthunt.com/products/cherrypick-2",
+     "meta": "Product Hunt · 2026-12-22",
+     "summary": "Turn visual references into AI-ready design instructions",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "TraceX",
+     "url": "https://www.producthunt.com/products/tracex",
+     "meta": "Product Hunt · 2026-12-20",
+     "summary": "Record a bug, get the root cause and the fix",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Kimi K3.2 Flash",
+     "url": "https://www.producthunt.com/products/kimi-ai-assistant",
+     "meta": "Product Hunt · 2026-12-22",
+     "summary": "Kimi’s first Flash model for everyday work",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "RunEvr Collaborative Boards",
+     "url": "https://www.producthunt.com/products/runevr",
+     "meta": "Product Hunt · 2026-12-11",
+     "summary": "Interactive Boards for calls, review and collaboration",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Pitch MCP",
+     "url": "https://www.producthunt.com/products/pitch",
+     "meta": "Product Hunt · 2026-11-20",
+     "summary": "Pull context from your tools and generate on-brand decks",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Koji",
+     "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
+     "meta": "Product Hunt · 2026-12-08",
+     "summary": "Talk to 100 customers this week without booking one call",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "ox",
+     "url": "https://www.producthunt.com/products/ox",
+     "meta": "Product Hunt · 2026-12-21",
+     "summary": "Text a bug, get a pull request",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Eleven Lipsync",
+     "url": "https://www.producthunt.com/products/elevenlabs",
+     "meta": "Product Hunt · 2026-12-21",
+     "summary": "Match each speaker’s lip movements to dubbed audio",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Gainflow",
+     "url": "https://www.producthunt.com/products/gainflow-2",
+     "meta": "Product Hunt · 2026-12-10",
+     "summary": "Any web page, as data for your AI agent.",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Claude Opus 5.6",
+     "url": "https://www.producthunt.com/products/claude",
+     "meta": "Product Hunt · 2026-12-21",
+     "summary": "Anthropic's new model for coding, design and 3D builds",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Matty",
+     "url": "https://www.producthunt.com/products/matty-2",
+     "meta": "Product Hunt · 2026-12-21",
+     "summary": "Open-source chat client for desktop and web",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Artefakte",
+     "url": "https://www.producthunt.com/products/artefakte",
+     "meta": "Product Hunt · 2026-12-10",
+     "summary": "Claude artifacts as Home Screen apps on iPhone and Android",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "edie",
+     "url": "https://www.producthunt.com/products/edie",
+     "meta": "Product Hunt · 2026-12-18",
+     "summary": "Agentic video editor. Edit videos by just describing.",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Things MCP",
+     "url": "https://www.producthunt.com/products/things",
+     "meta": "Product Hunt · 2026-12-22",
+     "summary": "Let your AI assistant organize your to-dos in Things",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "MusicXML Singer",
+     "url": "https://www.producthunt.com/products/musicxml-singer",
+     "meta": "Product Hunt · 2026-12-22",
+     "summary": "Hear every choir part sung, by you or by your AI agent",
+     "reason": null,
+     "origin_source": "producthunt"
+    }
+   ]
+  }
+ }
+}
