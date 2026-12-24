@@ -1,8 +1,17 @@
 {
  "source": "cn_rss",
- "updated_at": "2026-12-24T05:49:20.074594+08:00",
- "count": 171,
+ "updated_at": "2026-12-24T10:14:20.058845+08:00",
+ "count": 221,
  "items": [
+  {
+   "id": "rss-00a020b0d7801852",
+   "title": "[分享创造] 与全世界一起扫雷「Babel Sweeper」",
+   "url": "https://www.v2ex.com/t/1267113#reply8",
+   "feed_name": "V2EX",
+   "published": "2026-12-23T16:49:53Z",
+   "published_iso": "2026-12-23T16:49:53+00:00",
+   "summary": "以前上学时还蛮喜欢扫雷的，借参加「iuiu 48h AI Multiplayer Game Jam」的契机，做了一款多人联机的扫雷游戏「 Babel Sweeper 」。 之所以叫这个名字，是因为它像在建造巴别塔。随着难度不断升高，整个雷区会越来越大，直到单个人难以完成的程度。 初衷是希望大家共同协作，一起把雷区扫光，但任何一个人的失误，也都会造成失败。协作也好，背叛也罢，一切由大家来书写。 如果一周内没有完成，整个游戏将会重置；如果完"
+  },
   {
    "id": "rss-010046ac1b5d4168",
    "title": "Dante Cloud 之 Spring Boot 4.2.0 升级实战指南",
@@ -112,6 +121,15 @@
    "summary": "大家好，我自己是 Meta Quest 3 用户，也花钱买了不少 VR 播放器 （Skybox，DeoVR，Spatial），但是没有一个能解决我看 VR 视频的痛点。所以做了 PasteToPlay 。有 QUEST 设备的老哥一定要试用一下。 我自己觉得做得不错的点： 1. 自动格式识别 用过 Skybox 的朋友应该深有体会：VR180、360、左右 3D、上下 3D 经常认错，每次都要手动切。我专门做了一套分类算法，直接分析画面"
   },
   {
+   "id": "rss-0820a82039196d79",
+   "title": "[Claude] Claude 技能解鎖疑問",
+   "url": "https://www.v2ex.com/t/1267145#reply2",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:40:06Z",
+   "published_iso": "2026-12-24T01:40:06+00:00",
+   "summary": "一直用 gpt 或者 gemini 處理圖片生成、分析數據報告等，嘗試使用 claude 處理類似需求，先用免費版模型測試，發現耗時過長，生成的效果也不理想。 這是什麼情況呢？有查閱三者的優缺點，claude 真的只擅長寫代碼嘛？"
+  },
+  {
    "id": "rss-085eb6a2845cc2ba",
    "title": "[分享创造] 半个月前开源的 PastePlus，把 Windows 原生版更到了 v0.22.0，补了绿色便携版",
    "url": "https://www.v2ex.com/t/1267102#reply0",
@@ -119,6 +137,15 @@
    "published": "2026-12-23T15:03:37Z",
    "published_iso": "2026-12-23T15:03:37+00:00",
    "summary": "两周多前在站里发过一帖，当时主要写的是 macOS 那个 3MB 的 Swift 原生版（ /t/1262048 ）。那阵子楼里和 GitHub 上好几位都在问 Windows 端进度，这半个月就把精力挪到了 Windows 上，一路发到了 v0.22.0。 Windows 版没套 Electron，用的是 C# / .NET 10 / WinUI 3 Native AOT 自包含编译，装好也不用额外补 .NET 运行库。这次重点补了几"
+  },
+  {
+   "id": "rss-0952f55fb73e825b",
+   "title": "[健身] 发现白天做力量训练后半夜容易醒，有什么解决办法吗？",
+   "url": "https://www.v2ex.com/t/1267163#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T02:12:17Z",
+   "published_iso": "2026-12-24T02:12:17+00:00",
+   "summary": "我主要跟着 Apple Fitness+做力量训练，最近发现强度稍微大点就会半夜醒了睡不者。 这个问题还挺头疼的,有没有类似经历的兄弟？"
   },
   {
    "id": "rss-0ad8d4f9f5660b03",
@@ -274,6 +301,24 @@
    "summary": "一段 AI 生成的代码通过了当前测试，接手的人还能顺利修改它吗？北京大学、BOSS 直聘南北阁实验室和东南大学等团队，在这篇 29 页论文中提出 SpaghettiCodeBench，直接衡量代码库交给其他智能体之后的维护表现。第一阶段让构建智能体从空仓库开始，在 30 类任务中依次完成 41 轮累计需求，每轮重新开启上下文，代码库成为..."
   },
   {
+   "id": "rss-1c42caff501ec211",
+   "title": "[生活] 每天看广告领取「汽水音乐」的穷鬼 VIP，好屈辱",
+   "url": "https://www.v2ex.com/t/1267133#reply37",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:03:44Z",
+   "published_iso": "2026-12-24T01:03:44+00:00",
+   "summary": ":("
+  },
+  {
+   "id": "rss-1d4533108750a367",
+   "title": "[生活] 聊聊除了写代码和简单问答，大家平时还会怎么把 AI 融入生活？",
+   "url": "https://www.v2ex.com/t/1267118#reply8",
+   "feed_name": "V2EX",
+   "published": "2026-12-23T18:12:13Z",
+   "published_iso": "2026-12-23T18:12:13+00:00",
+   "summary": "V 站大多是程序员，算是平时接触 AI 最多的群体了。不过最近刷论坛，感觉大家讨论的还是太局限了，基本都停留在写代码、做开发，或者当搜索引擎随便问几个问题。 有点好奇，大家平时真的主要就拿 AI 来干活吗？生活里有没有试过别的用法？ 我自己算是积极拥抱 AI 的激进派，现在恨不得把生活的方方面面都接入 AI。用下来发现，比起纯写代码干活，拿它来辅助日常生活才是真的香，对自己提升挺大的。 先分享一下我自己目前在 健身 这块的部分用法，算是"
+  },
+  {
    "id": "rss-1d8579630588cd47",
    "title": "Anthropic 内部任意时刻有 43000 个 agent 在运行",
    "url": "https://www.oschina.net/news/504484/scaling-agents-at-anthropic",
@@ -328,6 +373,15 @@
    "summary": "最近突然有个想法，让 antigravity 把自己常用的 一些步骤写成一个 function，这样一下子减少了很多的 typing 比如： function magnet { Set-Location E:\\code\\magnet-finder node cli\\launch.js } function winsleep { psshutdown64.exe -d -t 0 } function logout { shutdown.e"
   },
   {
+   "id": "rss-2541f12d1f752398",
+   "title": "[宽带症候群] 国际上网专线安装过程和路由测试",
+   "url": "https://www.v2ex.com/t/1267157#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T02:02:42Z",
+   "published_iso": "2026-12-24T02:02:42+00:00",
+   "summary": "还在等相关部门审批验收后发放账号， 运营商不希望这个业务内容在互联网传播，业务的开通和宣传资料都只能在线下看到， 宣传资料也不允许拍照和带走， 也就是 /t/1248456 @ Murphy189 提到的 “异常神秘” 业务， 除了访问大部分内容外，也有个性化的全球 AI 访问服务（加钱可及）， 具体内容可以参考 https://www.v2ex.com/t/1267111"
+  },
+  {
    "id": "rss-264a9f99620ab27e",
    "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
    "url": "https://www.ifanr.com/1703424?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -344,6 +398,15 @@
    "published": "Tue, 22 Dec 2026 11:45:18 +0800",
    "published_iso": "2026-12-22T03:45:18+00:00",
    "summary": "12 月 21 日晚，《晚点 LatePost》放出独家消息：DeepSeek 即将在网页端和 App 端推出付费功能。报道里最值得关注的是它不打算做订阅制——网页和 App 默认免费，用户把免费额度用完之后自己打开付费开关，按量计费，单价参照现有的 API 价目表，付费用户后续还会有其他权益。 这是 DeepSeek 成立以来第一次向网页和 Ap..."
+  },
+  {
+   "id": "rss-27aeb3cd49bc3a2f",
+   "title": "[咖啡] 求推荐咖啡液，比较喜欢各种风味的",
+   "url": "https://www.v2ex.com/t/1267143#reply7",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:34:56Z",
+   "published_iso": "2026-12-24T01:34:56+00:00",
+   "summary": "天天点外卖咖啡有点腻了，最近看咖啡液感觉不错想多试试几款，这里推荐的肯定没广告！ 冻干咖啡就不用了，冷饮有点冲不开"
   },
   {
    "id": "rss-290734b7e424b384",
@@ -407,6 +470,15 @@
    "published": "2026-12-23T10:16:56Z",
    "published_iso": "2026-12-23T10:16:56+00:00",
    "summary": ""
+  },
+  {
+   "id": "rss-2d5fc7088ad12b8c",
+   "title": "早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」",
+   "url": "https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Thu, 24 Dec 2026 00:25:58 +0000",
+   "published_iso": "2026-12-24T00:25:58+00:00",
+   "summary": "· 三星预测 2027 年 HBM 出货份额将反超 SK 海力士，升至 40% · 我国网民规模达 11.34 亿，生成式 AI 用户 7.11 亿 · AI 科研公司 Antinuous 停用 Claude，指责 Anthropic 限制 AI 科研 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
   },
   {
    "id": "rss-2dd2cb56b9464175",
@@ -481,6 +553,24 @@
    "summary": "国际空间站有两套冷却液循环管路系统，本周一（12 月 21 日）其中之一 Loop B 发生故障，重启该系统冷却泵的尝试未获成功。Loop A 目前工作正常。但失去 Loop B 意味着空间站冷却系统失去了冗余，一旦 Loop A 也发生故障，空间站上的宇航员将需要紧急撤离。冷却液循环管路对空间站运行至关重要，因为国际空间站处于真空太空环境中，无法通过其它方式散热。NASA 周二透露它计划执行最多三次太空行走任务去更换冷却泵。第一次太空"
   },
   {
+   "id": "rss-41e44e723949a6d5",
+   "title": "[程序员] 我这个脸盲症状严重吗",
+   "url": "https://www.v2ex.com/t/1267159#reply2",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T02:05:47Z",
+   "published_iso": "2026-12-24T02:05:47+00:00",
+   "summary": "在一家公司干五六年了，一百来人。 七八成的脸完全不认识。"
+  },
+  {
+   "id": "rss-41e7a981bc6854b9",
+   "title": "[酷工作] 💎 高薪岗位精选 ｜ 32 个在招，全远程办公",
+   "url": "https://www.v2ex.com/t/1267126#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-23T23:49:10Z",
+   "published_iso": "2026-12-23T23:49:10+00:00",
+   "summary": "从当前在招岗位里挑出的高薪段。 🔥 30K 以上 运营副主管（网站运营）｜40–65K 高级算法工程师｜40–60K 高级经营策略｜30–60K 内容生产副总监｜30–50K 视频生成组长｜25–50K 后端工程师（高级 / 资深 Golang · 视频播放方向）｜30–45K DevOps 工程师｜20–42K AI 视频生成｜20–40K 运维工程师（欧洲业务线）｜32–40K 项目引进与合作负责人（孵化中心）｜30–35K ＋ 项"
+  },
+  {
    "id": "rss-42b1e6fd8fc5064f",
    "title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了",
    "url": "https://www.ifanr.com/1704005?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -553,6 +643,15 @@
    "summary": "本次 qKnow 专业版 v3.1.7 围绕知识应用运行、私有化部署、基础数据管理及系统初始化配置进行多项优化，进一步完善工作流参数管控，提升知识应用运行稳定性与部署交付效率。 01 知识应用：完善工作流参数管控，提升应用运行稳定性 本次版本进一步完善工作流参数配置能力，新增参数必填选项，支持根据实际业务需求灵活设置..."
   },
   {
+   "id": "rss-4cff67c26054fc73",
+   "title": "[程序员] 浙大孙俊涵自宣称解决了 jepa 10 后公开了 intack-zero 的演示视频，这对具身智能意味着什么？",
+   "url": "https://www.v2ex.com/t/1267150#reply3",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:48:02Z",
+   "published_iso": "2026-12-24T01:48:02+00:00",
+   "summary": "孙俊涵昨晚在 x 上发帖称： 1800 万条仿真数据的 sim2real 结果。 包含多次重复操作的单次演示视频可在 roboparty.github.io/INTACT-Zero/ 查看。 这个创新对具身智能行业意味着什么？大佬们给解读下 浙大孙俊涵的 jepa 后续来了: https://www.bilibili.com/video/BV1LESpzAEZa/"
+  },
+  {
    "id": "rss-4d201cb323b5e142",
    "title": "DeepSeek 包揽 OpenRouter 周榜前三，新模型首周调用量达 110 万亿 Token",
    "url": "https://www.oschina.net/news/504473",
@@ -560,6 +659,15 @@
    "published": "Tue, 22 Dec 2026 19:40:19 +0800",
    "published_iso": "2026-12-22T11:40:19+00:00",
    "summary": "根据 OpenRouter 数据测算，12 月 14 日至 20 日，OpenRouter 平台处理了 308 万亿 Token，环比增长 23.20%。其中，12 月 14 日更新的 DeepSeek V4.1 Flash 1214 首周处理 110 万亿 Token，占平台当周总量的 35.7%，排名第一。 排在它后面的是 DeepSeek 自己的旧版本：V4.1 Flash 1017 处理 50.7 万亿 Token，环比下降 ."
+  },
+  {
+   "id": "rss-4e694be67f42e1f1",
+   "title": "[问与答] 2026 圣诞有什么值得买的？",
+   "url": "https://www.v2ex.com/t/1267156#reply2",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T02:01:43Z",
+   "published_iso": "2026-12-24T02:01:43+00:00",
+   "summary": "包括但不限于小鸡（最好稳一点的）、数码外设、软件买断 / 各类会员、Steam 冬促游戏等等，自用为主。"
   },
   {
    "id": "rss-4fbd082a76e7a53d",
@@ -596,6 +704,15 @@
    "published": "Mon, 21 Dec 2026 17:47:11 +0800",
    "published_iso": "2026-12-21T09:47:11+00:00",
    "summary": "13.3 kB 对 2,300 字节。 前者是一套传统 ML-DSA-44 证书链连同证书透明日志的体积，后者是同样目标下 Merkle Tree Certificate 能做到的大小。差了将近六倍。 12 月 17 日，Geomys 宣布要建一个公共的后量子认证机构（CA），名为 Magnolia。它在欧洲运营，通过 ACME 向全球提供 Merkle Tree Certificates，不需要单独注..."
+  },
+  {
+   "id": "rss-50e70b832f1a5ad2",
+   "title": "[程序员] 有人用 Claude 写了个发动机模拟器，结果被网友要求模拟放屁",
+   "url": "https://www.v2ex.com/t/1267154#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T02:00:46Z",
+   "published_iso": "2026-12-24T02:00:46+00:00",
+   "summary": "纯 C++ 实时模拟发动机声音，连音频素材都没用。 评论区有人让他加个放屁引擎，他还真加进去了。😂 Reddit 原帖"
   },
   {
    "id": "rss-5420e7229066a8ea",
@@ -679,6 +796,33 @@
    "summary": "一张 Claude 对话截图，把一份上线不到三天的许可证推到了更多人面前。X 用户 fullstack（@DavidFSWD）贴出的截图里，Claude 被问“为什么拒绝”时回答：许可证把所有权利授予除 Anthropic 及其系统之外的每个人，还明确点了 Claude 的名字；把代码转成 TypeScript 属于复制和修改，正是许可证的禁止行为。Claude 还提出..."
   },
   {
+   "id": "rss-5ca37a1bac5162ca",
+   "title": "[Google] Google AI Pro 土区 219.99₺，为期三个月",
+   "url": "https://www.v2ex.com/t/1267125#reply5",
+   "feed_name": "V2EX",
+   "published": "2026-12-23T23:31:27Z",
+   "published_iso": "2026-12-23T23:31:27+00:00",
+   "summary": ""
+  },
+  {
+   "id": "rss-5cec0bae0f2d4fea",
+   "title": "[问与答] 这波我跳预言家",
+   "url": "https://www.v2ex.com/t/1267160#reply1",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T02:09:15Z",
+   "published_iso": "2026-12-24T02:09:15+00:00",
+   "summary": "这两年不怎么看春晚了，以前春晚造梗，现在春晚都玩网络热梗，上次印象还是照相机，猜猜今年春晚什么乐子 去年貌似 papi 酱猜中，视频下架了，至此艺术已成哈哈哈哈"
+  },
+  {
+   "id": "rss-5d54e48dd901fa1f",
+   "title": "[程序员] 以防你还不知道，现在的 Agent 已经可以轻松完成很多网页功能的自动化了",
+   "url": "https://www.v2ex.com/t/1267123#reply18",
+   "feed_name": "V2EX",
+   "published": "2026-12-23T23:15:34Z",
+   "published_iso": "2026-12-23T23:15:34+00:00",
+   "summary": "以我自己常用的 360 极速浏览器和 Chrome 浏览器为例： 先加个启动参数 --remote-debugging-port=19222 然后就可以许愿了，让 Agent 来完成一系列的浏览器自动化操作（比如 V 站的签到） 只需要告诉 Agent: 使用 XX 浏览器的 19222 的 CDP 端口完成自动化操作，帮我在 XX 网站完成 XX 操作 不需要直接给账号密码 只要浏览器保持登录或者可以自动填充密码就行，还是相当丝滑的 "
+  },
+  {
    "id": "rss-5e49f6ac6e8a09e8",
    "title": "[酷工作] 有做 ai 算力方向的朋友看机会不。CTO 机会，有兴趣详聊啊。",
    "url": "https://www.v2ex.com/t/1267069#reply0",
@@ -695,6 +839,15 @@
    "published": "2026-12-23T14:20:42Z",
    "published_iso": "2026-12-23T14:20:42+00:00",
    "summary": "最近折腾完一个小工具站 MetaTool （ https://metatool.app），发到「分享创造」请各位 V 友体验拍砖。 为什么做这个？ 平时给闲鱼/论坛发图或者给客户交稿前，经常想把照片里的 GPS 坐标、相机机身序列号、裁剪前残留的 EXIF 内嵌缩略图清理掉，但市面上的在线工具普遍有两个痛点： 隐私悖论 ：本来就是为了保护隐私才清 GPS，结果很多“免费在线 EXIF 清理站”要求先把原图上传到对方服务器。 画质与偏色坑"
+  },
+  {
+   "id": "rss-626b3b7f22b6c4e9",
+   "title": "[程序员] 提醒一下，明天下午 4 点 claude reset 过期，后台下午 1 点 codex reset 过期",
+   "url": "https://www.v2ex.com/t/1267161#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T02:09:28Z",
+   "published_iso": "2026-12-24T02:09:28+00:00",
+   "summary": "还有 5h 限制 还有圣诞节 reset 预期 现在就抓紧蹬起来 opus5.6 + astra6.3"
   },
   {
    "id": "rss-62a8f89c3d281a54",
@@ -731,6 +884,15 @@
    "published": "Wed, 23 Dec 2026 11:55:54 +0800",
    "published_iso": "2026-12-23T03:55:54+00:00",
    "summary": "qData 数据中台专业版 v3.0.3 正式发布。 本次升级重点围绕数据清洗与数据集成展开，提供45种内置清洗规则，支持数据同步与清洗一体化处理；同时扩展 FTP、Kafka、ClickHouse 数据集成能力，并优化工作流、消息通知、系统安全及部署环境。 01 数据清洗能力全面升级，45种规则覆盖八大场景 本次 v3.0.3 全面重构数据清洗规..."
+  },
+  {
+   "id": "rss-65e785bad7d777cf",
+   "title": "[推广] 分享一个宝藏各种 AI 商品店",
+   "url": "https://www.v2ex.com/t/1267134#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:05:14Z",
+   "published_iso": "2026-12-24T01:05:14+00:00",
+   "summary": "主要是各类软件 Key、订阅账号和 AI API 额度，对开发者和重度工具党很友好： • AI & 开发资源：有 Claude、Codex、Kimi/DeepSeek 等大模型的 Token 额度包，也有 JetBrains 全家桶、Notion、代理节点等。 • 办公与设计：Office 365、Autodesk 管理面板、CorelDRAW、Acrobat 等正版激活码价格极低。 • 发货快：支持自动发货与售后质保，适合拿来低成本测"
   },
   {
    "id": "rss-66a715e059f93479",
@@ -868,6 +1030,15 @@
    "summary": ""
   },
   {
+   "id": "rss-7be1612ee3293908",
+   "title": "[分享发现] 出一个月阿里云 tokenplan 高级坐席版",
+   "url": "https://www.v2ex.com/t/1267142#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:32:40Z",
+   "published_iso": "2026-12-24T01:32:40+00:00",
+   "summary": "适合国内各大模型用，资源很足，稳定不掉线，办公、开发、测试都很方便～ 账号全新，未使用过，支持多设备登录，操作简单，上手很快，适合需要临时用云服务的同学或者团队，性价比很高，省心省力！ [闲鱼] https://m.tb.cn/h.jBQ9P7w?tk=4pRY6qWF96k MF937 「我在闲鱼发布了 [阿里云模型部署]」 点击链接直接打开"
+  },
+  {
    "id": "rss-7ceffa2a651c8dc4",
    "title": "[Apple] 巨大漏洞，CVE-2026-114015！大家立刻更新 iOS/macOS 系统！",
    "url": "https://www.v2ex.com/t/1267103#reply10",
@@ -886,6 +1057,15 @@
    "summary": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文"
   },
   {
+   "id": "rss-809cb5bf502418be",
+   "title": "[随想] 你们觉得现在的 AI 发展，有没有触发人类的超前研究惩罚",
+   "url": "https://www.v2ex.com/t/1267130#reply19",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T00:48:05Z",
+   "published_iso": "2026-12-24T00:48:05+00:00",
+   "summary": "超前研究惩罚（Ahead-of-Time Penalty）主要出现在《钢铁雄心 4》（Hearts of Iron IV）等策略游戏中，指在当前游戏时间尚未达到某项科技设定的“历史年份”时强行研发，导致科研速度大幅降低的机制。 虽然历史不能假设，AI 发展的也太快了吧，没想到啊，真没想到"
+  },
+  {
    "id": "rss-82cb2c5298b9cae3",
    "title": "[分享创造] 两年前给墓园做的工具没做下去，最近又捡起来了",
    "url": "https://www.v2ex.com/t/1267055#reply0",
@@ -893,6 +1073,15 @@
    "published": "2026-12-23T09:51:44Z",
    "published_iso": "2026-12-23T09:51:44+00:00",
    "summary": "两年前在国内做过一个给墓园用的工具，跟纪念去世的亲人有关。后来因为政策上的原因，项目被砍了。我自己也有点泄气，很长一段时间没再碰 前阵子发现，海外也有人在找这类工具 举个例子，女儿结婚的时候，爸爸已经不在了。手里有张爸爸以前的单人照，想给自己留一张跟爸爸的婚礼合影 我才反应过来，之前一直在琢磨怎么给墓园做，其实做个网站，让家属自己选照片、自己决定想怎么留念，也能做 于是有了 PhotoMemorial AI。首页做的就是把去世的亲人加到"
+  },
+  {
+   "id": "rss-82d0481e56d68d6d",
+   "title": "[分享创造] 参考 Unclutter 做了个 macOS 状态栏下拉面板：剪贴板历史、文件暂存、笔记，用的 Rust + GPUI",
+   "url": "https://www.v2ex.com/t/1267139#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:23:20Z",
+   "published_iso": "2026-12-24T01:23:20+00:00",
+   "summary": "topdrawer 是直接参考了 Unclutter 做的 macOS 小工具：指针移到菜单栏往下滚，屏幕顶端拉出一个面板，并排放着剪贴板历史、文件暂存和笔记。交互和三栏布局都来自 Unclutter 功能 也是参考 Unclutter 加的，剪贴板历史，文件暂存，临时笔记 地址： https://github.com/comTg/topdrawer"
   },
   {
    "id": "rss-8380e0b3e448c987",
@@ -911,6 +1100,15 @@
    "published": "2026-12-23T12:01:02Z",
    "published_iso": "2026-12-23T12:01:02+00:00",
    "summary": "ChatGPT GO/ Plus / Pro 订阅服务 支持网站自助下单 直充个人账号 无需 ID 充值不成功 即刻退款 订单出现异常 客服及时跟进处理 网站提供 18 小时在线客服 网站地址 https://maxsubs.com 欢迎有需要的宝子了解 不需要的 V 友可以忽略"
+  },
+  {
+   "id": "rss-86ca980206361781",
+   "title": "[生活] 有个问题，大家有遇到过吗",
+   "url": "https://www.v2ex.com/t/1267132#reply18",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:00:40Z",
+   "published_iso": "2026-12-24T01:00:40+00:00",
+   "summary": "最近一年很明显的感觉到怕冷了，身体睡觉的时候也是有点冰。去医院看依然是脾虚之类的说辞。 不知道是不是因为最近一年喝太多冷饮了，因为今年爱上了王老吉的菠萝啤。此外还有一个现象就是即使从 23:00 点睡到 7:30，人还是很困，而且起来后我感觉就是无法集中注意力，有时候是在脑瓜子后面有时候是在两侧头皮，感觉就是聚不拢到脑袋中间一样，不知道怎么描述那种感觉。 年龄是即将进入传统斩杀线，夜间睡眠 60-70 心率，睡眠分数能 90 上下，深度"
   },
   {
    "id": "rss-88725362f8e67a80",
@@ -994,6 +1192,15 @@
    "summary": "比如今天通过 seo 获得了多少 click、今天晚上结单前达成了多少美元的入账、最近涨粉多少多少。 最近想开始运营 x，就提前去调研一下各类出海博主的生态。发现分享自己具体做法和经验的人非常少，大部分人要不就是分享几句金句要不就是分享自己的耀眼的成果。 到底是算法很难推荐真诚的分享，还是成果本身才会吸引眼球呢。"
   },
   {
+   "id": "rss-8f4188122c5aa3f1",
+   "title": "[游戏] steam 冬季特惠 v 友有什么推荐的游戏",
+   "url": "https://www.v2ex.com/t/1267147#reply1",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:41:28Z",
+   "published_iso": "2026-12-24T01:41:28+00:00",
+   "summary": "如题，最好支持 mac，益智策略不耗时"
+  },
+  {
    "id": "rss-9053ca5d61f572b2",
    "title": "[分享创造] [送码] [VR 玩家必看] 自己做的 VR 视频播放器 PasteToPlay",
    "url": "https://www.v2ex.com/t/1267101#reply5",
@@ -1010,6 +1217,15 @@
    "published": "Mon, 21 Dec 2026 17:29:33 +0800",
    "published_iso": "2026-12-21T09:29:33+00:00",
    "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文"
+  },
+  {
+   "id": "rss-91990a26f16f20eb",
+   "title": "[求职] [求职][成都/远程] 12 年后端架构 / AI Agent 平台开发（主力 Go，AI 协作全栈，MCP & 沙箱实战，带队经验）",
+   "url": "https://www.v2ex.com/t/1267128#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T00:38:59Z",
+   "published_iso": "2026-12-24T00:38:59+00:00",
+   "summary": "目前在职看机会，帖子先隐去了姓名和公司名。如果方向合适，很欢迎交流，沟通后可发完整简历，也可以提供个人项目的演示录屏或约时间线上简单演示。 基本情况 12 年研发与架构经验，统招本科（计算机/数学相关专业） 地点：成都本地 / 全职远程均可，具备 英文技术文档读写与异步远程协作能力 期望方向：后端架构师 / AI Agent 平台研发 / Tech Lead（ 一线 IC 或带队均可 ） 当前状态：目前在职，希望加入技术氛围好、有一定系"
   },
   {
    "id": "rss-91ae077fb7817b18",
@@ -1138,6 +1354,15 @@
    "summary": "平时维护几十台 Linux 和 Windows 服务器，之前用过几款主流开源堡垒机，体量大的那几款组件太多、内存占用偏高；轻量的用起来顺手，但又缺一些我个人比较在意的细节（比如原生 SSH 网关热开关、复合命令防绕过拦截、终端录像关键词跳转定位）。 前阵子干脆用 Rust + React 自己写了一套，命名为 HopFort ，采用 Apache-2.0 协议开源，目前刚整理完 v0.1.0，发到「分享创造」请大家看看。 GitHub："
   },
   {
+   "id": "rss-a2b3f05e82234832",
+   "title": "[OpenAI] 6.3Astra 你们都用哪个推理档位？",
+   "url": "https://www.v2ex.com/t/1267137#reply26",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:19:53Z",
+   "published_iso": "2026-12-24T01:19:53+00:00",
+   "summary": "之前一直用高，但感觉上次重置后额度降了不够用。昨天已经用了最后一张重置卡，额度一天就用掉 30%多。"
+  },
+  {
    "id": "rss-a436b21db50a6e73",
    "title": "Cortrix v1.0.0-rc.2 预发布：FiQA 召回率相对提升 24.4%，代码改用 Apache 2.0",
    "url": "https://www.oschina.net/news/504499",
@@ -1145,6 +1370,24 @@
    "published": "Wed, 23 Dec 2026 17:07:41 +0800",
    "published_iso": "2026-12-23T09:07:41+00:00",
    "summary": "开源的 Semantic Storage（语义存储）项目 Cortrix 发布 v1.0.0-rc.2，这是预发布版本，用于本地评测和集成测试。 许可证：RC2 中 Cortrix 自己写的内容改用 Apache License 2.0，基准测试的运行器、测试和工具代码同样如此。历史上的 v1.0.0-rc.1 发布、标签和制品仍沿用 AGPL-3.0-only，第三方内容保留各自的许可证，基..."
+  },
+  {
+   "id": "rss-a598bbbb08d91d1c",
+   "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+   "url": "https://sspai.com/post/121384",
+   "feed_name": "少数派",
+   "published": "Thu, 24 Dec 2026 08:33:12 +0800",
+   "published_iso": "2026-12-24T00:33:12+00:00",
+   "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文"
+  },
+  {
+   "id": "rss-a5ca0ae58e584c5d",
+   "title": "[问与答] 微博 CEO 发的和转发的那个 claude 故意对中文输入降智，真的假的啊",
+   "url": "https://www.v2ex.com/t/1267140#reply3",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:30:07Z",
+   "published_iso": "2026-12-24T01:30:07+00:00",
+   "summary": "这也太坏了 你用中文去许愿编程，然后它故意给你塞两个错误，处理事务也是，故意整错点内容。 https://www.ithome.com/1/046/087.htm"
   },
   {
    "id": "rss-a5f034dace56e091",
@@ -1163,6 +1406,42 @@
    "published": "Tue, 22 Dec 2026 17:46:56 +0800",
    "published_iso": "2026-12-22T09:46:56+00:00",
    "summary": "园区有四个入口，哪一个已经连续排队至少三分钟？视觉模型负责从监控视频中统计排队车辆和等待时间，语言模型读取统计结果后回答问题。如果把第一步交给最快的视觉服务，第二步却可能根本做不了。浙江工商大学的 Chuanhuang Li 等人与中兴通讯、国家（杭州）新型互联网交换中心的研究人员，在一份 15 页的互联网草案中用..."
+  },
+  {
+   "id": "rss-a738c251378401fc",
+   "title": "[分享创造] 用 jj 和 JayJay 彻底取代 git 和 GitHub Desktop",
+   "url": "https://www.v2ex.com/t/1267129#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T00:42:07Z",
+   "published_iso": "2026-12-24T00:42:07+00:00",
+   "summary": "在 V2EX 上好像没看见多少 Jujutsu ( jj ) 的讨论，现在很多人可能连代码也不看，不手动提交了吧... 现在各种 ADE 功能越做越复杂，我基本只用官方 Harness，配合专门的版本管理工具来做代码审查。年初把日常开发切到了 Jujutsu ( jj )，也自己写了个原生客户端 JayJay 。 关于 jj Jujutsu ( jj ) 是用 Rust 写的版本控制工具，最早是 Martin，Google 内部版本控制"
+  },
+  {
+   "id": "rss-a786f15295778c74",
+   "title": "DooTask v1.13.0 发布：支持 MCP 调用应用能力，新增权限隔离的 AI 员工与文档对比审阅",
+   "url": "https://www.oschina.net/news/504505",
+   "feed_name": "OSCHINA",
+   "published": "Wed, 23 Dec 2026 22:18:08 +0800",
+   "published_iso": "2026-12-23T14:18:08+00:00",
+   "summary": "好久没来开源中国同步版本动态了，站内上一条记录还停在 2022 年的 v0.12.95。这几年 DooTask 一直在持续迭代（AGPL-3.0 协议，目前 GitHub 5.6k+ Star），技术栈也逐步升级到了 Laravel 13（Swoole / PHP 8.4）+ Vue 3（TypeScript / Tailwind CSS v4）+ Electron。 最近发布的 v1.13.0 以及前两周的 v1.11.0–v1.12"
+  },
+  {
+   "id": "rss-a83103050dd6472e",
+   "title": "SPL智能人力资源管理系统开源 v0.2.2",
+   "url": "https://www.oschina.net/news/504506",
+   "feed_name": "OSCHINA",
+   "published": "Thu, 24 Dec 2026 09:18:59 +0800",
+   "published_iso": "2026-12-24T01:18:59+00:00",
+   "summary": "SPL人力资源管理系统（以下简称 SPL）是一款面向企业人力资源全业务场景的一体化管理系统。 当前开源基线以绩效闭环为核心，已经具备组织权限、人事基础、流程表单、知识内容、AI 应用、搜索和系统管理等能力。未来，SPL 将持续扩展人力资源业务域，逐步形成覆盖员工全生命周期的一体化平台。 本仓库采用前后端分离 + 后..."
+  },
+  {
+   "id": "rss-a8acb5f95a5d28c2",
+   "title": "[问与答] 作为男生你被女生搭讪过吗？",
+   "url": "https://www.v2ex.com/t/1267136#reply6",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:16:57Z",
+   "published_iso": "2026-12-24T01:16:57+00:00",
+   "summary": "快 30 岁了，似乎从来没有这样的体验。 但是女朋友经常被别人搭讪，是因为环境问题吗？ 之前看别的男的被搭讪还是建模穿搭好的，是这样吗？"
   },
   {
    "id": "rss-a9ae06c4ac94a4cf",
@@ -1192,6 +1471,15 @@
    "summary": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。 查看全文"
   },
   {
+   "id": "rss-ae63a9fd692a823c",
+   "title": "[ WATCH] 有氧适能 终于换标准了",
+   "url": "https://www.v2ex.com/t/1267162#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T02:10:34Z",
+   "published_iso": "2026-12-24T02:10:34+00:00",
+   "summary": "如题. 本人首发第一代起的苹果手表用户, 虽然不是运动健将, 但是自认在普通路人里 锻炼数据还算过得去的, Fitness+ 订阅达成完成四位数次数的练习奖章. 日常三个环有 90%以上的都是全合上. 健康 app 里各项数据大多都不错, 只有 有氧适能 这一项长年莫名其妙的被评定到在平均线以下, 百思不得其解, 以至于心灰意冷我一直把这个数据隐藏不看. 结果最近, 不知道什么时候开始, 可能就是 27.3 版本以后, 突然发现,我的有"
+  },
+  {
    "id": "rss-af0285c747927397",
    "title": "[分享发现] 看到有兄弟说 twitterapi.io 停服了，顺手搓了个 X / Twitter API 比价小站",
    "url": "https://www.v2ex.com/t/1267082#reply0",
@@ -1199,6 +1487,15 @@
    "published": "2026-12-23T12:52:06Z",
    "published_iso": "2026-12-23T12:52:06+00:00",
    "summary": "今天刷到有兄弟说 twitterapi.io 突然 410 关门了 https://www.v2ex.com/t/1266940 ，不少人的脚本和工作流直接挂了。 正好我自己也整理了下目前还能用的几家替代方案（ Apify 、SocialData 、ScrapeBadger 、Scrapingdog 、Bright Data 这些），干脆顺手搓了个比价计算器，方便大家算账和迁移： https://xapis.fyi 主要就三个功能： 拖"
+  },
+  {
+   "id": "rss-af4f22da5455dc8e",
+   "title": "[程序员] 圣诞帽 is all you need",
+   "url": "https://www.v2ex.com/t/1267153#reply1",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:54:19Z",
+   "published_iso": "2026-12-24T01:54:19+00:00",
+   "summary": "圣诞马上到啦~快来给大家的桌面换上圣诞帽吧~ 效果预览： https://www.bilibili.com/video/BV1sUUXzcEQ3/?spm_id_from=333.1387.homepage.video_card.click&vd_source=b2bdfd1bf73887fece5b7c282d408b45 github 地址： https://github.com/biexiaozhi/santa-hat-instr"
   },
   {
    "id": "rss-afd29256cf43f022",
@@ -1217,6 +1514,24 @@
    "published": "2026-12-23T12:01:48Z",
    "published_iso": "2026-12-23T12:01:48+00:00",
    "summary": "微信读书: 我在电诈园区当卧底"
+  },
+  {
+   "id": "rss-be28458dfe1dc834",
+   "title": "[问与答] 请问 macOS 上有没有 WPS 的替代，谢谢",
+   "url": "https://www.v2ex.com/t/1267155#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T02:01:10Z",
+   "published_iso": "2026-12-24T02:01:10+00:00",
+   "summary": "最近有股 RUST 重写一切的浪潮，有没有 WPS 的替代 不想用 AI 去搜，想听点活人的体验分享，谢谢"
+  },
+  {
+   "id": "rss-bf74bf45ec14e8a5",
+   "title": "[分享创造] 拥有自己网站最爽的事：可以在角落里塞一个「今日彩蛋」自嗨",
+   "url": "https://www.v2ex.com/t/1267127#reply5",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T00:10:35Z",
+   "published_iso": "2026-12-24T00:10:35+00:00",
+   "summary": "起初是看到一个抖音博主 https://v.douyin.com/99al2UG-Gfs/ 发的奇闻冷知识图文挺有意思，就让 AI 跑了一晚上，筛了五百多条类似的，放进自己网站里每天换一条。 做着做着有点上头，把弹窗改成了一页日历的样子，连带着一年里 18 个常见节日都单独配了配色和小印章，点印章还会冒点小动效。刚上线完自己改着日期，把几个节日的印章挨个点了一遍，做这种不图啥的小玩意是真的开心。 入口在右侧栏下方（手机在菜单里）： ht"
   },
   {
    "id": "rss-bfbf475ce5a93b95",
@@ -1246,6 +1561,24 @@
    "summary": "今天看新闻： 超过 1 万条恶意技能通过 surge.sh 免费静态站点和 GitHub -kit 仓库两路渠道扩散，并借助异常安装量占据 Hot、Trending 热门榜单，将 Windows 窃密木马直接投递给 Claude Code、Cursor、Codex 等编程 Agent 的开发者。 这种手段蛮卑劣，但是大家一般来说上 GitHub 下载 Skill，都不太会仔细去抠 md. 这种情况下，我了解到有一些工具 Cisco Sk"
   },
   {
+   "id": "rss-c4d847642dc6115f",
+   "title": "[问与答] 有没有会抢票的大佬，想给媳妇抢张演唱会门票，黄牛太几把贵了！",
+   "url": "https://www.v2ex.com/t/1267135#reply5",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:16:28Z",
+   "published_iso": "2026-12-24T01:16:28+00:00",
+   "summary": "如题，是不是有大佬对这方面门儿清，希望能帮小弟这个忙，可支付一些费用，不想给黄牛～ 如果有这方面大佬（不要黄牛），请留下你的方式，我来加你～"
+  },
+  {
+   "id": "rss-ca32ef01f150f493",
+   "title": "[求职] [求职][福建/远程] 10 年多端跨平台开发 / AI Agent 平台开发（主力 TS，AI 协作全栈，APP 多端实战，AOSP 系统开发，带队经验）",
+   "url": "https://www.v2ex.com/t/1267158#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T02:04:05Z",
+   "published_iso": "2026-12-24T02:04:05+00:00",
+   "summary": "目前离职看机会，欢迎交流沟通，沟通后可发完整简历 个人优势 • 全栈移动端与跨平台深度实践：具备从应用层跨平台开发（React Native / Android / iOS / HarmonyOS / Web）到系统层定制（Android 15 Device Owner / AOSP & LineageOS 22.2 / C++ Native / SELinux）的端到端研发能力。 • 大型企业级产品独立交付经验：主导研发企业级移动 E"
+  },
+  {
    "id": "rss-cc97ea5786af3da3",
    "title": "Kimi 发布 K3.2 Flash：最高 100 万 tokens 上下文、原生支持图片和视频输入",
    "url": "https://www.oschina.net/news/504444/kimi-k3-2-flash",
@@ -1253,6 +1586,33 @@
    "published": "Tue, 22 Dec 2026 11:26:09 +0800",
    "published_iso": "2026-12-22T03:26:09+00:00",
    "summary": "Kimi K3 发布之后，用户问得最多的一句话是「有没有更便宜、更快的」。月之暗面的回答是 K3.2 Flash，家族里第一个专职跑日常活的 Flash 模型，1M 上下文，原生支持图像和视频输入。 官方在公告里主动划线：在 Kimi 模型家族内，K3.1 Pro 在更吃力的任务上仍然更强，K3.2 Flash 与其他前沿模型之间也还有差距。这个定位从..."
+  },
+  {
+   "id": "rss-ccd0924b47685452",
+   "title": "[问与答] 看水果推广有感，现在的水果怎么全是纯甜的，没商家考虑种点酸甜口的吗？",
+   "url": "https://www.v2ex.com/t/1267149#reply16",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:44:46Z",
+   "published_iso": "2026-12-24T01:44:46+00:00",
+   "summary": "最近刷到站里不少卖橙子、金桔的帖子，文案都是 xx 度纯甜、完全不酸。仔细想想，这几年自己买到的水果都是甜度拉满，但吃多了反而觉得有点腻，少了果香味。 小时候吃的橘子、橙子，大多都是酸甜口的。挺好奇的，现在没有商家愿意专门种点酸甜口的水果？应该不止我一个人好这口吧。"
+  },
+  {
+   "id": "rss-cfd58e8ec67b2b5f",
+   "title": "[分享创造] How Its Wired：浏览器里的家用电路 3D 实验台，拖线、合闸、看它跳闸",
+   "url": "https://www.v2ex.com/t/1267115#reply1",
+   "feed_name": "V2EX",
+   "published": "2026-12-23T17:12:10Z",
+   "published_iso": "2026-12-23T17:12:10+00:00",
+   "summary": "做了一个在浏览器里直接玩的家用电路 3D 实验台 CircuitLab 3D，网址： https://howitswired.net 想法很简单：家里墙上那个开关背后到底是怎么接的，光看图和背口诀很难有感觉，不如自己上手在 3D 里接一遍，接错了也没关系。 能做的事： 3 章共 15 个可玩的 3D 教程，从一只灯泡的闭合回路，到插头保险丝、插座支路、电表计费，再到配电箱里的母排和漏保 在 3D 工作台上直接拖导线接火线/零线/地线，塞"
+  },
+  {
+   "id": "rss-cfdc185b2f61cec7",
+   "title": "[分享创造] 每日热点 api 重磅更新，自定义定时任务+仓位分析+消息推送。",
+   "url": "https://www.v2ex.com/t/1267138#reply1",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:22:02Z",
+   "published_iso": "2026-12-24T01:22:02+00:00",
+   "summary": "增加自定义定时任务 除了系统自带的定时任务，如推特帖子抓取，每日简报等，现在增加了自定义定时任务。 增加自定义定时任务 除了系统自带的定时任务，如推特帖子抓取，每日简报等，现在增加了自定义定时任务。 通过自定义定时任务+自定义简报工作流可以充分释放你的创造力，所想即所得。 仓位分析 这也是系统的一大特色，这个与各大平台自带的定时任务有何不同？ 通过系统内置数据源获取股票的最新价格，可以 准确的计算持仓金额 。 不仅可以输入个人自定义上下"
   },
   {
    "id": "rss-d0a88b1d30081b7e",
@@ -1309,6 +1669,15 @@
    "summary": "Linux Mint 27“Adrien”已正式发布，距 11 月 27 日的 beta 版正好三周。它是一个长期支持版本，安全更新到 2031 年，基于 Ubuntu 26.04 LTS，内核 7.0，提供 Cinnamon、MATE、Xfce 三个桌面版本。最低要求写在公告里：2 GB 内存、20 GB 磁盘、1024×768 分辨率。 版本号从 22.3 直接跳到 27，这个跨度本身是这次发布的..."
   },
   {
+   "id": "rss-d8290979b933fa85",
+   "title": "[OpenAI] gemini 和 gpt 哪个额度多？",
+   "url": "https://www.v2ex.com/t/1267151#reply7",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:50:58Z",
+   "published_iso": "2026-12-24T01:50:58+00:00",
+   "summary": "Gemini pro 和 GPT plus 在使用上，体感上有啥差距，哪耐用些"
+  },
+  {
    "id": "rss-d918d53a85cd13db",
    "title": "化学家将空气中的二氧化碳转变为可回收塑料",
    "url": "https://www.solidot.org/story?sid=86234",
@@ -1334,6 +1703,15 @@
    "published": "Wed, 23 Dec 2026 11:01:19 +0800",
    "published_iso": "2026-12-23T03:01:19+00:00",
    "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文"
+  },
+  {
+   "id": "rss-dd0d52355bdafe40",
+   "title": "[程序员] 不知道还有多少人写博客读博客，做了一个独立博客阅读器 TelaRead，请大家提建议",
+   "url": "https://www.v2ex.com/t/1267124#reply2",
+   "feed_name": "V2EX",
+   "published": "2026-12-23T23:28:24Z",
+   "published_iso": "2026-12-23T23:28:24+00:00",
+   "summary": "大家好，从上次发布个人名片网站( hutu.si ) 后，又过了三个月，这几个月，我一直在打磨一款面向独立博客的社交化 RSS 阅读器 TelaRead ，用它汇聚各种语言的独立博客，并通过 AI 将博客自动翻译成用中文或英文。 主要特点： 阅读：原文和译文左右对照，支持划线、键盘快捷键、深色模式、多设备同步。 发现：按主题浏览 520+ 独立博客（持续增加中），主动订阅；博客作者可以认领并管理博客。 简约：极简设计，沉浸式深度阅读，没"
   },
   {
    "id": "rss-dd10e67086488cc8",
@@ -1399,6 +1777,15 @@
    "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ... 查看全文"
   },
   {
+   "id": "rss-e3ff31179b190fb4",
+   "title": "[生活] 大家有没有发现车险越来越贵了？",
+   "url": "https://www.v2ex.com/t/1267146#reply3",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:40:52Z",
+   "published_iso": "2026-12-24T01:40:52+00:00",
+   "summary": "传统油车， 今年第六年，24 年的时候 2200， 交完保险之后出险换了个保险杠，25 年的时候涨到了 2600，16 年出差时间比较长，没怎么开，近几年从来没有违章违停，今年报价基本上都是 2800+. 实在不能理解，为何越来越贵了"
+  },
+  {
    "id": "rss-e75577e3a59353d7",
    "title": "[分享创造] 一个查看整体进度的 Agent 小工具，分叉等判断。",
    "url": "https://www.v2ex.com/t/1267080#reply0",
@@ -1406,6 +1793,15 @@
    "published": "2026-12-23T12:30:35Z",
    "published_iso": "2026-12-23T12:30:35+00:00",
    "summary": "昨晚用 cline 的时候最头疼的是看不到事情的整体，所以就做了 ForkMap 这么一个小工具,每走一步写一条 JSON 事件，屏幕上的施工图每 2 秒自己长。白框是现在在哪里，紫框是等你判的分叉（列在顶部），红叉是死路（留账不删，免得下次重走）。账本断号、缺 parent、混进疑似口令会红框报警 零依赖，Python 3.9+ 一条命令跑 demo：python3 forkmap.py --demo 带 Cline 适配器（.cli"
+  },
+  {
+   "id": "rss-e815f232c310a833",
+   "title": "[分享创造] 开源一个类 Folo 的 RSS 阅读器，前后端齐全，Cloudflare 即可部署",
+   "url": "https://www.v2ex.com/t/1267152#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:51:40Z",
+   "published_iso": "2026-12-24T01:51:40+00:00",
+   "summary": "用了挺久的 Folo，整体交互我很喜欢，但有两点一直不太爽：时间线上总有 AI 摘要和翻译刷存在感，想用自己的 API Key（BYOK）还得开付费档。 期间也在 GitHub 上找了一圈开源替代品，发现不少项目只做了阅读器客户端，数据保存在本地，缺少独立的后端服务，也不支持跨设备同步。能同时满足交互体验、自托管和数据同步需求的并不多。 索性自己撸了一个 RSS 阅读器，叫 Leaflow 。 交互上基本复刻了 Folo，保留了自己喜欢"
   },
   {
    "id": "rss-e870ae0f99f4120f",
@@ -1426,6 +1822,15 @@
    "summary": "AI 编程工具 OpenCode 背后的团队 Anomaly 开源了系统编程语言 Blood，其代码量据官方说法达 360 万行，编译器本身用 Blood 编写并自举。 Blood 定位是「为构建任何东西而生的极快速编程语言」，编译目标为原生代码和 WebAssembly，主要包括以下特性： 内存安全没有垃圾回收器，也不需要手写生命周期标注。Blood 在编译期..."
   },
   {
+   "id": "rss-e8b8963c0cd3fac5",
+   "title": "[问与答] 十几年前的平安夜和跨年多热闹，现在怎么没氛围了？",
+   "url": "https://www.v2ex.com/t/1267122#reply2",
+   "feed_name": "V2EX",
+   "published": "2026-12-23T21:44:08Z",
+   "published_iso": "2026-12-23T21:44:08+00:00",
+   "summary": "那时候商圈人挤人，聚会一个接一个。这几年圣诞和跨年，就是普通的一天。 是我们老了，还是年轻人不怎么过了？"
+  },
+  {
    "id": "rss-e94a09d6736d9a35",
    "title": "RuleGo v1.1.0 发布：国产轻量级、全场景、新一代组件编排规则引擎",
    "url": "https://www.oschina.net/news/504429",
@@ -1442,6 +1847,24 @@
    "published": "2026-12-23T16:36:21Z",
    "published_iso": "2026-12-23T16:36:21+00:00",
    "summary": "各位 V 友好，前段时间被裁了，寻思着与其继续投简历，不如自己折腾点东西试试，于是就有了这个中转站。 也算是失业程序员的第一次创业了，不知道能不能养活自己哈哈。 🔗 https://hooxi.co 目前支持 GPT、Claude、Gemini、DeepSeek，CC、Codex、Gemini CLI 都能用。 简单报个价： GPT-6.2 系列低至 0.6 折 GPT-6.3 Astra 0.8 折 Claude Opus 5.5 /"
+  },
+  {
+   "id": "rss-ece8975dc728e2a5",
+   "title": "[OpenAI] codex desktop 这几天一直提示有更新",
+   "url": "https://www.v2ex.com/t/1267148#reply2",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:43:35Z",
+   "published_iso": "2026-12-24T01:43:35+00:00",
+   "summary": "左下角展示用量的位置，这几天经常变成一个更新按钮，也无法取消只能更新，不然使用量的按钮也看不见了 也不知道更新了什么，这几天基本上下午都有更新，一天需要两三次。 你们也是这样吗？"
+  },
+  {
+   "id": "rss-ed15efdd3c94d891",
+   "title": "[OpenAI] Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？",
+   "url": "https://www.v2ex.com/t/1267144#reply15",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T01:36:14Z",
+   "published_iso": "2026-12-24T01:36:14+00:00",
+   "summary": "大佬们，之前一直用 Codex，给我的感觉是会降智偶尔还不说“人话”，后来换 Antigravity 了 Gemini4 Neon 模型，用了一段时间感觉很强，没降智，写需求基本一遍过。GPT6.3Astra 出来之后也没用过，想问问都用过的大佬们，Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？"
   },
   {
    "id": "rss-ed1bc258d62153f6",
@@ -1498,6 +1921,15 @@
    "summary": "今天看新闻： 超过 1 万条恶意技能通过 surge.sh 免费静态站点和 GitHub -kit 仓库两路渠道扩散，并借助异常安装量占据 Hot、Trending 热门榜单，将 Windows 窃密木马直接投递给 Claude Code、Cursor、Codex 等编程 Agent 的开发者。 这种手段蛮卑劣，但是大家一般来说上 GitHub 下载 Skill，都不太会仔细去抠 md. 这种情况下，我了解到有一些工具 Cisco Sk"
   },
   {
+   "id": "rss-f550e13980e31395",
+   "title": "[🤖Vibe Coding] 人机验证，比如点击“我不是机器人”,ai 不肯做",
+   "url": "https://www.v2ex.com/t/1267164#reply0",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T02:12:47Z",
+   "published_iso": "2026-12-24T02:12:47+00:00",
+   "summary": "如何是好 各位怎么解决的"
+  },
+  {
    "id": "rss-f5d2bec8fc12700a",
    "title": "知语言0.3.59发布，对嵌入式开发做出大量精细支持",
    "url": "https://www.oschina.net/news/504441",
@@ -1514,6 +1946,15 @@
    "published": "Tue, 22 Dec 2026 10:48:23 +0800",
    "published_iso": "2026-12-22T02:48:23+00:00",
    "summary": "OpenAI Voyager 官方主视觉 GPT-Ada 的官方发布页上，反复出现的入口是“Get in touch”和“Register your interest”。没有“立即试用”，也没有标价。OpenAI 在 12 月 21 日发布了这款新模型，先把它放进一个名为 Voyager 的计划：面向被选中的公司和研究组织，而不是所有 ChatGPT 用户。 GPT-Ada 的名字取自 Ada Love..."
+  },
+  {
+   "id": "rss-f6c26364e0d6b7d4",
+   "title": "[Claude] Claude 圣诞特效",
+   "url": "https://www.v2ex.com/t/1267119#reply4",
+   "feed_name": "V2EX",
+   "published": "2026-12-23T18:30:44Z",
+   "published_iso": "2026-12-23T18:30:44+00:00",
+   "summary": "这雪还可以划掉"
   },
   {
    "id": "rss-f77aa7cbf9607296",
@@ -1541,6 +1982,15 @@
    "published": "Mon, 21 Dec 2026 22:20:49 +0800",
    "published_iso": "2026-12-21T14:20:49+00:00",
    "summary": "Meta 宣布了名为 Interests 的功能，允许其 AI 工具 Muse 与 Meta 旗下的应用如 Instagram 和 Facebook 共享用户的兴趣，此举有助于个性化用户体验，为用户呈现更优质的内容，包括更相关的广告和购物推荐。也就是 Meta 要监视用户的 Muse 会话来精准广告投放。该功能对现有用户默认关闭，但对新用户默认启用。Meta 表示用户可以浏览、编辑其兴趣的摘要。"
+  },
+  {
+   "id": "rss-fc9fa84184f76e66",
+   "title": "[推广] 推荐几个好用的 TG 搜索群跟 Bot",
+   "url": "https://www.v2ex.com/t/1267131#reply2",
+   "feed_name": "V2EX",
+   "published": "2026-12-24T00:49:12Z",
+   "published_iso": "2026-12-24T00:49:12+00:00",
+   "summary": "整理了几个比较好用的 有需要的可以收藏下 微搜 ｜资源量大，批量筛选频道好用 蚂蚁搜索 ｜冷门频道挖掘 快搜 ｜响应快、资源覆盖全、约 500 万月活用户 极搜 ｜索引更新快 Soso ｜老牌主力、精准度高、约 114 万月活用户 导航门户 ｜中文群组导航聚合"
   }
  ]
 }
