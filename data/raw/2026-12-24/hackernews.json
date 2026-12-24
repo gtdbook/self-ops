@@ -1,7 +1,7 @@
 {
  "source": "hackernews",
- "updated_at": "2026-12-24T10:14:09.937362+08:00",
- "count": 53,
+ "updated_at": "2026-12-24T17:50:05.537569+08:00",
+ "count": 66,
  "items": [
   {
    "id": "hn-50990518",
@@ -24,8 +24,8 @@
    "title": "We are entering the software singularity",
    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
    "hn_url": "https://news.ycombinator.com/item?id=50999769",
-   "score": 410,
-   "comments": 598,
+   "score": 701,
+   "comments": 1000,
    "author": "carnevalem",
    "time_iso": "2026-12-22T00:22:44+00:00",
    "history": [
@@ -36,6 +36,10 @@
     {
      "t": "2026-12-24T10:14:09.937362+08:00",
      "score": 410
+    },
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 701
     }
    ]
   },
@@ -88,6 +92,22 @@
    ]
   },
   {
+   "id": "hn-51007596",
+   "title": "Coloring Call Stacks",
+   "url": "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html",
+   "hn_url": "https://news.ycombinator.com/item?id=51007596",
+   "score": 38,
+   "comments": 2,
+   "author": "kammerdiener",
+   "time_iso": "2026-12-22T14:57:21+00:00",
+   "history": [
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 38
+    }
+   ]
+  },
+  {
    "id": "hn-51007683",
    "title": "Deterministic GPU training and inference with integers instead of floats",
    "url": "https://github.com/dj-haley/nocklayer",
@@ -120,6 +140,22 @@
    ]
   },
   {
+   "id": "hn-51010247",
+   "title": "The PalmPilot was a software wonderland–no app store required",
+   "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+   "hn_url": "https://news.ycombinator.com/item?id=51010247",
+   "score": 148,
+   "comments": 92,
+   "author": "rbanffy",
+   "time_iso": "2026-12-22T17:40:08+00:00",
+   "history": [
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 148
+    }
+   ]
+  },
+  {
    "id": "hn-51011192",
    "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
    "url": "https://github.com/manurueda/dardo",
@@ -136,6 +172,54 @@
    ]
   },
   {
+   "id": "hn-51011477",
+   "title": "New Inkling Interaction Model",
+   "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+   "hn_url": "https://news.ycombinator.com/item?id=51011477",
+   "score": 67,
+   "comments": 8,
+   "author": "maxall4",
+   "time_iso": "2026-12-22T19:03:56+00:00",
+   "history": [
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 67
+    }
+   ]
+  },
+  {
+   "id": "hn-51014394",
+   "title": "Ugly (But Fast) Dot Product",
+   "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+   "hn_url": "https://news.ycombinator.com/item?id=51014394",
+   "score": 39,
+   "comments": 3,
+   "author": "goshtasb",
+   "time_iso": "2026-12-22T21:57:43+00:00",
+   "history": [
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 39
+    }
+   ]
+  },
+  {
+   "id": "hn-51016384",
+   "title": "ChromaType: Syntax Highlighting Baked into the Font",
+   "url": "https://paulirish.github.io/chromatype/",
+   "hn_url": "https://news.ycombinator.com/item?id=51016384",
+   "score": 58,
+   "comments": 6,
+   "author": "paulirish",
+   "time_iso": "2026-12-23T00:25:44+00:00",
+   "history": [
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 58
+    }
+   ]
+  },
+  {
    "id": "hn-51016411",
    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
    "url": "https://news.ycombinator.com/item?id=51016411",
@@ -148,6 +232,22 @@
     {
      "t": "2026-12-24T00:17:08.720497+08:00",
      "score": 719
+    }
+   ]
+  },
+  {
+   "id": "hn-51018338",
+   "title": "Phantom of Heilbronn",
+   "url": "https://en.wikipedia.org/wiki/Phantom_of_Heilbronn",
+   "hn_url": "https://news.ycombinator.com/item?id=51018338",
+   "score": 13,
+   "comments": 1,
+   "author": "gradus_ad",
+   "time_iso": "2026-12-23T04:22:38+00:00",
+   "history": [
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 13
     }
    ]
   },
@@ -528,8 +628,8 @@
    "title": "Beating optimized CUDA with ordinary Rust",
    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
    "hn_url": "https://news.ycombinator.com/item?id=51025260",
-   "score": 302,
-   "comments": 122,
+   "score": 361,
+   "comments": 142,
    "author": "solaarphunk",
    "time_iso": "2026-12-23T16:29:20+00:00",
    "history": [
@@ -540,6 +640,10 @@
     {
      "t": "2026-12-24T10:14:09.937362+08:00",
      "score": 302
+    },
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 361
     }
    ]
   },
@@ -548,8 +652,8 @@
    "title": "Shellvetica",
    "url": "https://eieio.games/shellvetica/",
    "hn_url": "https://news.ycombinator.com/item?id=51025885",
-   "score": 938,
-   "comments": 133,
+   "score": 1115,
+   "comments": 151,
    "author": "samwho",
    "time_iso": "2026-12-23T17:13:48+00:00",
    "history": [
@@ -560,6 +664,10 @@
     {
      "t": "2026-12-24T10:14:09.937362+08:00",
      "score": 938
+    },
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 1115
     }
    ]
   },
@@ -584,8 +692,8 @@
    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
    "hn_url": "https://news.ycombinator.com/item?id=51026332",
-   "score": 349,
-   "comments": 167,
+   "score": 437,
+   "comments": 197,
    "author": "hubraumhugo",
    "time_iso": "2026-12-23T17:46:50+00:00",
    "history": [
@@ -596,6 +704,10 @@
     {
      "t": "2026-12-24T10:14:09.937362+08:00",
      "score": 349
+    },
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 437
     }
    ]
   },
@@ -664,8 +776,8 @@
    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
    "hn_url": "https://news.ycombinator.com/item?id=51028083",
-   "score": 114,
-   "comments": 61,
+   "score": 170,
+   "comments": 79,
    "author": "rtam07",
    "time_iso": "2026-12-23T19:56:25+00:00",
    "history": [
@@ -676,6 +788,10 @@
     {
      "t": "2026-12-24T10:14:09.937362+08:00",
      "score": 114
+    },
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 170
     }
    ]
   },
@@ -684,8 +800,8 @@
    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
    "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
    "hn_url": "https://news.ycombinator.com/item?id=51028154",
-   "score": 136,
-   "comments": 34,
+   "score": 176,
+   "comments": 44,
    "author": "hasheddan",
    "time_iso": "2026-12-23T20:02:11+00:00",
    "history": [
@@ -696,6 +812,10 @@
     {
      "t": "2026-12-24T10:14:09.937362+08:00",
      "score": 136
+    },
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 176
     }
    ]
   },
@@ -760,8 +880,8 @@
    "title": "Paged Out Issue #10 [pdf]",
    "url": "https://pagedout.institute/download/PagedOut_010.pdf",
    "hn_url": "https://news.ycombinator.com/item?id=51028780",
-   "score": 143,
-   "comments": 11,
+   "score": 229,
+   "comments": 17,
    "author": "todsacerdoti",
    "time_iso": "2026-12-23T20:57:30+00:00",
    "history": [
@@ -772,6 +892,10 @@
     {
      "t": "2026-12-24T10:14:09.937362+08:00",
      "score": 143
+    },
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 229
     }
    ]
   },
@@ -793,11 +917,11 @@
   },
   {
    "id": "hn-51028871",
-   "title": "Exercise does not cause atrial fibrillation in men",
+   "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
    "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
    "hn_url": "https://news.ycombinator.com/item?id=51028871",
-   "score": 72,
-   "comments": 28,
+   "score": 126,
+   "comments": 44,
    "author": "PaulHoule",
    "time_iso": "2026-12-23T21:04:41+00:00",
    "history": [
@@ -808,6 +932,10 @@
     {
      "t": "2026-12-24T10:14:09.937362+08:00",
      "score": 72
+    },
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 126
     }
    ]
   },
@@ -816,14 +944,18 @@
    "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
    "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
    "hn_url": "https://news.ycombinator.com/item?id=51029028",
-   "score": 114,
-   "comments": 64,
+   "score": 209,
+   "comments": 114,
    "author": "pavel_lishin",
    "time_iso": "2026-12-23T21:18:15+00:00",
    "history": [
     {
      "t": "2026-12-24T10:14:09.937362+08:00",
      "score": 114
+    },
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 209
     }
    ]
   },
@@ -848,14 +980,18 @@
    "title": "The Tragedy of WebRTC",
    "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
    "hn_url": "https://news.ycombinator.com/item?id=51029680",
-   "score": 54,
-   "comments": 20,
+   "score": 128,
+   "comments": 47,
    "author": "Sean-Der",
    "time_iso": "2026-12-23T22:12:22+00:00",
    "history": [
     {
      "t": "2026-12-24T10:14:09.937362+08:00",
      "score": 54
+    },
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 128
     }
    ]
   },
@@ -896,14 +1032,18 @@
    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
    "url": "https://devin.ai/blog/neon-vs-opus",
    "hn_url": "https://news.ycombinator.com/item?id=51030851",
-   "score": 97,
-   "comments": 34,
+   "score": 340,
+   "comments": 117,
    "author": "gmays",
    "time_iso": "2026-12-23T23:51:07+00:00",
    "history": [
     {
      "t": "2026-12-24T10:14:09.937362+08:00",
      "score": 97
+    },
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 340
     }
    ]
   },
@@ -912,14 +1052,18 @@
    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
    "hn_url": "https://news.ycombinator.com/item?id=51030873",
-   "score": 220,
-   "comments": 125,
+   "score": 460,
+   "comments": 232,
    "author": "seizethecheese",
    "time_iso": "2026-12-23T23:53:32+00:00",
    "history": [
     {
      "t": "2026-12-24T10:14:09.937362+08:00",
      "score": 220
+    },
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 460
     }
    ]
   },
@@ -936,6 +1080,118 @@
     {
      "t": "2026-12-24T10:14:09.937362+08:00",
      "score": 8
+    }
+   ]
+  },
+  {
+   "id": "hn-51031812",
+   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+   "url": "https://news.ycombinator.com/item?id=51031812",
+   "hn_url": "https://news.ycombinator.com/item?id=51031812",
+   "score": 149,
+   "comments": 74,
+   "author": "nojs",
+   "time_iso": "2026-12-24T01:38:28+00:00",
+   "history": [
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 149
+    }
+   ]
+  },
+  {
+   "id": "hn-51032133",
+   "title": "A sonnet for another machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "hn_url": "https://news.ycombinator.com/item?id=51032133",
+   "score": 374,
+   "comments": 373,
+   "author": "frabjoused",
+   "time_iso": "2026-12-24T02:13:48+00:00",
+   "history": [
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 374
+    }
+   ]
+  },
+  {
+   "id": "hn-51033885",
+   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+   "url": "https://www.fermionresearch.com/research/neutrino-2/",
+   "hn_url": "https://news.ycombinator.com/item?id=51033885",
+   "score": 288,
+   "comments": 106,
+   "author": "thrtythreeforty",
+   "time_iso": "2026-12-24T06:01:58+00:00",
+   "history": [
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 288
+    }
+   ]
+  },
+  {
+   "id": "hn-51034329",
+   "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+   "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+   "hn_url": "https://news.ycombinator.com/item?id=51034329",
+   "score": 1,
+   "comments": 0,
+   "author": "bluepnume",
+   "time_iso": "2026-12-24T07:01:01+00:00",
+   "history": [
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "hn-51034426",
+   "title": "Derek Lowe: A Clinical Trial Nightmare",
+   "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+   "hn_url": "https://news.ycombinator.com/item?id=51034426",
+   "score": 22,
+   "comments": 6,
+   "author": "400thecat",
+   "time_iso": "2026-12-24T07:18:00+00:00",
+   "history": [
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 22
+    }
+   ]
+  },
+  {
+   "id": "hn-51034783",
+   "title": "Samsung moves SmartThings API access behind paywall",
+   "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+   "hn_url": "https://news.ycombinator.com/item?id=51034783",
+   "score": 9,
+   "comments": 5,
+   "author": "mnkypete",
+   "time_iso": "2026-12-24T08:12:25+00:00",
+   "history": [
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 9
+    }
+   ]
+  },
+  {
+   "id": "hn-51034855",
+   "title": "I Won Fabraix's Playground Challenge. Then They Asked for My ID",
+   "url": "https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid",
+   "hn_url": "https://news.ycombinator.com/item?id=51034855",
+   "score": 40,
+   "comments": 4,
+   "author": "henkholveck",
+   "time_iso": "2026-12-24T08:26:30+00:00",
+   "history": [
+    {
+     "t": "2026-12-24T17:50:05.537569+08:00",
+     "score": 40
     }
    ]
   }

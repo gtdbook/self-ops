@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24T10:14:20.327384+08:00",
+ "generated_at": "2026-12-24T17:50:14.561596+08:00",
  "sources": {
   "resonance": {
    "title": "多源共振",
@@ -33,7 +33,15 @@
     {
      "title": "We are entering the software singularity",
      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-     "meta": "+364 分 / 4.4 小时 · 现 ⭐ 410",
+     "meta": "+655 分 / 12.0 小时 · 现 ⭐ 701",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Shellvetica",
+     "url": "https://eieio.games/shellvetica/",
+     "meta": "+406 分 / 12.0 小时 · 现 ⭐ 1115",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -47,9 +55,17 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Shellvetica",
-     "url": "https://eieio.games/shellvetica/",
-     "meta": "+229 分 / 4.4 小时 · 现 ⭐ 938",
+     "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+     "url": "https://devin.ai/blog/neon-vs-opus",
+     "meta": "+243 分 / 7.6 小时 · 现 ⭐ 340",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+     "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+     "meta": "+240 分 / 7.6 小时 · 现 ⭐ 460",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -58,6 +74,22 @@
      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
      "url": "https://yle.fi/a/74-20263893",
      "meta": "+207 分 / 5.5 小时 · 现 ⭐ 258",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Paged Out Issue #10 [pdf]",
+     "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+     "meta": "+202 分 / 12.0 小时 · 现 ⭐ 229",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+     "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+     "meta": "+192 分 / 12.0 小时 · 现 ⭐ 437",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -74,38 +106,6 @@
      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
      "url": "https://github.com/erfanzar/inferrex",
      "meta": "+179 分 / 10.0 小时 · 现 ⭐ 308",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Moonshot Kimi 3.2 Flash",
-     "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-     "meta": "+150 分 / 10.0 小时 · 现 ⭐ 484",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Paged Out Issue #10 [pdf]",
-     "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-     "meta": "+116 分 / 4.4 小时 · 现 ⭐ 143",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-     "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-     "meta": "+104 分 / 4.4 小时 · 现 ⭐ 349",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Baldur's Gate II",
-     "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-     "meta": "+79 分 / 5.5 小时 · 现 ⭐ 308",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -245,122 +245,122 @@
    "errors": [],
    "items": [
     {
-     "title": "[🤖Vibe Coding] 人机验证，比如点击“我不是机器人”,ai 不肯做",
-     "url": "https://www.v2ex.com/t/1267164#reply0",
+     "title": "[分享创造] anydecide：把任意 LLM 包装成 Decision API，支持 判断/选择/打分",
+     "url": "https://www.v2ex.com/t/1267347#reply0",
      "meta": "V2EX · 2026-12-24",
-     "summary": "如何是好 各位怎么解决的",
+     "summary": "前几天去了 Gemini 的 workshop，第一次接触 Decisions API：不让模型生成文字，直接对固定选项打分，返回概率，很喜欢这个思路，但 Google 和 OpenAI 的版本都只能在各自平台上用，其他模型暂时没有这种接口，所以做了这个。 它做什么 给一段输入，问几个封闭式问题，每题返回答案和概率： from anydecide import DecisionClient cli",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[健身] 发现白天做力量训练后半夜容易醒，有什么解决办法吗？",
-     "url": "https://www.v2ex.com/t/1267163#reply0",
+     "title": "[问与答] [肺病] 上海市肺科医院怎么挂专家号？找黄牛吗？",
+     "url": "https://www.v2ex.com/t/1267346#reply0",
      "meta": "V2EX · 2026-12-24",
-     "summary": "我主要跟着 Apple Fitness+做力量训练，最近发现强度稍微大点就会半夜醒了睡不者。 这个问题还挺头疼的,有没有类似经历的兄弟？",
+     "summary": "背景 家里小姨肺不舒服，哮喘之类的，想来上海看看，搜了一圈小红书才发现专家号挂号极难；只能挂普通号吗？ AI 推荐了几个医院： 上海市肺科医院；胸科医院 中山医院呼吸科 推荐的专家 谢冬、赵晓刚、朱余明、陈昶（院长）、王海峰、何文新 胡洋（间质性肺病+肺结节，网上科普多、口碑好）、李惠萍（间质性肺病）、徐金富（支扩/感染）、褚海青（疑难肺部感染）、江平（呼吸危重症） 壁垒的专家： 姜格宁（肺科胸外",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[ WATCH] 有氧适能 终于换标准了",
-     "url": "https://www.v2ex.com/t/1267162#reply0",
+     "title": "[副业] 无心插柳柳成荫的副业-小吃赛道（小店试营业已经第 6 天）",
+     "url": "https://www.v2ex.com/t/1267345#reply0",
      "meta": "V2EX · 2026-12-24",
-     "summary": "如题. 本人首发第一代起的苹果手表用户, 虽然不是运动健将, 但是自认在普通路人里 锻炼数据还算过得去的, Fitness+ 订阅达成完成四位数次数的练习奖章. 日常三个环有 90%以上的都是全合上. 健康 app 里各项数据大多都不错, 只有 有氧适能 这一项长年莫名其妙的被评定到在平均线以下, 百思不得其解, 以至于心灰意冷我一直把这个数据隐藏不看. 结果最近, 不知道什么时候开始, 可能就是",
+     "summary": "过了快一年时间，再回来看看，汇报一下：小店试营业已经第 6 天了 做私域小吃预订做了快 1 年了，也积累了 3 个微信群的客户， 遇到了这样的情况： 单量不稳定，不做吧，放掉可惜；做吧，工作日还要上班，周末早起帮忙也挺累。（后面还会提到） 不方便推广，素材拍摄受场地限制（后来还看到有做同类小吃的主妇在家开直播，挺佩服她们的。） 在视频留言问堂食的客户越来越多，小吃一般需要配一份汤 用户多了更要考虑",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[程序员] 提醒一下，明天下午 4 点 claude reset 过期，后台下午 1 点 codex reset 过期",
-     "url": "https://www.v2ex.com/t/1267161#reply0",
+     "title": "[推广] 🎄圣诞折上折丨高性价比原生独享家宽静态 IP，新人 5 折低至$0.9/IP！无需实名认证",
+     "url": "https://www.v2ex.com/t/1267344#reply0",
      "meta": "V2EX · 2026-12-24",
-     "summary": "还有 5h 限制 还有圣诞节 reset 预期 现在就抓紧蹬起来 opus5.6 + astra6.3",
+     "summary": "还在寻找稳定、实惠的海外静态 IP？ 给大家带来一波圣诞优惠！LinkStatic 主要提供原生双 ISP、独享固定 IP，覆盖多个热门国家和地区。面向需要长期固定海外网络出口的个人用户、开发者及企业团队，都可以根据实际需求选择合适的线路。 不同于短效或动态代理，静态 IP 更适合需要长期维护固定网络环境的业务场景。 🔥四大核心产品，满足不同业务需求，段号自选 💎 普通静态 ISP：$2.4/月起",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[问与答] 这波我跳预言家",
-     "url": "https://www.v2ex.com/t/1267160#reply1",
+     "title": "[推广] 纯血 ultra 20x 号池中转",
+     "url": "https://www.v2ex.com/t/1267343#reply1",
      "meta": "V2EX · 2026-12-24",
-     "summary": "这两年不怎么看春晚了，以前春晚造梗，现在春晚都玩网络热梗，上次印象还是照相机，猜猜今年春晚什么乐子 去年貌似 papi 酱猜中，视频下架了，至此艺术已成哈哈哈哈",
+     "summary": "个人自建了一个专注 Gemini 主力模型的按量 API 中转站，目前开放试运营，来 V 站发个贴欢迎大家小额试水、提意见。 站点地址 ： https://api.aduang.net 登录方式 ：支持 GitHub（及 Linux.do ）一键登录，免繁琐注册。 交流 / 反馈 QQ 群 ： 1141436592 基本情况 支持模型 ： gemini-4-carbon 、 gemini-4-ne",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[程序员] 我这个脸盲症状严重吗",
-     "url": "https://www.v2ex.com/t/1267159#reply2",
+     "title": "[WORLD] 艾达太黑有啥缺啥发出来",
+     "url": "https://www.v2ex.com/t/1267342#reply2",
      "meta": "V2EX · 2026-12-24",
-     "summary": "在一家公司干五六年了，一百来人。 七八成的脸完全不认识。",
+     "summary": "有啥 铁锭，买多了 金锭，看看价格，舍不得卖； 缺啥？ 1.绳子帆布，或者麻子",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[求职] [求职][福建/远程] 10 年多端跨平台开发 / AI Agent 平台开发（主力 TS，AI 协作全栈，APP 多端实战，AOSP 系统开发，带队经验）",
-     "url": "https://www.v2ex.com/t/1267158#reply0",
+     "title": "[分享创造] 为什么越来越多的软件开始用 Rust 重写？",
+     "url": "https://www.v2ex.com/t/1267340#reply1",
      "meta": "V2EX · 2026-12-24",
-     "summary": "目前离职看机会，欢迎交流沟通，沟通后可发完整简历 个人优势 • 全栈移动端与跨平台深度实践：具备从应用层跨平台开发（React Native / Android / iOS / HarmonyOS / Web）到系统层定制（Android 15 Device Owner / AOSP & LineageOS 22.2 / C++ Native / SELinux）的端到端研发能力。 • 大型企业级",
+     "summary": "被用户吐槽了，说快整理的安装包太大了，让我解决一下 因为考虑多端所以用 electron 开发的，这个我实在是没有办法了啊，我已经优化到极限了啊，这玩意自带了全家桶啊 要不我重构一下看看，然后就被 rust 震惊了，不说了，以后我的工具都要用这个去开发 你们看看视频的对比，14w 张图，我的天啊",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[宽带症候群] 国际上网专线安装过程和路由测试",
-     "url": "https://www.v2ex.com/t/1267157#reply0",
+     "title": "[分享创造] macOS 原生效率工具 Wink 发布了 v1.3.0",
+     "url": "https://www.v2ex.com/t/1267339#reply0",
      "meta": "V2EX · 2026-12-24",
-     "summary": "还在等相关部门审批验收后发放账号， 运营商不希望这个业务内容在互联网传播，业务的开通和宣传资料都只能在线下看到， 宣传资料也不允许拍照和带走， 也就是 /t/1248456 @ Murphy189 提到的 “异常神秘” 业务， 除了访问大部分内容外，也有个性化的全球 AI 访问服务（加钱可及）， 具体内容可以参考 https://www.v2ex.com/t/1267111",
+     "summary": "为了在 macOS 上尽量少碰鼠标、也少装一堆互相打架的菜单栏常驻工具，我把 Wink 迭代到了 v1.3.0。 这次更新最顺手的一个功能是「原生元素导航（Element Hints）」： 切窗口：右 ⌥ → G 给所有可见窗口打主行字母标，不管当前是不是中文输入法，敲一键直达； 点按钮：右 ⌥ → e 给前台窗口里的控件贴字母标，敲 2 个键实时过滤直接点击（⇧E 仅移动指针）； 隐私克制：默认",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[问与答] 2026 圣诞有什么值得买的？",
-     "url": "https://www.v2ex.com/t/1267156#reply2",
+     "title": "[OpenAI] 我太想进步了",
+     "url": "https://www.v2ex.com/t/1267338#reply3",
      "meta": "V2EX · 2026-12-24",
-     "summary": "包括但不限于小鸡（最好稳一点的）、数码外设、软件买断 / 各类会员、Steam 冬促游戏等等，自用为主。",
+     "summary": "https://openai.com/zh-Hans-CN/form/voyager/ 有没有大佬带我一起进步的 我太想进步了",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[问与答] 请问 macOS 上有没有 WPS 的替代，谢谢",
-     "url": "https://www.v2ex.com/t/1267155#reply0",
+     "title": "[分享创造] 同时订阅了 Claude、Codex、Gemini，又有三个 personal agent，安全感爆棚，但注意力也碎了",
+     "url": "https://www.v2ex.com/t/1267337#reply0",
      "meta": "V2EX · 2026-12-24",
-     "summary": "最近有股 RUST 重写一切的浪潮，有没有 WPS 的替代 不想用 AI 去搜，想听点活人的体验分享，谢谢",
+     "summary": "最近有一种很奇怪的状态。 Codex、Gemini 订阅我都有，Claude 走的 ccSwich、GrokBot、Muse 也都在线。以前遇到问题，我的第一反应是“这事好麻烦，算了”；现在第一反应是“这个可以让 A 查，那个可以让 B 做，C 还能帮我盯着后续”。 这种感觉带来的安全感是前所未有的。就像突然多了一个随时待命的小团队，很多以前因为懒、因为不会、因为没时间而放弃的事情，现在都觉得能干",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[程序员] 有人用 Claude 写了个发动机模拟器，结果被网友要求模拟放屁",
-     "url": "https://www.v2ex.com/t/1267154#reply0",
+     "title": "[远程工作] 撸了一个极简码农远程工作聚合站—绿魔脚",
+     "url": "https://www.v2ex.com/t/1267336#reply0",
      "meta": "V2EX · 2026-12-24",
-     "summary": "纯 C++ 实时模拟发动机声音，连音频素材都没用。 评论区有人让他加个放屁引擎，他还真加进去了。😂 Reddit 原帖",
+     "summary": "从上次发帖以来，干海外远程工作已经 2 年多了，为了有个 backup，其实也经常会关注新的远程机会。 而平时找远程和出海开发岗位，经常要在电鸭、V2EX、远程岛、Hacker News、Ashby、Greenhouse、Remote OK 和一堆 Telegram 频道之间来回切，而且很多站挂着半年甚至一年前的僵尸岗。 所以顺手撸了一个极简聚合站 绿魔脚 RemoteJob ： https://",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[程序员] 圣诞帽 is all you need",
-     "url": "https://www.v2ex.com/t/1267153#reply1",
+     "title": "[Claude] Claude 美区苹果礼品卡付不进去。除了 Google Play 还有别的方式吗？之前有一个稳定的苹果 Cloud Pro，不敢升级，想注册新号，发现新开的美区礼品卡充不进去。",
+     "url": "https://www.v2ex.com/t/1267334#reply0",
      "meta": "V2EX · 2026-12-24",
-     "summary": "圣诞马上到啦~快来给大家的桌面换上圣诞帽吧~ 效果预览： https://www.bilibili.com/video/BV1sUUXzcEQ3/?spm_id_from=333.1387.homepage.video_card.click&vd_source=b2bdfd1bf73887fece5b7c282d408b45 github 地址： https://github.com/biexia",
+     "summary": "上 Max 是不是会立马封？如果用 Google Play 的话，虚拟机可以 Google Play 吗？",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 开源一个类 Folo 的 RSS 阅读器，前后端齐全，Cloudflare 即可部署",
-     "url": "https://www.v2ex.com/t/1267152#reply0",
+     "title": "[推广] 把 Claude 装进口袋：手机远程操作桌面环境的实测",
+     "url": "https://www.v2ex.com/t/1267333#reply0",
      "meta": "V2EX · 2026-12-24",
-     "summary": "用了挺久的 Folo，整体交互我很喜欢，但有两点一直不太爽：时间线上总有 AI 摘要和翻译刷存在感，想用自己的 API Key（BYOK）还得开付费档。 期间也在 GitHub 上找了一圈开源替代品，发现不少项目只做了阅读器客户端，数据保存在本地，缺少独立的后端服务，也不支持跨设备同步。能同时满足交互体验、自托管和数据同步需求的并不多。 索性自己撸了一个 RSS 阅读器，叫 Leaflow 。 交",
+     "summary": "利益相关先说清，这是我自己的站 daremen.com ，就分享下最近这么用的感受，不合适的划过就好～ 以前人在外面电脑不在身边，活就断了，这点应该不少人有同感。后来把账号和环境放在一套专属环境里，桌面端还是官方 Claude Desktop 原生用，语音输入、语音对话都正常；出门手机连同一个环境，刚才的对话和文件都在，不用重新交代上下文。 用了段时间，感受大概三点：固定美国住宅 IP，不用来回切",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[OpenAI] gemini 和 gpt 哪个额度多？",
-     "url": "https://www.v2ex.com/t/1267151#reply7",
+     "title": "[推广] 发一些住宅 IP 兑换码，原生纯净 IP，还有 SERP API 免费次数体验",
+     "url": "https://www.v2ex.com/t/1267332#reply0",
      "meta": "V2EX · 2026-12-24",
-     "summary": "Gemini pro 和 GPT plus 在使用上，体感上有啥差距，哪耐用些",
+     "summary": "Zooproxy 全球 IP 代理——大规模数据采集服务的可靠之选。 覆盖全球地区，实现精准数据获取，保障安全高效，提供稳定可靠的全球纯净住宅 IP 。 🔥 产品价格 💎 动态住宅：$0.46/GB 起 💎 高质量动态住宅：$0.98/GB 起 💎 静态 ISP：$0.9/IP 起 💎 端口无限套餐：$0.38/端口/天 起 💎 带宽无限套餐：$19.67/天 起 💎 SERP API 体验版：$",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[程序员] 浙大孙俊涵自宣称解决了 jepa 10 后公开了 intack-zero 的演示视频，这对具身智能意味着什么？",
-     "url": "https://www.v2ex.com/t/1267150#reply3",
+     "title": "[OpenAI] 今天用 astra 6.3 搓了一个魔兽世界的银松森林",
+     "url": "https://www.v2ex.com/t/1267331#reply0",
      "meta": "V2EX · 2026-12-24",
-     "summary": "孙俊涵昨晚在 x 上发帖称： 1800 万条仿真数据的 sim2real 结果。 包含多次重复操作的单次演示视频可在 roboparty.github.io/INTACT-Zero/ 查看。 这个创新对具身智能行业意味着什么？大佬们给解读下 浙大孙俊涵的 jepa 后续来了: https://www.bilibili.com/video/BV1LESpzAEZa/",
+     "summary": "大家可以看看，大概用了半天时间调出来的，大部分时间浪费在了优化屏幕雨滴效果 https://illegalcreed.github.io/azeroth-scale-demo/",
      "reason": null,
      "origin_source": "cn_rss"
     }
@@ -382,7 +382,7 @@
     {
      "title": "the-shop/mitnc",
      "url": "https://github.com/the-shop/mitnc",
-     "meta": "⭐ 23518",
+     "meta": "⭐ 23788",
      "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
      "reason": null,
      "origin_source": "github_search"
@@ -398,7 +398,7 @@
     {
      "title": "21ar/open-ui",
      "url": "https://github.com/21ar/open-ui",
-     "meta": "⭐ 3659 · Python",
+     "meta": "⭐ 3904 · Python",
      "summary": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
      "reason": null,
      "origin_source": "github_search"
@@ -406,24 +406,32 @@
     {
      "title": "Bndrwe/bob",
      "url": "https://github.com/Bndrwe/bob",
-     "meta": "⭐ 3522 · Python",
+     "meta": "⭐ 3639 · Python",
      "summary": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "khanhduytran0/3uFPSync",
-     "url": "https://github.com/khanhduytran0/3uFPSync",
-     "meta": "⭐ 2089 · Python",
-     "summary": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "PycKamil/skyfall",
      "url": "https://github.com/PycKamil/skyfall",
-     "meta": "⭐ 1973 · Swift",
+     "meta": "⭐ 2328 · Swift",
      "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "Taichu-AI/ZDTaichu5.1-4B",
+     "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+     "meta": "⭐ 2167 · Python",
+     "summary": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "khanhduytran0/3uFPSync",
+     "url": "https://github.com/khanhduytran0/3uFPSync",
+     "meta": "⭐ 2121 · Python",
+     "summary": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
      "reason": null,
      "origin_source": "github_search"
     },
@@ -438,7 +446,7 @@
     {
      "title": "Sudhendra/pretrain-index",
      "url": "https://github.com/Sudhendra/pretrain-index",
-     "meta": "⭐ 1773 · TypeScript",
+     "meta": "⭐ 1784 · TypeScript",
      "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
      "reason": null,
      "origin_source": "github_search"
@@ -454,7 +462,7 @@
     {
      "title": "RitOnchain/opentick",
      "url": "https://github.com/RitOnchain/opentick",
-     "meta": "⭐ 1470 · HTML",
+     "meta": "⭐ 1488 · HTML",
      "summary": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
      "reason": null,
      "origin_source": "github_search"
@@ -468,26 +476,18 @@
      "origin_source": "github_search"
     },
     {
-     "title": "whstudio123/ChipCell",
-     "url": "https://github.com/whstudio123/ChipCell",
-     "meta": "⭐ 1075 · C",
-     "summary": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+     "title": "vunokfertoas/codex-jailbreak",
+     "url": "https://github.com/vunokfertoas/codex-jailbreak",
+     "meta": "⭐ 1167 · Python",
+     "summary": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
      "reason": null,
      "origin_source": "github_search"
     },
     {
-     "title": "qybaihe/skyphone",
-     "url": "https://github.com/qybaihe/skyphone",
-     "meta": "⭐ 987 · Rust",
-     "summary": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "soci-art/3uFPSync-iOS",
-     "url": "https://github.com/soci-art/3uFPSync-iOS",
-     "meta": "⭐ 975 · Swift",
-     "summary": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopb",
+     "title": "khang99kl/ai-pentest",
+     "url": "https://github.com/khang99kl/ai-pentest",
+     "meta": "⭐ 1166 · Python",
+     "summary": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
      "reason": null,
      "origin_source": "github_search"
     }
@@ -509,7 +509,7 @@
     {
      "title": "Shellvetica",
      "url": "https://eieio.games/shellvetica/",
-     "meta": "⭐ 938 · 💬 133",
+     "meta": "⭐ 1115 · 💬 151",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -523,9 +523,25 @@
      "origin_source": "hackernews"
     },
     {
+     "title": "We are entering the software singularity",
+     "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+     "meta": "⭐ 701 · 💬 1000",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
      "title": "Moonshot Kimi 3.2 Flash",
      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
      "meta": "⭐ 484 · 💬 167",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+     "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+     "meta": "⭐ 460 · 💬 232",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -547,6 +563,14 @@
      "origin_source": "hackernews"
     },
     {
+     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+     "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+     "meta": "⭐ 437 · 💬 197",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
      "url": "https://news.ycombinator.com/item?id=51020354",
      "meta": "⭐ 362 · 💬 258",
@@ -555,17 +579,33 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "We are entering the software singularity",
-     "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-     "meta": "⭐ 410 · 💬 598",
+     "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+     "url": "https://www.fermionresearch.com/research/neutrino-2/",
+     "meta": "⭐ 288 · 💬 106",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-     "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-     "meta": "⭐ 349 · 💬 167",
+     "title": "A sonnet for another machine",
+     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+     "meta": "⭐ 374 · 💬 373",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Beating optimized CUDA with ordinary Rust",
+     "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+     "meta": "⭐ 361 · 💬 142",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+     "url": "https://devin.ai/blog/neon-vs-opus",
+     "meta": "⭐ 340 · 💬 117",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -574,46 +614,6 @@
      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
      "url": "https://github.com/erfanzar/inferrex",
      "meta": "⭐ 308 · 💬 90",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-     "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-     "meta": "⭐ 213 · 💬 73",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Beating optimized CUDA with ordinary Rust",
-     "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-     "meta": "⭐ 302 · 💬 122",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Baldur's Gate II",
-     "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-     "meta": "⭐ 308 · 💬 156",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-     "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-     "meta": "⭐ 297 · 💬 37",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-     "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-     "meta": "⭐ 220 · 💬 125",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -706,6 +706,14 @@
      "origin_source": "producthunt"
     },
     {
+     "title": "PlainReq",
+     "url": "https://www.producthunt.com/products/plainreq",
+     "meta": "Product Hunt · 2026-12-24",
+     "summary": "Local Git-native .http API client for VS Code & Cursor",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
      "title": "Foremerge",
      "url": "https://www.producthunt.com/products/foremerge",
      "meta": "Product Hunt · 2026-10-19",
@@ -722,26 +730,18 @@
      "origin_source": "producthunt"
     },
     {
+     "title": "Clips Collect",
+     "url": "https://www.producthunt.com/products/clips-collect",
+     "meta": "Product Hunt · 2026-12-23",
+     "summary": "Chord diagrams that sync to your guitar videos",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
      "title": "Matty",
      "url": "https://www.producthunt.com/products/matty-2",
      "meta": "Product Hunt · 2026-12-21",
      "summary": "Open-source chat client for desktop and web",
-     "reason": null,
-     "origin_source": "producthunt"
-    },
-    {
-     "title": "Filix",
-     "url": "https://www.producthunt.com/products/filix",
-     "meta": "Product Hunt · 2026-12-16",
-     "summary": "The Finder alternative your Mac was missing",
-     "reason": null,
-     "origin_source": "producthunt"
-    },
-    {
-     "title": "Artefakte",
-     "url": "https://www.producthunt.com/products/artefakte",
-     "meta": "Product Hunt · 2026-12-10",
-     "summary": "Claude artifacts as Home Screen apps on iPhone and Android",
      "reason": null,
      "origin_source": "producthunt"
     }
