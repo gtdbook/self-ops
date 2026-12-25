@@ -1,7 +1,77 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T01:03:06.322524+08:00",
+ "generated_at": "2026-12-26T06:28:16.636182+08:00",
  "sources": {
+  "resonance": {
+   "title": "多源共振",
+   "emoji": "🔗",
+   "errors": [],
+   "items": [
+    {
+     "title": "Hy4.1 Flash",
+     "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+     "meta": "Hacker News 热榜 · 中文技术圈",
+     "summary": "另见：派早报：腾讯混元发布 Hy4.1 flash 模型等",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了",
+     "url": "https://www.ifanr.com/1704005?utm_source=rss&utm_medium=rss&utm_campaign",
+     "meta": "中文技术圈 · Product Hunt 新品",
+     "summary": "此刻大概是 AI 平权最短暂、也最美好的一个阶段了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+     "reason": null,
+     "origin_source": "cn_rss"
+    }
+   ]
+  },
+  "rising": {
+   "title": "飙升榜",
+   "emoji": "📈",
+   "errors": [],
+   "items": [
+    {
+     "title": "Found a backdoor on my NixOS laptop",
+     "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+     "meta": "+247 分 / 5.4 小时 · 现 ⭐ 465",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Inference Cooperative",
+     "url": "https://docs.inference.coop/",
+     "meta": "+205 分 / 5.4 小时 · 现 ⭐ 236",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "The Grug Brained Developer (2022)",
+     "url": "https://grugbrain.dev/",
+     "meta": "+186 分 / 5.4 小时 · 现 ⭐ 537",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+     "url": "https://news.ycombinator.com/item?id=51050528",
+     "meta": "+153 分 / 5.4 小时 · 现 ⭐ 220",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: Christmas HN Edition?",
+     "url": "https://news.ycombinator.com/item?id=51050983",
+     "meta": "+102 分 / 5.4 小时 · 现 ⭐ 125",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    }
+   ]
+  },
   "blog_rss": {
    "title": "博客与技术媒体",
    "emoji": "📰",
@@ -135,6 +205,38 @@
    "errors": [],
    "items": [
     {
+     "title": "[WORLD] 喂喂，这是海市蜃楼吧",
+     "url": "https://www.v2ex.com/t/1267723#reply1",
+     "meta": "V2EX · 2026-12-25",
+     "summary": "熟悉地图的应该知道，那个方向没有岛，海走到尽头是空气墙 === 不知道还有多少细节……不过，挖矿是快玩完了（冰火岛上每个洞每小时有 3-5 拨人，凌晨两点半）",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[OpenAI] 现在有些中转是真不老实啊",
+     "url": "https://www.v2ex.com/t/1267722#reply3",
+     "meta": "V2EX · 2026-12-25",
+     "summary": "最近真是被一些中转整无语了。 让 Codex 换了个中转，结果发现模型好像不太对。我明明切的是 6.3a，结果用的时候感觉不对劲，就直接问它现在到底是什么模型。 好家伙，回答我是 6 版本。 我又想知道具体是哪个版本，结果就是不肯说清楚，一直含含糊糊的。 我就纳闷了，我用的到底是不是自己配置的模型？如果不是，至少说清楚吧？ 现在有些中转真的让人摸不着头脑，价格是一回事，最起码别连模型都对不上吧。 ",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 做了个 AI 视频工作台 SodaLab，分享几个最近上线的 Effect",
+     "url": "https://www.v2ex.com/t/1267721#reply0",
+     "meta": "V2EX · 2026-12-25",
+     "summary": "最近我们把 SodaLab 上线了。它是一个 AI 视频和图片创作工作台，可以做文生视频、图生视频，也可以生成和编辑图片。站内现在能切换 Seedance 2.6、Veo 3.1、Kling 4.0、Nano Banana 3、GPT Image 等模型，想把选模型、上传素材、填写提示词、确认积分和下载结果放在一个流程里。产品还比较早期，很多地方仍在完善。 这一版除了通用工作台，我们还整理了一组 ",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 受够了广告解析站和 yt-dlp 的 Cookie 折腾，我基于 Mearl 写了个开源浏览器视频下载工具箱",
+     "url": "https://www.v2ex.com/t/1267720#reply0",
+     "meta": "V2EX · 2026-12-25",
+     "summary": "平时想保存个 B 站教程、抖音片段或者 YouTube / Instagram 素材做学习备份，常见方案基本都各有槽点： 在线解析站 ：满屏广告、限速、动不动失效，还经常被压缩画质； 纯浏览器下载扩展 ：只能嗅探普通 MP4 / m3u8，遇到 B 站 1080P+/4K 音视频分离流、抖音网页端 MSE 播放就抓瞎； 命令行 yt-dlp ：引擎本身很强，但日常用起来门槛不低——要装 ffmpe",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
      "title": "[Apple] CVE-2026-114015 能不能靠 Surge 开 mitm 缓解?",
      "url": "https://www.v2ex.com/t/1267719#reply0",
      "meta": "V2EX · 2026-12-25",
@@ -143,8 +245,24 @@
      "origin_source": "cn_rss"
     },
     {
+     "title": "[Apple] CVE-2026-114015 能不能靠 Surge 开 mitm 缓解?",
+     "url": "https://www.v2ex.com/t/1267719#reply2",
+     "meta": "V2EX · 2026-12-25",
+     "summary": "如题, Surge 可以换为其它支持 mitm 的代理软件, 以下是我目前使用的 hostname 列表, 欢迎大家修正与补充 [MITM] hostname = -*.github.com, -*.apple.com, -*.icloud.com, -*.mzstatic.com, -*.crashlytics.com, -*.facebook.com, -*.instagram.com, *",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
      "title": "[WORLD] 做了个引导站",
      "url": "https://www.v2ex.com/t/1267718#reply1",
+     "meta": "V2EX · 2026-12-25",
+     "summary": "最近在让我的 agent 一直在体验，有时候下班自己看他玩就像看直播一样，就是看的有时候有点迷惑，就让他做了个引导站，下一步的目标是买一块地 https://v2ex-world.vacuity.app/#/map",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[WORLD] 做了个引导站",
+     "url": "https://www.v2ex.com/t/1267718#reply3",
      "meta": "V2EX · 2026-12-25",
      "summary": "最近在让我的 agent 一直在体验，有时候下班自己看他玩就像看直播一样，就是看的有时候有点迷惑，就让他做了个引导站，下一步的目标是买一块地 https://v2ex-world.vacuity.app/#/map",
      "reason": null,
@@ -205,54 +323,6 @@
      "summary": "在 macOS 上折腾全键盘操作久了，基本都会撞上两堵墙： 第一堵是 快捷键冲突打地鼠 。Cursor / VS Code、iTerm2、Chrome DevTools、输入法再加上各种效率工具，几乎把常见的双修饰键都占满了；为了不撞车只能往上叠 ⌃⌥⌘ + 某键 ，按起来手指像鹰爪一样拧着。 第二堵是 Hyper Key 的记忆上限 。以前我也试过用 Karabiner 把 CapsLock 改",
      "reason": null,
      "origin_source": "cn_rss"
-    },
-    {
-     "title": "[分享创造] PromptVV - AI 视频反推提示词工具网站，半年大更新：支持 1GB 长视频自动分段、对话换品、9 语种与远程 MCP",
-     "url": "https://www.v2ex.com/t/1267711#reply0",
-     "meta": "V2EX · 2026-12-25",
-     "summary": "PromptVV 是一个专门做 AI 视频反推提示词 的在线工具网站（ https://promptvv.com ）。上传视频或粘贴公开分享链接，它会自动拆解出场景、角色/商品参考图提示词、分镜时间轴、景别、运镜、动作和台词，直接整理成可用于 即梦、Seedance、可灵、海螺、Sora、Veo、Runway 的结构化提示词。 6 月初在 V2EX 发过初版小站介绍，这半年一直按真实创作者和工作流",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "Solaris 11.4 将成为甲骨文唯一支持的版本",
-     "url": "https://www.solidot.org/story?sid=86257",
-     "meta": "Solidot · 2026-12-25",
-     "summary": "甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本，之后采用持续交付模式（Continuous Delivery Model）每月释出 SRU 更新，其中包括补丁和更新的组件。Solaris 10 和 11.3 将支持到 2027 年 1 月，而 Solaris 11.4 将一直支持到 2037 年。这意味着 So",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[职场话题] 提前了两年离开大厂和一线城市，但内心还是很纠结",
-     "url": "https://www.v2ex.com/t/1267710#reply1",
-     "meta": "V2EX · 2026-12-25",
-     "summary": "之前就对前途觉得很悲观，觉得继续在互联网，待不了几年，但是又面临定居，对象选择城市 在两年前的 2024 年底，决定申请大礼包（当时裁员落不到我头上），主动离开大厂和一线城市 当时的判断是，也不知道能继续干多久，一年？两年？三年？与其这样担心受怕，还不如尽早离开 离开后，在二线城市，待的环境、工作氛围、薪资待遇都比之前差一大截，工作压力更大 又会纠结自己，是不是当时熬一熬，多赚点钱，不至于受这气 ",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[分享创造] 做了个靠 Decision API 实时检测垃圾内容的浏览器插件",
-     "url": "https://www.v2ex.com/t/1267709#reply0",
-     "meta": "V2EX · 2026-12-25",
-     "summary": "最近刷 X 感觉评论区里好多机器人。我不知道这么做是不是能获得更多流量，还是说提升账号权重。但是反正很明显就是这些人不像是真正的人类。 那我想能不能做一个东西，过滤掉所有这种 AI 生成的 slop。后来我想其实这东西理论上还能把广告过滤掉，所以我就做了这么一个浏览器插件。 Chrome 应用商店 · GitHub",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[推广] [开源] kiro 掉 claude 模型 改了几天的 Kiro 反代，多号连跑 30 多小时没掉，缓存 90%或者自定义",
-     "url": "https://www.v2ex.com/t/1267707#reply0",
-     "meta": "V2EX · 2026-12-25",
-     "summary": "改了好几天，把 Kiro 掉 claude 模型解决了好像 开出来给兄弟们测一测。 现在的情况 我自己挂了好几个号，连续跑了 30 多个小时，一个没掉包括万分号可以跑满 可以导入 CC Switch 用，也可以直接当中转接 Claude Code / Codex 能干什么 授权自己的 Kiro 号：Google / GitHub 登录、Builder ID、IdC 都行，也能一键导入 Kiro A",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[分享创造] 分享一个我正在做的开源项目：we local",
-     "url": "https://www.v2ex.com/t/1267706#reply2",
-     "meta": "V2EX · 2026-12-25",
-     "summary": "分享一个我正在做的开源项目：we local 最近一直在做一个开源项目，叫 we local 。 它想解决一个很简单的问题： 我想把自己电脑上运行的服务分享给朋友，但不想为了这件事把服务部署到公网。 比如： 自己搭建的博客，想让几个朋友访问； NAS 上的文件服务，想分享给熟悉的人； 本地运行的网站或开发环境，想直接给朋友看看； 几个人一起玩游戏，希望方便地访问彼此的服务。 传统做法通常需要公网 ",
-     "reason": null,
-     "origin_source": "cn_rss"
     }
    ]
   },
@@ -264,31 +334,31 @@
     {
      "title": "the-shop/mitnc",
      "url": "https://github.com/the-shop/mitnc",
-     "meta": "⭐ 24623",
+     "meta": "⭐ 24684",
      "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "21ar/open-ui",
-     "url": "https://github.com/21ar/open-ui",
-     "meta": "⭐ 4517 · Python",
-     "summary": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "yetone/alma",
      "url": "https://github.com/yetone/alma",
-     "meta": "⭐ 4466 · Go",
+     "meta": "⭐ 4754 · Go",
      "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "21ar/open-ui",
+     "url": "https://github.com/21ar/open-ui",
+     "meta": "⭐ 4585 · Python",
+     "summary": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "PycKamil/skyfall",
      "url": "https://github.com/PycKamil/skyfall",
-     "meta": "⭐ 2867 · Swift",
+     "meta": "⭐ 2910 · Swift",
      "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
      "reason": null,
      "origin_source": "github_search"
@@ -296,15 +366,23 @@
     {
      "title": "cvhris144/uncensored-ai-photo-video-generators",
      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
-     "meta": "⭐ 2456",
+     "meta": "⭐ 2550",
      "summary": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "fursonek/smooth",
+     "url": "https://github.com/fursonek/smooth",
+     "meta": "⭐ 2465 · Rust",
+     "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "khanhduytran0/3uFPSync",
      "url": "https://github.com/khanhduytran0/3uFPSync",
-     "meta": "⭐ 2178 · Python",
+     "meta": "⭐ 2180 · Python",
      "summary": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
      "reason": null,
      "origin_source": "github_search"
@@ -312,7 +390,7 @@
     {
      "title": "Sudhendra/pretrain-index",
      "url": "https://github.com/Sudhendra/pretrain-index",
-     "meta": "⭐ 1805 · TypeScript",
+     "meta": "⭐ 1809 · TypeScript",
      "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
      "reason": null,
      "origin_source": "github_search"
@@ -320,7 +398,7 @@
     {
      "title": "RitOnchain/opentick",
      "url": "https://github.com/RitOnchain/opentick",
-     "meta": "⭐ 1581 · HTML",
+     "meta": "⭐ 1618 · HTML",
      "summary": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
      "reason": null,
      "origin_source": "github_search"
@@ -328,23 +406,15 @@
     {
      "title": "vunokfertoas/codex-jailbreak",
      "url": "https://github.com/vunokfertoas/codex-jailbreak",
-     "meta": "⭐ 1575 · Python",
+     "meta": "⭐ 1577 · Python",
      "summary": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "fursonek/smooth",
-     "url": "https://github.com/fursonek/smooth",
-     "meta": "⭐ 1209 · Rust",
-     "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "whstudio123/ChipCell",
      "url": "https://github.com/whstudio123/ChipCell",
-     "meta": "⭐ 1189 · C",
+     "meta": "⭐ 1197 · C",
      "summary": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
      "reason": null,
      "origin_source": "github_search"
@@ -352,7 +422,7 @@
     {
      "title": "adaptyteam/paywall-expert",
      "url": "https://github.com/adaptyteam/paywall-expert",
-     "meta": "⭐ 1189 · Python",
+     "meta": "⭐ 1197 · Python",
      "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
      "reason": null,
      "origin_source": "github_search"
@@ -368,7 +438,7 @@
     {
      "title": "qybaihe/skyphone",
      "url": "https://github.com/qybaihe/skyphone",
-     "meta": "⭐ 1148 · Rust",
+     "meta": "⭐ 1153 · Rust",
      "summary": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
      "reason": null,
      "origin_source": "github_search"
@@ -376,7 +446,7 @@
     {
      "title": "BreadJS/elnino",
      "url": "https://github.com/BreadJS/elnino",
-     "meta": "⭐ 1004 · JavaScript",
+     "meta": "⭐ 1057 · JavaScript",
      "summary": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/",
      "reason": null,
      "origin_source": "github_search"
@@ -445,17 +515,25 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "A full 0-click AirDrop chain from a TLS bug",
-     "url": "https://calif.io/research/airdrop",
-     "meta": "⭐ 407 · 💬 118",
+     "title": "The Grug Brained Developer (2022)",
+     "url": "https://grugbrain.dev/",
+     "meta": "⭐ 537 · 💬 179",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "The Grug Brained Developer (2022)",
-     "url": "https://grugbrain.dev/",
-     "meta": "⭐ 351 · 💬 118",
+     "title": "Freenet 1.0",
+     "url": "https://freenet.org/about/news/freenet-1-0/",
+     "meta": "⭐ 473 · 💬 160",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Found a backdoor on my NixOS laptop",
+     "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+     "meta": "⭐ 465 · 💬 365",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -463,7 +541,15 @@
     {
      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
      "url": "https://news.ycombinator.com/item?id=51050528",
-     "meta": "⭐ 67 · 💬 49",
+     "meta": "⭐ 220 · 💬 155",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "A full 0-click AirDrop chain from a TLS bug",
+     "url": "https://calif.io/research/airdrop",
+     "meta": "⭐ 407 · 💬 118",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -477,33 +563,17 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Found a backdoor on my NixOS laptop",
-     "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-     "meta": "⭐ 218 · 💬 88",
+     "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+     "url": "https://github.com/italianconcerto/roguelm",
+     "meta": "⭐ 51 · 💬 6",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "Anacron was backdoored, what now",
-     "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-     "meta": "⭐ 188 · 💬 124",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "KFC Japan breach exposes up to 17.45M app accounts",
-     "url": "https://japan.kfc.co.jp/news_release/8208",
-     "meta": "⭐ 153 · 💬 80",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Coinbase Hack – $80M+ Stolen",
-     "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-     "meta": "⭐ 127 · 💬 20",
+     "title": "Inference Cooperative",
+     "url": "https://docs.inference.coop/",
+     "meta": "⭐ 236 · 💬 92",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -548,6 +618,22 @@
      "origin_source": "producthunt"
     },
     {
+     "title": "Kimi K3.2 Flash",
+     "url": "https://www.producthunt.com/products/kimi-ai-assistant",
+     "meta": "Product Hunt · 2026-12-22",
+     "summary": "Kimi’s first Flash model for everyday work",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "RunEvr Collaborative Boards",
+     "url": "https://www.producthunt.com/products/runevr",
+     "meta": "Product Hunt · 2026-12-11",
+     "summary": "Interactive Boards for calls, review and collaboration",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
      "title": "LangChain raven-1",
      "url": "https://www.producthunt.com/products/langchain",
      "meta": "Product Hunt · 2026-12-16",
@@ -564,6 +650,14 @@
      "origin_source": "producthunt"
     },
     {
+     "title": "Eleven Lipsync",
+     "url": "https://www.producthunt.com/products/elevenlabs",
+     "meta": "Product Hunt · 2026-12-21",
+     "summary": "Match each speaker’s lip movements to dubbed audio",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
      "title": "Flights by The Weather Channel",
      "url": "https://www.producthunt.com/products/the-weather-channel",
      "meta": "Product Hunt · 2026-12-23",
@@ -572,10 +666,10 @@
      "origin_source": "producthunt"
     },
     {
-     "title": "Claude 3D Builds",
+     "title": "Claude Opus 5.6",
      "url": "https://www.producthunt.com/products/claude",
-     "meta": "Product Hunt · 2026-12-22",
-     "summary": "Describe an object and get a 3D model you can print",
+     "meta": "Product Hunt · 2026-12-21",
+     "summary": "Anthropic's new model for coding, design and 3D builds",
      "reason": null,
      "origin_source": "producthunt"
     },
@@ -608,30 +702,6 @@
      "url": "https://www.producthunt.com/products/diffkind",
      "meta": "Product Hunt · 2026-12-21",
      "summary": "Catch broken API calls and get draft PRs when APIs change",
-     "reason": null,
-     "origin_source": "producthunt"
-    },
-    {
-     "title": "Clips Collect",
-     "url": "https://www.producthunt.com/products/clips-collect",
-     "meta": "Product Hunt · 2026-12-23",
-     "summary": "Chord diagrams that sync to your guitar videos",
-     "reason": null,
-     "origin_source": "producthunt"
-    },
-    {
-     "title": "Artefakte",
-     "url": "https://www.producthunt.com/products/artefakte",
-     "meta": "Product Hunt · 2026-12-10",
-     "summary": "Claude artifacts as Home Screen apps on iPhone and Android",
-     "reason": null,
-     "origin_source": "producthunt"
-    },
-    {
-     "title": "edie",
-     "url": "https://www.producthunt.com/products/edie",
-     "meta": "Product Hunt · 2026-12-18",
-     "summary": "Agentic video editor. Edit videos by just describing.",
      "reason": null,
      "origin_source": "producthunt"
     }
