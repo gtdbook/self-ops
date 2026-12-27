@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T10:57:06.797115+08:00",
+ "updated_at": "2026-12-27T10:32:20.763767+08:00",
  "entries": [
   {
    "ts": "2026-11-05T08:24:45.610888+08:00",
@@ -996,6 +996,12 @@
    "kind": "token_promote",
    "target": "prefs.tokens",
    "detail": "flash(16次→+2.16)、anthropic(15次→+2.17)、opus(15次→+1.43)、gpt(12次→+4.29)、ada(12次→+0.97)、frontier(12次→+3.02)、claude(11次→+3.15)、kimi(11次→+0.95)"
+  },
+  {
+   "ts": "2026-12-27T10:32:20.763767+08:00",
+   "kind": "token_promote",
+   "target": "prefs.tokens",
+   "detail": "opus(17次→+1.85)、anthropic(15次→+2.56)、flash(14次→+2.55)、frontier(11次→+3.37)、kimi(11次→+1.40)、tell(10次→+0.50)、open(10次→+3.49)、claude(10次→+3.49)"
   }
  ]
 }
