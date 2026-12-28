@@ -1,0 +1,392 @@
+{
+ "week": "2026-W52",
+ "days": [
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25",
+  "2026-12-26",
+  "2026-12-27"
+ ],
+ "generated_at": "2026-12-28T11:17:37.204933+08:00",
+ "themes": [
+  {
+   "token": "claude",
+   "weight": 34,
+   "days": 7,
+   "samples": [
+    {
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+     "title": "[程序员] Claude 3D Builds 的开源替代",
+     "url": "https://www.v2ex.com/t/1267753#reply0"
+    }
+   ]
+  },
+  {
+   "token": "opus",
+   "weight": 34,
+   "days": 7,
+   "samples": [
+    {
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+     "url": "https://news.ycombinator.com/item?id=51000903"
+    }
+   ]
+  },
+  {
+   "token": "anthropic",
+   "weight": 28,
+   "days": 3,
+   "samples": [
+    {
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+     "title": "Block Anthropic traffic from your websites",
+     "url": "https://github.com/LEXUGE/robotic"
+    }
+   ]
+  },
+  {
+   "token": "open",
+   "weight": 26,
+   "days": 6,
+   "samples": [
+    {
+     "title": "Upload your agent logs to accelerate open-source LLM research",
+     "url": "https://commontraces.org/"
+    },
+    {
+     "title": "New York governor vetoes threat to the open web",
+     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
+    }
+   ]
+  },
+  {
+   "token": "flash",
+   "weight": 25,
+   "days": 6,
+   "samples": [
+    {
+     "title": "Kimi K3.2 Flash",
+     "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    },
+    {
+     "title": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+     "url": "https://www.ifanr.com/1703628?utm_source=rss&utm_medium=rss&utm_campaign"
+    }
+   ]
+  },
+  {
+   "token": "frontier",
+   "weight": 22,
+   "days": 7,
+   "samples": [
+    {
+     "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+     "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/"
+    },
+    {
+     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+     "url": "https://mistral.ai/news/mistral-discovery/"
+    }
+   ]
+  },
+  {
+   "token": "gemini",
+   "weight": 19,
+   "days": 7,
+   "samples": [
+    {
+     "title": "I got a live feed of everyone's Gemini chat titles",
+     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+    },
+    {
+     "title": "Google got Gemini back to the frontier",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+    }
+   ]
+  },
+  {
+   "token": "tell",
+   "weight": 19,
+   "days": 6,
+   "samples": [
+    {
+     "title": "Tell HN: Upvote interesting stories on /newest",
+     "url": "https://news.ycombinator.com/item?id=51008888"
+    },
+    {
+     "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+     "url": "https://news.ycombinator.com/item?id=51027707"
+    }
+   ]
+  },
+  {
+   "token": "kimi",
+   "weight": 19,
+   "days": 6,
+   "samples": [
+    {
+     "title": "Kimi K3.2 Flash",
+     "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    },
+    {
+     "title": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+     "url": "https://www.ifanr.com/1703628?utm_source=rss&utm_medium=rss&utm_campaign"
+    }
+   ]
+  },
+  {
+   "token": "openai",
+   "weight": 18,
+   "days": 6,
+   "samples": [
+    {
+     "title": "OpenAI adds live video chat to ChatGPT",
+     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    },
+    {
+     "title": "OpenAI Voyager",
+     "url": "https://openai.com/index/voyager/"
+    }
+   ]
+  },
+  {
+   "token": "ask",
+   "weight": 18,
+   "days": 6,
+   "samples": [
+    {
+     "title": "Ask HN: What are your predictions for 2027?",
+     "url": "https://news.ycombinator.com/item?id=50977627"
+    },
+    {
+     "title": "Ask HN: Best book you read in 2026?",
+     "url": "https://news.ycombinator.com/item?id=51008021"
+    }
+   ]
+  },
+  {
+   "token": "agentic",
+   "weight": 17,
+   "days": 7,
+   "samples": [
+    {
+     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    },
+    {
+     "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+     "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+    }
+   ]
+  }
+ ],
+ "top_items": [
+  {
+   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+   "url": "https://devin.ai/blog/neon-vs-opus",
+   "meta": "本周出现 2 天 · +243 分 / 7.6 小时 · 现 ⭐ 340",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 85.0
+  },
+  {
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "meta": "本周出现 2 天 · +859 分 / 11.4 小时 · 现 ⭐ 1551",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 85.0
+  },
+  {
+   "title": "Getting Started with Open Models",
+   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+   "meta": "本周出现 2 天 · +660 分 / 11.4 小时 · 现 ⭐ 1064",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 85.0
+  },
+  {
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "meta": "本周出现 1 天 · +612 分 / 10.4 小时 · 现 ⭐ 637",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Block Anthropic traffic from your websites",
+   "url": "https://github.com/LEXUGE/robotic",
+   "meta": "本周出现 1 天 · +477 分 / 7.4 小时 · 现 ⭐ 1361",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "meta": "本周出现 1 天 · +598 分 / 14.0 小时 · 现 ⭐ 831",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "meta": "本周出现 1 天 · +551 分 / 7.9 小时 · 现 ⭐ 846",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "meta": "本周出现 1 天 · +458 分 / 7.9 小时 · 现 ⭐ 595",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "meta": "本周出现 1 天 · +570 分 / 12.1 小时 · 现 ⭐ 1469",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  },
+  {
+   "title": "Google got Gemini back to the frontier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "meta": "本周出现 1 天 · +170 分 / 7.3 小时 · 现 ⭐ 396",
+   "summary": "",
+   "reason": null,
+   "origin_source": "hackernews",
+   "_score": 80.0
+  }
+ ],
+ "stats": {
+  "blog_rss": {
+   "mean": 1749.0,
+   "prev_mean": 2221.9,
+   "delta": -472.9,
+   "error_days": 0
+  },
+  "cn_rss": {
+   "mean": 276.3,
+   "prev_mean": 267.7,
+   "delta": 8.6,
+   "error_days": 0
+  },
+  "github_search": {
+   "mean": 27.0,
+   "prev_mean": 25.4,
+   "delta": 1.6,
+   "error_days": 0
+  },
+  "hackernews": {
+   "mean": 65.0,
+   "prev_mean": 55.0,
+   "delta": 10.0,
+   "error_days": 0
+  },
+  "producthunt": {
+   "mean": 93.9,
+   "prev_mean": 95.4,
+   "delta": -1.6,
+   "error_days": 0
+  }
+ },
+ "evolution_lines": [
+  "defense：跨 6 周重现，沉淀入「未归类」圃",
+  "cogent：跨 6 周重现，沉淀入「未归类」圃",
+  "openai、claude、open、gpt、google、agent、chatgpt、gemini：追加 2026-W52 周观察记录",
+  "prefs.tokens：chatgpt(24次→+2.65)、live(22次→+2.03)、gemini(21次→+2.47)、frontier(12次→+1.43)、duplex(12次→+1.85)、anna(12次→+1.85)、archive(12次→+1.85)、conversations(9次→+0.95)",
+  "prefs.tokens：live(22次→+2.42)、anthropic(19次→+0.87)、gemini(19次→+2.85)、chatgpt(18次→+3.02)、frontier(14次→+1.85)、flash(12次→+0.86)、duplex(12次→+2.26)、archive(12次→+2.26)",
+  "prefs.tokens：live(19次→+2.80)、gemini(18次→+3.21)、flash(17次→+1.31)、anthropic(17次→+1.32)、frontier(16次→+2.26)、kimi(13次→+0.50)、chatgpt(12次→+3.37)、opus(11次→+0.50)",
+  "prefs.tokens：anthropic(17次→+1.76)、live(16次→+3.16)、frontier(15次→+2.65)、opus(15次→+0.97)、gemini(15次→+3.54)、flash(13次→+1.75)、ada(12次→+0.50)、gpt(12次→+3.99)",
+  "prefs.tokens：flash(16次→+2.16)、anthropic(15次→+2.17)、opus(15次→+1.43)、gpt(12次→+4.29)、ada(12次→+0.97)、frontier(12次→+3.02)、claude(11次→+3.15)、kimi(11次→+0.95)",
+  "prefs.tokens：opus(17次→+1.85)、anthropic(15次→+2.56)、flash(14次→+2.55)、frontier(11次→+3.37)、kimi(11次→+1.40)、tell(10次→+0.50)、open(10次→+3.49)、claude(10次→+3.49)",
+  "prefs.tokens：flash(20次→+2.93)、opus(17次→+2.26)、anthropic(13次→+2.93)、frontier(11次→+3.70)、kimi(11次→+1.83)、tell(10次→+0.97)、open(10次→+3.82)、claude(10次→+3.82)"
+ ],
+ "garden": {
+  "total_themes": 54,
+  "evergreen": 13,
+  "new_this_week": 7,
+  "top": [
+   "🌸 openai（追踪 8 周 · 累计 203 次）",
+   "🌸 claude（追踪 8 周 · 累计 191 次）",
+   "🌸 open（追踪 6 周 · 累计 137 次）",
+   "🌸 gpt（追踪 5 周 · 累计 136 次）",
+   "🌸 gemini（追踪 4 周 · 累计 119 次）",
+   "🌸 code（追踪 3 周 · 累计 91 次）",
+   "🌸 google（追踪 5 周 · 累计 88 次）",
+   "🌸 model（追踪 3 周 · 累计 77 次）",
+   "🌸 astra（追踪 3 周 · 累计 74 次）",
+   "🌸 our（追踪 3 周 · 累计 71 次）",
+   "🌸 ask（追踪 3 周 · 累计 50 次）",
+   "🌸 nvidia（追踪 3 周 · 累计 46 次）",
+   "🌸 agent（追踪 3 周 · 累计 46 次）",
+   "research（追踪 1 周 · 累计 40 次）",
+   "cryptography（追踪 2 周 · 累计 39 次）",
+   "chatgpt（追踪 1 周 · 累计 36 次）",
+   "opus（追踪 1 周 · 累计 34 次）",
+   "carbon（追踪 1 周 · 累计 30 次）",
+   "amazon（追踪 1 周 · 累计 28 次）",
+   "anthropic（追踪 1 周 · 累计 28 次）",
+   "codex（追踪 2 周 · 累计 27 次）",
+   "live（追踪 1 周 · 累计 27 次）",
+   "scale（追踪 1 周 · 累计 26 次）",
+   "weights（追踪 1 周 · 累计 26 次）",
+   "flash（追踪 1 周 · 累计 25 次）",
+   "quantum（追踪 1 周 · 累计 24 次）",
+   "ergo（追踪 1 周 · 累计 24 次）",
+   "frontier（追踪 1 周 · 累计 22 次）",
+   "post（追踪 1 周 · 累计 21 次）",
+   "banana（追踪 1 周 · 累计 21 次）",
+   "nano（追踪 1 周 · 累计 21 次）",
+   "windows（追踪 1 周 · 累计 20 次）",
+   "tell（追踪 1 周 · 累计 19 次）",
+   "kimi（追踪 1 周 · 累计 19 次）",
+   "linux（追踪 1 周 · 累计 18 次）",
+   "video（追踪 1 周 · 累计 18 次）",
+   "anna（追踪 1 周 · 累计 18 次）",
+   "archive（追踪 1 周 · 累计 18 次）",
+   "duplex（追踪 1 周 · 累计 18 次）",
+   "huang（追踪 1 周 · 累计 17 次）",
+   "victory（追踪 1 周 · 累计 17 次）",
+   "agentic（追踪 1 周 · 累计 17 次）",
+   "sol（追踪 1 周 · 累计 16 次）",
+   "jensen（追踪 1 周 · 累计 14 次）",
+   "stop（追踪 1 周 · 累计 14 次）",
+   "work（追踪 1 周 · 累计 14 次）",
+   "source（追踪 1 周 · 累计 14 次）",
+   "brain（追踪 1 周 · 累计 13 次）",
+   "microsoft（追踪 1 周 · 累计 13 次）",
+   "api（追踪 1 周 · 累计 12 次）",
+   "models（追踪 1 周 · 累计 12 次）",
+   "security（追踪 1 周 · 累计 11 次）",
+   "send（追踪 1 周 · 累计 11 次）",
+   "apps（追踪 1 周 · 累计 10 次）"
+  ]
+ }
+}

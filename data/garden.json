@@ -55,9 +55,10 @@
    "weeks": [
     "2026-W45",
     "2026-W46",
-    "2026-W51"
+    "2026-W51",
+    "2026-W52"
    ],
-   "hits": 100,
+   "hits": 119,
    "samples": [
     {
      "title": "Gemini 4 Carbon",
@@ -72,7 +73,7 @@
      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
     }
    ],
-   "last_week": "2026-W51"
+   "last_week": "2026-W52"
   },
   "carbon": {
    "first_week": "2026-W45",
@@ -143,9 +144,10 @@
     "2026-W48",
     "2026-W49",
     "2026-W50",
-    "2026-W51"
+    "2026-W51",
+    "2026-W52"
    ],
-   "hits": 185,
+   "hits": 203,
    "samples": [
     {
      "title": "OpenAI's agents talked to each other through the CPU Cache",
@@ -160,7 +162,7 @@
      "url": "https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/"
     }
    ],
-   "last_week": "2026-W51"
+   "last_week": "2026-W52"
   },
   "our": {
    "first_week": "2026-W45",
@@ -235,9 +237,10 @@
     "2026-W46",
     "2026-W47",
     "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W52"
    ],
-   "hits": 111,
+   "hits": 137,
    "samples": [
     {
      "title": "Breaking the open web won't stop the bad bots",
@@ -252,7 +255,7 @@
      "url": "https://ketchup3d.github.io/app/"
     }
    ],
-   "last_week": "2026-W50"
+   "last_week": "2026-W52"
   },
   "research": {
    "first_week": "2026-W45",
@@ -285,9 +288,10 @@
     "2026-W48",
     "2026-W49",
     "2026-W50",
-    "2026-W51"
+    "2026-W51",
+    "2026-W52"
    ],
-   "hits": 157,
+   "hits": 191,
    "samples": [
     {
      "title": "Claude Code sends your email address to websites",
@@ -302,15 +306,16 @@
      "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers"
     }
    ],
-   "last_week": "2026-W51"
+   "last_week": "2026-W52"
   },
   "ask": {
    "first_week": "2026-W45",
    "weeks": [
     "2026-W45",
-    "2026-W50"
+    "2026-W50",
+    "2026-W52"
    ],
-   "hits": 32,
+   "hits": 50,
    "samples": [
     {
      "title": "Ask HN: Which TV do you recommend for privacy?",
@@ -325,7 +330,7 @@
      "url": "https://news.ycombinator.com/item?id=50797973"
     }
    ],
-   "last_week": "2026-W50"
+   "last_week": "2026-W52"
   },
   "brain": {
    "first_week": "2026-W45",
@@ -950,8 +955,134 @@
     }
    ],
    "last_week": "2026-W51"
+  },
+  "opus": {
+   "first_week": "2026-W52",
+   "weeks": [
+    "2026-W52"
+   ],
+   "hits": 34,
+   "samples": [
+    {
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+     "url": "https://news.ycombinator.com/item?id=51000903"
+    }
+   ],
+   "last_week": "2026-W52"
+  },
+  "anthropic": {
+   "first_week": "2026-W52",
+   "weeks": [
+    "2026-W52"
+   ],
+   "hits": 28,
+   "samples": [
+    {
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+     "title": "Block Anthropic traffic from your websites",
+     "url": "https://github.com/LEXUGE/robotic"
+    }
+   ],
+   "last_week": "2026-W52"
+  },
+  "flash": {
+   "first_week": "2026-W52",
+   "weeks": [
+    "2026-W52"
+   ],
+   "hits": 25,
+   "samples": [
+    {
+     "title": "Kimi K3.2 Flash",
+     "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    },
+    {
+     "title": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+     "url": "https://www.ifanr.com/1703628?utm_source=rss&utm_medium=rss&utm_campaign"
+    }
+   ],
+   "last_week": "2026-W52"
+  },
+  "frontier": {
+   "first_week": "2026-W52",
+   "weeks": [
+    "2026-W52"
+   ],
+   "hits": 22,
+   "samples": [
+    {
+     "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+     "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/"
+    },
+    {
+     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+     "url": "https://mistral.ai/news/mistral-discovery/"
+    }
+   ],
+   "last_week": "2026-W52"
+  },
+  "tell": {
+   "first_week": "2026-W52",
+   "weeks": [
+    "2026-W52"
+   ],
+   "hits": 19,
+   "samples": [
+    {
+     "title": "Tell HN: Upvote interesting stories on /newest",
+     "url": "https://news.ycombinator.com/item?id=51008888"
+    },
+    {
+     "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+     "url": "https://news.ycombinator.com/item?id=51027707"
+    }
+   ],
+   "last_week": "2026-W52"
+  },
+  "kimi": {
+   "first_week": "2026-W52",
+   "weeks": [
+    "2026-W52"
+   ],
+   "hits": 19,
+   "samples": [
+    {
+     "title": "Kimi K3.2 Flash",
+     "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    },
+    {
+     "title": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+     "url": "https://www.ifanr.com/1703628?utm_source=rss&utm_medium=rss&utm_campaign"
+    }
+   ],
+   "last_week": "2026-W52"
+  },
+  "agentic": {
+   "first_week": "2026-W52",
+   "weeks": [
+    "2026-W52"
+   ],
+   "hits": 17,
+   "samples": [
+    {
+     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    },
+    {
+     "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+     "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+    }
+   ],
+   "last_week": "2026-W52"
   }
  },
- "updated_at": "2026-12-21T10:39:14.192397+08:00",
- "week": "2026-W51"
+ "updated_at": "2026-12-28T11:17:37.265229+08:00",
+ "week": "2026-W52"
 }
