@@ -3,15 +3,15 @@ type: theme
 token: agent
 bed: AI 与智能体
 first_week: 2026-W41
-last_week: 2026-W52
-weeks: 10
-hits: 73
+last_week: 2026-W53
+weeks: 11
+hits: 76
 status: 常青
 ---
 
 # agent
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 
@@ -61,14 +61,17 @@ status: 常青
 - [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/) — 飙升榜 · 2026-12-14
 - [Instinct brings its AI agent to Google Messages with RCS support](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/) — 博客与技术媒体 · 2026-12-14
 - [Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval) — 博客与技术媒体 · 2026-12-14
+### 2026-W53
+
+- [[分享创造] tmux-agents tmux 原生 多项目 多 AI 多角色的并行指挥台](https://www.v2ex.com/t/1268030#reply0) — 中文技术圈 · 2026-12-28
 
 ## 相关页（真实共同出现 ≥2 条）
 
 - [[introducing]]（共同出现 9 条）
+- [[amazon]]（共同出现 8 条）
 - [[google]]（共同出现 5 条）
-- [[amazon]]（共同出现 5 条）
 - [[muse]]（共同出现 5 条）
 - [[apple]]（共同出现 4 条）
 - [[mac]]（共同出现 4 条）
-- [[discovery]]（共同出现 4 条）
-- [[codex]]（共同出现 3 条）
+- [[own]]（共同出现 4 条）
+- [[codex]]（共同出现 4 条）

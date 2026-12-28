@@ -6,7 +6,7 @@ first_week: 2026-W46
 last_week: 2026-W52
 weeks: 4
 hits: 25
-status: 常青
+status: 休眠
 ---
 
 # airlines

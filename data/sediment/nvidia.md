@@ -3,15 +3,15 @@ type: theme
 token: nvidia
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W52
-weeks: 10
-hits: 52
+last_week: 2026-W53
+weeks: 11
+hits: 46
 status: 常青
 ---
 
 # nvidia
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 
@@ -57,11 +57,14 @@ status: 常青
 ### 2026-W51
 
 - [Here is Jensen Huang’s plan to stop Nvidia chip diversion](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/) — 博客与技术媒体 · 2026-12-14
+### 2026-W53
+
+- [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) — 飙升榜 · 2026-12-28
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[huang]]（共同出现 30 条）
-- [[jensen]]（共同出现 22 条）
+- [[huang]]（共同出现 32 条）
+- [[jensen]]（共同出现 24 条）
 - [[victory]]（共同出现 5 条）
 - [[stop]]（共同出现 4 条）
 - [[chatgpt]]（共同出现 4 条）

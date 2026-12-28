@@ -3,7 +3,7 @@ type: theme
 token: victory
 bed: 未归类
 first_week: 2026-W48
-last_week: 2026-W52
+last_week: 2026-W53
 weeks: 2
 hits: 26
 status: 活跃
@@ -11,7 +11,7 @@ status: 活跃
 
 # victory
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 

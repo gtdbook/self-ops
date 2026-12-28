@@ -3,15 +3,15 @@ type: theme
 token: linux
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W52
-weeks: 10
-hits: 42
+last_week: 2026-W53
+weeks: 11
+hits: 50
 status: 常青
 ---
 
 # linux
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 
@@ -53,6 +53,9 @@ status: 常青
 ### 2026-W51
 
 - [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/) — 飙升榜 · 2026-12-14
+### 2026-W53
+
+- [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) — 飙升榜 · 2026-12-28
 
 ## 相关页（真实共同出现 ≥2 条）
 
@@ -62,3 +65,4 @@ status: 常青
 - [[nvidia]]（共同出现 2 条）
 - [[security]]（共同出现 2 条）
 - [[vulnerability]]（共同出现 2 条）
+- [[apple]]（共同出现 2 条）

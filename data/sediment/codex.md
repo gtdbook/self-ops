@@ -3,15 +3,15 @@ type: theme
 token: codex
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W52
-weeks: 11
+last_week: 2026-W53
+weeks: 12
 hits: 59
 status: 常青
 ---
 
 # codex
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 
@@ -56,6 +56,10 @@ status: 常青
 - [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) — 博客与技术媒体 · 2026-12-14
 - [Gondola doubles revenue as its team builds more with Codex](https://openai.com/business/customer-stories/gondola) — 博客与技术媒体 · 2026-12-14
 - [[程序员] 大家让 Claude Code/Codex 跑长任务时，合上电脑之后怎么办？](https://www.v2ex.com/t/1264613#reply12) — 中文技术圈 · 2026-12-14
+### 2026-W53
+
+- [[OpenAI] 给 Codex 做了个查符号的 Skill，为什么 ⑳ 的下一个字符是 ⑴？](https://www.v2ex.com/t/1268026#reply0) — 中文技术圈 · 2026-12-28
+- [vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak) — GitHub 新星榜 · 2026-12-28
 
 ## 相关页（真实共同出现 ≥2 条）
 
@@ -63,7 +67,7 @@ status: 常青
 - [[gondola]]（共同出现 32 条）
 - [[revenue]]（共同出现 32 条）
 - [[team]]（共同出现 32 条）
-- [[claude]]（共同出现 10 条）
-- [[code]]（共同出现 9 条）
-- [[gpt]]（共同出现 3 条）
-- [[openai]]（共同出现 3 条）
+- [[claude]]（共同出现 11 条）
+- [[code]]（共同出现 10 条）
+- [[openai]]（共同出现 5 条）
+- [[agent]]（共同出现 4 条）

@@ -3,15 +3,15 @@ type: theme
 token: open
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W52
-weeks: 12
-hits: 98
+last_week: 2026-W53
+weeks: 13
+hits: 106
 status: 常青
 ---
 
 # open
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 
@@ -69,14 +69,17 @@ status: 常青
 
 - [Show HN: Open list of 51 direct cancellation links and refund dispute scripts](https://github.com/hitxueliang/cancel-without-pain) — Hacker News 热榜 · 2026-12-21
 - [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/) — Hacker News 热榜 · 2026-12-21
+### 2026-W53
+
+- [21ar/open-ui](https://github.com/21ar/open-ui) — GitHub 新星榜 · 2026-12-28
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[source]]（共同出现 50 条）
+- [[source]]（共同出现 58 条）
 - [[english]]（共同出现 26 条）
 - [[join]]（共同出现 26 条）
+- [[weight]]（共同出现 21 条）
 - [[face]]（共同出现 17 条）
+- [[hugging]]（共同出现 17 条）
 - [[state]]（共同出现 17 条）
 - [[model]]（共同出现 12 条）
-- [[claude]]（共同出现 7 条）
-- [[amazon]]（共同出现 5 条）

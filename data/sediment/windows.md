@@ -3,15 +3,15 @@ type: theme
 token: windows
 bed: 未归类
 first_week: 2026-W44
-last_week: 2026-W52
-weeks: 6
-hits: 42
+last_week: 2026-W53
+weeks: 7
+hits: 45
 status: 常青
 ---
 
 # windows
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 
@@ -42,10 +42,15 @@ status: 常青
 - [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) — GitHub 新星榜 · 2026-11-30
 - [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) — GitHub 新星榜 · 2026-11-30
 - [Codelab781/windows-clipboard-sync-manager](https://github.com/Codelab781/windows-clipboard-sync-manager) — GitHub 新星榜 · 2026-11-30
+### 2026-W53
+
+- [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/) — 飙升榜 · 2026-12-28
 
 ## 相关页（真实共同出现 ≥2 条）
 
 - [[pdf]]（共同出现 4 条）
+- [[mac]]（共同出现 3 条）
 - [[app]]（共同出现 2 条）
 - [[microsoft]]（共同出现 2 条）
 - [[data]]（共同出现 2 条）
+- [[agent]]（共同出现 2 条）

@@ -6,7 +6,7 @@ first_week: 2026-W43
 last_week: 2026-W52
 weeks: 5
 hits: 24
-status: 常青
+status: 休眠
 ---
 
 # mcp

@@ -3,15 +3,15 @@ type: theme
 token: model
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W52
-weeks: 11
-hits: 51
+last_week: 2026-W53
+weeks: 12
+hits: 58
 status: 常青
 ---
 
 # model
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 
@@ -59,6 +59,9 @@ status: 常青
 ### 2026-W51
 
 - [Deterministic BitTorrent Infohashes for Open-Weight Models](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md) — Hacker News 热榜 · 2026-12-14
+### 2026-W53
+
+- [Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html) — 飙升榜 · 2026-12-28
 
 ## 相关页（真实共同出现 ≥2 条）
 

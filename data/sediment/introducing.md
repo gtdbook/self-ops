@@ -3,15 +3,15 @@ type: theme
 token: introducing
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W52
+last_week: 2026-W53
 weeks: 8
-hits: 46
+hits: 41
 status: 常青
 ---
 
 # introducing
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 

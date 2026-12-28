@@ -3,15 +3,15 @@ type: theme
 token: flash
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W52
-weeks: 10
-hits: 25
+last_week: 2026-W53
+weeks: 11
+hits: 49
 status: 常青
 ---
 
 # flash
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 
@@ -53,10 +53,14 @@ status: 常青
 - [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash) — 飙升榜 · 2026-12-20
 - [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) — Hacker News 热榜 · 2026-12-19
 - [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) — GitHub 新星榜 · 2026-12-14
+### 2026-W53
+
+- [派早报：腾讯混元发布 Hy4.1 flash 模型等](https://sspai.com/post/121513) — 多源共振 · 2026-12-28
 
 ## 相关页（真实共同出现 ≥2 条）
 
 - [[deepseek]]（共同出现 17 条）
 - [[out]]（共同出现 3 条）
 - [[nano]]（共同出现 3 条）
+- [[uncensored]]（共同出现 2 条）
 - [[gemini]]（共同出现 2 条）

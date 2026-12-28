@@ -3,15 +3,15 @@ type: theme
 token: live
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W52
-weeks: 12
-hits: 49
+last_week: 2026-W53
+weeks: 13
+hits: 53
 status: 常青
 ---
 
 # live
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 
@@ -58,14 +58,17 @@ status: 常青
 - [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) — 多源共振 · 2026-12-21
 - [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) — 飙升榜 · 2026-12-21
 - [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) — 博客与技术媒体 · 2026-12-21
+### 2026-W53
+
+- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) — 博客与技术媒体 · 2026-12-28
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[gemini]]（共同出现 25 条）
+- [[gemini]]（共同出现 30 条）
+- [[duplex]]（共同出现 16 条）
 - [[introducing]]（共同出现 13 条）
-- [[frontier]]（共同出现 8 条）
-- [[chat]]（共同出现 7 条）
-- [[video]]（共同出现 6 条）
-- [[chatgpt]]（共同出现 5 条）
-- [[openai]]（共同出现 5 条）
-- [[archive]]（共同出现 3 条）
+- [[frontier]]（共同出现 13 条）
+- [[pushing]]（共同出现 13 条）
+- [[video]]（共同出现 7 条）
+- [[chatgpt]]（共同出现 6 条）
+- [[openai]]（共同出现 6 条）

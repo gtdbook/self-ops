@@ -3,7 +3,7 @@ type: theme
 token: quantum
 bed: 未归类
 first_week: 2026-W43
-last_week: 2026-W52
+last_week: 2026-W53
 weeks: 4
 hits: 37
 status: 常青
@@ -11,7 +11,7 @@ status: 常青
 
 # quantum
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 
@@ -36,4 +36,5 @@ status: 常青
 - [[post]]（共同出现 28 条）
 - [[cryptography]]（共同出现 21 条）
 - [[transition]]（共同出现 21 条）
+- [[statement]]（共同出现 17 条）
 - [[pdf]]（共同出现 2 条）

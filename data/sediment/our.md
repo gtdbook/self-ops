@@ -3,15 +3,15 @@ type: theme
 token: our
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W52
-weeks: 8
-hits: 30
+last_week: 2026-W53
+weeks: 9
+hits: 36
 status: 常青
 ---
 
 # our
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 
@@ -43,6 +43,10 @@ status: 常青
 ### 2026-W50
 
 - [Gaia unveils two-billion-star map of our galaxy and beyond](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond) — Hacker News 热榜 · 2026-12-07
+### 2026-W53
+
+- [In Memoriam: Our top 12 Clint Eastwood films](https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/) — 博客与技术媒体 · 2026-12-28
+- [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/) — 博客与技术媒体 · 2026-12-28
 
 ## 相关页（真实共同出现 ≥2 条）
 

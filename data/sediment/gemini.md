@@ -3,15 +3,15 @@ type: theme
 token: gemini
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W52
-weeks: 9
-hits: 70
+last_week: 2026-W53
+weeks: 10
+hits: 75
 status: 常青
 ---
 
 # gemini
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 
@@ -50,14 +50,19 @@ status: 常青
 - [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) — 飙升榜 · 2026-12-21
 - [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) — 博客与技术媒体 · 2026-12-21
 - [[OpenAI] Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？](https://www.v2ex.com/t/1266133#reply0) — 中文技术圈 · 2026-12-21
+### 2026-W53
+
+- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) — 博客与技术媒体 · 2026-12-28
+- [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) — 博客与技术媒体 · 2026-12-28
+- [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) — Hacker News 热榜 · 2026-12-28
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[frontier]]（共同出现 27 条）
-- [[live]]（共同出现 25 条）
+- [[frontier]]（共同出现 34 条）
+- [[live]]（共同出现 30 条）
 - [[carbon]]（共同出现 24 条）
 - [[model]]（共同出现 19 条）
 - [[next]]（共同出现 17 条）
 - [[our]]（共同出现 17 条）
-- [[introducing]]（共同出现 13 条）
-- [[google]]（共同出现 12 条）
+- [[duplex]]（共同出现 15 条）
+- [[google]]（共同出现 15 条）

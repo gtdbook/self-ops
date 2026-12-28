@@ -3,15 +3,15 @@ type: theme
 token: claude
 bed: AI 与智能体
 first_week: 2026-W41
-last_week: 2026-W52
-weeks: 11
-hits: 116
+last_week: 2026-W53
+weeks: 12
+hits: 132
 status: 常青
 ---
 
 # claude
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 
@@ -66,14 +66,18 @@ status: 常青
 - [[Google] 打算从 Claude Code 主力换回 Antigravity CLI 了](https://www.v2ex.com/t/1266136#reply0) — 中文技术圈 · 2026-12-21
 - [[推广] [产品自荐] XClaude 圣诞特价：Claude Code 独享 VPS 套餐 ¥238/月起，12 月 26 日截止](https://www.v2ex.com/t/1266134#reply0) — 中文技术圈 · 2026-12-21
 - [[OpenAI] Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？](https://www.v2ex.com/t/1266133#reply0) — 中文技术圈 · 2026-12-21
+### 2026-W53
+
+- [Anthropic engineer argues Claude should have conditional lethal authority](https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20) — Hacker News 热榜 · 2026-12-28
+- [Claude 3D Builds](https://www.producthunt.com/products/claude) — Product Hunt 新品 · 2026-12-28
 
 ## 相关页（真实共同出现 ≥2 条）
 
 - [[code]]（共同出现 37 条）
-- [[gpt]]（共同出现 12 条）
-- [[codex]]（共同出现 10 条）
-- [[gemini]]（共同出现 8 条）
-- [[open]]（共同出现 7 条）
-- [[api]]（共同出现 6 条）
-- [[pro]]（共同出现 6 条）
-- [[google]]（共同出现 5 条）
+- [[gpt]]（共同出现 13 条）
+- [[codex]]（共同出现 11 条）
+- [[opus]]（共同出现 10 条）
+- [[anthropic]]（共同出现 10 条）
+- [[gemini]]（共同出现 9 条）
+- [[ask]]（共同出现 8 条）
+- [[pro]]（共同出现 7 条）

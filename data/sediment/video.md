@@ -3,15 +3,15 @@ type: theme
 token: video
 bed: 未归类
 first_week: 2026-W42
-last_week: 2026-W52
-weeks: 10
-hits: 30
+last_week: 2026-W53
+weeks: 11
+hits: 36
 status: 常青
 ---
 
 # video
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 
@@ -58,14 +58,18 @@ status: 常青
 ### 2026-W52
 
 - [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) — 多源共振 · 2026-12-21
+### 2026-W53
+
+- [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) — GitHub 新星榜 · 2026-12-28
+- [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) — GitHub 新星榜 · 2026-12-28
 
 ## 相关页（真实共同出现 ≥2 条）
 
+- [[live]]（共同出现 7 条）
 - [[gpt]]（共同出现 7 条）
-- [[live]]（共同出现 6 条）
+- [[chatgpt]]（共同出现 6 条）
+- [[openai]]（共同出现 6 条）
+- [[uncensored]]（共同出现 6 条）
 - [[code]]（共同出现 6 条）
-- [[chat]]（共同出现 5 条）
-- [[chatgpt]]（共同出现 5 条）
-- [[openai]]（共同出现 5 条）
 - [[astra]]（共同出现 2 条）
 - [[built]]（共同出现 2 条）

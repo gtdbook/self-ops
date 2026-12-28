@@ -6,7 +6,7 @@ first_week: 2026-W41
 last_week: 2026-W52
 weeks: 10
 hits: 24
-status: 常青
+status: 休眠
 ---
 
 # build
@@ -61,8 +61,8 @@ status: 常青
 - [[cogent]]（共同出现 28 条）
 - [[cyber]]（共同出现 28 条）
 - [[defense]]（共同出现 28 条）
-- [[factories]]（共同出现 28 条）
 - [[openai]]（共同出现 28 条）
 - [[api]]（共同出现 15 条）
 - [[decisions]]（共同出现 15 条）
 - [[google]]（共同出现 4 条）
+- [[model]]（共同出现 3 条）

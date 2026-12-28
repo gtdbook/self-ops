@@ -3,15 +3,15 @@ type: theme
 token: doubles
 bed: 未归类
 first_week: 2026-W45
-last_week: 2026-W52
+last_week: 2026-W53
 weeks: 7
-hits: 30
+hits: 23
 status: 常青
 ---
 
 # doubles
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 

@@ -3,15 +3,15 @@ type: theme
 token: anthropic
 bed: 未归类
 first_week: 2026-W42
-last_week: 2026-W52
-weeks: 8
-hits: 49
+last_week: 2026-W53
+weeks: 9
+hits: 66
 status: 常青
 ---
 
 # anthropic
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 
@@ -47,14 +47,17 @@ status: 常青
 - [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) — 飙升榜 · 2026-12-21
 - [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/) — 博客与技术媒体 · 2026-12-21
 - [anthropics/rattle](https://github.com/anthropics/rattle) — GitHub 新星榜 · 2026-12-21
+### 2026-W53
+
+- [Anthropic engineer argues Claude should have conditional lethal authority](https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20) — Hacker News 热榜 · 2026-12-28
 
 ## 相关页（真实共同出现 ≥2 条）
 
-- [[cryptography]]（共同出现 8 条）
+- [[claude]]（共同出现 10 条）
+- [[cryptography]]（共同出现 9 条）
 - [[openai]]（共同出现 8 条）
+- [[opus]]（共同出现 7 条）
 - [[code]]（共同出现 4 条）
-- [[claude]]（共同出现 3 条）
+- [[own]]（共同出现 4 条）
 - [[training]]（共同出现 3 条）
-- [[control]]（共同出现 2 条）
-- [[source]]（共同出现 2 条）
-- [[anything]]（共同出现 2 条）
+- [[work]]（共同出现 3 条）

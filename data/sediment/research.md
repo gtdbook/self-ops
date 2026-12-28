@@ -3,15 +3,15 @@ type: theme
 token: research
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W52
-weeks: 11
-hits: 43
+last_week: 2026-W53
+weeks: 12
+hits: 50
 status: 常青
 ---
 
 # research
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 
@@ -55,6 +55,10 @@ status: 常青
 ### 2026-W52
 
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — 博客与技术媒体 · 2026-12-21
+### 2026-W53
+
+- [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — 博客与技术媒体 · 2026-12-28
+- [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) — 博客与技术媒体 · 2026-12-28
 
 ## 相关页（真实共同出现 ≥2 条）
 

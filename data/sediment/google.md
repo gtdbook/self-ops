@@ -3,15 +3,15 @@ type: theme
 token: google
 bed: 未归类
 first_week: 2026-W41
-last_week: 2026-W52
-weeks: 11
-hits: 85
+last_week: 2026-W53
+weeks: 12
+hits: 79
 status: 常青
 ---
 
 # google
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 
@@ -61,14 +61,17 @@ status: 常青
 
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — 博客与技术媒体 · 2026-12-21
 - [[Google] 打算从 Claude Code 主力换回 Antigravity CLI 了](https://www.v2ex.com/t/1266136#reply0) — 中文技术圈 · 2026-12-21
+### 2026-W53
+
+- [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — 博客与技术媒体 · 2026-12-28
 
 ## 相关页（真实共同出现 ≥2 条）
 
 - [[adobe]]（共同出现 25 条）
 - [[everyday]]（共同出现 25 条）
-- [[pro]]（共同出现 13 条）
-- [[gemini]]（共同出现 12 条）
+- [[pro]]（共同出现 16 条）
+- [[gemini]]（共同出现 15 条）
+- [[agentic]]（共同出现 10 条）
+- [[research]]（共同出现 10 条）
 - [[agent]]（共同出现 5 条）
 - [[claude]]（共同出现 5 条）
-- [[out]]（共同出现 4 条）
-- [[model]]（共同出现 4 条）

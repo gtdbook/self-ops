@@ -3,15 +3,15 @@ type: theme
 token: openai
 bed: AI 与智能体
 first_week: 2026-W41
-last_week: 2026-W52
-weeks: 12
-hits: 132
+last_week: 2026-W53
+weeks: 13
+hits: 114
 status: 常青
 ---
 
 # openai
 
-> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W52
+> 沉淀判据：跨 ≥2 周反复出现。观察记录**只进不改**、矛盾并存不终审；每条带出处。最近沉淀 2026-W53
 
 ## 观察记录
 
@@ -73,6 +73,9 @@ status: 常青
 - [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) — 多源共振 · 2026-12-21
 - [[OpenAI] Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？](https://www.v2ex.com/t/1266133#reply0) — 中文技术圈 · 2026-12-21
 - [[OpenAI] Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？](https://www.v2ex.com/t/1266133#reply3) — 中文技术圈 · 2026-12-21
+### 2026-W53
+
+- [[OpenAI] 给 Codex 做了个查符号的 Skill，为什么 ⑳ 的下一个字符是 ⑴？](https://www.v2ex.com/t/1268026#reply0) — 中文技术圈 · 2026-12-28
 
 ## 相关页（真实共同出现 ≥2 条）
 

@@ -6,7 +6,7 @@ first_week: 2026-W41
 last_week: 2026-W52
 weeks: 9
 hits: 24
-status: 常青
+status: 休眠
 ---
 
 # making
