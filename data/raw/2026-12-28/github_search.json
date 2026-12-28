@@ -1,7 +1,7 @@
 {
  "source": "github_search",
- "updated_at": "2026-12-28T12:46:31.712289+08:00",
- "count": 24,
+ "updated_at": "2026-12-28T21:54:01.029891+08:00",
+ "count": 25,
  "items": [
   {
    "id": "gh-1505220364",
@@ -83,7 +83,7 @@
    "id": "gh-1506359328",
    "title": "khang99kl/ai-pentest",
    "url": "https://github.com/khang99kl/ai-pentest",
-   "stars": 1244,
+   "stars": 1247,
    "language": "Python",
    "description": "ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。",
    "created_at": "2026-12-22T00:14:01Z",
@@ -99,6 +99,10 @@
     {
      "t": "2026-12-28T12:46:31.712289+08:00",
      "score": 1244
+    },
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 1247
     }
    ]
   },
@@ -106,7 +110,7 @@
    "id": "gh-1507858237",
    "title": "erfanzar/inferrax",
    "url": "https://github.com/erfanzar/inferrax",
-   "stars": 979,
+   "stars": 1019,
    "language": "Rust",
    "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
    "created_at": "2026-12-22T23:17:36Z",
@@ -114,6 +118,10 @@
     {
      "t": "2026-12-28T12:46:31.712289+08:00",
      "score": 979
+    },
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 1019
     }
    ]
   },
@@ -121,7 +129,7 @@
    "id": "gh-1508117110",
    "title": "LiteLoaderCC/LiteloaderCC",
    "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-   "stars": 1277,
+   "stars": 2119,
    "language": "JavaScript",
    "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
    "created_at": "2026-12-23T04:35:10Z",
@@ -129,6 +137,10 @@
     {
      "t": "2026-12-28T12:46:31.712289+08:00",
      "score": 1277
+    },
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 2119
     }
    ]
   },
@@ -136,7 +148,7 @@
    "id": "gh-1508306439",
    "title": "imetn/homelab-os",
    "url": "https://github.com/imetn/homelab-os",
-   "stars": 1025,
+   "stars": 1096,
    "language": "Go",
    "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
    "created_at": "2026-12-23T07:48:23Z",
@@ -148,6 +160,10 @@
     {
      "t": "2026-12-28T12:46:31.712289+08:00",
      "score": 1025
+    },
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 1096
     }
    ]
   },
@@ -155,7 +171,7 @@
    "id": "gh-1508604490",
    "title": "cihataykas/talktofit-3d-exercises",
    "url": "https://github.com/cihataykas/talktofit-3d-exercises",
-   "stars": 1358,
+   "stars": 1426,
    "language": "Python",
    "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
    "created_at": "2026-12-23T12:08:43Z",
@@ -171,6 +187,10 @@
     {
      "t": "2026-12-28T12:46:31.712289+08:00",
      "score": 1358
+    },
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 1426
     }
    ]
   },
@@ -198,10 +218,25 @@
    ]
   },
   {
+   "id": "gh-1509069760",
+   "title": "geliatikah/robrun",
+   "url": "https://github.com/geliatikah/robrun",
+   "stars": 988,
+   "language": "CSS",
+   "description": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.",
+   "created_at": "2026-12-23T18:23:32Z",
+   "history": [
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 988
+    }
+   ]
+  },
+  {
    "id": "gh-1509446859",
    "title": "adaptyteam/paywall-expert",
    "url": "https://github.com/adaptyteam/paywall-expert",
-   "stars": 1239,
+   "stars": 1249,
    "language": "Python",
    "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
    "created_at": "2026-12-24T01:17:11Z",
@@ -217,6 +252,10 @@
     {
      "t": "2026-12-28T12:46:31.712289+08:00",
      "score": 1239
+    },
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 1249
     }
    ]
   },
@@ -224,7 +263,7 @@
    "id": "gh-1509859313",
    "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
    "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
-   "stars": 3043,
+   "stars": 3265,
    "language": "",
    "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
    "created_at": "2026-12-24T08:52:02Z",
@@ -240,6 +279,10 @@
     {
      "t": "2026-12-28T12:46:31.712289+08:00",
      "score": 3043
+    },
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 3265
     }
    ]
   },
@@ -247,7 +290,7 @@
    "id": "gh-1509944576",
    "title": "canaone-ca/canada-one",
    "url": "https://github.com/canaone-ca/canada-one",
-   "stars": 1135,
+   "stars": 1957,
    "language": "JavaScript",
    "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
    "created_at": "2026-12-24T10:10:00Z",
@@ -259,6 +302,10 @@
     {
      "t": "2026-12-28T12:46:31.712289+08:00",
      "score": 1135
+    },
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 1957
     }
    ]
   },
@@ -266,7 +313,7 @@
    "id": "gh-1510069953",
    "title": "yetone/alma",
    "url": "https://github.com/yetone/alma",
-   "stars": 7141,
+   "stars": 7534,
    "language": "Go",
    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "created_at": "2026-12-24T12:09:19Z",
@@ -282,6 +329,10 @@
     {
      "t": "2026-12-28T12:46:31.712289+08:00",
      "score": 7141
+    },
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 7534
     }
    ]
   },
@@ -289,7 +340,7 @@
    "id": "gh-1510691550",
    "title": "fursonek/smooth",
    "url": "https://github.com/fursonek/smooth",
-   "stars": 9146,
+   "stars": 10055,
    "language": "Rust",
    "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
    "created_at": "2026-12-24T22:29:12Z",
@@ -305,6 +356,10 @@
     {
      "t": "2026-12-28T12:46:31.712289+08:00",
      "score": 9146
+    },
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 10055
     }
    ]
   },
@@ -312,7 +367,7 @@
    "id": "gh-1510826636",
    "title": "Symbolia-Assurance/hybrid-cls-v2",
    "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
-   "stars": 1095,
+   "stars": 1107,
    "language": "Python",
    "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
    "created_at": "2026-12-25T01:54:16Z",
@@ -328,6 +383,10 @@
     {
      "t": "2026-12-28T12:46:31.712289+08:00",
      "score": 1095
+    },
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 1107
     }
    ]
   },
@@ -335,7 +394,7 @@
    "id": "gh-1510867633",
    "title": "brocketdesign/cat-cursor",
    "url": "https://github.com/brocketdesign/cat-cursor",
-   "stars": 1214,
+   "stars": 1408,
    "language": "Swift",
    "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
    "created_at": "2026-12-25T02:53:11Z",
@@ -351,6 +410,10 @@
     {
      "t": "2026-12-28T12:46:31.712289+08:00",
      "score": 1214
+    },
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 1408
     }
    ]
   },
@@ -358,7 +421,7 @@
    "id": "gh-1511554330",
    "title": "rysana-os/ftlc",
    "url": "https://github.com/rysana-os/ftlc",
-   "stars": 1707,
+   "stars": 1844,
    "language": "C++",
    "description": "FTLC is a C and C++ compiler",
    "created_at": "2026-12-25T16:00:50Z",
@@ -374,6 +437,10 @@
     {
      "t": "2026-12-28T12:46:31.712289+08:00",
      "score": 1707
+    },
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 1844
     }
    ]
   },
@@ -381,7 +448,7 @@
    "id": "gh-1511861985",
    "title": "anomalyco/bloodshot",
    "url": "https://github.com/anomalyco/bloodshot",
-   "stars": 4781,
+   "stars": 5259,
    "language": "C",
    "description": "A code-first film studio written in Blood",
    "created_at": "2026-12-25T22:13:37Z",
@@ -397,6 +464,10 @@
     {
      "t": "2026-12-28T12:46:31.712289+08:00",
      "score": 4781
+    },
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 5259
     }
    ]
   },
@@ -404,7 +475,7 @@
    "id": "gh-1511877451",
    "title": "context-dot-dev/blood-browser",
    "url": "https://github.com/context-dot-dev/blood-browser",
-   "stars": 3453,
+   "stars": 3884,
    "language": "JavaScript",
    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
    "created_at": "2026-12-25T22:36:33Z",
@@ -420,6 +491,10 @@
     {
      "t": "2026-12-28T12:46:31.712289+08:00",
      "score": 3453
+    },
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 3884
     }
    ]
   },
@@ -427,7 +502,7 @@
    "id": "gh-1511927934",
    "title": "Revealer-team/Terminus",
    "url": "https://github.com/Revealer-team/Terminus",
-   "stars": 987,
+   "stars": 1039,
    "language": "Objective-C",
    "description": "",
    "created_at": "2026-12-25T23:54:20Z",
@@ -435,6 +510,10 @@
     {
      "t": "2026-12-28T12:46:31.712289+08:00",
      "score": 987
+    },
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 1039
     }
    ]
   },
@@ -442,9 +521,9 @@
    "id": "gh-1511970976",
    "title": "everettjf/PocketNT",
    "url": "https://github.com/everettjf/PocketNT",
-   "stars": 1379,
+   "stars": 1568,
    "language": "C++",
-   "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+   "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
    "created_at": "2026-12-26T01:02:34Z",
    "history": [
     {
@@ -458,6 +537,10 @@
     {
      "t": "2026-12-28T12:46:31.712289+08:00",
      "score": 1379
+    },
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 1568
     }
    ]
   },
@@ -465,7 +548,7 @@
    "id": "gh-1512301627",
    "title": "ThornMinister31/Lossless-Scaling-Desktop",
    "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
-   "stars": 1644,
+   "stars": 1646,
    "language": "HTML",
    "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
    "created_at": "2026-12-26T08:38:17Z",
@@ -481,6 +564,10 @@
     {
      "t": "2026-12-28T12:46:31.712289+08:00",
      "score": 1644
+    },
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 1646
     }
    ]
   },
@@ -488,7 +575,7 @@
    "id": "gh-1512882431",
    "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
    "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-   "stars": 2614,
+   "stars": 2613,
    "language": "",
    "description": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompanio",
    "created_at": "2026-12-26T18:25:56Z",
@@ -504,6 +591,10 @@
     {
      "t": "2026-12-28T12:46:31.712289+08:00",
      "score": 2614
+    },
+    {
+     "t": "2026-12-28T21:54:01.029891+08:00",
+     "score": 2613
     }
    ]
   }
