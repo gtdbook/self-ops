@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28T07:29:02.401703+08:00",
+ "generated_at": "2026-12-28T12:46:39.522299+08:00",
  "sources": {
   "resonance": {
    "title": "多源共振",
@@ -23,9 +23,9 @@
    "errors": [],
    "items": [
     {
-     "title": "Pulling Up the Ladder, Locking Down the Future",
+     "title": "Pulling up the ladder, locking down the future",
      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-     "meta": "+506 分 / 4.1 小时 · 现 ⭐ 792",
+     "meta": "+952 分 / 9.3 小时 · 现 ⭐ 1238",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -33,7 +33,7 @@
     {
      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
      "url": "http://chunkofcoal.com/posts/gpu-json/",
-     "meta": "+226 分 / 4.1 小时 · 现 ⭐ 407",
+     "meta": "+337 分 / 9.3 小时 · 现 ⭐ 518",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -41,7 +41,47 @@
     {
      "title": "New stool test detects 90% of colorectal cancer cases",
      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-     "meta": "+186 分 / 4.1 小时 · 现 ⭐ 202",
+     "meta": "+319 分 / 9.3 小时 · 现 ⭐ 335",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "New Collision Attacks on SHA-512",
+     "url": "https://eprint.iacr.org/2026/3595",
+     "meta": "+155 分 / 9.3 小时 · 现 ⭐ 577",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+     "url": "https://tinyapps.org/",
+     "meta": "+141 分 / 9.3 小时 · 现 ⭐ 355",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+     "meta": "+136 分 / 9.3 小时 · 现 ⭐ 378",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Asahi Linux Progress Linux 7.4",
+     "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+     "meta": "+124 分 / 9.3 小时 · 现 ⭐ 480",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Model_Citizens: 40th Chaos Communication Congress",
+     "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+     "meta": "+123 分 / 9.3 小时 · 现 ⭐ 242",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -50,46 +90,6 @@
      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
      "url": "https://news.ycombinator.com/item?id=51073273",
      "meta": "+102 分 / 4.1 小时 · 现 ⭐ 342",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "New Collision Attacks on SHA-512",
-     "url": "https://eprint.iacr.org/2026/3595",
-     "meta": "+99 分 / 4.1 小时 · 现 ⭐ 521",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-     "meta": "+88 分 / 4.1 小时 · 现 ⭐ 330",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Model_Citizens: 40th Chaos Communication Congress",
-     "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-     "meta": "+84 分 / 4.1 小时 · 现 ⭐ 203",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-     "url": "https://tinyapps.org/",
-     "meta": "+78 分 / 4.1 小时 · 现 ⭐ 292",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Asahi Linux Progress Linux 7.4",
-     "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-     "meta": "+77 分 / 4.1 小时 · 现 ⭐ 433",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -237,122 +237,122 @@
    "errors": [],
    "items": [
     {
-     "title": "[分享创造] Kanade：结合 Tsubasa 和 Naive 思路的 h3 协议试验产物（奇美拉）",
-     "url": "https://www.v2ex.com/t/1268031#reply0",
-     "meta": "V2EX · 2026-12-27",
-     "summary": "最近 Tsubasa 因为 UDP 丢包抵抗能力拯救劣质线路很火，lz 虽然在海外但宿舍网丢包确实很厉害，测了一下确实比 naive h3 和 hy2 上下行强很多。lz 也很佩服原作者的思路，无论是 UDP 丢包恢复还是手码的汇编加密硬件加速，后量子算法。但要是考虑到抗主动探测 / 协议一致性与隐蔽性，作者认为 Tsubasa 试图实现自己的非 h3 握手以及模拟的 Chrome 模版，加之不稳",
+     "title": "[分享创造] 找不到一个完美的导航 让 AI 做了个导航 wimotek/nav 支持多桌面和专注模式 快捷键切换 还可以隔空投递",
+     "url": "https://www.v2ex.com/t/1268147#reply0",
+     "meta": "V2EX · 2026-12-28",
+     "summary": "桌面——工作、学习、专注分开建，卡片拖拽排序，背景配色按桌面换。专注模式一开，只显示当前分组，别的入口全隐去，眼睛一下子清净。 隔空投递——要给设备或给别人发文字、代码、富文本、文件，直接在桌面呼出盒子，粘贴即投，生成 6 位取件码给对方，不用切去聊天软件，也不用担心文件长期滞留在别人服务器。能设访问密码、有效期、提取次数上限，阅后即焚看完服务器立刻销毁，发临时资料安心很多。 快捷切换——数字键直",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] tmux-agents tmux 原生 多项目 多 AI 多角色的并行指挥台",
-     "url": "https://www.v2ex.com/t/1268030#reply0",
-     "meta": "V2EX · 2026-12-27",
-     "summary": "先上链接 GitHub： https://github.com/TheClooneyCollection/tmux-agents 做了个网页体验 demo 可以简单尝试一下： https://tmux-agents.clooney.io/zh.html （只是形似 方便体验 不是真实代码） 为什么自己造轮子？ 因为喜欢自己造轮子 因为自己知道自己最想要什么样的 UX 也喜欢 CLI 喜欢 tmux",
+     "title": "[程序员] 中转站质量好坏，如何评估？",
+     "url": "https://www.v2ex.com/t/1268146#reply0",
+     "meta": "V2EX · 2026-12-28",
+     "summary": "大家用中转站手搓过代码么，都踩过哪些坑呢？",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[问与答] 免健康告知保险",
-     "url": "https://www.v2ex.com/t/1268029#reply0",
-     "meta": "V2EX · 2026-12-27",
-     "summary": "家里人前段时间腹痛，查出来有胆结石，可能要切胆囊，现在想买个保险，后面住院做手术能报销一部分手术费。想问问各位站友们，有没有知道哪些保险不会查这个既往症，到时候不会拒保的，",
+     "title": "[分享创造] 分享一下我们做了 8 个月的 OneShot，以及一些反思和经验",
+     "url": "https://www.v2ex.com/t/1268145#reply4",
+     "meta": "V2EX · 2026-12-28",
+     "summary": "大家好，我是 OneShot 的开发者。 从年初开始规划开发，花了两个多月的时间，我们完成了第一个版本，也顺利通过了 App Store 的审核。当时我们没有选择发布，而是想继续打磨到完全满意的样子。没想到这一次，又花了近半年的时间。 回头看，这完全是一次错误的决定。 这半年模型进步的速度远远超出预期，现在经常能看到有人这周刚开始 coding，同一个星期就把产品上线了。相比之下，我们这 8 个月",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[Web Dev] 在 Gemkit 里试了下 HTML 原生乱序流式渲染，挺好用的",
-     "url": "https://www.v2ex.com/t/1268028#reply1",
-     "meta": "V2EX · 2026-12-27",
-     "summary": "最近看到 HTML 有个挺有意思的语法。 加载中…… 页尾 假设评论还没查出来，服务端可以先把上面这段发出去。页尾也就跟着出来了。 过一会儿，评论查出来了，在同一个响应里接着发： 第一条评论 浏览器自己就把前面的「加载中……」换掉了。 我在 Chrome Canary 里把 JS 关了试了下，也行。 这个叫 Out-of-Order HTML Streaming 。 正好我在做 Gemkit ，就",
+     "title": "[推广] 🔥[福利来袭] 清号前的 7 个信号：出现两个就该停量",
+     "url": "https://www.v2ex.com/t/1268143#reply0",
+     "meta": "V2EX · 2026-12-28",
+     "summary": "🔥 清号很少毫无征兆。真正被封之前会出现一串小异常，单看都不算什么，连着两个就该停量。 ① 登录验证变频繁：平时不验证的号，突然每次都要验证码。 ② 转化率偏离：相对自己 7 日均值翻倍或腰斩，翻倍更危险，像刷量。 ③ 待审比例上升：pending 从常态个位数升到两三成，持续三天以上。 ④ 佣金被冻结：不是延迟结算，是明确的 hold 或 review 状态。 ⑤ 点击后 3 秒内完成的转化占比",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[程序员] XXL-AI 演示站点，请勿攻击",
-     "url": "https://www.v2ex.com/t/1268027#reply0",
-     "meta": "V2EX · 2026-12-27",
-     "summary": "1.简介 XXL-AI 是一个「 云本结合 」的 AI Agent 开发平台，提供两种同源同品牌、能力互补的交付形态，可按团队规模与使用场景独立选用，也可组合使用： 云版 ：B/S Web 应用。以 Agent 编排为中枢，标准化扩展「MCP + SKILL + RAG」，配套多供应商、空间隔离、RBAC 权限与流式对话等工程化底座，可快速构建并一键发布 Agent。开源、开箱即用，支持集群部署与",
+     "title": "[分享创造] 仅 11 MB 多的跨平台截图工具 SnipArc，能贴图选字、离线扫码，甚至还能写 LaTeX 公式？",
+     "url": "https://www.v2ex.com/t/1268142#reply1",
+     "meta": "V2EX · 2026-12-28",
+     "summary": "SnipArc 是我做的一款 原生截图与标注工具 。Windows 便携版 只有 11 MB 多 ，介绍它的功能却得配个目录。 日常截图很快 ，按 F1 框选就能标注、复制或保存。长截图、录屏、GIF 录制都有，还能直接在截图上写 LaTeX 公式 。 Windows、macOS 和 Linux 都有正式版，也都能离线识别二维码和条形码。Windows 和 macOS 还支持 离线 OCR ，把截",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[OpenAI] 给 Codex 做了个查符号的 Skill，为什么 ⑳ 的下一个字符是 ⑴？",
-     "url": "https://www.v2ex.com/t/1268026#reply0",
-     "meta": "V2EX · 2026-12-27",
-     "summary": "给讲义排题号，已经写到 ⑳ 了，想让 Codex 直接补到 ㊿，要求是粘到文档里还能编辑，每个编号只占一个 Unicode 码位。 这里有个挺适合测 Skill 的小坑。⑳ 是 U+2473，紧接着的 U+2474 是 ⑴。要拿到 ㉑ 得跳到 U+3251，到 ㉟ 后又要跳一次，㊱ 在 U+32B1。 我把常用的符号表和取区间的方法写进了 SymboPop 的 SKILL.md 。常用的几组在本地",
+     "title": "[问与答] 你给了哪些应用「系统与 app 保护覆盖」这个权限 ？",
+     "url": "https://www.v2ex.com/t/1268141#reply1",
+     "meta": "V2EX · 2026-12-28",
+     "summary": "我知道就是以前的 Accessibility, 但他这么一提示，看着很可怕啊",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "Termexo v0.31.0-beta.2 发布，新增跨项目工作中心与 Issue 交付",
-     "url": "https://www.oschina.net/news/504567",
-     "meta": "OSCHINA · 2026-12-27",
-     "summary": "Termexo 是采用 MIT 许可证的本地优先 AI 编程终端工作台，支持 Windows、macOS 和 Linux。新版 v0.31.0-beta.2 为测试版，默认正式版仍是 v0.30.0。 0.31 系列新增功能 全局工作中心。按 Ctrl+Shift+K，集中查看各项目等待输入、待审批、失败与待验收事项，跳转处理后可以返回原分屏和阅读位置。 项目记忆与工作现场。在...",
+     "title": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
+     "url": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign",
+     "meta": "爱范儿 · 2026-12-28",
+     "summary": "Ling-3.3-flash拿下开源flash模型最高分41分 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[问与答] 刚来中文社区，我需要帮助",
-     "url": "https://www.v2ex.com/t/1268024#reply0",
-     "meta": "V2EX · 2026-12-27",
-     "summary": "我是新来的，我想找那种买卖 kiro、Claude、GCP、Azure 这类平台账号的微信群 我想找大公司或者能批量采购的人，或者是能提供面板、按使用量付费的人。如果有人能帮我请帮帮忙 微信或者这里私信我都行 我微信号是 elisonmax",
+     "title": "[问与答] 请教各位大佬一个问题，当前已经有一个港版的 iPhone ，可以接一个 esim，想开通一个美国的 esim 卡号",
+     "url": "https://www.v2ex.com/t/1268140#reply2",
+     "meta": "V2EX · 2026-12-28",
+     "summary": "请教各位大佬一个问题，当前已经有一个港版的 iphone，可以接一个 esim，想开通一个美国的 esim 卡号，主要是想解决 AI 之后保号的问题，其他眼下不需要，因为人在大陆，很多卡无法直接开通，有合适大陆推荐开通的 esim 吗，仅仅用于接收短信或者解决 AI 登陆的问题",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "XXL-AI v2.1.1 发布｜AI应用开发平台",
-     "url": "https://www.oschina.net/news/504566",
-     "meta": "OSCHINA · 2026-12-27",
-     "summary": "Release Notes 【本地版（Desk 桌面端）】 1、【优化】客户端更新检测调整：改为请求 GitHub Release Atom Feed 检测版本，避免 GitHub REST API 限流导致的更新检测失败问题； 2、【修复】会话问题修复：修复 xxl-ai-desk 多轮对话历史上下文丢失问题，并修正错误提示重复包装与中止轮次状态误置的问题。ISSUE-21； 3、...",
+     "title": "[Codex] gpt 再最近又偷偷摸摸的降低用量了",
+     "url": "https://www.v2ex.com/t/1268137#reply1",
+     "meta": "V2EX · 2026-12-28",
+     "summary": "我的套餐是$100 pro 最近连续重置 3 次之后，非常明显的感知到没那么耐用了，不知道你们是不是也这种感觉",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[WORLD] 应该禁止 ai 玩",
-     "url": "https://www.v2ex.com/t/1268023#reply0",
-     "meta": "V2EX · 2026-12-27",
-     "summary": "应该禁止 ai 玩 感觉有些人在刷接口, 矿洞里手动档根本抢不过,最后一下就被别人抢走了",
+     "title": "[分享发现] 有 AI 焦虑的可以看看柯洁的采访",
+     "url": "https://www.v2ex.com/t/1268135#reply7",
+     "meta": "V2EX · 2026-12-28",
+     "summary": "我觉得说的挺好的，他和阿尔法狗大战道心破碎后应该和我们现在的心态差不多了 “他认为，技术发生了翻天覆地的变化，生产关系和分配关系却没有发生根本性的改变。针对现阶段的 AI 发展，柯洁分享了一些个人思考：减少那些长期消耗时间和精力的不平等关系，珍惜那些真实、平等的人际关系；在留足储蓄的前提下，尽可能把钱花在自己身上，把注意力尽可能放在自己身上，前提是尽可能不要透支自己的身体健康。未来的事情交给未来，",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[问与答] 我发现了个新词",
-     "url": "https://www.v2ex.com/t/1268022#reply1",
-     "meta": "V2EX · 2026-12-27",
-     "summary": "承载数据都叫 U 盘、光盘、硬盘。那以后存储着数据的东西，会不会就叫“盘”了。",
+     "title": "[分享创造] [更新 PWA]-1paper 手写笔记 / shader 沙盒应用",
+     "url": "https://www.v2ex.com/t/1268134#reply0",
+     "meta": "V2EX · 2026-12-28",
+     "summary": "-1paper 既是手写笔记，也是 shader 沙盒。 在线使用： https://fqmoon.github.io/n1paper/ 这次更新了 PWA，安装到主屏之后就可以纯离线使用了，欢迎体验❤️ ps：现在功能基本完成了，我在考虑加一些好玩的效果，比如做个打砖块小游戏之类的",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[问与答] 我发现了个新词",
-     "url": "https://www.v2ex.com/t/1268022#reply2",
-     "meta": "V2EX · 2026-12-27",
-     "summary": "承载数据都叫 U 盘、光盘、硬盘。那以后存储着数据的东西，会不会就叫“盘”了。",
+     "title": "[iPhone] Java 后端开发失业后从 0 到 1 撮一个 app 已上架美区 app store 可愁死我了",
+     "url": "https://www.v2ex.com/t/1268133#reply0",
+     "meta": "V2EX · 2026-12-28",
+     "summary": "RT，先介绍一下 App： HabitFlip 是一款帮助用户养成好习惯、打卡戒除坏习惯的 App，目前上架了美区 App Store。链接放在这里：HabitFlip。 跟身边朋友聊下来，大家的第一反应大多是“感觉没什么意思”。我自己也有些担心，这类产品的目标用户是不是比较少。 之所以选这个方向，是一个多月前注册了 Muse，让它抓取和分析独立开发者的产品赛道。当时看到健康类 App 有增长，最",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 做了个在浏览器里批量处理图片的工具，顺便聊聊照片限 100 KB 时该填多少",
-     "url": "https://www.v2ex.com/t/1268021#reply0",
-     "meta": "V2EX · 2026-12-27",
-     "summary": "最近做了个图片工具箱 PixBento，分享一个我做压缩功能时碰到的小细节。 假设表单写着「照片最大 100 KB」，后端实际校验的是 100,000 字节。按 1 KB = 1024 字节来算，压到 100 KB 仍然可能超出 2400 字节。 我在 PixBento 里用一张 2400 × 1600 的 JPG 试了一次。宽度填 1200，高度留空，目标填 97 KB，也就是 99,328 字",
+     "title": "[推广] 🎁住宅 IP 福利！兑换码免费用 | 别再买贵了，动态 + 静态代理双双 5 折",
+     "url": "https://www.v2ex.com/t/1268132#reply0",
+     "meta": "V2EX · 2026-12-28",
+     "summary": "🎁 当前福利 住宅代理 5 折 ISP 静态代理 5 折 累计充值优惠 30% OFF 注册可免费试用 💰 价格 产品 起步价 适合场景 动态住宅代理 $0.46/GB 数据采集、价格监控 高质量动态住宅代理 $0.98/GB AI 数据采集、SERP 监测 ISP 静态代理 $0.9/IP 长会话、账号管理 不限流量（按端口） $0.38/端口/天 持续高并发任务 不限流量（按带宽） $19.6",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 做了一个偷懒摸鱼的 ADE",
-     "url": "https://www.v2ex.com/t/1268020#reply0",
-     "meta": "V2EX · 2026-12-27",
-     "summary": "以前用 AI 开发，给它定好了任务之后，它经常遇到权限问题，然后我让他继续帮我做，竟然拒绝我，非要我跑电脑前，有几次我躺床上了又爬起来去处理，远程桌面体验也差。然后就自己做了一个 ADE 吧，自己用了好一段时间了，已经实现 RSI (用它自己开发它自己) 后面还补充了新功能，比如远程浏览器，还有侧边栏打开的标签和手机同步。codex 和 claude code 的订阅也可以一起用了。 现在还没有 ",
+     "title": "[分享创造] 为了躺在沙发上用 Mac mini，我用 GPT-6.3 Astra 写了个远程键盘，顺便把麦克风也解决了（开源）",
+     "url": "https://www.v2ex.com/t/1268131#reply0",
+     "meta": "V2EX · 2026-12-28",
+     "summary": "我家有台 Mac mini，平时当服务器用，接在客厅的电视上。 偶尔想坐在沙发上操作一下，每次都得准备一套蓝牙键鼠。 键盘倒还好，往腿上一放就行，鼠标还得放茶几上，整个人得往前倾着操作。 我都坐沙发上了，怎么还得保持一个上班的姿势。。。 也不想专门花钱买个带触控板的键盘，找了一圈没找到特别顺手的软件，索性找了个时间，让 6.3 大人帮我搓了一个。 叫 MyTrackey。 Mac 上装好之后，手机",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[生活] 35 周岁的随笔",
-     "url": "https://www.v2ex.com/t/1268019#reply1",
-     "meta": "V2EX · 2026-12-27",
-     "summary": "最近没事休假回村了，就是想在家陪陪父母。十多年了，和父母沟通很少，和我爸基本也就没说过几句话。不说话单纯就是基因上儿子随老子，他不怎么爱说话，我也不怎么爱说话，年龄大了，时间长了慢慢就形成了这种局面。回来吧也么没帮家里干哈，依旧是老爹喂羊，老妈煮饭，我天天睡到自然醒，睡醒了有老妈喊吃饭，也挺幸福的，感觉自己一直都没有长大。自己没啥能力，也不知道怎么报答老两口的养育之恩，现在老两口身体还硬朗，能动就",
+     "title": "[推广] 印尼雅加达 Mac mini 出租，Claude Team 席位",
+     "url": "https://www.v2ex.com/t/1268130#reply0",
+     "meta": "V2EX · 2026-12-28",
+     "summary": "在印尼雅加达电信企业工作，手上有一些本地的电信运营商资源，准备了一批 mac mini 用于出租。 1.个人独享整台 MAC MINI 设备，不共享。 2.有大量的家宽 IP 资源， 可配置静态 IP，2OOMbps 上下行对称带宽。 3.认识本地印尼人，可以联系本地人来注册账号，认证。包括提供本地手机号，支付等 4.可提供 claude team, claude max 账号等。 5.实测 cl",
      "reason": null,
      "origin_source": "cn_rss"
     }
@@ -366,7 +366,7 @@
     {
      "title": "fursonek/smooth",
      "url": "https://github.com/fursonek/smooth",
-     "meta": "⭐ 8640 · Rust",
+     "meta": "⭐ 9146 · Rust",
      "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
      "reason": null,
      "origin_source": "github_search"
@@ -374,7 +374,7 @@
     {
      "title": "yetone/alma",
      "url": "https://github.com/yetone/alma",
-     "meta": "⭐ 6851 · Go",
+     "meta": "⭐ 7141 · Go",
      "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
      "reason": null,
      "origin_source": "github_search"
@@ -390,7 +390,7 @@
     {
      "title": "anomalyco/bloodshot",
      "url": "https://github.com/anomalyco/bloodshot",
-     "meta": "⭐ 4516 · C",
+     "meta": "⭐ 4781 · C",
      "summary": "A code-first film studio written in Blood",
      "reason": null,
      "origin_source": "github_search"
@@ -398,7 +398,7 @@
     {
      "title": "context-dot-dev/blood-browser",
      "url": "https://github.com/context-dot-dev/blood-browser",
-     "meta": "⭐ 3262 · JavaScript",
+     "meta": "⭐ 3453 · JavaScript",
      "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
      "reason": null,
      "origin_source": "github_search"
@@ -406,7 +406,7 @@
     {
      "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
-     "meta": "⭐ 2940",
+     "meta": "⭐ 3043",
      "summary": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
      "reason": null,
      "origin_source": "github_search"
@@ -414,7 +414,7 @@
     {
      "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-     "meta": "⭐ 2593",
+     "meta": "⭐ 2614",
      "summary": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right ",
      "reason": null,
      "origin_source": "github_search"
@@ -422,15 +422,23 @@
     {
      "title": "jualatikah/rob",
      "url": "https://github.com/jualatikah/rob",
-     "meta": "⭐ 2418 · CSS",
+     "meta": "⭐ 2559 · CSS",
      "summary": "",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "rysana-os/ftlc",
+     "url": "https://github.com/rysana-os/ftlc",
+     "meta": "⭐ 1707 · C++",
+     "summary": "FTLC is a C and C++ compiler",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "ThornMinister31/Lossless-Scaling-Desktop",
      "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
-     "meta": "⭐ 1642 · HTML",
+     "meta": "⭐ 1644 · HTML",
      "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
      "reason": null,
      "origin_source": "github_search"
@@ -452,17 +460,17 @@
      "origin_source": "github_search"
     },
     {
-     "title": "rysana-os/ftlc",
-     "url": "https://github.com/rysana-os/ftlc",
-     "meta": "⭐ 1615 · C++",
-     "summary": "FTLC is a C and C++ compiler",
+     "title": "everettjf/PocketNT",
+     "url": "https://github.com/everettjf/PocketNT",
+     "meta": "⭐ 1379 · C++",
+     "summary": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "cihataykas/talktofit-3d-exercises",
      "url": "https://github.com/cihataykas/talktofit-3d-exercises",
-     "meta": "⭐ 1294 · Python",
+     "meta": "⭐ 1358 · Python",
      "summary": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
      "reason": null,
      "origin_source": "github_search"
@@ -474,14 +482,6 @@
      "summary": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
      "reason": null,
      "origin_source": "github_search"
-    },
-    {
-     "title": "everettjf/PocketNT",
-     "url": "https://github.com/everettjf/PocketNT",
-     "meta": "⭐ 1259 · C++",
-     "summary": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
-     "reason": null,
-     "origin_source": "github_search"
     }
    ]
   },
@@ -491,9 +491,25 @@
    "errors": [],
    "items": [
     {
-     "title": "Pulling Up the Ladder, Locking Down the Future",
+     "title": "Pulling up the ladder, locking down the future",
      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-     "meta": "⭐ 792 · 💬 373",
+     "meta": "⭐ 1238 · 💬 558",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+     "meta": "⭐ 477 · 💬 129",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "New Collision Attacks on SHA-512",
+     "url": "https://eprint.iacr.org/2026/3595",
+     "meta": "⭐ 577 · 💬 176",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -507,9 +523,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "New Collision Attacks on SHA-512",
-     "url": "https://eprint.iacr.org/2026/3595",
-     "meta": "⭐ 521 · 💬 164",
+     "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+     "url": "http://chunkofcoal.com/posts/gpu-json/",
+     "meta": "⭐ 518 · 💬 92",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -517,7 +533,7 @@
     {
      "title": "Asahi Linux Progress Linux 7.4",
      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-     "meta": "⭐ 433 · 💬 178",
+     "meta": "⭐ 480 · 💬 193",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -531,9 +547,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-     "url": "http://chunkofcoal.com/posts/gpu-json/",
-     "meta": "⭐ 407 · 💬 80",
+     "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+     "meta": "⭐ 378 · 💬 300",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -547,9 +563,17 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-     "meta": "⭐ 330 · 💬 251",
+     "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+     "url": "https://tinyapps.org/",
+     "meta": "⭐ 355 · 💬 74",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "New stool test detects 90% of colorectal cancer cases",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+     "meta": "⭐ 335 · 💬 129",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -563,9 +587,17 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-     "url": "https://tinyapps.org/",
-     "meta": "⭐ 292 · 💬 56",
+     "title": "M4 Max on Linux: up to 2.8× the battery life",
+     "url": "https://axxzywastaken.github.io/aurora-feed/",
+     "meta": "⭐ 277 · 💬 121",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Model_Citizens: 40th Chaos Communication Congress",
+     "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+     "meta": "⭐ 242 · 💬 110",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -574,38 +606,6 @@
      "title": "He was one of the world’s most wanted men, so he bought a west African country",
      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
      "meta": "⭐ 277 · 💬 135",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-     "meta": "⭐ 133 · 💬 152",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Model_Citizens: 40th Chaos Communication Congress",
-     "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-     "meta": "⭐ 203 · 💬 97",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Dav1d 1.6.0 Concorde",
-     "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-     "meta": "⭐ 252 · 💬 50",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-     "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
-     "meta": "⭐ 20 · 💬 9",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -674,10 +674,10 @@
      "origin_source": "producthunt"
     },
     {
-     "title": "Eleven Lipsync",
+     "title": "ElevenLabs Voice Design v4",
      "url": "https://www.producthunt.com/products/elevenlabs",
-     "meta": "Product Hunt · 2026-12-21",
-     "summary": "Match each speaker’s lip movements to dubbed audio",
+     "meta": "Product Hunt · 2026-12-26",
+     "summary": "Create realistic AI voices from a simple text description",
      "reason": null,
      "origin_source": "producthunt"
     },
