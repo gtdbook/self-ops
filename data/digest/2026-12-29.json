@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T13:54:44.194402+08:00",
+ "generated_at": "2026-12-29T22:32:41.680329+08:00",
  "sources": {
   "resonance": {
    "title": "多源共振",
@@ -25,7 +25,7 @@
     {
      "title": "Time to DeClaude",
      "url": "https://de-claude.net/",
-     "meta": "+1440 分 / 8.9 小时 · 现 ⭐ 1489",
+     "meta": "+1839 分 / 17.6 小时 · 现 ⭐ 1888",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -33,7 +33,23 @@
     {
      "title": "Check if Claude Desktop's hidden device check ran on your computer",
      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-     "meta": "+799 分 / 8.9 小时 · 现 ⭐ 841",
+     "meta": "+1009 分 / 17.6 小时 · 现 ⭐ 1051",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "The Mind of a DeepSeek Engineer",
+     "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+     "meta": "+757 分 / 17.6 小时 · 现 ⭐ 771",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Removing a fraud prevention test from Claude",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+     "meta": "+616 分 / 8.6 小时 · 现 ⭐ 903",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -47,17 +63,17 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "The Mind of a DeepSeek Engineer",
-     "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-     "meta": "+416 分 / 8.9 小时 · 现 ⭐ 430",
+     "title": "Claymation with Three.js",
+     "url": "https://github.com/fournarin/claymation",
+     "meta": "+482 分 / 17.6 小时 · 现 ⭐ 914",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "Claymation with Three.js",
-     "url": "https://github.com/fournarin/claymation",
-     "meta": "+314 分 / 8.9 小时 · 现 ⭐ 746",
+     "title": "OpenRouter for Uncensored Models",
+     "url": "https://openuncensored.com",
+     "meta": "+428 分 / 8.6 小时 · 现 ⭐ 513",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -65,7 +81,7 @@
     {
      "title": "What will enter the public domain in 2027?",
      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-     "meta": "+277 分 / 8.9 小时 · 现 ⭐ 384",
+     "meta": "+425 分 / 17.6 小时 · 现 ⭐ 532",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -73,23 +89,7 @@
     {
      "title": "Major breach of Ansible's official registry",
      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-     "meta": "+224 分 / 8.9 小时 · 现 ⭐ 519",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-     "meta": "+221 分 / 2.7 小时 · 现 ⭐ 2822",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Anthropic is stealing researchers' work and banning their accounts?",
-     "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-     "meta": "+217 分 / 2.7 小时 · 现 ⭐ 1735",
+     "meta": "+329 分 / 17.6 小时 · 现 ⭐ 624",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -97,7 +97,7 @@
     {
      "title": "The recovery of the Morris Worm's original source code, after 38 years",
      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-     "meta": "+145 分 / 6.3 小时 · 现 ⭐ 172",
+     "meta": "+270 分 / 14.9 小时 · 现 ⭐ 297",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -237,122 +237,122 @@
    "errors": [],
    "items": [
     {
-     "title": "[程序员] deepseek dsh 多个会话在一个工作区会互相影响吗？",
-     "url": "https://www.v2ex.com/t/1268466#reply0",
+     "title": "[分享创造] Marbaze：一个网页版的迷宫 Daily Game",
+     "url": "https://www.v2ex.com/t/1268608#reply0",
      "meta": "V2EX · 2026-12-29",
-     "summary": "不想每开一个会话就新建一个文件夹，一个工作区，好麻烦。 在一个工作区，点击加号就可以建一个会话，这样操作会有什么影响？ 有什么更好的办法？",
+     "summary": "就是某一天想起来以前很小的时候玩过的一个类似的东西，然后想着，弄成在线版本的 DLE 游戏，感兴趣的可以玩一下。 Marbaze — Daily Maze Game",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[职场话题] 原生 Android 凉了？",
-     "url": "https://www.v2ex.com/t/1268465#reply0",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "投了半个月简历，hc 太少了，大多石沉大海，能推进的要么加班严重 996，要么全栈/跨端，按理说跨端本来是解决效率问题，现在有 ai 了，不存在效率问题，all in 原生就是了。",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[分享创造] 基于 W3C《中文排版需求》用 agent 自动审查网页中文排版",
-     "url": "https://www.v2ex.com/t/1268463#reply0",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "最近做了一个 skill，可以让 agent 检查网页上的中文文案和排版，比如中文句子里混用了英文逗号和句号，或者繁体中文本地化时，只做了简单的简繁转换，没有考虑地区用词的差异等等。 这个项目把 《中文排版需求》 以及一些相关的 HTML、CSS、Unicode 标准整理成了一个 skill。 每条审查建议都会给出问题所在、影响、修改建议、参考来源和置信度。默认只给建议，明确要求修改时才会动文件。",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[macOS] 某国产软件使用 skydive 触发闪退+禁止截屏",
-     "url": "https://www.v2ex.com/t/1268462#reply0",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "最近在用 skydive 帮我处理一些东西，一般都是外接多个显示器，把小而美单独放一边单独用。 结果软件每次都闪退，搞得只能用手机回复消息非常麻烦，今天还发现 macos 自己的系统截屏没有办法截取这个窗口。。。做这种小动作用户不知情，血压一下就上来了。 解决方案：OrbStack + 单应用容器 + 原生 Swift WebView 壳 使用基本接近原生，截屏随便截，skydive 不闪退",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[问与答] clash verge rev 占用系统快捷键不释放问题",
-     "url": "https://www.v2ex.com/t/1268461#reply2",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "在使用 clash verge rev 的过程中，发现了 ⌘W 和 ⌘Q 在其他应用中完全失效，让 AI 辅助排查了以后确认是 clash verge rev 占用了系统快捷键未释放的问题。 在 github 上看到了相同问题的 issue，但是已经被关闭，原因是 Closed as not planned。 在大家多次追加反馈以后，维护者锁定了 issue。 地址： https://github",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[分享发现] 把 Android 手机变成 Mac/Windows 的无线键鼠、WebRTC 副屏与无线麦克风",
-     "url": "https://www.v2ex.com/t/1268460#reply0",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "开源了一个 Flutter 项目 PC Control：桌面端（macOS / Windows）内置手机遥控接收端，Android 端把手机变成无线输入设备、副屏和麦克风。 实现要点： 传输层：WebSocket 控制通道 :8787（/ws）+ 独立音频通道（/mic，8 字节头：u32 序号 + u32 采集毫秒 + PCM16 LE 20ms 帧）+ UDP 局域网发现 :8788；WebR",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[iPhone] 17pm，26.7.3，一直不发新补丁，有必要升级 27 吗？",
-     "url": "https://www.v2ex.com/t/1268459#reply1",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "升级什么样？各位升了吗？",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[分享发现] 同样是增加熵，有人创造奇迹，有人制造大便",
-     "url": "https://www.v2ex.com/t/1268458#reply3",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "今天才知道，芯片运行时消耗的电能几乎全部都会转化为热能，产热效率与普通电暖器几乎没有区别。也就是说，同样消耗一度电、产生几乎相同的热量，芯片却能在这个过程中完成数以万亿计的逻辑运算。 突然想到，这不就是我和天才的区别吗？同样是吃饭，天才能创造出伟大的成果，而我只能把饭变成屎，没有额外的贡献。",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[程序员] 大家用 AI 写代码的时候，是习惯一直用同一个对话，还是一个需求开一个新对话？",
-     "url": "https://www.v2ex.com/t/1268457#reply1",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "感觉一个对话聊久了，AI 就开始有点不太聪明了。我现在基本上是一个需求开一个新对话，但有时候又觉得重新交代一遍背景挺麻烦的。大家一般是什么时候会开新对话？",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[程序员] kimi code 和直接买 API 相比哪个更划算？",
-     "url": "https://www.v2ex.com/t/1268456#reply3",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "如题，最近 kimi 3.2 flash 出了，准备试试水，日常会用 Claude code 等工具跑大量的数据清理之类的工作，token 消耗量还是挺大的，用 Gemini 分析了下，似乎买 coding plan 的性价比和 API 相比只是五五开，这有点不太符合我对 coding plan 的印象，想问下各位大佬，是否应该直接冲 kimi code，还是有其他性价比更高的方案。冲 kimi ",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[程序员] 寻人代开一个 JP 地区谷歌账号",
-     "url": "https://www.v2ex.com/t/1268455#reply2",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "RT，我自己的谷歌账号怎么切没法把商店切到日本那边去。 最近搞定了一个克罗地亚的手机卡，然后想着干脆用它注册一个新账号。但见鬼的是我这边也注册不了，创建新账户想用这个手机号说该手机号不可用。烦死了。 我想身在国外，欧洲或者美国或者日本的 V 友新建一个谷歌账号，然后填我的手机号应该就行？ 欢迎带价联系： mwlcyqsmxzyxsq@foxmail.com",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[分享发现] 兄弟们，千万别买腾讯云的东京机子",
-     "url": "https://www.v2ex.com/t/1268454#reply1",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "是这样的，楼主之前薅了腾讯云 10 美金一年的机子当梯子用，一开始是 50ms-70ms 左右，美滋滋。 这几天直接崩了，基本都在 300ms 以上，用 ai 检测后发现，电信给我绕到美国再去日本，电信千万别用腾讯云东京的机子",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[WORLD] 建了一个奇观（广告牌）",
-     "url": "https://www.v2ex.com/t/1268452#reply2",
+     "title": "[WORLD] 为什么只有一块地的?近市区的地块呢?",
+     "url": "https://www.v2ex.com/t/1268607#reply0",
      "meta": "V2EX · 2026-12-29",
      "summary": "",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[酷工作] 现在不仅仅有岗位流失，还有岗位固化",
-     "url": "https://www.v2ex.com/t/1268450#reply2",
+     "title": "[推广] 帮朋友做烘焙小店的营养标签，结果顺手做了个网站",
+     "url": "https://www.v2ex.com/t/1268605#reply0",
      "meta": "V2EX · 2026-12-29",
-     "summary": "比如以前上升期，大家都频繁跳槽，瓶子就那么多，但是瓶盖一直转， 现在越是岗位减少，行业下行，人员越不跳槽，瓶盖越不转， 可以找到瓶子的瓶盖在有限的岗位内来回转， 有几个方法解决: 上山下乡 延迟毕业 提前退休 公共工程 等等",
+     "summary": "去年朋友开了家小烘焙工作室，想把燕麦饼干放到超市和电商上卖，结果第一关就卡住了：包装上要印 Nutrition Facts 营养标签。 一开始我们用 Excel 硬算。查 USDA 数据库、把每种原料的克数填进去、算每份的热量和 %DV，再手动套 FDA 的取整规则。好不容易算完，朋友说\"份量改成一块 35g 吧\"，整张表又得从头核一遍，然后再让设计师重新排版。来回折腾了三四轮，我们都快疯了。 后",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 做了 11 个零死链的 Awesome 开源目录（1,460+ 条目），附 RSS 和零安装远程 MCP",
-     "url": "https://www.v2ex.com/t/1268449#reply2",
+     "title": "[问与答] 快过年了，老板还欠我 4w 多尾款，怎么办",
+     "url": "https://www.v2ex.com/t/1268604#reply3",
      "meta": "V2EX · 2026-12-29",
-     "summary": "最近找 MCP Server 和 Claude Code 插件时，发现几个大 awesome-* 列表普遍有死链多、僵尸仓混杂、PR 积压数月、Markdown 墙不好检索的问题。 所以自己搭了一套 GitHub Actions 自动维护的 11 个垂直开源目录（覆盖 MCP、Claude Code、AI Agents、AI Tools、DevTools、Skills、SEO/GEO、Chrome",
+     "summary": "去年年底的时候，我接了一个小 10w 的单，因为要和对方 ui 合作，所以工期拖得比较长。 首付款给的非常干脆，但是自从过年后，老板一直有各种借口不结中期款，拖了两个月我直接罢工了，但是中间工作量评估，还有 4w 多没结，拖到现在快过年了，一共给了 2000 块钱。 现在老板数据也不要了，代码也不要了，用 ai 搓了个全是 ai 味的网页半成品就丢上去了，还时不时来问我技术问题，怎么搞 v 友们，",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 做了一个音视频转文字的小工具，想找几位平时剪视频、用语音备忘录的朋友试试",
+     "url": "https://www.v2ex.com/t/1268603#reply0",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "最近做了一个在线转录工具 DictoText，目前还在公开 Beta 阶段。 起因是想把手机里的录音整理成文字，或者把视频里的讲话内容导出成字幕，不用专门安装软件。 目前支持音视频转文字、在线编辑、背景降噪，以及 TXT、DOCX、SRT、VTT 导出。 想找两位有实际使用需求的朋友，花大约 5 分钟试一下。 平时剪视频的朋友，可以拿一段自己的短视频，试试能不能顺利导出 SRT 字幕。 平时用语音",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[推广] 代购美区苹果礼品卡、ChatGPT 礼品卡",
+     "url": "https://www.v2ex.com/t/1268602#reply0",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "可长期代购美区 Apple Gift Card，ChatGPT 礼品卡 本人信用卡代购，安全可靠，失败全额退款 价格： 面额 汇率 7.2 + 5 元手续费 >= %50 7.2 vx：aW1tb3J0YWxsZWU=",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 给小朋友做了个 3D 石膏娃娃 App，我和朋友先玩上头了（送 5 个终身码，需求多再加 10 个）",
+     "url": "https://www.v2ex.com/t/1268601#reply3",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "ios 版入口： https://apps.apple.com/cn/app/id6843831021 本来是给家里小朋友买的石膏娃娃：每次涂都要腾桌子、铺报纸、摆颜料，画错一笔擦不掉，试两次就泄气。干脆做了个数字版放 iPad 上，结果我和朋友两个成年人先玩上头了 —— 一人挑一只模板比赛，涂错就擦掉重来，比实体石膏省心太多。 做了什么： 5 个白模自由发挥：兔子、小羊、小熊、机器人、招财猫 2",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享发现] 副业相关研究,字节的 xpert",
+     "url": "https://www.v2ex.com/t/1268599#reply0",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "可惜了我是湖南郴州的,有合适地方的兄弟我觉得这个还不错 https://corexpertdata.com/x/lb-KSqEUvt",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[推广] rust 开源项目音视频流媒体项目 xiu 新版本发布 v0.18.0：替换 webrtc 库；日志支持跨协程全链路追踪",
+     "url": "https://www.v2ex.com/t/1268597#reply0",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "核心亮点 v0.18.0 是一个重大的架构与可观测性更新版本 (#209)： • 单 UDP 端口 Sans-IO WebRTC：将 xwebrtc 从 webrtc 0.17 迁移至 Sans-IO 架构的 rtc 0.21 协议栈，支持单端口 UDP 多路复用以及 1:1 NAT 环境。 • 结构化非阻塞日志与分布式链路追踪：使用 tracing 替代 env_logger_extend，新增",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "100.99 万元的腾势 Z，不想学保时捷 718，更想做纯电时代的 GT-R",
+     "url": "https://www.ifanr.com/1705197?utm_source=rss&utm_medium=rss&utm_campaign",
+     "meta": "爱范儿 · 2026-12-29",
+     "summary": "好开需要试过才懂，但快不需要解释。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享发现] [分享] 浏览器接口监控助手",
+     "url": "https://www.v2ex.com/t/1268596#reply0",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "开发了一个浏览器被动接口监听扩展，支持 Chrome / Edge ，预先输入接口路径关键词并开启监听后，手动操作目标网页，扩展会自动记录当前标签页命中的 XHR / Fetch 请求与响应；停止监听后，全部记录可合并导出为一个 JSON 文件。在要获取有反爬性质网站数据的一些特定场景有很大作用，第一次发贴，图片上传不了，请见谅。 喜欢的可以在这个链接自取 https://www.ilanzou.",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享发现] Senplayer 软件播放飞牛影视报错 HTTP400，使用 jimboo7339/fntv-proxy 解决",
+     "url": "https://www.v2ex.com/t/1268595#reply0",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "我的飞牛影视是挂载的 openlist 的 strm 链接播放，在飞牛影视播放一切正常 但是在 Senplayer 软件中能打开影片详情，但无法播放，报错 HTTP400 使用 jimboo7339/fntv-proxy 解决了 https://github.com/jimboo7339/fntv-proxy 不是我的项目，仅分享",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "主流媒体的评论版面出现越来越多的 AI 生成内容",
+     "url": "https://www.solidot.org/story?sid=86289",
+     "meta": "Solidot · 2026-12-29",
+     "summary": "美国媒体的观点与评论版面（Op-Ed）出现越来越多的 AI 生成内容。今年夏天，亿万富翁、前对冲基金经理 Stanley Druckenmille 拒绝为一篇投稿给《华尔街日报》的 AI 生成评论《Let the Bond Market Speak》道歉，在读者发现该文的语言风格与大模型如出一辙之后，Druckenmiller 回应说他现在写什么都用 AI，就像做数学题用计算器。那么各大媒体的评论",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[问与答] 有没有什么能在大陆长期使用的境外流量卡 最好不限流 不限速的",
+     "url": "https://www.v2ex.com/t/1268594#reply1",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "有没有什么能在大陆长期使用的境外流量卡 最好不限流 不限速的 预算每月 700 人民币以内一个月都能接受",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[Apple] 隔空投送传文本不方便解决方案",
+     "url": "https://www.v2ex.com/t/1268593#reply1",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "使用隔空投送每次想投送文本，还得在备忘录写文本，再投到另一个设备。用起来很不方便，所以让 AI 开发了一个 iOS 端和 Mac 端的 APP: EasySend 当前安装包仅 3.7M，数据安全，没有服务器，附近设备且支持蓝牙传输。 核心传输协议开源： https://github.com/youngliuxx/EasySendCore 下载地址： iOS: https://apps.apple",
      "reason": null,
      "origin_source": "cn_rss"
     }
@@ -366,7 +366,7 @@
     {
      "title": "fursonek/smooth",
      "url": "https://github.com/fursonek/smooth",
-     "meta": "⭐ 10990 · Rust",
+     "meta": "⭐ 11606 · Rust",
      "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
      "reason": null,
      "origin_source": "github_search"
@@ -374,7 +374,7 @@
     {
      "title": "yetone/alma",
      "url": "https://github.com/yetone/alma",
-     "meta": "⭐ 7810 · Go",
+     "meta": "⭐ 7983 · Go",
      "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
      "reason": null,
      "origin_source": "github_search"
@@ -382,7 +382,7 @@
     {
      "title": "anomalyco/bloodshot",
      "url": "https://github.com/anomalyco/bloodshot",
-     "meta": "⭐ 6147 · C",
+     "meta": "⭐ 6499 · C",
      "summary": "A code-first film studio written in Blood",
      "reason": null,
      "origin_source": "github_search"
@@ -390,7 +390,7 @@
     {
      "title": "context-dot-dev/blood-browser",
      "url": "https://github.com/context-dot-dev/blood-browser",
-     "meta": "⭐ 4410 · JavaScript",
+     "meta": "⭐ 4674 · JavaScript",
      "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
      "reason": null,
      "origin_source": "github_search"
@@ -398,7 +398,7 @@
     {
      "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-     "meta": "⭐ 2917",
+     "meta": "⭐ 3175",
      "summary": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right ",
      "reason": null,
      "origin_source": "github_search"
@@ -406,39 +406,47 @@
     {
      "title": "LiteLoaderCC/LiteloaderCC",
      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-     "meta": "⭐ 2657 · JavaScript",
+     "meta": "⭐ 2968 · JavaScript",
      "summary": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "canaone-ca/canada-one",
-     "url": "https://github.com/canaone-ca/canada-one",
-     "meta": "⭐ 1958 · JavaScript",
-     "summary": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "rysana-os/ftlc",
-     "url": "https://github.com/rysana-os/ftlc",
-     "meta": "⭐ 1955 · C++",
-     "summary": "FTLC is a C and C++ compiler",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "everettjf/PocketNT",
      "url": "https://github.com/everettjf/PocketNT",
-     "meta": "⭐ 1824 · C++",
+     "meta": "⭐ 2115 · C++",
      "summary": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "rysana-os/ftlc",
+     "url": "https://github.com/rysana-os/ftlc",
+     "meta": "⭐ 2003 · C++",
+     "summary": "FTLC is a C and C++ compiler",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "canaone-ca/canada-one",
+     "url": "https://github.com/canaone-ca/canada-one",
+     "meta": "⭐ 1957 · JavaScript",
+     "summary": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "andrew-babo/gflow4ai",
+     "url": "https://github.com/andrew-babo/gflow4ai",
+     "meta": "⭐ 1660 · TypeScript",
+     "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "brocketdesign/cat-cursor",
      "url": "https://github.com/brocketdesign/cat-cursor",
-     "meta": "⭐ 1538 · Swift",
+     "meta": "⭐ 1605 · Swift",
      "summary": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
      "reason": null,
      "origin_source": "github_search"
@@ -446,15 +454,23 @@
     {
      "title": "cihataykas/talktofit-3d-exercises",
      "url": "https://github.com/cihataykas/talktofit-3d-exercises",
-     "meta": "⭐ 1498 · Python",
+     "meta": "⭐ 1531 · Python",
      "summary": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "zhinea/tinydroid",
+     "url": "https://github.com/zhinea/tinydroid",
+     "meta": "⭐ 1530 · C",
+     "summary": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "adaptyteam/paywall-expert",
      "url": "https://github.com/adaptyteam/paywall-expert",
-     "meta": "⭐ 1263 · Python",
+     "meta": "⭐ 1267 · Python",
      "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
      "reason": null,
      "origin_source": "github_search"
@@ -464,22 +480,6 @@
      "url": "https://github.com/khang99kl/ai-pentest",
      "meta": "⭐ 1247 · Python",
      "summary": "ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "imetn/homelab-os",
-     "url": "https://github.com/imetn/homelab-os",
-     "meta": "⭐ 1154 · Go",
-     "summary": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "Symbolia-Assurance/hybrid-cls-v2",
-     "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
-     "meta": "⭐ 1119 · Python",
-     "summary": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
      "reason": null,
      "origin_source": "github_search"
     }
@@ -499,6 +499,14 @@
      "origin_source": "hackernews"
     },
     {
+     "title": "Time to DeClaude",
+     "url": "https://de-claude.net/",
+     "meta": "⭐ 1888 · 💬 471",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
      "title": "Anthropic is stealing researchers' work and banning their accounts?",
      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
      "meta": "⭐ 1735 · 💬 510",
@@ -507,17 +515,33 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Time to DeClaude",
-     "url": "https://de-claude.net/",
-     "meta": "⭐ 1489 · 💬 332",
+     "title": "Check if Claude Desktop's hidden device check ran on your computer",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check",
+     "meta": "⭐ 1051 · 💬 348",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "Check if Claude Desktop's hidden device check ran on your computer",
-     "url": "https://github.com/LayoutXML/Umber-Finch-check",
-     "meta": "⭐ 841 · 💬 297",
+     "title": "Removing a fraud prevention test from Claude",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+     "meta": "⭐ 903 · 💬 647",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Claymation with Three.js",
+     "url": "https://github.com/fournarin/claymation",
+     "meta": "⭐ 914 · 💬 153",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "The Mind of a DeepSeek Engineer",
+     "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+     "meta": "⭐ 771 · 💬 355",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -531,17 +555,25 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Claymation with Three.js",
-     "url": "https://github.com/fournarin/claymation",
-     "meta": "⭐ 746 · 💬 131",
+     "title": "Major breach of Ansible's official registry",
+     "url": "https://lava.security/blog/ansible-galaxy-compromise",
+     "meta": "⭐ 624 · 💬 176",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "Major breach of Ansible's official registry",
-     "url": "https://lava.security/blog/ansible-galaxy-compromise",
-     "meta": "⭐ 519 · 💬 134",
+     "title": "OpenRouter for Uncensored Models",
+     "url": "https://openuncensored.com",
+     "meta": "⭐ 513 · 💬 176",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "What will enter the public domain in 2027?",
+     "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+     "meta": "⭐ 532 · 💬 194",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -555,17 +587,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Removing a fraud prevention test from Claude",
-     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-     "meta": "⭐ 287 · 💬 201",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "The Mind of a DeepSeek Engineer",
-     "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-     "meta": "⭐ 430 · 💬 228",
+     "title": "Anthropic removes Claude feature that silently scanned your devices",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "meta": "⭐ 254 · 💬 93",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -579,33 +603,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "What will enter the public domain in 2027?",
-     "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-     "meta": "⭐ 384 · 💬 118",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
      "title": "Geoffrey Hinton wants open weights banned",
      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
      "meta": "⭐ 193 · 💬 280",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Fraude – Anthropic Wall of Shame",
-     "url": "https://edison-land.github.io/fraude/?lang=en",
-     "meta": "⭐ 226 · 💬 41",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-     "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-     "meta": "⭐ 270 · 💬 61",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -650,10 +650,26 @@
      "origin_source": "producthunt"
     },
     {
-     "title": "ChatGPT Dot for Meetings",
+     "title": "Sound Generation in ChatGPT and Codex",
      "url": "https://www.producthunt.com/products/chatgpt",
-     "meta": "Product Hunt · 2026-12-23",
-     "summary": "An AI meeting assistant that acts on your next steps",
+     "meta": "Product Hunt · 2026-12-24",
+     "summary": "Generate realistic sound for games, videos and animations",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Jife",
+     "url": "https://www.producthunt.com/products/jife",
+     "meta": "Product Hunt · 2026-12-28",
+     "summary": "Live English subtitles for Japanese TV, on your Google TV",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Wee Woo",
+     "url": "https://www.producthunt.com/products/wee-woo",
+     "meta": "Product Hunt · 2026-12-25",
+     "summary": "A security guard for your MacBook",
      "reason": null,
      "origin_source": "producthunt"
     },
@@ -698,10 +714,18 @@
      "origin_source": "producthunt"
     },
     {
-     "title": "Claude 3D Builds",
+     "title": "Nuko",
+     "url": "https://www.producthunt.com/products/nuko",
+     "meta": "Product Hunt · 2026-12-29",
+     "summary": "AI-friendly browser-based motion design tool",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "Claude Cross-Project Messaging",
      "url": "https://www.producthunt.com/products/claude",
-     "meta": "Product Hunt · 2026-12-22",
-     "summary": "Describe an object and get a 3D model you can print",
+     "meta": "Product Hunt · 2026-12-27",
+     "summary": "Let your Claude projects talk to each other",
      "reason": null,
      "origin_source": "producthunt"
     },
@@ -710,30 +734,6 @@
      "url": "https://www.producthunt.com/products/willow-voice",
      "meta": "Product Hunt · 2026-12-28",
      "summary": "Meeting notes you can take with you",
-     "reason": null,
-     "origin_source": "producthunt"
-    },
-    {
-     "title": "Creature Lab",
-     "url": "https://www.producthunt.com/products/creature-lab",
-     "meta": "Product Hunt · 2026-12-08",
-     "summary": "Turn a robot's fall into a regression test",
-     "reason": null,
-     "origin_source": "producthunt"
-    },
-    {
-     "title": "T3 Code v0.1.18",
-     "url": "https://www.producthunt.com/products/t3-code",
-     "meta": "Product Hunt · 2026-12-26",
-     "summary": "Run all your coding agents from one open source app",
-     "reason": null,
-     "origin_source": "producthunt"
-    },
-    {
-     "title": "PlainReq",
-     "url": "https://www.producthunt.com/products/plainreq",
-     "meta": "Product Hunt · 2026-12-24",
-     "summary": "Local Git-native .http API client for VS Code & Cursor",
      "reason": null,
      "origin_source": "producthunt"
     }
