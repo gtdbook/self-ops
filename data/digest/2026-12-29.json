@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T07:38:56.167097+08:00",
+ "generated_at": "2026-12-29T13:54:44.194402+08:00",
  "sources": {
   "resonance": {
    "title": "多源共振",
@@ -25,15 +25,15 @@
     {
      "title": "Time to DeClaude",
      "url": "https://de-claude.net/",
-     "meta": "+789 分 / 2.7 小时 · 现 ⭐ 838",
+     "meta": "+1440 分 / 8.9 小时 · 现 ⭐ 1489",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "Check if Claude's trojan ran on your device",
+     "title": "Check if Claude Desktop's hidden device check ran on your computer",
      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-     "meta": "+439 分 / 2.7 小时 · 现 ⭐ 481",
+     "meta": "+799 分 / 8.9 小时 · 现 ⭐ 841",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -41,7 +41,39 @@
     {
      "title": "Linux man-pages are no longer maintained due to lack of funding",
      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-     "meta": "+341 分 / 2.7 小时 · 现 ⭐ 466",
+     "meta": "+590 分 / 8.9 小时 · 现 ⭐ 715",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "The Mind of a DeepSeek Engineer",
+     "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+     "meta": "+416 分 / 8.9 小时 · 现 ⭐ 430",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Claymation with Three.js",
+     "url": "https://github.com/fournarin/claymation",
+     "meta": "+314 分 / 8.9 小时 · 现 ⭐ 746",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "What will enter the public domain in 2027?",
+     "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+     "meta": "+277 分 / 8.9 小时 · 现 ⭐ 384",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Major breach of Ansible's official registry",
+     "url": "https://lava.security/blog/ansible-galaxy-compromise",
+     "meta": "+224 分 / 8.9 小时 · 现 ⭐ 519",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -63,41 +95,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "The Mind of a DeepSeek Engineer",
-     "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-     "meta": "+189 分 / 2.7 小时 · 现 ⭐ 203",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "What will enter the public domain in 2027?",
-     "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-     "meta": "+118 分 / 2.7 小时 · 现 ⭐ 225",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Major breach of Ansible's official registry",
-     "url": "https://lava.security/blog/ansible-galaxy-compromise",
-     "meta": "+110 分 / 2.7 小时 · 现 ⭐ 405",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Claymation with Three.js",
-     "url": "https://github.com/fournarin/claymation",
-     "meta": "+106 分 / 2.7 小时 · 现 ⭐ 538",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-     "url": "https://lamaterial.com/p/x2-six-flags-investigation",
-     "meta": "+69 分 / 2.7 小时 · 现 ⭐ 82",
+     "title": "The recovery of the Morris Worm's original source code, after 38 years",
+     "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+     "meta": "+145 分 / 6.3 小时 · 现 ⭐ 172",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -237,122 +237,122 @@
    "errors": [],
    "items": [
     {
-     "title": "[程序员] 一觉醒来 Gemini 又重置了，大家还蹬得动吗？",
-     "url": "https://www.v2ex.com/t/1268338#reply2",
-     "meta": "V2EX · 2026-12-28",
-     "summary": "Gemini Ultra 昨晚还剩 30% ，今早 29 日 7:12 AM 发现重置了，而且只是重置周用量不重置刷新时间，G/ 是大善人！ 兄弟们站起来蹬",
+     "title": "[程序员] deepseek dsh 多个会话在一个工作区会互相影响吗？",
+     "url": "https://www.v2ex.com/t/1268466#reply0",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "不想每开一个会话就新建一个文件夹，一个工作区，好麻烦。 在一个工作区，点击加号就可以建一个会话，这样操作会有什么影响？ 有什么更好的办法？",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[程序员] A/ 在其 claude desktop 中植入过木马模块: umber-finch.bin",
-     "url": "https://www.v2ex.com/t/1268337#reply4",
-     "meta": "V2EX · 2026-12-28",
-     "summary": "hn 原帖: https://news.ycombinator.com/item?id=51080837 X 上神棍公司内部某神棍的解释: https://x.com/addyosmani/status/2137276318526148657 检测脚本: https://github.com/LayoutXML/Umber-Finch-check 移除了该模块的第三方 desktop: https",
+     "title": "[职场话题] 原生 Android 凉了？",
+     "url": "https://www.v2ex.com/t/1268465#reply0",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "投了半个月简历，hc 太少了，大多石沉大海，能推进的要么加班严重 996，要么全栈/跨端，按理说跨端本来是解决效率问题，现在有 ai 了，不存在效率问题，all in 原生就是了。",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 做了一个让 AI 看影视剧的工具 Film2Doc：用多模态模型把电影/电视剧的视听内容转成可检索 Markdown",
-     "url": "https://www.v2ex.com/t/1268336#reply0",
-     "meta": "V2EX · 2026-12-28",
-     "summary": "刚做了一个新项目 Film2Doc，借助多模态模型做 AI 视频理解，把电影/剧集这种长视频内容转成带毫秒级时间码的 markdown 文档，分别记录镜头、画面、台词和声音四条轨道。建档后可以离线搜索、挂载同版原片同步回看与抽帧，也可以把文字稿交给新对话做拉片、剧情梳理和跨集分析. GitHub 仓库： https://github.com/iPwnXX/Film2Doc 影视实测展示页（跑了 1",
+     "title": "[分享创造] 基于 W3C《中文排版需求》用 agent 自动审查网页中文排版",
+     "url": "https://www.v2ex.com/t/1268463#reply0",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "最近做了一个 skill，可以让 agent 检查网页上的中文文案和排版，比如中文句子里混用了英文逗号和句号，或者繁体中文本地化时，只做了简单的简繁转换，没有考虑地区用词的差异等等。 这个项目把 《中文排版需求》 以及一些相关的 HTML、CSS、Unicode 标准整理成了一个 skill。 每条审查建议都会给出问题所在、影响、修改建议、参考来源和置信度。默认只给建议，明确要求修改时才会动文件。",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] GitLike iOS 原生客户端正式上架 App Store（免费免登录，暂未上架国区）",
-     "url": "https://www.v2ex.com/t/1268335#reply1",
-     "meta": "V2EX · 2026-12-28",
-     "summary": "之前发过网页版 gitlike.app（聚合 X 中文圈高热度 GitHub 开源项目），顺手用纯 SwiftUI 撸了个 iOS 原生版，折腾完 App Review 刚通过审核上架了。 主要特点： 免费无内购无广告，免登录打开即看 实时信息流 + 原帖演示视频播放 + 18 类技术标签筛选 本地离线收藏、桌面小组件（WidgetKit）、每日开源精选 说明 ：目前只在海外 174 个国家/地区",
+     "title": "[macOS] 某国产软件使用 skydive 触发闪退+禁止截屏",
+     "url": "https://www.v2ex.com/t/1268462#reply0",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "最近在用 skydive 帮我处理一些东西，一般都是外接多个显示器，把小而美单独放一边单独用。 结果软件每次都闪退，搞得只能用手机回复消息非常麻烦，今天还发现 macos 自己的系统截屏没有办法截取这个窗口。。。做这种小动作用户不知情，血压一下就上来了。 解决方案：OrbStack + 单应用容器 + 原生 Swift WebView 壳 使用基本接近原生，截屏随便截，skydive 不闪退",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[Google Gemini] Gemini 又重置啦！",
-     "url": "https://www.v2ex.com/t/1268334#reply0",
-     "meta": "V2EX · 2026-12-28",
-     "summary": "Varun Mohan 宣布再次为所有 Antigravity 用户重置 Gemini 配额，每周刷新时间保持不变。此次重置旨在为 Neon 和 Helium 提供年末最后一次冲刺机会。 追踪最新的 agy 以及 Gemini 动态: https://agytracker.com/zh-CN",
+     "title": "[问与答] clash verge rev 占用系统快捷键不释放问题",
+     "url": "https://www.v2ex.com/t/1268461#reply2",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "在使用 clash verge rev 的过程中，发现了 ⌘W 和 ⌘Q 在其他应用中完全失效，让 AI 辅助排查了以后确认是 clash verge rev 占用了系统快捷键未释放的问题。 在 github 上看到了相同问题的 issue，但是已经被关闭，原因是 Closed as not planned。 在大家多次追加反馈以后，维护者锁定了 issue。 地址： https://github",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 写了个 AI 版的 Chrome 自动填充，密码、表单和验证码自动填，不用每次都问你",
-     "url": "https://www.v2ex.com/t/1268333#reply0",
-     "meta": "V2EX · 2026-12-28",
-     "summary": "用 Claude Code / Cursor 跑真实网页操作，最烦的就是一到登录、填表、收验证码就卡住，要么自己接手，要么把密码和短信验证码直接贴进聊天框。 自己顺手写了个开源工具 lifan-builds/agent-autofill ，思路就是浏览器里的 Chrome Autofill：账号密码和常用表单信息加密存在本地，AI 需要填的时候只拿一个一次性句柄让本地 Chrome 扩展去填，模型",
+     "title": "[分享发现] 把 Android 手机变成 Mac/Windows 的无线键鼠、WebRTC 副屏与无线麦克风",
+     "url": "https://www.v2ex.com/t/1268460#reply0",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "开源了一个 Flutter 项目 PC Control：桌面端（macOS / Windows）内置手机遥控接收端，Android 端把手机变成无线输入设备、副屏和麦克风。 实现要点： 传输层：WebSocket 控制通道 :8787（/ws）+ 独立音频通道（/mic，8 字节头：u32 序号 + u32 采集毫秒 + PCM16 LE 20ms 帧）+ UDP 局域网发现 :8788；WebR",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[副业] 我把 V2EX 上的商业模式汇总成一个网站，持续更新",
-     "url": "https://www.v2ex.com/t/1268332#reply0",
-     "meta": "V2EX · 2026-12-28",
-     "summary": "目前 814 条免费商业情报、持续更新、拆解获客和收费模式， https://jinyiwei.cloudisles.com 。",
+     "title": "[iPhone] 17pm，26.7.3，一直不发新补丁，有必要升级 27 吗？",
+     "url": "https://www.v2ex.com/t/1268459#reply1",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "升级什么样？各位升了吗？",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[Claude] duet 送的 Claude pro 试用一周 3 个名额",
-     "url": "https://www.v2ex.com/t/1268331#reply0",
-     "meta": "V2EX · 2026-12-28",
-     "summary": "https://claude.ai/referral/YQ9HGjX_-Q?s=duet&e=android_settings 来源如图，今天刚看到的，有条件的网友可以领一下",
+     "title": "[分享发现] 同样是增加熵，有人创造奇迹，有人制造大便",
+     "url": "https://www.v2ex.com/t/1268458#reply3",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "今天才知道，芯片运行时消耗的电能几乎全部都会转化为热能，产热效率与普通电暖器几乎没有区别。也就是说，同样消耗一度电、产生几乎相同的热量，芯片却能在这个过程中完成数以万亿计的逻辑运算。 突然想到，这不就是我和天才的区别吗？同样是吃饭，天才能创造出伟大的成果，而我只能把饭变成屎，没有额外的贡献。",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[宽带症候群] 研究上海移动上行限速，发现疑似针对信通院全球网测的机制",
-     "url": "https://www.v2ex.com/t/1268330#reply0",
-     "meta": "V2EX · 2026-12-28",
-     "summary": "有一台位于上海移动宽带下的主机，想远程串流连接，结果卡得天昏地暗。在这处宽带下，不要说 PCDN 了，连 BT 也几乎没有用过，实在找不到被针对的理由（唯一能想到的是宽带价格比较优惠）。 于是想起来，本板块也有上海移动的用户提到过上行被限速，有的 只有 5 Mbps ，有的 甚至只有 1 Mbps 。上海电信的也有人遇到过 测速正常，远程串流却卡得没法用 的情况。看来并不是个例。 同时，还记得网友",
+     "title": "[程序员] 大家用 AI 写代码的时候，是习惯一直用同一个对话，还是一个需求开一个新对话？",
+     "url": "https://www.v2ex.com/t/1268457#reply1",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "感觉一个对话聊久了，AI 就开始有点不太聪明了。我现在基本上是一个需求开一个新对话，但有时候又觉得重新交代一遍背景挺麻烦的。大家一般是什么时候会开新对话？",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 从零开始做了一个《AI 狼人杀》，harness 已经调教得有真人桌感",
-     "url": "https://www.v2ex.com/t/1268329#reply1",
-     "meta": "V2EX · 2026-12-28",
-     "summary": "基于 lopda 平台开发，纯开源，纯前端，无广告，无登陆。 接上自己的 API Key 就能玩，deepseek v4.1 flash 级别就能有很强真人感。 为什么不玩真人狼人杀： 社恐，表达能力不行，需要更多时间去思考。 随时重开，受了委屈或者觉得无聊就重新来。 观察不同模型的 AI 心理活动（区别非常强烈，有些像大人，有些像小孩） https://nowheremanx.github.io",
+     "title": "[程序员] kimi code 和直接买 API 相比哪个更划算？",
+     "url": "https://www.v2ex.com/t/1268456#reply3",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "如题，最近 kimi 3.2 flash 出了，准备试试水，日常会用 Claude code 等工具跑大量的数据清理之类的工作，token 消耗量还是挺大的，用 Gemini 分析了下，似乎买 coding plan 的性价比和 API 相比只是五五开，这有点不太符合我对 coding plan 的印象，想问下各位大佬，是否应该直接冲 kimi code，还是有其他性价比更高的方案。冲 kimi ",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[Apple] [开源] 给还在用 iMessage 的各位做了个小玩具",
-     "url": "https://www.v2ex.com/t/1268328#reply5",
-     "meta": "V2EX · 2026-12-28",
-     "summary": "不知道有多少 V 友平时会用 iMessage 聊天（应该不多吧😂） 但是偶尔用一下的话没有表情包就很难受，虽然在 App Store 也买了一些表情包，但是一个是数量少二个是在 Mac 上用不了（还是说我姿势不对？） 所以就 wish 了个小工具，可以导入表情包给 iMessage，测了我和同学的 macOS 26.1/27.4。顺便做了个扫描本地 QQ 的表情的功能哈哈。 https://gi",
+     "title": "[程序员] 寻人代开一个 JP 地区谷歌账号",
+     "url": "https://www.v2ex.com/t/1268455#reply2",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "RT，我自己的谷歌账号怎么切没法把商店切到日本那边去。 最近搞定了一个克罗地亚的手机卡，然后想着干脆用它注册一个新账号。但见鬼的是我这边也注册不了，创建新账户想用这个手机号说该手机号不可用。烦死了。 我想身在国外，欧洲或者美国或者日本的 V 友新建一个谷歌账号，然后填我的手机号应该就行？ 欢迎带价联系： mwlcyqsmxzyxsq@foxmail.com",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[Apple] [开源] 给还在用 iMessage 的各位做了个小玩具",
-     "url": "https://www.v2ex.com/t/1268328#reply4",
-     "meta": "V2EX · 2026-12-28",
-     "summary": "不知道有多少 V 友平时会用 iMessage 聊天（应该不多吧😂） 但是偶尔用一下的话没有表情包就很难受，虽然在 App Store 也买了一些表情包，但是一个是数量少二个是在 Mac 上用不了（还是说我姿势不对？） 所以就 wish 了个小工具，可以导入表情包给 iMessage，测了我和同学的 macOS 26.1/27.4。顺便做了个扫描本地 QQ 的表情的功能哈哈。 https://gi",
+     "title": "[分享发现] 兄弟们，千万别买腾讯云的东京机子",
+     "url": "https://www.v2ex.com/t/1268454#reply1",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "是这样的，楼主之前薅了腾讯云 10 美金一年的机子当梯子用，一开始是 50ms-70ms 左右，美滋滋。 这几天直接崩了，基本都在 300ms 以上，用 ai 检测后发现，电信给我绕到美国再去日本，电信千万别用腾讯云东京的机子",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[Google] 收日区 gmail 老号",
-     "url": "https://www.v2ex.com/t/1268325#reply0",
-     "meta": "V2EX · 2026-12-28",
-     "summary": "有人出吗",
+     "title": "[WORLD] 建了一个奇观（广告牌）",
+     "url": "https://www.v2ex.com/t/1268452#reply2",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[酷工作] 招聘：逆向风控自动化工程师",
-     "url": "https://www.v2ex.com/t/1268324#reply0",
-     "meta": "V2EX · 2026-12-28",
-     "summary": "远程岗位，做正常业务推广 薪资标准：25-40K 岗位职责 各公域平台的协议与风控对抗，跟踪平台风控变更，维护签名服务与协议层的版本迭代机制 设备、环境与号池，群控底座+环境一致性设计 建立从曝光、点击、注册到付费的归因体系 持续维护升级风控策略 任职要求 3 年以上移动端逆向或自动化对抗经验，其中至少 1 年直接做账号存活相关的工作（群控、矩阵、引流、爬虫对抗均可）。 协议逆向能独立完成闭环：抓",
+     "title": "[酷工作] 现在不仅仅有岗位流失，还有岗位固化",
+     "url": "https://www.v2ex.com/t/1268450#reply2",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "比如以前上升期，大家都频繁跳槽，瓶子就那么多，但是瓶盖一直转， 现在越是岗位减少，行业下行，人员越不跳槽，瓶盖越不转， 可以找到瓶子的瓶盖在有限的岗位内来回转， 有几个方法解决: 上山下乡 延迟毕业 提前退休 公共工程 等等",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 我做了个 Mac 视频翻译 App，正在外测，欢迎大家体验",
-     "url": "https://www.v2ex.com/t/1268323#reply1",
-     "meta": "V2EX · 2026-12-28",
-     "summary": "大家好，我做了个 Mac 上的视频翻译和配音 App，叫妙小兽（MeloMonster）。目前还在外部测试阶段，欢迎大家通过 TestFlight 免费体验。 现在从导入、翻译配音，到逐句校对、剪辑和导出，都能在妙小兽里做完。 这是我在 Mac 开发版里打开官网 AI 短片《第四十七天》时截的图。比如同一个人被分到了两条配音轨上，我就可以在右边的「 统一音色 」里选说话人 1 的原声，再勾上说话人",
+     "title": "[分享创造] 做了 11 个零死链的 Awesome 开源目录（1,460+ 条目），附 RSS 和零安装远程 MCP",
+     "url": "https://www.v2ex.com/t/1268449#reply2",
+     "meta": "V2EX · 2026-12-29",
+     "summary": "最近找 MCP Server 和 Claude Code 插件时，发现几个大 awesome-* 列表普遍有死链多、僵尸仓混杂、PR 积压数月、Markdown 墙不好检索的问题。 所以自己搭了一套 GitHub Actions 自动维护的 11 个垂直开源目录（覆盖 MCP、Claude Code、AI Agents、AI Tools、DevTools、Skills、SEO/GEO、Chrome",
      "reason": null,
      "origin_source": "cn_rss"
     }
@@ -366,7 +366,7 @@
     {
      "title": "fursonek/smooth",
      "url": "https://github.com/fursonek/smooth",
-     "meta": "⭐ 10603 · Rust",
+     "meta": "⭐ 10990 · Rust",
      "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
      "reason": null,
      "origin_source": "github_search"
@@ -374,7 +374,7 @@
     {
      "title": "yetone/alma",
      "url": "https://github.com/yetone/alma",
-     "meta": "⭐ 7661 · Go",
+     "meta": "⭐ 7810 · Go",
      "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
      "reason": null,
      "origin_source": "github_search"
@@ -382,7 +382,7 @@
     {
      "title": "anomalyco/bloodshot",
      "url": "https://github.com/anomalyco/bloodshot",
-     "meta": "⭐ 5862 · C",
+     "meta": "⭐ 6147 · C",
      "summary": "A code-first film studio written in Blood",
      "reason": null,
      "origin_source": "github_search"
@@ -390,7 +390,7 @@
     {
      "title": "context-dot-dev/blood-browser",
      "url": "https://github.com/context-dot-dev/blood-browser",
-     "meta": "⭐ 4248 · JavaScript",
+     "meta": "⭐ 4410 · JavaScript",
      "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
      "reason": null,
      "origin_source": "github_search"
@@ -398,7 +398,7 @@
     {
      "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-     "meta": "⭐ 2613",
+     "meta": "⭐ 2917",
      "summary": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right ",
      "reason": null,
      "origin_source": "github_search"
@@ -406,7 +406,7 @@
     {
      "title": "LiteLoaderCC/LiteloaderCC",
      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-     "meta": "⭐ 2453 · JavaScript",
+     "meta": "⭐ 2657 · JavaScript",
      "summary": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
      "reason": null,
      "origin_source": "github_search"
@@ -414,7 +414,7 @@
     {
      "title": "canaone-ca/canada-one",
      "url": "https://github.com/canaone-ca/canada-one",
-     "meta": "⭐ 1960 · JavaScript",
+     "meta": "⭐ 1958 · JavaScript",
      "summary": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
      "reason": null,
      "origin_source": "github_search"
@@ -422,7 +422,7 @@
     {
      "title": "rysana-os/ftlc",
      "url": "https://github.com/rysana-os/ftlc",
-     "meta": "⭐ 1914 · C++",
+     "meta": "⭐ 1955 · C++",
      "summary": "FTLC is a C and C++ compiler",
      "reason": null,
      "origin_source": "github_search"
@@ -430,31 +430,31 @@
     {
      "title": "everettjf/PocketNT",
      "url": "https://github.com/everettjf/PocketNT",
-     "meta": "⭐ 1718 · C++",
+     "meta": "⭐ 1824 · C++",
      "summary": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "cihataykas/talktofit-3d-exercises",
-     "url": "https://github.com/cihataykas/talktofit-3d-exercises",
-     "meta": "⭐ 1477 · Python",
-     "summary": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "brocketdesign/cat-cursor",
      "url": "https://github.com/brocketdesign/cat-cursor",
-     "meta": "⭐ 1475 · Swift",
+     "meta": "⭐ 1538 · Swift",
      "summary": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "cihataykas/talktofit-3d-exercises",
+     "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+     "meta": "⭐ 1498 · Python",
+     "summary": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "adaptyteam/paywall-expert",
      "url": "https://github.com/adaptyteam/paywall-expert",
-     "meta": "⭐ 1257 · Python",
+     "meta": "⭐ 1263 · Python",
      "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
      "reason": null,
      "origin_source": "github_search"
@@ -470,7 +470,7 @@
     {
      "title": "imetn/homelab-os",
      "url": "https://github.com/imetn/homelab-os",
-     "meta": "⭐ 1131 · Go",
+     "meta": "⭐ 1154 · Go",
      "summary": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
      "reason": null,
      "origin_source": "github_search"
@@ -478,7 +478,7 @@
     {
      "title": "Symbolia-Assurance/hybrid-cls-v2",
      "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
-     "meta": "⭐ 1115 · Python",
+     "meta": "⭐ 1119 · Python",
      "summary": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
      "reason": null,
      "origin_source": "github_search"
@@ -509,15 +509,23 @@
     {
      "title": "Time to DeClaude",
      "url": "https://de-claude.net/",
-     "meta": "⭐ 838 · 💬 173",
+     "meta": "⭐ 1489 · 💬 332",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "Check if Claude's trojan ran on your device",
+     "title": "Check if Claude Desktop's hidden device check ran on your computer",
      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-     "meta": "⭐ 481 · 💬 157",
+     "meta": "⭐ 841 · 💬 297",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Linux man-pages are no longer maintained due to lack of funding",
+     "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+     "meta": "⭐ 715 · 💬 343",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -525,7 +533,15 @@
     {
      "title": "Claymation with Three.js",
      "url": "https://github.com/fournarin/claymation",
-     "meta": "⭐ 538 · 💬 95",
+     "meta": "⭐ 746 · 💬 131",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Major breach of Ansible's official registry",
+     "url": "https://lava.security/blog/ansible-galaxy-compromise",
+     "meta": "⭐ 519 · 💬 134",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -539,17 +555,33 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Linux man-pages are no longer maintained due to lack of funding",
-     "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-     "meta": "⭐ 466 · 💬 224",
+     "title": "Removing a fraud prevention test from Claude",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+     "meta": "⭐ 287 · 💬 201",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "Major breach of Ansible's official registry",
-     "url": "https://lava.security/blog/ansible-galaxy-compromise",
-     "meta": "⭐ 405 · 💬 88",
+     "title": "The Mind of a DeepSeek Engineer",
+     "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+     "meta": "⭐ 430 · 💬 228",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+     "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+     "meta": "⭐ 282 · 💬 98",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "What will enter the public domain in 2027?",
+     "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+     "meta": "⭐ 384 · 💬 118",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -558,14 +590,6 @@
      "title": "Geoffrey Hinton wants open weights banned",
      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
      "meta": "⭐ 193 · 💬 280",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
-     "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
-     "meta": "⭐ 231 · 💬 85",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -582,30 +606,6 @@
      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
      "meta": "⭐ 270 · 💬 61",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "What will enter the public domain in 2027?",
-     "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-     "meta": "⭐ 225 · 💬 55",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "The Mind of a DeepSeek Engineer",
-     "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-     "meta": "⭐ 203 · 💬 89",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "QBasically",
-     "url": "https://www.qbasically.com/",
-     "meta": "⭐ 200 · 💬 85",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
