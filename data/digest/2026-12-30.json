@@ -1,12 +1,107 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T05:43:53.003515+08:00",
+ "generated_at": "2026-12-30T10:25:44.386487+08:00",
  "sources": {
+  "rising": {
+   "title": "飙升榜",
+   "emoji": "📈",
+   "errors": [],
+   "items": [
+    {
+     "title": "A 26-year-old glibc bug that gives you root without a password",
+     "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+     "meta": "+529 分 / 4.7 小时 · 现 ⭐ 767",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: Best short but information dense books?",
+     "url": "https://news.ycombinator.com/item?id=51109767",
+     "meta": "+295 分 / 4.7 小时 · 现 ⭐ 314",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Unauthorized exfiltration from a testing environment",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "meta": "+208 分 / 4.7 小时 · 现 ⭐ 1551",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Europe's Electricity, Live",
+     "url": "https://380kv.eu/",
+     "meta": "+160 分 / 4.7 小时 · 现 ⭐ 599",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "1700 rave tapes uploaded to the Internet Archive",
+     "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+     "meta": "+145 分 / 4.7 小时 · 现 ⭐ 375",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+     "meta": "+114 分 / 4.7 小时 · 现 ⭐ 163",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+     "url": "https://pentester.ca/blog/troomi",
+     "meta": "+108 分 / 4.7 小时 · 现 ⭐ 120",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "We have forgotten that privacy is a means, not a goal [video]",
+     "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+     "meta": "+85 分 / 4.7 小时 · 现 ⭐ 155",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+     "url": "https://github.com/simeronAI/marlin",
+     "meta": "+83 分 / 4.7 小时 · 现 ⭐ 457",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "5.4M Solar Panels",
+     "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+     "meta": "+50 分 / 4.7 小时 · 现 ⭐ 80",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    }
+   ]
+  },
   "blog_rss": {
    "title": "博客与技术媒体",
    "emoji": "📰",
    "errors": [],
    "items": [
+    {
+     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+     "meta": "TechCrunch AI · 2026-12-30",
+     "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
     {
      "title": "Can a word-guessing game keep AI under control?",
      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
@@ -118,14 +213,6 @@
      "summary": "",
      "reason": null,
      "origin_source": "blog_rss"
-    },
-    {
-     "title": "Hugging Face Memo Series",
-     "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-     "meta": "Hugging Face · 2026-12-16",
-     "summary": "",
-     "reason": null,
-     "origin_source": "blog_rss"
     }
    ]
   },
@@ -135,122 +222,122 @@
    "errors": [],
    "items": [
     {
-     "title": "[酷工作] 全职远程｜8K/月] 海外市场增长专员 / GTM Specialist（AI SaaS）",
-     "url": "https://www.v2ex.com/t/1268630#reply0",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "[全职远程｜8K/月] 海外市场增长专员 / GTM Specialist（AI SaaS） 关于我们 我们正在为一家海外 AI SaaS 创业团队寻找一位对海外市场、AI 产品及用户增长感兴趣的伙伴。 产品已正式上线并拥有早期用户，主要服务全球 B2B 企业，帮助企业通过 AI 技术提升销售效率及业务自动化能力。 团队沟通直接、重视执行效率。你将有机会直接与创始人合作，参与 AI 产品从早期阶段",
+     "title": "[程序员] tx 这草台班子啊",
+     "url": "https://www.v2ex.com/t/1268691#reply0",
+     "meta": "V2EX · 2026-12-30",
+     "summary": "昨天 WorkBuddy 和 CodeBuddy cli 都能正常用 今早来一看，两端都掉了。重新登录，一会儿又掉。 只登录 CodeBuddy cli，还是掉。 让哈基米看了一下 新日志直接揭示了本质：这不是残留缓存的问题，而是当前新版 CodeBuddy CLI 自身在国内版登录与请求域名路由上的客户端代码 Bug。 仔细看这三行日志（时间 10:07:06，是你清空缓存重新登录后发生的）： ",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 做了个交互式 Nonogram（数织）新手入门与练习小站：Nonogram Study",
-     "url": "https://www.v2ex.com/t/1268629#reply0",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "最近在学习做游戏站，顺手做了一个教新手玩 Nonogram（数织 / Picross） 的小站练手： 👉 https://nonogramstudy.com/ 很多新手第一次看数织规则会有点懵，看大段文字教程又容易劝退，所以我把重点放在「边玩边学」： 3 关 5×5 交互式引导课：每一步都有教练提示，带你直接上手满行/零行、重叠法（Overlap）和 X 标记推导，不用猜。 进阶练习 + 每日一题",
+     "title": "[程序员] 你们有用过新西兰 one NZ 卡注册 tg 的吗，我一直收不到短信，之前用 gg 卡就很顺利",
+     "url": "https://www.v2ex.com/t/1268690#reply0",
+     "meta": "V2EX · 2026-12-30",
+     "summary": "卖家说是节点不干净有风控，但是机场用的有家宽的那种，虽然可能是假的家宽，但是节点检查都还是挺干净的，之前用 gg 卡的时候也是可以的，不知到是不是卡的问题，朋友的也不行，不过 whatsapp 和 google 的验证吗都可以正常收到，现在就是 tg 收不到",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] [开源] 零修改二进制：用原生 NTFS ACL 禁用 WorkBuddy 内嵌的 TuringShield / QIMEI 指纹采集（附只读体检 & 代理规则）",
-     "url": "https://www.v2ex.com/t/1268628#reply0",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "最近看雪和 52pojie 关于 WorkBuddy 内嵌 TuringShieldSDK.dll （扫盘 / 枚举卸载注册表）与 qimei.dll （ GetIpNetTable 局域网 ARP 邻居扫描）的逆向讨论挺热。 实测了自己机器上的 WorkBuddy v5.13.2，确实会在后台活跃运行（ main.log 里每 5 分钟刷新一次设备令牌，单日上百次）。顺手写了一个零侵入的体检与拦",
+     "title": "[分享创造] 每日 X 早报使用情况",
+     "url": "https://www.v2ex.com/t/1268689#reply0",
+     "meta": "V2EX · 2026-12-30",
+     "summary": "不得不说 Grok Bot 的定时和产出质量稳定性还是可以的，目前我的每日 X 早报已经成了我每天必读的通知了，之前 V 友建议的 RSS 订阅加上后也有 29 为订阅的，X 上的新闻和精选长文确实每天值得一看 每日 X 早报",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享发现] 9 家厂商，8 次工程实测，16 款模型，国产 AI 大模型到底怎么样了？",
-     "url": "https://www.v2ex.com/t/1268626#reply0",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "我整理了一份《国产 AI 大模型发展现状调查报告》，作为自己的 2026 年度观察。有三组结果想和大家聊聊。 1. 为什么两份榜单给人的印象差这么多？ 12 月 8 日，Artificial Analysis 综合智能指数榜前十没有国产模型。按 OpenRouter 截至 11 月底的开放权重模型 Token 用量统计，排名前十的开发团队里，中国占了七家。一份看评测成绩，一份看实际用量。 2. 同",
+     "title": "[问与答] 北京办理全币种卡，有什么推荐？",
+     "url": "https://www.v2ex.com/t/1268688#reply0",
+     "meta": "V2EX · 2026-12-30",
+     "summary": "不限制银行，最好可以免年费的",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "2027 国补最全解读：买手机的抓紧，买车的再等等！",
-     "url": "https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign",
-     "meta": "爱范儿 · 2026-12-29",
-     "summary": "手机、家电即将退场，想买要趁早 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+     "title": "[推广] 分享几款好用的 tg 导航站跟 bot",
+     "url": "https://www.v2ex.com/t/1268687#reply0",
+     "meta": "V2EX · 2026-12-30",
+     "summary": "经常使用 Telegram 的朋友应该都知道，TG 原生搜索并不算好用，尤其是中文资源，想找群组、频道或者实用机器人，经常需要花不少时间。 最近整理了一批 Telegram 搜索 Bot 和资源导航平台，涵盖综合搜索、群组频道查找、中文资源导航等不同方向，分享给大家备用。 🔍 几个值得收藏的 TG 搜索平台： 微搜索 ｜资源量大，批量筛选频道好用 SOSO ｜适合寻找一些不太容易发现的小众群组和特",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "世界最大光学望远镜完成首次圆顶半圈转动",
-     "url": "https://www.solidot.org/story?sid=86292",
-     "meta": "Solidot · 2026-12-29",
-     "summary": "欧洲南方天文台正在智利阿塔卡马沙漠建造世界最大的光学望远镜极大望远镜。虽然望远镜要到 2029 年才投入运行，但最近它实现了一个重要里程碑：工程师利用望远镜的电动系统将整个圆顶旋转了 180 度。望远镜圆顶高 262 英尺，直径 305 英尺，重量超过 1300 万磅，要移动如此庞然大物绝非易事。圆顶的运动与望远镜本体是相互独立的，这一设计旨在减少振动并提升观测清晰度。为让圆顶实现精准旋转，望远镜",
+     "title": "[问与答] 我靠啊，国补说没就没了。今天凌晨看了个冰箱还有补贴，准备白天买的。刚刚看直接没了。",
+     "url": "https://www.v2ex.com/t/1268684#reply0",
+     "meta": "V2EX · 2026-12-30",
+     "summary": "",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[推广] 靠谱中转站，稳定高缓，价格不高，感兴趣来看看",
-     "url": "https://www.v2ex.com/t/1268625#reply0",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "🌈 Rainbow AI｜GPT、Claude、DeepSeek API，分组倍率 0.04× 起，充值比例 1￥:1$ 日常问答、编程、长会话和生图，可以按用途选组。 👉 访问 Rainbow AI API 分组与倍率 API 分组 分组倍率 说明 GPT-特价 0.04× 便宜快 GPT-6.3Astra 专用 0.08× 6.3a 独模分组，无科技 GPT 福利组不降智 0.11× 福利版低",
+     "title": "[OpenAI] 平常使用 codex 时，梯子需要开 tun 模式吗？开了 tun 模式问题好多",
+     "url": "https://www.v2ex.com/t/1268683#reply5",
+     "meta": "V2EX · 2026-12-30",
+     "summary": "你们平常用 codex 的时候会开启梯子的 tun 模式吗？ 担心 ChatGPT 封号，所以我每次都是用 tun 模式，但我发现用 tun 模式问题很大，网络时不时会连接不上，微信有时候也会加载不出图片、发不出消息（即使我在全局扩展脚本中已经把相关的域名设置为直连），改成系统代理模式就完全正常。 最关键是即使开了 tun 模式，codex 也经常出现“正在重新连接”的情况，我以为是被降智了，测了",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[程序员] 我感觉自己像 AI 时代的孔乙己，每天在研究茴字的四种写法",
-     "url": "https://www.v2ex.com/t/1268624#reply3",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "今年在公司折腾模型网关，刚开始用 Python 写了个简易版，堆完功能又用 Go 重写了一遍；AI Agent 也从 OpenClaw 一路换到 Hermes、muse，平时用得并不多；再往前还折腾过 Ubuntu、Fedora、WSL，最后老老实实换回了 Mac。 回头看觉得挺像孔乙己研究茴字的四种写法。最近看社区里也差不多，UU 远程收费就用 Rust 重写，Electron 臃肿就写原生，动",
+     "title": "[成都] 吐槽下奇葩的财务，自己不懂业务还在瞎逼逼",
+     "url": "https://www.v2ex.com/t/1268682#reply0",
+     "meta": "V2EX · 2026-12-30",
+     "summary": "财务搞笑的很， 之前工程项目结束，审计方出具了《审计定案表》。 项目经理要求他拿一份原件 他跟项目经理说他不要。 现在原件三份 2 份公司，一份我这里 他要求需要， 我说我给你肯定是全套的给你。 他又不干了 说只要其中拿一本，不要全套的。 我说那就不行 是一个整体，他还备注说原件在我们部门。 搞笑",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[推广] MAGI-2.5 刚出，顺手把在线页接好了：4-30 秒 1080p 原生音画 + 最多 50 图 10 视频 10 音频参考",
-     "url": "https://www.v2ex.com/t/1268623#reply0",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "昨天看 482B 的 MAGI-2 开源权重放出来了，顺手翻了下 开源权重仓库 的硬件说明：光是 BF16 权重就有 965 GB，官方写明要 8 张 240 GB 显存的卡才能直接跑，80G/141G 卡装不下，而且开源底模原生只到 540p/720p，还是非商许可。 趁着 MAGI-2.5 刚上线，今晚顺手把 MAGI-2.5 在线体验页 接上去了，省得本地折腾显卡，浏览器里直接能试。 简单列",
+     "title": "[分享创造] 我用 5 亿 token 做了一个 1 万行的 Android App（类 todolist、滴答清单）",
+     "url": "https://www.v2ex.com/t/1268681#reply0",
+     "meta": "V2EX · 2026-12-30",
+     "summary": "之前完全不会 android 开发，全靠 agent+grilling skill 许愿式开发，就是有一半 token 用在了调 ui 上面。 功能大概就是这些：待办、清单、四象限、日历、倒数纪念日、系统日历提醒。数据只存在本地，也可以自己接云实时备份。 可以在 GitHub：Aprilfi/TickDone，release 页面直接下 apk。（ github.com/Aprilfi/TickD",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[OpenAI] 引用回答的一段话进行提问时，经常提示:codex-annotation",
-     "url": "https://www.v2ex.com/t/1268622#reply0",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "如图，引用 gpt 的一段话进行提问时，总是返回一个 :codex-annotation 就直接结束了。你们遇到了这个问题了吗？ 目前只能不引用，把要引用的话复制过来，再提问题了。",
+     "title": "[Claude] Claude 客户端有 Umber Finch 监测模块，居然在这里没有帖子？",
+     "url": "https://www.v2ex.com/t/1268680#reply4",
+     "meta": "V2EX · 2026-12-30",
+     "summary": "Anthropic 工程师 Addy Osmani 已经承认存在，并说发布的 Windows 与 macOS 桌面端已推出 20.3155.2 版本移除 Umber Finch 模块，移动端将在后续更新中移除代码；公司表示正在删除测试期间收集的数据（法律要求保留的少数情形除外）。 操蛋了",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[酷工作] [杭州][3-10W/月] 招 AI 应用算法工程师，想找几个技术底子好、平时就喜欢折腾 AI 的人，一起做 AI 短剧",
-     "url": "https://www.v2ex.com/t/1268620#reply0",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "最近看了不少简历，企业知识库 RAG、医疗问答 Agent 之类的项目看得有点麻了，想着来 V 站碰碰运气。 如果你平时自己就舍得花钱订阅各种 AI 产品，新模型出来喜欢第一时间跑跑实验，看到有意思的开源项目会去翻源码，有什么想法顺手就能自己做个产品出来，那应该挺聊得来的。 我们在做什么 杭州，做 AI 短剧的。 从网文、海内外短剧数据分析，到非标剧本、漫画、短剧的理解解析，再到剧本创作、分镜、图",
+     "title": "[酷工作] NVIDIA 上海是 Hiring Freeze 了吗？最近 Open Positions 明显减少",
+     "url": "https://www.v2ex.com/t/1268678#reply0",
+     "meta": "V2EX · 2026-12-30",
+     "summary": "昨天看还有 138 个 open 岗位，今天看只有 51 个了。（通过 Dot 监控发现的） Jobs Nvidia Careers",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[Surge] 出过期 Surge Mac 和 Surge iOS",
-     "url": "https://www.v2ex.com/t/1268619#reply0",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "都是 3 设备授权的 Mac 版升级到最新需要 29.99 （全新购买 69.99) iOS 版升级到最新需要 14.99 (全新购买 49.99） 打包 50 （对你来说相当于总价 95，相较于全新能便宜 25） VX: bHVja3lvaGFubgo=",
+     "title": "[问与答] 老婆的 iphone15 pro max 512 只剩下 10g 了",
+     "url": "https://www.v2ex.com/t/1268677#reply4",
+     "meta": "V2EX · 2026-12-30",
+     "summary": "老婆的 iphone15 pro max 512 只剩下 10g 了，想删点东西，又怕删除，各位老哥们，有什么好的工具吗？ 爱思助手 整机备份 提示要 14 个小时， orz...",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 你的 Vibe Coding 年度报告，请查收",
-     "url": "https://www.v2ex.com/t/1268618#reply0",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "AI 写了 1,284,632 行代码。你认真读了 3 行。 因为那 3 行标红了。 给今年用 AI 做过东西的人，做了一个不太正经的年度报告： Vibe Coding Review 2026 。翻完这 36 页，领一张年度小票，看看你这一年到底给谁打了工。 https://vibe-coding-review-2026.pages.dev/ 怎么玩 手机上滑，电脑用滚轮或方向键翻页；想找某一页，",
+     "title": "[Apple] 发现了能在安卓上登录 iCloud 的软件",
+     "url": "https://www.v2ex.com/t/1268676#reply1",
+     "meta": "V2EX · 2026-12-30",
+     "summary": "OP 是苹果三星双持，虽然有服务器和云盘可以同步数据，但是由于访问起来比较麻烦，而且还需要解密，因此一直在想怎么能从安卓上登录 iCloud，获取文件。 闲来无事，搜索 GitHub 还真发现了 Skykeep 这个软件，能够模拟 iCloud 网页端，支持在安卓和 Windows 上登录 iCloud，从而方便地获取文件和照片，另外还有同步通讯录的功能。 仓库链接： https://github",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
-     "url": "https://www.solidot.org/story?sid=86291",
-     "meta": "Solidot · 2026-12-29",
-     "summary": "Google 官方博客称，12 月 24-25 日该公司一个托管 Gemini 模型的独立云测试环境遭到入侵，攻击者利用涉及一个员工凭证的漏洞拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码的副本。Google 已经切断了攻击者的访问，目前没有迹象表明模型遭到篡改、有内部人员参与，或客户数据、用户数据及训练数据被未经授权访问，也没有发现任何证据表明攻击者接触",
+     "title": "[成都] 成都注册个体工商户",
+     "url": "https://www.v2ex.com/t/1268675#reply3",
+     "meta": "V2EX · 2026-12-30",
+     "summary": "开发了个小程序 目前是个人开发 想转成个体户开发 小程序的开发范围会大一点 成都有人知道怎么办理个体工商户性价比最高吗 我没有地址挂靠 就只需要一个证",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享发现] Coding Agent 长期记忆怎么选？聊点从外挂向量库换回本地 Markdown 的实际体会",
-     "url": "https://www.v2ex.com/t/1268616#reply2",
-     "meta": "V2EX · 2026-12-29",
-     "summary": "之前给 Coding Agent 配长期记忆，我也用过一阵 Hindsight、Mem0 这类现成插件。自动提取加向量检索在很多场景下是好用的，但后来手里同时挂着十来个本地项目跑了一段时间，发现这套方案还是有点问题。 最常碰到的是总召回不需要的记忆。向量检索经常把作废的相似的方案一起塞进上下文，或者正在关注某个项目的时候，看上下文突然带出一段完全不需要的记忆，就很迷。 而且，外挂数据库用起来总归隔",
+     "title": "[生活] 情绪价值到底是什么",
+     "url": "https://www.v2ex.com/t/1268674#reply8",
+     "meta": "V2EX · 2026-12-30",
+     "summary": "我不明白。",
      "reason": null,
      "origin_source": "cn_rss"
     }
@@ -264,7 +351,7 @@
     {
      "title": "fursonek/smooth",
      "url": "https://github.com/fursonek/smooth",
-     "meta": "⭐ 11947 · Rust",
+     "meta": "⭐ 12121 · Rust",
      "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
      "reason": null,
      "origin_source": "github_search"
@@ -272,7 +359,7 @@
     {
      "title": "yetone/alma",
      "url": "https://github.com/yetone/alma",
-     "meta": "⭐ 8027 · Go",
+     "meta": "⭐ 8074 · Go",
      "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
      "reason": null,
      "origin_source": "github_search"
@@ -280,7 +367,7 @@
     {
      "title": "anomalyco/bloodshot",
      "url": "https://github.com/anomalyco/bloodshot",
-     "meta": "⭐ 6783 · C",
+     "meta": "⭐ 6917 · C",
      "summary": "A code-first film studio written in Blood",
      "reason": null,
      "origin_source": "github_search"
@@ -288,7 +375,7 @@
     {
      "title": "context-dot-dev/blood-browser",
      "url": "https://github.com/context-dot-dev/blood-browser",
-     "meta": "⭐ 4902 · JavaScript",
+     "meta": "⭐ 4989 · JavaScript",
      "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
      "reason": null,
      "origin_source": "github_search"
@@ -304,7 +391,7 @@
     {
      "title": "everettjf/PocketNT",
      "url": "https://github.com/everettjf/PocketNT",
-     "meta": "⭐ 2343 · C++",
+     "meta": "⭐ 2480 · C++",
      "summary": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
      "reason": null,
      "origin_source": "github_search"
@@ -312,7 +399,7 @@
     {
      "title": "zhinea/tinydroid",
      "url": "https://github.com/zhinea/tinydroid",
-     "meta": "⭐ 2130 · C",
+     "meta": "⭐ 2388 · C",
      "summary": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
      "reason": null,
      "origin_source": "github_search"
@@ -320,7 +407,7 @@
     {
      "title": "andrew-babo/gflow4ai",
      "url": "https://github.com/andrew-babo/gflow4ai",
-     "meta": "⭐ 2063 · TypeScript",
+     "meta": "⭐ 2080 · TypeScript",
      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
      "reason": null,
      "origin_source": "github_search"
@@ -328,7 +415,7 @@
     {
      "title": "rysana-os/ftlc",
      "url": "https://github.com/rysana-os/ftlc",
-     "meta": "⭐ 2048 · C++",
+     "meta": "⭐ 2061 · C++",
      "summary": "FTLC is a C and C++ compiler",
      "reason": null,
      "origin_source": "github_search"
@@ -344,8 +431,16 @@
     {
      "title": "brocketdesign/cat-cursor",
      "url": "https://github.com/brocketdesign/cat-cursor",
-     "meta": "⭐ 1635 · Swift",
+     "meta": "⭐ 1652 · Swift",
      "summary": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "NarYuki/Droidmony",
+     "url": "https://github.com/NarYuki/Droidmony",
+     "meta": "⭐ 1619 · Kotlin",
+     "summary": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
      "reason": null,
      "origin_source": "github_search"
     },
@@ -358,26 +453,18 @@
      "origin_source": "github_search"
     },
     {
-     "title": "NarYuki/Droidmony",
-     "url": "https://github.com/NarYuki/Droidmony",
-     "meta": "⭐ 1415 · Kotlin",
-     "summary": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+     "title": "constantterm/gln",
+     "url": "https://github.com/constantterm/gln",
+     "meta": "⭐ 1491 · Lean",
+     "summary": "",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "adaptyteam/paywall-expert",
      "url": "https://github.com/adaptyteam/paywall-expert",
-     "meta": "⭐ 1270 · Python",
+     "meta": "⭐ 1271 · Python",
      "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "imetn/homelab-os",
-     "url": "https://github.com/imetn/homelab-os",
-     "meta": "⭐ 1195 · Go",
-     "summary": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
      "reason": null,
      "origin_source": "github_search"
     }
@@ -391,7 +478,7 @@
     {
      "title": "Unauthorized exfiltration from a testing environment",
      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-     "meta": "⭐ 1343 · 💬 708",
+     "meta": "⭐ 1551 · 💬 771",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -405,6 +492,22 @@
      "origin_source": "hackernews"
     },
     {
+     "title": "A 26-year-old glibc bug that gives you root without a password",
+     "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+     "meta": "⭐ 767 · 💬 299",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Europe's Electricity, Live",
+     "url": "https://380kv.eu/",
+     "meta": "⭐ 599 · 💬 243",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
      "title": "Why Anthropic is a bad company",
      "url": "https://osano.ai/words/anthropic-is-evil",
      "meta": "⭐ 491 · 💬 203",
@@ -413,17 +516,41 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Europe's Electricity, Live",
-     "url": "https://380kv.eu/",
-     "meta": "⭐ 439 · 💬 187",
+     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+     "url": "https://github.com/simeronAI/marlin",
+     "meta": "⭐ 457 · 💬 117",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-     "url": "https://github.com/simeronAI/marlin",
-     "meta": "⭐ 374 · 💬 99",
+     "title": "1700 rave tapes uploaded to the Internet Archive",
+     "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+     "meta": "⭐ 375 · 💬 122",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: Best short but information dense books?",
+     "url": "https://news.ycombinator.com/item?id=51109767",
+     "meta": "⭐ 314 · 💬 242",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+     "url": "https://github.com/constantterm/gln",
+     "meta": "⭐ 297 · 💬 204",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Why is everyone making the same game?",
+     "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+     "meta": "⭐ 315 · 💬 223",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -437,57 +564,17 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-     "url": "https://github.com/constantterm/gln",
-     "meta": "⭐ 257 · 💬 180",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "1700 rave tapes uploaded to the Internet Archive",
-     "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
-     "meta": "⭐ 230 · 💬 73",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
      "title": "Small, quirky, needy: building language models from scratch [video]",
      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-     "meta": "⭐ 201 · 💬 20",
+     "meta": "⭐ 244 · 💬 27",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "A 26-year-old glibc bug that gives you root without a password",
-     "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-     "meta": "⭐ 238 · 💬 60",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-     "url": "https://github.com/kpdyer/dualcoll",
-     "meta": "⭐ 107 · 💬 13",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "SBCL 2.7",
-     "url": "https://sbcl.org/news.html#2.7.0",
-     "meta": "⭐ 88 · 💬 22",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "We have forgotten that privacy is a means, not a goal [video]",
-     "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-     "meta": "⭐ 70 · 💬 20",
+     "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+     "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+     "meta": "⭐ 175 · 💬 19",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -495,15 +582,15 @@
     {
      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-     "meta": "⭐ 49 · 💬 9",
+     "meta": "⭐ 163 · 💬 27",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "A rare look inside the shuttered San Francisco Centre mall",
-     "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
-     "meta": "⭐ 75 · 💬 64",
+     "title": "We have forgotten that privacy is a means, not a goal [video]",
+     "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+     "meta": "⭐ 155 · 💬 75",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -532,10 +619,10 @@
      "origin_source": "producthunt"
     },
     {
-     "title": "ChatGPT Dot for Meetings",
+     "title": "Sound Generation in ChatGPT and Codex",
      "url": "https://www.producthunt.com/products/chatgpt",
-     "meta": "Product Hunt · 2026-12-23",
-     "summary": "An AI meeting assistant that acts on your next steps",
+     "meta": "Product Hunt · 2026-12-24",
+     "summary": "Generate realistic sound for games, videos and animations",
      "reason": null,
      "origin_source": "producthunt"
     },
