@@ -1,7 +1,7 @@
 {
  "source": "github_search",
- "updated_at": "2026-12-30T10:25:33.550743+08:00",
- "count": 23,
+ "updated_at": "2026-12-30T18:17:13.868884+08:00",
+ "count": 24,
  "items": [
   {
    "id": "gh-1508117110",
@@ -52,7 +52,7 @@
    "id": "gh-1509446859",
    "title": "adaptyteam/paywall-expert",
    "url": "https://github.com/adaptyteam/paywall-expert",
-   "stars": 1271,
+   "stars": 1272,
    "language": "Python",
    "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
    "created_at": "2026-12-24T01:17:11Z",
@@ -64,6 +64,25 @@
     {
      "t": "2026-12-30T10:25:33.550743+08:00",
      "score": 1271
+    },
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 1272
+    }
+   ]
+  },
+  {
+   "id": "gh-1509498801",
+   "title": "perfree/deskglaze",
+   "url": "https://github.com/perfree/deskglaze",
+   "stars": 970,
+   "language": "Rust",
+   "description": "DeskGlaze 琉璃桌面 · 为 Windows 10/11 添加可定制的 Dock 和顶栏，支持灵动岛、桌面小组件、主题和插件，可保留系统任务栏。 | A customizable Dock and top bar for Windows 10/11, built with Rust and Win32.",
+   "created_at": "2026-12-24T02:22:39Z",
+   "history": [
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 970
     }
    ]
   },
@@ -71,7 +90,7 @@
    "id": "gh-1509944576",
    "title": "canaone-ca/canada-one",
    "url": "https://github.com/canaone-ca/canada-one",
-   "stars": 1956,
+   "stars": 1955,
    "language": "JavaScript",
    "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
    "created_at": "2026-12-24T10:10:00Z",
@@ -83,6 +102,10 @@
     {
      "t": "2026-12-30T10:25:33.550743+08:00",
      "score": 1956
+    },
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 1955
     }
    ]
   },
@@ -90,7 +113,7 @@
    "id": "gh-1510069953",
    "title": "yetone/alma",
    "url": "https://github.com/yetone/alma",
-   "stars": 8074,
+   "stars": 8184,
    "language": "Go",
    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "created_at": "2026-12-24T12:09:19Z",
@@ -102,6 +125,10 @@
     {
      "t": "2026-12-30T10:25:33.550743+08:00",
      "score": 8074
+    },
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 8184
     }
    ]
   },
@@ -109,7 +136,7 @@
    "id": "gh-1510296720",
    "title": "AgentlyLabs/OpenFactory",
    "url": "https://github.com/AgentlyLabs/OpenFactory",
-   "stars": 1190,
+   "stars": 1254,
    "language": "JavaScript",
    "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
    "created_at": "2026-12-24T15:28:49Z",
@@ -121,6 +148,10 @@
     {
      "t": "2026-12-30T10:25:33.550743+08:00",
      "score": 1190
+    },
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 1254
     }
    ]
   },
@@ -128,7 +159,7 @@
    "id": "gh-1510691550",
    "title": "fursonek/smooth",
    "url": "https://github.com/fursonek/smooth",
-   "stars": 12121,
+   "stars": 12632,
    "language": "Rust",
    "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
    "created_at": "2026-12-24T22:29:12Z",
@@ -140,6 +171,10 @@
     {
      "t": "2026-12-30T10:25:33.550743+08:00",
      "score": 12121
+    },
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 12632
     }
    ]
   },
@@ -147,7 +182,7 @@
    "id": "gh-1510826636",
    "title": "Symbolia-Assurance/hybrid-cls-v2",
    "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
-   "stars": 1132,
+   "stars": 1138,
    "language": "Python",
    "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
    "created_at": "2026-12-25T01:54:16Z",
@@ -159,6 +194,10 @@
     {
      "t": "2026-12-30T10:25:33.550743+08:00",
      "score": 1132
+    },
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 1138
     }
    ]
   },
@@ -166,7 +205,7 @@
    "id": "gh-1510867633",
    "title": "brocketdesign/cat-cursor",
    "url": "https://github.com/brocketdesign/cat-cursor",
-   "stars": 1652,
+   "stars": 1702,
    "language": "Swift",
    "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
    "created_at": "2026-12-25T02:53:11Z",
@@ -178,6 +217,10 @@
     {
      "t": "2026-12-30T10:25:33.550743+08:00",
      "score": 1652
+    },
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 1702
     }
    ]
   },
@@ -185,7 +228,7 @@
    "id": "gh-1511521243",
    "title": "AliSharjeell/BUADive",
    "url": "https://github.com/AliSharjeell/BUADive",
-   "stars": 1010,
+   "stars": 1136,
    "language": "Rust",
    "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
    "created_at": "2026-12-25T15:26:17Z",
@@ -193,6 +236,10 @@
     {
      "t": "2026-12-30T10:25:33.550743+08:00",
      "score": 1010
+    },
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 1136
     }
    ]
   },
@@ -200,7 +247,7 @@
    "id": "gh-1511554330",
    "title": "rysana-os/ftlc",
    "url": "https://github.com/rysana-os/ftlc",
-   "stars": 2061,
+   "stars": 2095,
    "language": "C++",
    "description": "FTLC is a C and C++ compiler",
    "created_at": "2026-12-25T16:00:50Z",
@@ -212,6 +259,10 @@
     {
      "t": "2026-12-30T10:25:33.550743+08:00",
      "score": 2061
+    },
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 2095
     }
    ]
   },
@@ -219,7 +270,7 @@
    "id": "gh-1511861985",
    "title": "anomalyco/bloodshot",
    "url": "https://github.com/anomalyco/bloodshot",
-   "stars": 6917,
+   "stars": 7239,
    "language": "C",
    "description": "A code-first film studio written in Blood",
    "created_at": "2026-12-25T22:13:37Z",
@@ -231,6 +282,10 @@
     {
      "t": "2026-12-30T10:25:33.550743+08:00",
      "score": 6917
+    },
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 7239
     }
    ]
   },
@@ -238,7 +293,7 @@
    "id": "gh-1511877451",
    "title": "context-dot-dev/blood-browser",
    "url": "https://github.com/context-dot-dev/blood-browser",
-   "stars": 4989,
+   "stars": 5181,
    "language": "JavaScript",
    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
    "created_at": "2026-12-25T22:36:33Z",
@@ -250,6 +305,10 @@
     {
      "t": "2026-12-30T10:25:33.550743+08:00",
      "score": 4989
+    },
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 5181
     }
    ]
   },
@@ -257,7 +316,7 @@
    "id": "gh-1511927934",
    "title": "Revealer-team/Terminus",
    "url": "https://github.com/Revealer-team/Terminus",
-   "stars": 1128,
+   "stars": 1145,
    "language": "Objective-C",
    "description": "",
    "created_at": "2026-12-25T23:54:20Z",
@@ -269,6 +328,10 @@
     {
      "t": "2026-12-30T10:25:33.550743+08:00",
      "score": 1128
+    },
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 1145
     }
    ]
   },
@@ -276,7 +339,7 @@
    "id": "gh-1511970976",
    "title": "everettjf/PocketNT",
    "url": "https://github.com/everettjf/PocketNT",
-   "stars": 2480,
+   "stars": 2823,
    "language": "C++",
    "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
    "created_at": "2026-12-26T01:02:34Z",
@@ -288,6 +351,10 @@
     {
      "t": "2026-12-30T10:25:33.550743+08:00",
      "score": 2480
+    },
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 2823
     }
    ]
   },
@@ -295,7 +362,7 @@
    "id": "gh-1512082345",
    "title": "andrewtdiz/anime-pilot",
    "url": "https://github.com/andrewtdiz/anime-pilot",
-   "stars": 1115,
+   "stars": 1186,
    "language": "TypeScript",
    "description": "An anime character built from code in Clay Engine",
    "created_at": "2026-12-26T03:51:49Z",
@@ -303,6 +370,10 @@
     {
      "t": "2026-12-30T10:25:33.550743+08:00",
      "score": 1115
+    },
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 1186
     }
    ]
   },
@@ -310,7 +381,7 @@
    "id": "gh-1514255713",
    "title": "EddizEge/nobody",
    "url": "https://github.com/EddizEge/nobody",
-   "stars": 976,
+   "stars": 1054,
    "language": "TypeScript",
    "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
    "created_at": "2026-12-27T20:51:38Z",
@@ -318,6 +389,10 @@
     {
      "t": "2026-12-30T10:25:33.550743+08:00",
      "score": 976
+    },
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 1054
     }
    ]
   },
@@ -325,7 +400,7 @@
    "id": "gh-1514605974",
    "title": "zhinea/tinydroid",
    "url": "https://github.com/zhinea/tinydroid",
-   "stars": 2388,
+   "stars": 2979,
    "language": "C",
    "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
    "created_at": "2026-12-28T04:20:34Z",
@@ -337,6 +412,10 @@
     {
      "t": "2026-12-30T10:25:33.550743+08:00",
      "score": 2388
+    },
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 2979
     }
    ]
   },
@@ -344,7 +423,7 @@
    "id": "gh-1514814516",
    "title": "NarYuki/Droidmony",
    "url": "https://github.com/NarYuki/Droidmony",
-   "stars": 1619,
+   "stars": 2112,
    "language": "Kotlin",
    "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
    "created_at": "2026-12-28T08:05:24Z",
@@ -356,6 +435,10 @@
     {
      "t": "2026-12-30T10:25:33.550743+08:00",
      "score": 1619
+    },
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 2112
     }
    ]
   },
@@ -363,7 +446,7 @@
    "id": "gh-1516168762",
    "title": "constantterm/gln",
    "url": "https://github.com/constantterm/gln",
-   "stars": 1491,
+   "stars": 1921,
    "language": "Lean",
    "description": "",
    "created_at": "2026-12-29T06:10:22Z",
@@ -375,6 +458,10 @@
     {
      "t": "2026-12-30T10:25:33.550743+08:00",
      "score": 1491
+    },
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 1921
     }
    ]
   },
@@ -382,7 +469,7 @@
    "id": "gh-1516403733",
    "title": "andrew-babo/gflow4ai",
    "url": "https://github.com/andrew-babo/gflow4ai",
-   "stars": 2080,
+   "stars": 2121,
    "language": "TypeScript",
    "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
    "created_at": "2026-12-29T09:47:29Z",
@@ -394,6 +481,10 @@
     {
      "t": "2026-12-30T10:25:33.550743+08:00",
      "score": 2080
+    },
+    {
+     "t": "2026-12-30T18:17:13.868884+08:00",
+     "score": 2121
     }
    ]
   },
