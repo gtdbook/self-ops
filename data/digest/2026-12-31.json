@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T01:53:41.475095+08:00",
+ "generated_at": "2026-12-31T02:15:35.735631+08:00",
  "sources": {
   "resonance": {
    "title": "多源共振",
@@ -151,6 +151,14 @@
    "items": [
     {
      "title": "[程序员] 分享一下做项目省 token 的一种工程思维：分层索引、拆分文件、缩短上下文、减少模型调用次数",
+     "url": "https://www.v2ex.com/t/1268901#reply2",
+     "meta": "V2EX · 2026-12-30",
+     "summary": "一年前自己写 AI 时整的，虽然已经有很多同类的了，还是想发一遍自己的理解。后来 AI 越来越牛，上下文也越花越多，我就突然想着省，然后搞了这么一套东西。 一个是想让它少花点 token，少调几次模型就能定位到具体业务、具体函数。另一个就是想让它少磨蹭。明明自己都说了接下来要看哪几个文件，读完一个回来想一下，再去读下一个。你刚才不都想好了要读哪几个了吗？ 特别点名知名 ds4.1f。我这边费半天劲",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[程序员] 分享一下做项目省 token 的一种工程思维：分层索引、拆分文件、缩短上下文、减少模型调用次数",
      "url": "https://www.v2ex.com/t/1268901#reply1",
      "meta": "V2EX · 2026-12-30",
      "summary": "一年前自己写 AI 时整的，虽然已经有很多同类的了，还是想发一遍自己的理解。后来 AI 越来越牛，上下文也越花越多，我就突然想着省，然后搞了这么一套东西。 一个是想让它少花点 token，少调几次模型就能定位到具体业务、具体函数。另一个就是想让它少磨蹭。明明自己都说了接下来要看哪几个文件，读完一个回来想一下，再去读下一个。你刚才不都想好了要读哪几个了吗？ 特别点名知名 ds4.1f。我这边费半天劲",
@@ -260,14 +268,6 @@
      "summary": "虽然晋升成功了也不会加工资，只会加工资的上限，但还是很伤心。 评委会也没有反馈哪里需要改进。",
      "reason": null,
      "origin_source": "cn_rss"
-    },
-    {
-     "title": "[程序员] 在 V2EX 发了自己做的软件，怀疑被 AI 精准社工诈骗",
-     "url": "https://www.v2ex.com/t/1268888#reply3",
-     "meta": "V2EX · 2026-12-30",
-     "summary": "前段时间在 V2EX 分享了自己写的本地 AI 字幕软件「灵幕」 原帖在这里 。这几天收到一封邮件，越看越觉得不对劲，发出来让大伙帮着看看。 以防看不见图片，以下是邮件原文 请教灵幕的字幕返修流程，改文案时怎么保留原时间轴？ KevZhi 你好！ 我做了 7 年技术，现在也负责产品，平时自己会剪视频。看到你在 V2EX 上拿几段素材比较校对时要主动改多少次，我很喜欢这个衡量方法。 最近看到一份海外",
-     "reason": null,
-     "origin_source": "cn_rss"
     }
    ]
   },
@@ -279,7 +279,7 @@
     {
      "title": "fursonek/smooth",
      "url": "https://github.com/fursonek/smooth",
-     "meta": "⭐ 13020 · Rust",
+     "meta": "⭐ 13035 · Rust",
      "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
      "reason": null,
      "origin_source": "github_search"
@@ -287,7 +287,7 @@
     {
      "title": "yetone/alma",
      "url": "https://github.com/yetone/alma",
-     "meta": "⭐ 8250 · Go",
+     "meta": "⭐ 8255 · Go",
      "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
      "reason": null,
      "origin_source": "github_search"
@@ -295,7 +295,7 @@
     {
      "title": "anomalyco/bloodshot",
      "url": "https://github.com/anomalyco/bloodshot",
-     "meta": "⭐ 7501 · C",
+     "meta": "⭐ 7518 · C",
      "summary": "A code-first film studio written in Blood",
      "reason": null,
      "origin_source": "github_search"
@@ -303,7 +303,7 @@
     {
      "title": "context-dot-dev/blood-browser",
      "url": "https://github.com/context-dot-dev/blood-browser",
-     "meta": "⭐ 5392 · JavaScript",
+     "meta": "⭐ 5409 · JavaScript",
      "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
      "reason": null,
      "origin_source": "github_search"
@@ -311,7 +311,7 @@
     {
      "title": "zhinea/tinydroid",
      "url": "https://github.com/zhinea/tinydroid",
-     "meta": "⭐ 3450 · Rust",
+     "meta": "⭐ 3466 · Rust",
      "summary": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
      "reason": null,
      "origin_source": "github_search"
@@ -319,7 +319,7 @@
     {
      "title": "everettjf/PocketNT",
      "url": "https://github.com/everettjf/PocketNT",
-     "meta": "⭐ 3194 · C++",
+     "meta": "⭐ 3205 · C++",
      "summary": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
      "reason": null,
      "origin_source": "github_search"
@@ -327,7 +327,7 @@
     {
      "title": "NarYuki/Droidmony",
      "url": "https://github.com/NarYuki/Droidmony",
-     "meta": "⭐ 2561 · Kotlin",
+     "meta": "⭐ 2570 · Kotlin",
      "summary": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
      "reason": null,
      "origin_source": "github_search"
@@ -335,7 +335,7 @@
     {
      "title": "constantterm/gln",
      "url": "https://github.com/constantterm/gln",
-     "meta": "⭐ 2259 · Lean",
+     "meta": "⭐ 2276 · Lean",
      "summary": "",
      "reason": null,
      "origin_source": "github_search"
@@ -343,7 +343,7 @@
     {
      "title": "rysana-os/ftlc",
      "url": "https://github.com/rysana-os/ftlc",
-     "meta": "⭐ 2124 · C++",
+     "meta": "⭐ 2127 · C++",
      "summary": "FTLC is a C and C++ compiler",
      "reason": null,
      "origin_source": "github_search"
@@ -367,7 +367,7 @@
     {
      "title": "brocketdesign/cat-cursor",
      "url": "https://github.com/brocketdesign/cat-cursor",
-     "meta": "⭐ 1726 · Swift",
+     "meta": "⭐ 1729 · Swift",
      "summary": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
      "reason": null,
      "origin_source": "github_search"
@@ -375,7 +375,7 @@
     {
      "title": "AgentlyLabs/OpenFactory",
      "url": "https://github.com/AgentlyLabs/OpenFactory",
-     "meta": "⭐ 1305 · JavaScript",
+     "meta": "⭐ 1307 · JavaScript",
      "summary": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
      "reason": null,
      "origin_source": "github_search"
@@ -391,7 +391,7 @@
     {
      "title": "AliSharjeell/BUADive",
      "url": "https://github.com/AliSharjeell/BUADive",
-     "meta": "⭐ 1252 · Rust",
+     "meta": "⭐ 1254 · Rust",
      "summary": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
      "reason": null,
      "origin_source": "github_search"
@@ -406,7 +406,7 @@
     {
      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-     "meta": "⭐ 1177 · 💬 509",
+     "meta": "⭐ 1204 · 💬 519",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -414,7 +414,7 @@
     {
      "title": "A 26-year-old glibc bug that gives you root without a password",
      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-     "meta": "⭐ 1343 · 💬 592",
+     "meta": "⭐ 1350 · 💬 596",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -422,7 +422,7 @@
     {
      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
      "url": "https://news.ycombinator.com/item?id=51090202",
-     "meta": "⭐ 897 · 💬 610",
+     "meta": "⭐ 909 · 💬 627",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -430,7 +430,7 @@
     {
      "title": "Europe's Electricity, Live",
      "url": "https://380kv.eu/",
-     "meta": "⭐ 862 · 💬 396",
+     "meta": "⭐ 862 · 💬 398",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -438,7 +438,7 @@
     {
      "title": "Ask HN: Best short but information dense books?",
      "url": "https://news.ycombinator.com/item?id=51109767",
-     "meta": "⭐ 759 · 💬 505",
+     "meta": "⭐ 767 · 💬 510",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -446,7 +446,7 @@
     {
      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
-     "meta": "⭐ 311 · 💬 216",
+     "meta": "⭐ 320 · 💬 218",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -460,9 +460,17 @@
      "origin_source": "hackernews"
     },
     {
+     "title": "Ladybird is now available for Windows",
+     "url": "https://ladybird.org/posts/windows-alpha/",
+     "meta": "⭐ 334 · 💬 130",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
      "title": "Show HN: Websites that closed for the holidays for security reasons",
      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-     "meta": "⭐ 285 · 💬 176",
+     "meta": "⭐ 294 · 💬 181",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -470,15 +478,7 @@
     {
      "title": "Beating Neural Nets with Code",
      "url": "https://trinkle23897.github.io/beating-neural-nets/",
-     "meta": "⭐ 258 · 💬 85",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Ladybird is now available for Windows",
-     "url": "https://ladybird.org/posts/windows-alpha/",
-     "meta": "⭐ 273 · 💬 109",
+     "meta": "⭐ 262 · 💬 85",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -486,7 +486,7 @@
     {
      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-     "meta": "⭐ 240 · 💬 136",
+     "meta": "⭐ 270 · 💬 153",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -494,15 +494,7 @@
     {
      "title": "A fast, formally verified, and trustworthy Wasm compiler",
      "url": "https://arxiv.org/abs/2612.42643",
-     "meta": "⭐ 170 · 💬 57",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-     "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-     "meta": "⭐ 118 · 💬 32",
+     "meta": "⭐ 175 · 💬 57",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -510,7 +502,15 @@
     {
      "title": "How LLMs work, an intuitive and visual guide",
      "url": "https://www.jonathanlhuang.com/llms/",
-     "meta": "⭐ 128 · 💬 11",
+     "meta": "⭐ 172 · 💬 23",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+     "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+     "meta": "⭐ 122 · 💬 32",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -518,7 +518,7 @@
     {
      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-     "meta": "⭐ 119 · 💬 72",
+     "meta": "⭐ 123 · 💬 77",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
