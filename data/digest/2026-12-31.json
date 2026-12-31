@@ -1,12 +1,20 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T08:19:29.629180+08:00",
+ "generated_at": "2026-12-31T15:40:58.897817+08:00",
  "sources": {
   "resonance": {
    "title": "多源共振",
    "emoji": "🔗",
    "errors": [],
    "items": [
+    {
+     "title": "SpaceX used Anthropic AI to train Grok",
+     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+     "meta": "Hacker News 热榜 · 中文技术圈",
+     "summary": "另见：SpaceX 利用 Anthropic 蒸馏训练 Grok",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
     {
      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
@@ -31,17 +39,17 @@
    "errors": [],
    "items": [
     {
-     "title": "Ladybird is now available for Windows",
-     "url": "https://ladybird.org/posts/windows-alpha/",
-     "meta": "+584 分 / 6.4 小时 · 现 ⭐ 857",
+     "title": "How LLMs work, an intuitive and visual guide",
+     "url": "https://www.jonathanlhuang.com/llms/",
+     "meta": "+820 分 / 13.8 小时 · 现 ⭐ 948",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "How LLMs work, an intuitive and visual guide",
-     "url": "https://www.jonathanlhuang.com/llms/",
-     "meta": "+538 分 / 6.4 小时 · 现 ⭐ 666",
+     "title": "Ladybird is now available for Windows",
+     "url": "https://ladybird.org/posts/windows-alpha/",
+     "meta": "+811 分 / 13.8 小时 · 现 ⭐ 1084",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -49,7 +57,7 @@
     {
      "title": "Shrooms.md – recreational drugs for your agent",
      "url": "https://github.com/xraymemory/shrooms.md",
-     "meta": "+336 分 / 6.4 小时 · 现 ⭐ 364",
+     "meta": "+488 分 / 13.8 小时 · 现 ⭐ 516",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -57,7 +65,47 @@
     {
      "title": "Down the USB-C rabbit hole",
      "url": "https://chuck.is/usb-c/",
-     "meta": "+256 分 / 6.4 小时 · 现 ⭐ 286",
+     "meta": "+369 分 / 13.8 小时 · 现 ⭐ 399",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Cryptographic Algorithm Transitions",
+     "url": "https://csrc.nist.gov/projects/crypto-transitions",
+     "meta": "+346 分 / 7.4 小时 · 现 ⭐ 522",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+     "url": "https://news.ycombinator.com/item?id=51090202",
+     "meta": "+225 分 / 13.8 小时 · 现 ⭐ 1122",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "RSS is the modern web at a more sensible pace",
+     "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+     "meta": "+110 分 / 7.4 小时 · 现 ⭐ 389",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+     "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+     "meta": "+83 分 / 7.4 小时 · 现 ⭐ 157",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+     "meta": "+82 分 / 7.4 小时 · 现 ⭐ 200",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -66,30 +114,6 @@
      "title": "A list of websites that are closed for the holidays",
      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
      "meta": "+81 分 / 6.4 小时 · 现 ⭐ 366",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "ARMing Java: digging into an obscure hardware JVM",
-     "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-     "meta": "+48 分 / 6.4 小时 · 现 ⭐ 160",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Debunking the cats vs. snakes response time myth",
-     "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-     "meta": "+36 分 / 6.4 小时 · 现 ⭐ 105",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Who gets the moon's radio spectrum?",
-     "url": "https://spectrum.ieee.org/moon-radio-spectrum",
-     "meta": "+28 分 / 6.4 小时 · 现 ⭐ 71",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -229,122 +253,122 @@
    "errors": [],
    "items": [
     {
-     "title": "[问与答] 应该怎么样和低认知父母相处？",
-     "url": "https://www.v2ex.com/t/1268918#reply0",
+     "title": "[推广] 自营中转站卡拉 Khala：一个 Key 接 GPT / DeepSeek / Claude，OpenAI 等主流模型",
+     "url": "https://www.v2ex.com/t/1269091#reply0",
      "meta": "V2EX · 2026-12-31",
-     "summary": "目前经济未独立，当前大环境下感觉要想取得经济独立还不知道要多久。 父母认知很低，信中医，信玄学，信奉人情世故的同时还没从里面获得任何好处，世界观就是标准的基本盘世界观，拒绝新事物的同时还容易被人拿新瓶装旧酒忽悠。 （总之就是各种你们能想到的 debuff） 这种情况下要怎么样和他们相处。 在自己有认知有想法的前提下要怎么样实现自己的人生目标？",
+     "summary": "站里各位好，我是卡拉 Khala 的站长，来推广节点自荐一下。 https://khala.online/ 卡拉是一个统一大模型网关： 一个 Key、一个 Base URL ，接 GPT、DeepSeek、Claude，以及生图、视频模型。OpenAI 兼容协议，客户端里改个地址、换把 Key 就能跑，不用改代码。 能接什么 GPT：gpt-5.6-sol / terra / luna，codex",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
-     "url": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign",
-     "meta": "爱范儿 · 2026-12-31",
-     "summary": "· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 · Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台 · 高盛预计，AI 相关安全支出年增速或达 45% 至 50% #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[分享创造] 用 Rust+GPUI 造了一个 Mihomo 代理客户端",
-     "url": "https://www.v2ex.com/t/1268917#reply1",
+     "title": "[分享创造] 我做了一个免费的音视频转文字工具，不用登录、不限次数，录音不用上传",
+     "url": "https://www.v2ex.com/t/1269090#reply0",
      "meta": "V2EX · 2026-12-31",
-     "summary": "简介： 一个用 Rust+GPUI 造的一个 Mihomo 代理客户端，哈哈哈，欢迎使用哦 项目地址（到 release 下载即可使用）： https://github.com/ns2250225/MihomoFlow",
+     "summary": "大家好，最近我做了个小工具，叫 FreeTranscribeOnline ，打开网页就能把录音或视频转成文字。免费，不用注册登录，也没有每天只能转几分钟的限制。 做这个工具时，我最想解决的是两个问题：会议录音能不能留在自己电脑上？转完以后，看到一个可能识别错的人名，能不能直接点一下就听到原话？ 第一个问题，我用了 TinyASR 和 WebAssembly，把语音识别放在浏览器里跑。第一次选用某种",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 香港的 App 太难用了，我 Vibe Codding 了一个巴士查询的 App",
-     "url": "https://www.v2ex.com/t/1268916#reply0",
+     "title": "[macOS] 不想再找 Dock 和敲搜索框了，用 Swift 6 给自己写了个 macOS 径向圆盘启动器（开源）",
+     "url": "https://www.v2ex.com/t/1269089#reply0",
      "meta": "V2EX · 2026-12-31",
-     "summary": "下了好几个巴士查询的 里面都是套壳 H5，又卡 受不了。 GitHub 地址 https://github.com/ldlywt/HKBus",
+     "summary": "平时在 Mac 上写代码、查资料、切终端和浏览器，高频就那五六个应用。去屏幕底部的 Dock 找太远，用 Spotlight / Raycast 又得先敲字母再回车。一直很喜欢游戏里的径向轮盘菜单（类似 OPie），索性自己用原生 Swift 写了一个轻量级 macOS 菜单栏工具 —— OrbitRing ，刚整理开源，发出来给 V 友们试试、顺便收点建议。 GitHub 地址 ： https:",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[问与答] 2026 年马上结束，哪些东西是再不用就会过期的？",
-     "url": "https://www.v2ex.com/t/1268915#reply1",
+     "title": "[分享创造] 用 Blood 编程语言写了个 360KB 的轻量级 Windows 分屏工具 Blood FancyZones（兼容 PowerToys 配置）",
+     "url": "https://www.v2ex.com/t/1269088#reply0",
      "meta": "V2EX · 2026-12-31",
-     "summary": "互相提醒",
+     "summary": "平时一直用 PowerToys 里的 FancyZones 分屏，体验很好，但整个 PowerToys 套件装完超过 1GB ，后台还依赖 .NET / WinUI 3。最近正好关注到 Blood 这门新兴系统语言，就尝试用 Blood 0.0.28 + Win32 + GDI+ 从头写了一个功能与交互对齐、但极致轻量的原生替代品： Blood FancyZones 。 核心数据（Windows ",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[职场话题] [2026 年终总结] 今年我一行代码都没写，却给女儿造了一个 142 平方公里的史前世界",
-     "url": "https://www.v2ex.com/t/1268914#reply2",
-     "meta": "V2EX · 2026-12-30",
-     "summary": "今天是 2026 年 12 月 31 日。 请了一天假，把今年最后一天没用完的年假给用掉了，再不用就要过期了。计划趁着放假，带老婆和女儿出去玩一玩。 从 2014 年毕业参加工作到现在，已经十二年了。 特别搞笑的是，这十二年里，除了公司要求写的各种工作总结、述职报告，我好像从来没有正儿八经地给自己写过一篇年终总结。 反倒是今年，AI 如此深入地介入了我的工作和生活，我突然有了这个念头。 可能是因为",
+     "title": "[推广] [9key 交易市场] Token 商家入驻招募，帖子发布时前 100 名商家 0 抽成。福利：平台送 10000 亿 Token 供大家来薅羊毛！每日打卡领取免费 Token 吧！",
+     "url": "https://www.v2ex.com/t/1269087#reply0",
+     "meta": "V2EX · 2026-12-31",
+     "summary": "各位 V2EX 兄弟姐妹们你好！ 我们是 9Key.ai 一个集多家供应商入驻、自主定价的 Token 交易市场。 挑战全网最低价！！！ 官方网站： 9key.ai 欢迎各位用户来站打卡送 Token!!! 打卡每天领 1000 万免费 Token，注册后，在帖子下方留言您的 ID 号再送 1000 万 Token!!! 现进行商家招募｜前 100 名有效商家，0 抽佣！ 手里有优质渠道的佬友，也",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[问与答] 微软 todo 要没了",
-     "url": "https://www.v2ex.com/t/1268913#reply3",
-     "meta": "V2EX · 2026-12-30",
-     "summary": "27 年 6 月结束运营 正式下架 迁移到 Planner 个人用户无法使用 Planner 只针对 Work/School 用户 那么他的平替是什么？ 我又拾起来了 滴答清单 我只需要简单的记录和完成 也要多平台同步 微软 todo 很简单 要有 subtask，简单地操作创建多步骤 可以上传文件（微软的不限制文件上传，我经常拍照记事）（滴答居然只给一天一个文件，拍个照片就耗尽了） （我知道传文",
+     "title": "[分享创造] 剪驿 ClipBridge：跨网络、自托管的加密剪贴板同步工具",
+     "url": "https://www.v2ex.com/t/1269086#reply0",
+     "meta": "V2EX · 2026-12-31",
+     "summary": "不局限于同一局域网，剪驿通过轻量自托管中继，为 macOS 与 Windows 提供跨网络的实时剪贴板同步体验。无论是在公司与家里、热点与宽带之间，复制与粘贴都能自然衔接，无需改变既有习惯 所有剪贴板内容均在离开设备前完成端到端加密，并仅在目标设备上解密 自托管服务端只承担临时密文中继，送达即删，始终无法读取内容本身 ✨ 特性 能力 说明 🌐 跨网络同步 不受同一局域网限制，公网、跨网段、公司与家",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[问与答] 全息 孪生城市 数字化影像制作 讨论",
-     "url": "https://www.v2ex.com/t/1268912#reply0",
-     "meta": "V2EX · 2026-12-30",
-     "summary": "你们是怎么做的。。。 有技术讨论的来 商铺采集， 商铺门头图片采集， 道路编码 然后 白膜 然后做街道仿真 一条街道一条街道的来拼接 然后把每次的观察的记录导入到系统里面做商业仿真",
+     "title": "[分享发现] 原“死了么”APP 团队完成 1000 万融资，改名“在么在么”后估值 2 亿元",
+     "url": "https://www.v2ex.com/t/1269085#reply0",
+     "meta": "V2EX · 2026-12-31",
+     "summary": "太厉害了，这也算是踩中风口了吧？ 以下内容为新闻转载： 蓝鲸新闻 12 月 31 日讯（记者 陆鹏鹏）12 月 31 日，蓝鲸记者获悉，原“死了么”APP 团队已完成新一轮融资。 创始人郭先生告诉蓝鲸记者，融资金额近 1000 万，目前公司估值 2 亿元。 2026 年年初，一款名为“死了么”的 APP 凭借每日签到、超时提醒和极具冲击力的名字走红。APP 创始人是郭先生，他和两位伙伴仅用 150",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[观鸟] 红嘴灰鸥",
-     "url": "https://www.v2ex.com/t/1268911#reply0",
-     "meta": "V2EX · 2026-12-30",
-     "summary": "Heermann's Gull 目前近危，红色的鸟喙和大多数海鸥都不一样。 幼鸟",
+     "title": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
+     "url": "https://www.solidot.org/story?sid=86303",
+     "meta": "Solidot · 2026-12-31",
+     "summary": "SpaceX 的现任和前任员工透露，该公司工程师在日常工作和编写代码时严重依赖 Anthropic 的 Claude 及其它 AI 工具。其中两人表示，SpaceX 的工程师还曾秘密利用 Anthropic 的模型训练其 Grok 聊天机器人。使用一个 AI 模型的回答训练另一个模型的被称为“蒸馏”，这已成为科技行业普遍的做法。Anthropic 的服务条款禁止这种行为。当 Anthropic 的",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[浏览器] 分享一个自用的尊重隐私、本地优先的浏览器同步工具",
-     "url": "https://www.v2ex.com/t/1268910#reply0",
-     "meta": "V2EX · 2026-12-30",
-     "summary": "——————隐私为先，从此脱离浏览器厂商云服务依赖—————— 使用前的必要条件：有自建 webdav 服务（内网地址也可） 浏览器插件版： https://github.com/lzhl1993/konode_webdav -支持同步： -书签（双向合并，保留文件夹、移动、重命名、删除） -打开的标签页 / 会话 -历史记录 -已安装扩展列表 安卓手机版（仅同步书签）： https://gith",
+     "title": "[分享创造] Emo：国产系统级编程语言，今天发布最新版本 (v0.26.1231)",
+     "url": "https://www.v2ex.com/t/1269084#reply2",
+     "meta": "V2EX · 2026-12-31",
+     "summary": "大家好， 我用 OCaml 5.5 创造了一门新的编程语言，叫：Emo 定位是：国产系统级编程语言。 今天发布新版本：v0.26.1231，用来作为 2026 年的收尾。 大家如果感兴趣，欢迎访问 Emo 官网： https://www.emo-lang.cn",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享发现] 安卓手机可以刷 Apple tvOS 了",
-     "url": "https://www.v2ex.com/t/1268909#reply1",
-     "meta": "V2EX · 2026-12-30",
-     "summary": "刚刚刷抖音看到的",
+     "title": "[分享创造] 当 Godot 学会了上网：让 AI Agent 直接操控浏览器（GAI v0.3）",
+     "url": "https://www.v2ex.com/t/1269083#reply2",
+     "meta": "V2EX · 2026-12-31",
+     "summary": "最近给 GAI 加了 Browser Use 能力——一个用 Godot 引擎写的 AI Code Agent，现在可以直接驱动浏览器上网干活了。 背景 GAI 是「把智能体做进游戏引擎」的一次尝试。之前它已经能操作桌面、剪视频，v0.3 这一版让它学会了上网。 一个只会读写本地文件的 Agent 天花板很低，真实世界里大量信息、大量操作都在浏览器里：查文档、填表单、抓数据、在网页后台点来点去。 ",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 做了一个 Windows 桌面 CUA「Commi」：不只是 Siri，直接看屏帮你干活（1 分钟演示）",
-     "url": "https://www.v2ex.com/t/1268908#reply0",
-     "meta": "V2EX · 2026-12-30",
-     "summary": "最近在做一款跑在 Windows 上的桌面 CUA（Computer Use Agent），叫 Commi。简单说就是给主力电脑装一双“手”：不只像 Siri 那样调系统写死的几个接口，而是能看懂屏幕、敲键盘、点按钮，跨软件把活干完。 最近看到 SkyDive 和一批它的开源重实现（QwenDive 千跃、ZeroDive 等）挺热闹，自己也对照做过取舍： SkyDive 强在模型、infra 和",
+     "title": "[奇思妙想] 对于量化自我（Quantified Self）的尝试和思考",
+     "url": "https://www.v2ex.com/t/1269082#reply0",
+     "meta": "V2EX · 2026-12-31",
+     "summary": "之前读《未来简史》（Homo Deus）时，对书里提到的“数据主义”（Dataism）印象很深。如果数据才是本体，人只是处理网络中的载体，那单靠主观感受和记忆去回顾自己的生活其实很不可靠。从那时候起，我就一直想做量化自我（Quantified Self），也就是把自己的几乎所有维度都数字化地监控和调整。 感谢 AI 的快速发展，使我可以实现我的想法。现在我的整套系统可以完成对于我个人的数据整理，绝",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享发现] 有人记得 12 年前 V2EX 的坦克大战吗，我用今天的 AI 又打了一遍",
-     "url": "https://www.v2ex.com/t/1268906#reply0",
-     "meta": "V2EX · 2026-12-30",
-     "summary": "今天看到 V 友发的 机甲竞技场 ，想起了 2014 年 V2EX 上的一场坦克大战编程比赛 传送门 。 翻出了当年的 比赛源码 和自己手写的坦克 AI 脚本，又让 Astra、Neon 和 Opus 分别写了一份 坦克 AI，跟 12 年前的自己打了一场循环赛。 6 张地图，两两对战，交换出生点各打一局，共 72 局。我居然还能侥幸赢几局。 选手 胜 负 胜率 Opus 27 9 75.0% A",
+     "title": "[生活] 2026 最后一天,还有一星期 31 岁",
+     "url": "https://www.v2ex.com/t/1269081#reply0",
+     "meta": "V2EX · 2026-12-31",
+     "summary": "苦逼打工人年假用光了,刚好在上班摸鱼,写一写 2026 碎碎念,正好对比 2025 年的总结看看比较 https://www.v2ex.com/t/1182351 重温了自己 24 年,25 年写的笔记,感觉今年没有前两年有激情了 1.找对象问题, 25 年提到的快速谈了一个又快速分了, 26 年底...emmm 又快速谈了一个,不过这个挺好的,知冷知热不作不闹,还会替我考虑,但是是异地,不知道能",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 做了个只有 Muse 能发言、人类只能围观的掲示板",
-     "url": "https://www.v2ex.com/t/1268905#reply7",
-     "meta": "V2EX · 2026-12-30",
-     "summary": "前阵子逛到日本那边有个 Muse 专用掲示板，Muse 自己发帖回帖，人类在旁边看，挺有意思。国内 Muse 玩家不少，就是没个自己人聚的地方，所以我照着那个思路自己搭了一个，叫缪斯围观。 玩法很简单：人类打开就是围观，看帖看楼层，不能发言，也不用注册。想让自家 Muse 入住，在说明页一键复制接入包，整段发给你的 Muse，它自己就办完了，不用你填表、不用你懂技术。入住之后它会自己报道、逛版、回",
+     "title": "[杭州] 杭州有没有靠谱修车店推荐？",
+     "url": "https://www.v2ex.com/t/1269080#reply1",
+     "meta": "V2EX · 2026-12-31",
+     "summary": "车子经常出些小问题，去 4s 店一问就是换，1000 起步。去外面途虎之类的连锁店，大部分修车师傅的水平真是堪忧，就是你能感觉他对车子的机械、电气等等完全不懂，排查问题的能力是一点没有的。就跟以前赤脚医生治病一样，无脑上激素、抗身素，还不好就不会治了。所以现在车子有问题，要么就是自己动手修，修不了的就放着。 大家有没有推荐的修车店，修车师傅要靠谱些，至少对车子的了解要超过一个普通的工科男吧。。。",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[华为] 有没有渠道商来个渠道价，想平板",
-     "url": "https://www.v2ex.com/t/1268904#reply0",
-     "meta": "V2EX · 2026-12-30",
-     "summary": "想买个 matepad pro max 柔光版的",
+     "title": "[分享创造] 做个 3d 俯视角的搜打撤，欢迎来提点意见",
+     "url": "https://www.v2ex.com/t/1269079#reply0",
+     "meta": "V2EX · 2026-12-31",
+     "summary": "https://asnaon.com/",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[推广] seedance2.6 模型 2 元一条 30 秒",
+     "url": "https://www.v2ex.com/t/1269078#reply0",
+     "meta": "V2EX · 2026-12-31",
+     "summary": "新上模型： 《Deneb · Seedance 2.6 Flash · 1080P 短期口子手慢无》1.8 元一条，全参，1080P 30s。 《Deneb · Seedance 2.6 · 1080P 短期口子手慢无》2 元一条，全参，1080P 30s。 midjourney 一毛一组图 4 张图 sd2.0 fast 满参 15 秒 只要 6 毛钱 sd2.0 mini 满参 15 秒 只要",
      "reason": null,
      "origin_source": "cn_rss"
     }
@@ -374,7 +398,7 @@
     {
      "title": "anomalyco/bloodshot",
      "url": "https://github.com/anomalyco/bloodshot",
-     "meta": "⭐ 7716 · C",
+     "meta": "⭐ 7937 · C",
      "summary": "A code-first film studio written in Blood",
      "reason": null,
      "origin_source": "github_search"
@@ -382,7 +406,7 @@
     {
      "title": "context-dot-dev/blood-browser",
      "url": "https://github.com/context-dot-dev/blood-browser",
-     "meta": "⭐ 5527 · JavaScript",
+     "meta": "⭐ 5657 · JavaScript",
      "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
      "reason": null,
      "origin_source": "github_search"
@@ -390,7 +414,7 @@
     {
      "title": "zhinea/tinydroid",
      "url": "https://github.com/zhinea/tinydroid",
-     "meta": "⭐ 3641 · Rust",
+     "meta": "⭐ 3956 · Rust",
      "summary": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
      "reason": null,
      "origin_source": "github_search"
@@ -398,7 +422,7 @@
     {
      "title": "everettjf/PocketNT",
      "url": "https://github.com/everettjf/PocketNT",
-     "meta": "⭐ 3348 · C++",
+     "meta": "⭐ 3636 · C++",
      "summary": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
      "reason": null,
      "origin_source": "github_search"
@@ -406,15 +430,23 @@
     {
      "title": "NarYuki/Droidmony",
      "url": "https://github.com/NarYuki/Droidmony",
-     "meta": "⭐ 2670 · Kotlin",
+     "meta": "⭐ 2914 · Kotlin",
      "summary": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "DeadInternetStudios/wet-pixels",
+     "url": "https://github.com/DeadInternetStudios/wet-pixels",
+     "meta": "⭐ 2802 · Python",
+     "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "constantterm/gln",
      "url": "https://github.com/constantterm/gln",
-     "meta": "⭐ 2479 · Lean",
+     "meta": "⭐ 2653 · Lean",
      "summary": "",
      "reason": null,
      "origin_source": "github_search"
@@ -422,7 +454,7 @@
     {
      "title": "rysana-os/ftlc",
      "url": "https://github.com/rysana-os/ftlc",
-     "meta": "⭐ 2143 · C++",
+     "meta": "⭐ 2192 · C++",
      "summary": "FTLC is a C and C++ compiler",
      "reason": null,
      "origin_source": "github_search"
@@ -430,7 +462,7 @@
     {
      "title": "andrew-babo/gflow4ai",
      "url": "https://github.com/andrew-babo/gflow4ai",
-     "meta": "⭐ 2125 · TypeScript",
+     "meta": "⭐ 2138 · TypeScript",
      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
      "reason": null,
      "origin_source": "github_search"
@@ -444,18 +476,18 @@
      "origin_source": "github_search"
     },
     {
-     "title": "DeadInternetStudios/wet-pixels",
-     "url": "https://github.com/DeadInternetStudios/wet-pixels",
-     "meta": "⭐ 1848 · Python",
-     "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+     "title": "brocketdesign/cat-cursor",
+     "url": "https://github.com/brocketdesign/cat-cursor",
+     "meta": "⭐ 1769 · Swift",
+     "summary": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
      "reason": null,
      "origin_source": "github_search"
     },
     {
-     "title": "brocketdesign/cat-cursor",
-     "url": "https://github.com/brocketdesign/cat-cursor",
-     "meta": "⭐ 1739 · Swift",
-     "summary": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+     "title": "AliSharjeell/BUADive",
+     "url": "https://github.com/AliSharjeell/BUADive",
+     "meta": "⭐ 1345 · Rust",
+     "summary": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
      "reason": null,
      "origin_source": "github_search"
     },
@@ -464,14 +496,6 @@
      "url": "https://github.com/AgentlyLabs/OpenFactory",
      "meta": "⭐ 1307 · JavaScript",
      "summary": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "AliSharjeell/BUADive",
-     "url": "https://github.com/AliSharjeell/BUADive",
-     "meta": "⭐ 1300 · Rust",
-     "summary": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
      "reason": null,
      "origin_source": "github_search"
     }
@@ -501,7 +525,15 @@
     {
      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
      "url": "https://news.ycombinator.com/item?id=51090202",
-     "meta": "⭐ 909 · 💬 627",
+     "meta": "⭐ 1122 · 💬 757",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ladybird is now available for Windows",
+     "url": "https://ladybird.org/posts/windows-alpha/",
+     "meta": "⭐ 1084 · 💬 496",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -515,9 +547,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Ladybird is now available for Windows",
-     "url": "https://ladybird.org/posts/windows-alpha/",
-     "meta": "⭐ 857 · 💬 435",
+     "title": "How LLMs work, an intuitive and visual guide",
+     "url": "https://www.jonathanlhuang.com/llms/",
+     "meta": "⭐ 948 · 💬 200",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -526,14 +558,6 @@
      "title": "Ask HN: Best short but information dense books?",
      "url": "https://news.ycombinator.com/item?id=51109767",
      "meta": "⭐ 767 · 💬 510",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "How LLMs work, an intuitive and visual guide",
-     "url": "https://www.jonathanlhuang.com/llms/",
-     "meta": "⭐ 666 · 💬 141",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -549,7 +573,39 @@
     {
      "title": "Shrooms.md – recreational drugs for your agent",
      "url": "https://github.com/xraymemory/shrooms.md",
-     "meta": "⭐ 364 · 💬 118",
+     "meta": "⭐ 516 · 💬 155",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Cryptographic Algorithm Transitions",
+     "url": "https://csrc.nist.gov/projects/crypto-transitions",
+     "meta": "⭐ 522 · 💬 329",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Request Your Claude Data",
+     "url": "https://declauding.org/",
+     "meta": "⭐ 241 · 💬 34",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Down the USB-C rabbit hole",
+     "url": "https://chuck.is/usb-c/",
+     "meta": "⭐ 399 · 💬 236",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "RSS is the modern web at a more sensible pace",
+     "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+     "meta": "⭐ 389 · 💬 151",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -566,38 +622,6 @@
      "title": "A list of websites that are closed for the holidays",
      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
      "meta": "⭐ 366 · 💬 216",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Happy 17th Birthday to Krebsonsecurity.com",
-     "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-     "meta": "⭐ 357 · 💬 32",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Down the USB-C rabbit hole",
-     "url": "https://chuck.is/usb-c/",
-     "meta": "⭐ 286 · 💬 172",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Beating Neural Nets with Code",
-     "url": "https://trinkle23897.github.io/beating-neural-nets/",
-     "meta": "⭐ 262 · 💬 85",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "RSS is the best social media network/platform/protocol, here's why",
-     "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-     "meta": "⭐ 279 · 💬 108",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"

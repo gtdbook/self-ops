@@ -1,15 +1,15 @@
 {
  "source": "hackernews",
- "updated_at": "2026-12-31T08:19:18.315447+08:00",
- "count": 45,
+ "updated_at": "2026-12-31T15:40:49.560521+08:00",
+ "count": 56,
  "items": [
   {
    "id": "hn-51076195",
    "title": "ARMing Java: digging into an obscure hardware JVM",
    "url": "https://fractalfir.github.io/generated_html/jazelle.html",
    "hn_url": "https://news.ycombinator.com/item?id=51076195",
-   "score": 160,
-   "comments": 55,
+   "score": 185,
+   "comments": 62,
    "author": "mands",
    "time_iso": "2026-12-27T17:39:29+00:00",
    "history": [
@@ -20,6 +20,10 @@
     {
      "t": "2026-12-31T08:19:18.315447+08:00",
      "score": 160
+    },
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 185
     }
    ]
   },
@@ -64,12 +68,28 @@
    ]
   },
   {
+   "id": "hn-51081645",
+   "title": "What's Under VLC's Santa Hat?",
+   "url": "https://priyavr.at/blog/vlc-santa-hat/",
+   "hn_url": "https://news.ycombinator.com/item?id=51081645",
+   "score": 52,
+   "comments": 22,
+   "author": "prvt",
+   "time_iso": "2026-12-28T04:06:03+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 52
+    }
+   ]
+  },
+  {
    "id": "hn-51090202",
    "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
    "url": "https://news.ycombinator.com/item?id=51090202",
    "hn_url": "https://news.ycombinator.com/item?id=51090202",
-   "score": 909,
-   "comments": 627,
+   "score": 1122,
+   "comments": 757,
    "author": "amarlearning",
    "time_iso": "2026-12-28T16:44:20+00:00",
    "history": [
@@ -80,16 +100,20 @@
     {
      "t": "2026-12-31T02:15:27.658091+08:00",
      "score": 909
+    },
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 1122
     }
    ]
   },
   {
    "id": "hn-51091612",
-   "title": "'I'd rather go to prison than let anyone buy my art' Theodore Major",
+   "title": "The stubborn genius of Theodore Major",
    "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
    "hn_url": "https://news.ycombinator.com/item?id=51091612",
-   "score": 48,
-   "comments": 11,
+   "score": 84,
+   "comments": 13,
    "author": "worik",
    "time_iso": "2026-12-28T18:11:00+00:00",
    "history": [
@@ -100,6 +124,10 @@
     {
      "t": "2026-12-31T02:15:27.658091+08:00",
      "score": 48
+    },
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 84
     }
    ]
   },
@@ -128,14 +156,18 @@
    "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
    "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
    "hn_url": "https://news.ycombinator.com/item?id=51095175",
-   "score": 32,
-   "comments": 1,
+   "score": 94,
+   "comments": 11,
    "author": "dverlaeckt80",
    "time_iso": "2026-12-28T22:04:32+00:00",
    "history": [
     {
      "t": "2026-12-31T08:19:18.315447+08:00",
      "score": 32
+    },
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 94
     }
    ]
   },
@@ -152,6 +184,38 @@
     {
      "t": "2026-12-31T08:19:18.315447+08:00",
      "score": 6
+    }
+   ]
+  },
+  {
+   "id": "hn-51103003",
+   "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+   "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+   "hn_url": "https://news.ycombinator.com/item?id=51103003",
+   "score": 61,
+   "comments": 24,
+   "author": "surprisetalk",
+   "time_iso": "2026-12-29T13:00:09+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 61
+    }
+   ]
+  },
+  {
+   "id": "hn-51104151",
+   "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
+   "url": "https://github.com/dndx/phantun",
+   "hn_url": "https://news.ycombinator.com/item?id=51104151",
+   "score": 25,
+   "comments": 2,
+   "author": "znano",
+   "time_iso": "2026-12-29T14:27:01+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 25
     }
    ]
   },
@@ -252,6 +316,22 @@
    ]
   },
   {
+   "id": "hn-51112272",
+   "title": "Oooops they did it again [video]",
+   "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+   "hn_url": "https://news.ycombinator.com/item?id=51112272",
+   "score": 85,
+   "comments": 35,
+   "author": "ndmrs",
+   "time_iso": "2026-12-30T00:04:58+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 85
+    }
+   ]
+  },
+  {
    "id": "hn-51114459",
    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
@@ -324,6 +404,22 @@
     {
      "t": "2026-12-31T02:15:27.658091+08:00",
      "score": 175
+    }
+   ]
+  },
+  {
+   "id": "hn-51116563",
+   "title": "Why I love Julia",
+   "url": "https://blog.ofdisorder.de/blogs/006.html",
+   "hn_url": "https://news.ycombinator.com/item?id=51116563",
+   "score": 135,
+   "comments": 53,
+   "author": "ndr",
+   "time_iso": "2026-12-30T09:22:20+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 135
     }
    ]
   },
@@ -420,8 +516,8 @@
    "title": "Who gets the moon's radio spectrum?",
    "url": "https://spectrum.ieee.org/moon-radio-spectrum",
    "hn_url": "https://news.ycombinator.com/item?id=51119713",
-   "score": 71,
-   "comments": 47,
+   "score": 90,
+   "comments": 63,
    "author": "pseudolus",
    "time_iso": "2026-12-30T15:06:49+00:00",
    "history": [
@@ -436,6 +532,10 @@
     {
      "t": "2026-12-31T08:19:18.315447+08:00",
      "score": 71
+    },
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 90
     }
    ]
   },
@@ -460,8 +560,8 @@
    "title": "Shrooms.md – recreational drugs for your agent",
    "url": "https://github.com/xraymemory/shrooms.md",
    "hn_url": "https://news.ycombinator.com/item?id=51120843",
-   "score": 364,
-   "comments": 118,
+   "score": 516,
+   "comments": 155,
    "author": "idempotent_",
    "time_iso": "2026-12-30T16:34:35+00:00",
    "history": [
@@ -476,6 +576,10 @@
     {
      "t": "2026-12-31T08:19:18.315447+08:00",
      "score": 364
+    },
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 516
     }
    ]
   },
@@ -484,8 +588,8 @@
    "title": "How LLMs work, an intuitive and visual guide",
    "url": "https://www.jonathanlhuang.com/llms/",
    "hn_url": "https://news.ycombinator.com/item?id=51120884",
-   "score": 666,
-   "comments": 141,
+   "score": 948,
+   "comments": 200,
    "author": "jonathanhuang",
    "time_iso": "2026-12-30T16:38:29+00:00",
    "history": [
@@ -500,6 +604,26 @@
     {
      "t": "2026-12-31T08:19:18.315447+08:00",
      "score": 666
+    },
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 948
+    }
+   ]
+  },
+  {
+   "id": "hn-51120890",
+   "title": "Vegetables are now half as nutritious than 60 years ago?",
+   "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+   "hn_url": "https://news.ycombinator.com/item?id=51120890",
+   "score": 338,
+   "comments": 167,
+   "author": "Tomte",
+   "time_iso": "2026-12-30T16:38:42+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 338
     }
    ]
   },
@@ -508,8 +632,8 @@
    "title": "Ladybird is now available for Windows",
    "url": "https://ladybird.org/posts/windows-alpha/",
    "hn_url": "https://news.ycombinator.com/item?id=51120999",
-   "score": 857,
-   "comments": 435,
+   "score": 1084,
+   "comments": 496,
    "author": "frabjoused",
    "time_iso": "2026-12-30T16:50:14+00:00",
    "history": [
@@ -524,6 +648,10 @@
     {
      "t": "2026-12-31T08:19:18.315447+08:00",
      "score": 857
+    },
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 1084
     }
    ]
   },
@@ -532,8 +660,8 @@
    "title": "Down the USB-C rabbit hole",
    "url": "https://chuck.is/usb-c/",
    "hn_url": "https://news.ycombinator.com/item?id=51121362",
-   "score": 286,
-   "comments": 172,
+   "score": 399,
+   "comments": 236,
    "author": "speckx",
    "time_iso": "2026-12-30T17:21:28+00:00",
    "history": [
@@ -548,6 +676,10 @@
     {
      "t": "2026-12-31T08:19:18.315447+08:00",
      "score": 286
+    },
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 399
     }
    ]
   },
@@ -636,6 +768,22 @@
    ]
   },
   {
+   "id": "hn-51122603",
+   "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+   "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+   "hn_url": "https://news.ycombinator.com/item?id=51122603",
+   "score": 99,
+   "comments": 31,
+   "author": "coloneltcb",
+   "time_iso": "2026-12-30T18:58:40+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 99
+    }
+   ]
+  },
+  {
    "id": "hn-51122861",
    "title": "My Dinner with Rasputin (1924)",
    "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
@@ -688,30 +836,38 @@
    "title": "Terminal Graphics Kit",
    "url": "https://www.tgk.dev/",
    "hn_url": "https://news.ycombinator.com/item?id=51123381",
-   "score": 91,
-   "comments": 46,
+   "score": 160,
+   "comments": 84,
    "author": "Rezo",
    "time_iso": "2026-12-30T19:51:05+00:00",
    "history": [
     {
      "t": "2026-12-31T08:19:18.315447+08:00",
      "score": 91
+    },
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 160
     }
    ]
   },
   {
    "id": "hn-51123718",
-   "title": "RSS is the best social media network/platform/protocol, here's why",
+   "title": "RSS is the modern web at a more sensible pace",
    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
    "hn_url": "https://news.ycombinator.com/item?id=51123718",
-   "score": 279,
-   "comments": 108,
+   "score": 389,
+   "comments": 151,
    "author": "speckx",
    "time_iso": "2026-12-30T20:12:23+00:00",
    "history": [
     {
      "t": "2026-12-31T08:19:18.315447+08:00",
      "score": 279
+    },
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 389
     }
    ]
   },
@@ -736,14 +892,18 @@
    "title": "BBB(3, 3) > 10 ↑↑↑ 3",
    "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
    "hn_url": "https://news.ycombinator.com/item?id=51125212",
-   "score": 74,
-   "comments": 15,
+   "score": 157,
+   "comments": 45,
    "author": "nickdrozd",
    "time_iso": "2026-12-30T22:09:49+00:00",
    "history": [
     {
      "t": "2026-12-31T08:19:18.315447+08:00",
      "score": 74
+    },
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 157
     }
    ]
   },
@@ -752,14 +912,18 @@
    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
    "hn_url": "https://news.ycombinator.com/item?id=51125217",
-   "score": 118,
-   "comments": 38,
+   "score": 200,
+   "comments": 70,
    "author": "ledoge",
    "time_iso": "2026-12-30T22:10:02+00:00",
    "history": [
     {
      "t": "2026-12-31T08:19:18.315447+08:00",
      "score": 118
+    },
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 200
     }
    ]
   },
@@ -780,18 +944,38 @@
    ]
   },
   {
+   "id": "hn-51125610",
+   "title": "Running Windows NT on a PlayStation 2",
+   "url": "https://rgsilva.com/blog/ps2-nt/",
+   "hn_url": "https://news.ycombinator.com/item?id=51125610",
+   "score": 81,
+   "comments": 58,
+   "author": "zdw",
+   "time_iso": "2026-12-30T22:37:27+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 81
+    }
+   ]
+  },
+  {
    "id": "hn-51125724",
-   "title": "NIST – Cryptographic Algorithm Transitions",
+   "title": "Cryptographic Algorithm Transitions",
    "url": "https://csrc.nist.gov/projects/crypto-transitions",
    "hn_url": "https://news.ycombinator.com/item?id=51125724",
-   "score": 176,
-   "comments": 52,
+   "score": 522,
+   "comments": 329,
    "author": "jacobedawson",
    "time_iso": "2026-12-30T22:47:32+00:00",
    "history": [
     {
      "t": "2026-12-31T08:19:18.315447+08:00",
      "score": 176
+    },
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 522
     }
    ]
   },
@@ -840,6 +1024,54 @@
     {
      "t": "2026-12-31T08:19:18.315447+08:00",
      "score": 7
+    }
+   ]
+  },
+  {
+   "id": "hn-51127216",
+   "title": "Computer, Please",
+   "url": "https://computerplease.dev/",
+   "hn_url": "https://news.ycombinator.com/item?id=51127216",
+   "score": 161,
+   "comments": 48,
+   "author": "handfuloflight",
+   "time_iso": "2026-12-31T01:19:32+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 161
+    }
+   ]
+  },
+  {
+   "id": "hn-51128534",
+   "title": "We live in a poorly written sci-fi movie",
+   "url": "https://galshaya.com/sci-fi",
+   "hn_url": "https://news.ycombinator.com/item?id=51128534",
+   "score": 117,
+   "comments": 53,
+   "author": "galshaya",
+   "time_iso": "2026-12-31T04:10:11+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 117
+    }
+   ]
+  },
+  {
+   "id": "hn-51128612",
+   "title": "Request Your Claude Data",
+   "url": "https://declauding.org/",
+   "hn_url": "https://news.ycombinator.com/item?id=51128612",
+   "score": 241,
+   "comments": 34,
+   "author": "leventhorizon",
+   "time_iso": "2026-12-31T04:22:03+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T15:40:49.560521+08:00",
+     "score": 241
     }
    ]
   }
