@@ -1,21 +1,25 @@
 {
  "source": "hackernews",
- "updated_at": "2026-12-31T02:15:27.658091+08:00",
- "count": 28,
+ "updated_at": "2026-12-31T08:19:18.315447+08:00",
+ "count": 45,
  "items": [
   {
    "id": "hn-51076195",
    "title": "ARMing Java: digging into an obscure hardware JVM",
    "url": "https://fractalfir.github.io/generated_html/jazelle.html",
    "hn_url": "https://news.ycombinator.com/item?id=51076195",
-   "score": 112,
-   "comments": 32,
+   "score": 160,
+   "comments": 55,
    "author": "mands",
    "time_iso": "2026-12-27T17:39:29+00:00",
    "history": [
     {
      "t": "2026-12-31T01:53:34.145639+08:00",
      "score": 112
+    },
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 160
     }
    ]
   },
@@ -116,6 +120,38 @@
     {
      "t": "2026-12-31T02:15:27.658091+08:00",
      "score": 320
+    }
+   ]
+  },
+  {
+   "id": "hn-51095175",
+   "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+   "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+   "hn_url": "https://news.ycombinator.com/item?id=51095175",
+   "score": 32,
+   "comments": 1,
+   "author": "dverlaeckt80",
+   "time_iso": "2026-12-28T22:04:32+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 32
+    }
+   ]
+  },
+  {
+   "id": "hn-51100795",
+   "title": "Effective ML Revisited (2011)",
+   "url": "https://blog.janestreet.com/effective-ml-revisited/",
+   "hn_url": "https://news.ycombinator.com/item?id=51100795",
+   "score": 6,
+   "comments": 0,
+   "author": "ndr",
+   "time_iso": "2026-12-29T08:31:06+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 6
     }
    ]
   },
@@ -256,6 +292,22 @@
    ]
   },
   {
+   "id": "hn-51115743",
+   "title": "Surging electricity investment is transforming life in the global south",
+   "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+   "hn_url": "https://news.ycombinator.com/item?id=51115743",
+   "score": 107,
+   "comments": 152,
+   "author": "andsoitis",
+   "time_iso": "2026-12-30T07:44:12+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 107
+    }
+   ]
+  },
+  {
    "id": "hn-51115843",
    "title": "A fast, formally verified, and trustworthy Wasm compiler",
    "url": "https://arxiv.org/abs/2612.42643",
@@ -277,11 +329,11 @@
   },
   {
    "id": "hn-51117176",
-   "title": "Show HN: Websites that closed for the holidays for security reasons",
+   "title": "A list of websites that are closed for the holidays",
    "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
    "hn_url": "https://news.ycombinator.com/item?id=51117176",
-   "score": 294,
-   "comments": 181,
+   "score": 366,
+   "comments": 216,
    "author": "hubraumhugo",
    "time_iso": "2026-12-30T10:37:45+00:00",
    "history": [
@@ -292,6 +344,10 @@
     {
      "t": "2026-12-31T02:15:27.658091+08:00",
      "score": 294
+    },
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 366
     }
    ]
   },
@@ -340,8 +396,8 @@
    "title": "Debunking the cats vs. snakes response time myth",
    "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
    "hn_url": "https://news.ycombinator.com/item?id=51119282",
-   "score": 72,
-   "comments": 49,
+   "score": 105,
+   "comments": 76,
    "author": "pombo",
    "time_iso": "2026-12-30T14:28:52+00:00",
    "history": [
@@ -352,16 +408,20 @@
     {
      "t": "2026-12-31T02:15:27.658091+08:00",
      "score": 72
+    },
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 105
     }
    ]
   },
   {
    "id": "hn-51119713",
-   "title": "Who Gets the Moon's Radio Spectrum?",
+   "title": "Who gets the moon's radio spectrum?",
    "url": "https://spectrum.ieee.org/moon-radio-spectrum",
    "hn_url": "https://news.ycombinator.com/item?id=51119713",
-   "score": 48,
-   "comments": 9,
+   "score": 71,
+   "comments": 47,
    "author": "pseudolus",
    "time_iso": "2026-12-30T15:06:49+00:00",
    "history": [
@@ -372,6 +432,10 @@
     {
      "t": "2026-12-31T02:15:27.658091+08:00",
      "score": 48
+    },
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 71
     }
    ]
   },
@@ -396,8 +460,8 @@
    "title": "Shrooms.md – recreational drugs for your agent",
    "url": "https://github.com/xraymemory/shrooms.md",
    "hn_url": "https://news.ycombinator.com/item?id=51120843",
-   "score": 53,
-   "comments": 11,
+   "score": 364,
+   "comments": 118,
    "author": "idempotent_",
    "time_iso": "2026-12-30T16:34:35+00:00",
    "history": [
@@ -408,6 +472,10 @@
     {
      "t": "2026-12-31T02:15:27.658091+08:00",
      "score": 53
+    },
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 364
     }
    ]
   },
@@ -416,8 +484,8 @@
    "title": "How LLMs work, an intuitive and visual guide",
    "url": "https://www.jonathanlhuang.com/llms/",
    "hn_url": "https://news.ycombinator.com/item?id=51120884",
-   "score": 172,
-   "comments": 23,
+   "score": 666,
+   "comments": 141,
    "author": "jonathanhuang",
    "time_iso": "2026-12-30T16:38:29+00:00",
    "history": [
@@ -428,6 +496,10 @@
     {
      "t": "2026-12-31T02:15:27.658091+08:00",
      "score": 172
+    },
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 666
     }
    ]
   },
@@ -436,8 +508,8 @@
    "title": "Ladybird is now available for Windows",
    "url": "https://ladybird.org/posts/windows-alpha/",
    "hn_url": "https://news.ycombinator.com/item?id=51120999",
-   "score": 334,
-   "comments": 130,
+   "score": 857,
+   "comments": 435,
    "author": "frabjoused",
    "time_iso": "2026-12-30T16:50:14+00:00",
    "history": [
@@ -448,16 +520,20 @@
     {
      "t": "2026-12-31T02:15:27.658091+08:00",
      "score": 334
+    },
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 857
     }
    ]
   },
   {
    "id": "hn-51121362",
-   "title": "Embracing USB-C",
+   "title": "Down the USB-C rabbit hole",
    "url": "https://chuck.is/usb-c/",
    "hn_url": "https://news.ycombinator.com/item?id=51121362",
-   "score": 59,
-   "comments": 12,
+   "score": 286,
+   "comments": 172,
    "author": "speckx",
    "time_iso": "2026-12-30T17:21:28+00:00",
    "history": [
@@ -468,6 +544,10 @@
     {
      "t": "2026-12-31T02:15:27.658091+08:00",
      "score": 59
+    },
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 286
     }
    ]
   },
@@ -536,6 +616,230 @@
     {
      "t": "2026-12-31T02:15:27.658091+08:00",
      "score": 5
+    }
+   ]
+  },
+  {
+   "id": "hn-51121955",
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "hn_url": "https://news.ycombinator.com/item?id=51121955",
+   "score": 424,
+   "comments": 360,
+   "author": "mraniki",
+   "time_iso": "2026-12-30T18:09:34+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 424
+    }
+   ]
+  },
+  {
+   "id": "hn-51122861",
+   "title": "My Dinner with Rasputin (1924)",
+   "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+   "hn_url": "https://news.ycombinator.com/item?id=51122861",
+   "score": 55,
+   "comments": 21,
+   "author": "firefax",
+   "time_iso": "2026-12-30T19:16:23+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 55
+    }
+   ]
+  },
+  {
+   "id": "hn-51122943",
+   "title": "Past Imperfect: The art of telling the full story",
+   "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
+   "hn_url": "https://news.ycombinator.com/item?id=51122943",
+   "score": 41,
+   "comments": 5,
+   "author": "NaOH",
+   "time_iso": "2026-12-30T19:22:42+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 41
+    }
+   ]
+  },
+  {
+   "id": "hn-51123175",
+   "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+   "url": "https://massr.net/maths/two-synthetic-rh/",
+   "hn_url": "https://news.ycombinator.com/item?id=51123175",
+   "score": 84,
+   "comments": 52,
+   "author": "Immediate-Paper",
+   "time_iso": "2026-12-30T19:38:51+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 84
+    }
+   ]
+  },
+  {
+   "id": "hn-51123381",
+   "title": "Terminal Graphics Kit",
+   "url": "https://www.tgk.dev/",
+   "hn_url": "https://news.ycombinator.com/item?id=51123381",
+   "score": 91,
+   "comments": 46,
+   "author": "Rezo",
+   "time_iso": "2026-12-30T19:51:05+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 91
+    }
+   ]
+  },
+  {
+   "id": "hn-51123718",
+   "title": "RSS is the best social media network/platform/protocol, here's why",
+   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+   "hn_url": "https://news.ycombinator.com/item?id=51123718",
+   "score": 279,
+   "comments": 108,
+   "author": "speckx",
+   "time_iso": "2026-12-30T20:12:23+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 279
+    }
+   ]
+  },
+  {
+   "id": "hn-51125003",
+   "title": "Cryptography's Main-Character-Syndrome Problem",
+   "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+   "hn_url": "https://news.ycombinator.com/item?id=51125003",
+   "score": 100,
+   "comments": 38,
+   "author": "upofadown",
+   "time_iso": "2026-12-30T21:55:29+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 100
+    }
+   ]
+  },
+  {
+   "id": "hn-51125212",
+   "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+   "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+   "hn_url": "https://news.ycombinator.com/item?id=51125212",
+   "score": 74,
+   "comments": 15,
+   "author": "nickdrozd",
+   "time_iso": "2026-12-30T22:09:49+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 74
+    }
+   ]
+  },
+  {
+   "id": "hn-51125217",
+   "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+   "hn_url": "https://news.ycombinator.com/item?id=51125217",
+   "score": 118,
+   "comments": 38,
+   "author": "ledoge",
+   "time_iso": "2026-12-30T22:10:02+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 118
+    }
+   ]
+  },
+  {
+   "id": "hn-51125566",
+   "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+   "url": "https://arxiv.org/abs/2612.40127",
+   "hn_url": "https://news.ycombinator.com/item?id=51125566",
+   "score": 79,
+   "comments": 24,
+   "author": "stinger",
+   "time_iso": "2026-12-30T22:34:47+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 79
+    }
+   ]
+  },
+  {
+   "id": "hn-51125724",
+   "title": "NIST – Cryptographic Algorithm Transitions",
+   "url": "https://csrc.nist.gov/projects/crypto-transitions",
+   "hn_url": "https://news.ycombinator.com/item?id=51125724",
+   "score": 176,
+   "comments": 52,
+   "author": "jacobedawson",
+   "time_iso": "2026-12-30T22:47:32+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 176
+    }
+   ]
+  },
+  {
+   "id": "hn-51125868",
+   "title": "How to install Anubis on SteamOS",
+   "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+   "hn_url": "https://news.ycombinator.com/item?id=51125868",
+   "score": 30,
+   "comments": 12,
+   "author": "xena",
+   "time_iso": "2026-12-30T23:00:52+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 30
+    }
+   ]
+  },
+  {
+   "id": "hn-51126021",
+   "title": "The Most Important Question of the Post-AI Era",
+   "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+   "hn_url": "https://news.ycombinator.com/item?id=51126021",
+   "score": 5,
+   "comments": 0,
+   "author": "waingake",
+   "time_iso": "2026-12-30T23:16:43+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 5
+    }
+   ]
+  },
+  {
+   "id": "hn-51126332",
+   "title": "What Are Humans Worth in a Post-AI World?",
+   "url": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai",
+   "hn_url": "https://news.ycombinator.com/item?id=51126332",
+   "score": 7,
+   "comments": 1,
+   "author": "andsoitis",
+   "time_iso": "2026-12-30T23:47:53+00:00",
+   "history": [
+    {
+     "t": "2026-12-31T08:19:18.315447+08:00",
+     "score": 7
     }
    ]
   }
