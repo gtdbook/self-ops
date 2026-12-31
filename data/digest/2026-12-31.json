@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T15:40:58.897817+08:00",
+ "generated_at": "2026-12-31T23:58:37.617870+08:00",
  "sources": {
   "resonance": {
    "title": "多源共振",
@@ -63,6 +63,14 @@
      "origin_source": "hackernews"
     },
     {
+     "title": "Cryptographic Algorithm Transitions",
+     "url": "https://csrc.nist.gov/projects/crypto-transitions",
+     "meta": "+477 分 / 15.7 小时 · 现 ⭐ 653",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
      "title": "Down the USB-C rabbit hole",
      "url": "https://chuck.is/usb-c/",
      "meta": "+369 分 / 13.8 小时 · 现 ⭐ 399",
@@ -71,17 +79,17 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Cryptographic Algorithm Transitions",
-     "url": "https://csrc.nist.gov/projects/crypto-transitions",
-     "meta": "+346 分 / 7.4 小时 · 现 ⭐ 522",
+     "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+     "url": "https://news.ycombinator.com/item?id=51090202",
+     "meta": "+225 分 / 13.8 小时 · 现 ⭐ 1122",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-     "url": "https://news.ycombinator.com/item?id=51090202",
-     "meta": "+225 分 / 13.8 小时 · 现 ⭐ 1122",
+     "title": "Computer, Please",
+     "url": "https://computerplease.dev/",
+     "meta": "+134 分 / 8.3 小时 · 现 ⭐ 295",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -109,14 +117,6 @@
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
-    },
-    {
-     "title": "A list of websites that are closed for the holidays",
-     "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-     "meta": "+81 分 / 6.4 小时 · 现 ⭐ 366",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
     }
    ]
   },
@@ -125,6 +125,14 @@
    "emoji": "📰",
    "errors": [],
    "items": [
+    {
+     "title": "The best cars Ars Technica drove in 2026",
+     "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+     "meta": "Ars Technica · 2026-12-31",
+     "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
+     "reason": null,
+     "origin_source": "blog_rss"
+    },
     {
      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
@@ -236,14 +244,6 @@
      "summary": "",
      "reason": null,
      "origin_source": "blog_rss"
-    },
-    {
-     "title": "SmolSwarm: learning to collaborate through self-distillation",
-     "url": "https://huggingface.co/blog/smolswarm",
-     "meta": "Hugging Face · 2026-12-17",
-     "summary": "",
-     "reason": null,
-     "origin_source": "blog_rss"
     }
    ]
   },
@@ -253,122 +253,122 @@
    "errors": [],
    "items": [
     {
-     "title": "[推广] 自营中转站卡拉 Khala：一个 Key 接 GPT / DeepSeek / Claude，OpenAI 等主流模型",
-     "url": "https://www.v2ex.com/t/1269091#reply0",
+     "title": "[OpenAI] 求一个大佬帮忙开一下 OPENAI PRO，用礼品卡的余额，有偿",
+     "url": "https://www.v2ex.com/t/1269180#reply0",
      "meta": "V2EX · 2026-12-31",
-     "summary": "站里各位好，我是卡拉 Khala 的站长，来推广节点自荐一下。 https://khala.online/ 卡拉是一个统一大模型网关： 一个 Key、一个 Base URL ，接 GPT、DeepSeek、Claude，以及生图、视频模型。OpenAI 兼容协议，客户端里改个地址、换把 Key 就能跑，不用改代码。 能接什么 GPT：gpt-5.6-sol / terra / luna，codex",
+     "summary": "哎蠢麻了，本来打算元旦搞个 PRO 爽爽 结果，买完礼品卡充完了，开 PRO 的时候一直提示 Checkout is not available in your region 搜了一圈都说是 IP 的问题， 我用的是自己的一个美区的 VPS ，估计确实是出口 IP 太脏了。 也不知道给多少钱，能解决的话，给个 88 RMB 讨个好彩头？(˘³˘)",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 我做了一个免费的音视频转文字工具，不用登录、不限次数，录音不用上传",
-     "url": "https://www.v2ex.com/t/1269090#reply0",
+     "title": "[分享创造] 做了一个自动保存搜索关键词的网站,目前支持百度和谷歌,欢迎大家来试用",
+     "url": "https://www.v2ex.com/t/1269179#reply0",
      "meta": "V2EX · 2026-12-31",
-     "summary": "大家好，最近我做了个小工具，叫 FreeTranscribeOnline ，打开网页就能把录音或视频转成文字。免费，不用注册登录，也没有每天只能转几分钟的限制。 做这个工具时，我最想解决的是两个问题：会议录音能不能留在自己电脑上？转完以后，看到一个可能识别错的人名，能不能直接点一下就听到原话？ 第一个问题，我用了 TinyASR 和 WebAssembly，把语音识别放在浏览器里跑。第一次选用某种",
+     "summary": "做了一个自动保存搜索关键词的网站,目前支持百度和谷歌,欢迎大家来试用: https://www.keywords.cool",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[macOS] 不想再找 Dock 和敲搜索框了，用 Swift 6 给自己写了个 macOS 径向圆盘启动器（开源）",
-     "url": "https://www.v2ex.com/t/1269089#reply0",
+     "title": "[分享创造] 这真的是终端？！高清看图 + LaTeX 公式原生排版 + 重复日志一键折叠",
+     "url": "https://www.v2ex.com/t/1269178#reply0",
      "meta": "V2EX · 2026-12-31",
-     "summary": "平时在 Mac 上写代码、查资料、切终端和浏览器，高频就那五六个应用。去屏幕底部的 Dock 找太远，用 Spotlight / Raycast 又得先敲字母再回车。一直很喜欢游戏里的径向轮盘菜单（类似 OPie），索性自己用原生 Swift 写了一个轻量级 macOS 菜单栏工具 —— OrbitRing ，刚整理开源，发出来给 V 友们试试、顺便收点建议。 GitHub 地址 ： https:",
+     "summary": "项目出发点其实是眼馋 mac 的各种优秀的终端，分屏，终端持久化，消息通知，命令补齐等等，由于 win 上实在没有太全面的终端；于是乎我又来 vibing 啦 项目出发点其实是眼馋 mac 的各种优秀的终端，分屏，终端持久化，消息通知，命令补齐等等，由于 win 上实在没有太全面的终端；于是乎我又来 vibing 啦 本次更新重大，加入了非常多的内容 项目介绍 截止至 2.7.3 更新的内容 1.",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 用 Blood 编程语言写了个 360KB 的轻量级 Windows 分屏工具 Blood FancyZones（兼容 PowerToys 配置）",
-     "url": "https://www.v2ex.com/t/1269088#reply0",
+     "title": "[推广] Nano Banana 3 和 GPT Image 2.6 哪个好用？3 组同提示词 1K 实拍对比（附原词与单图成本）",
+     "url": "https://www.v2ex.com/t/1269177#reply0",
      "meta": "V2EX · 2026-12-31",
-     "summary": "平时一直用 PowerToys 里的 FancyZones 分屏，体验很好，但整个 PowerToys 套件装完超过 1GB ，后台还依赖 .NET / WinUI 3。最近正好关注到 Blood 这门新兴系统语言，就尝试用 Blood 0.0.28 + Win32 + GDI+ 从头写了一个功能与交互对齐、但极致轻量的原生替代品： Blood FancyZones 。 核心数据（Windows ",
+     "summary": "直接说结论：Nano Banana 3 和 GPT Image 2.6 怎么选？日常做海报和跑高频草图选 GPT Image 2.6（1K 只要 4 积分，性价比高且文字稳）；上传参考图做商业改图或者保人脸与商品标签一致选 Nano Banana 3（1K 10 积分，中文书法与材质细节更紧）。 我自己近两个月在维护一个多模型 AI 生图工作台（ Nano Banana 3 vs GPT Imag",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[推广] [9key 交易市场] Token 商家入驻招募，帖子发布时前 100 名商家 0 抽成。福利：平台送 10000 亿 Token 供大家来薅羊毛！每日打卡领取免费 Token 吧！",
-     "url": "https://www.v2ex.com/t/1269087#reply0",
+     "title": "[分享发现] 2026 运动睡眠报告",
+     "url": "https://www.v2ex.com/t/1269176#reply2",
      "meta": "V2EX · 2026-12-31",
-     "summary": "各位 V2EX 兄弟姐妹们你好！ 我们是 9Key.ai 一个集多家供应商入驻、自主定价的 Token 交易市场。 挑战全网最低价！！！ 官方网站： 9key.ai 欢迎各位用户来站打卡送 Token!!! 打卡每天领 1000 万免费 Token，注册后，在帖子下方留言您的 ID 号再送 1000 万 Token!!! 现进行商家招募｜前 100 名有效商家，0 抽佣！ 手里有优质渠道的佬友，也",
+     "summary": "分享一个好玩的，iphone 可以在「健康」应用中将数据导出，然后把压缩包丢给 AI，让它帮忙生成年度运动总结，下面是我的年度报告 这个导出的压缩包里包含了历史全部的数据，感觉还可以让 AI 总结更多信息出来。",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 剪驿 ClipBridge：跨网络、自托管的加密剪贴板同步工具",
-     "url": "https://www.v2ex.com/t/1269086#reply0",
+     "title": "[分享发现] [分享] 兄弟们分享一个巨好用的邮箱客户端，刷论坛看到的。",
+     "url": "https://www.v2ex.com/t/1269174#reply0",
      "meta": "V2EX · 2026-12-31",
-     "summary": "不局限于同一局域网，剪驿通过轻量自托管中继，为 macOS 与 Windows 提供跨网络的实时剪贴板同步体验。无论是在公司与家里、热点与宽带之间，复制与粘贴都能自然衔接，无需改变既有习惯 所有剪贴板内容均在离开设备前完成端到端加密，并仅在目标设备上解密 自托管服务端只承担临时密文中继，送达即删，始终无法读取内容本身 ✨ 特性 能力 说明 🌐 跨网络同步 不受同一局域网限制，公网、跨网段、公司与家",
+     "summary": "https://github.com/GuqierMcl/MailX 还能接入 MCP。基本上市面上的邮箱都能接入除了 Proton，他好像花钱才能对接。 PC 下载地址（Portable (ZIP, no installer)下载）： https://mailxapp.com/en/download/ 安卓 下载： https://github.com/GuqierMcl/MailX/relea",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享发现] 原“死了么”APP 团队完成 1000 万融资，改名“在么在么”后估值 2 亿元",
-     "url": "https://www.v2ex.com/t/1269085#reply0",
+     "title": "[分享创造] 用开源可商用组件拼了两套本地工具：零 AI 畸变电商出图（rembg）+ 公开网页转表格（Crawl4AI），分享 CPU 实测与合规避坑",
+     "url": "https://www.v2ex.com/t/1269173#reply0",
      "meta": "V2EX · 2026-12-31",
-     "summary": "太厉害了，这也算是踩中风口了吧？ 以下内容为新闻转载： 蓝鲸新闻 12 月 31 日讯（记者 陆鹏鹏）12 月 31 日，蓝鲸记者获悉，原“死了么”APP 团队已完成新一轮融资。 创始人郭先生告诉蓝鲸记者，融资金额近 1000 万，目前公司估值 2 亿元。 2026 年年初，一款名为“死了么”的 APP 凭借每日签到、超时提醒和极具冲击力的名字走红。APP 创始人是郭先生，他和两位伙伴仅用 150",
+     "summary": "近期做副业自动化时，接连遇到两个很具体的工程痛点：一是电商商品图用生成式 AI 重绘容易把瓶身文字、Logo 和比例改变形；二是整理公开网页列表和详情页时，每次重写解析脚本、调分页和导出干净 Excel 太耗时间。 于是干脆基于开源可商用组件，把两套流程都做成了本地可复现的 Python CLI 工具。这里把真实 CPU 耗时、选型取舍和踩过的合规坑整理出来，供有类似需求的同学参考。 一、电商主图",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
-     "url": "https://www.solidot.org/story?sid=86303",
+     "title": "[Linux] 做了一个 Linux Wayland 本地中英混输语音输入工具 voice-type",
+     "url": "https://www.v2ex.com/t/1269172#reply1",
+     "meta": "V2EX · 2026-12-31",
+     "summary": "voice-type：Linux Wayland 本地中英语音输入 仓库： https://github.com/wilksu/voice-type 背景 最近从 Win11 切到 Bazzite 当主力，发现第三方的中文输入法非常少，而且没有语音输入很不习惯。找了一些开源方案，但在我当前的不可变系统上面安装，过程比较重，就自己用 ai 搓了一个。这个并非原生的输入法，而是往输入框里面去做内容粘贴",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 长程 Agent 的性能设计：我们在 Agent Foundation (a13n) 上排查的 6 个运行时瓶颈",
+     "url": "https://www.v2ex.com/t/1269171#reply2",
+     "meta": "V2EX · 2026-12-31",
+     "summary": "我是开源项目 Agent Foundation (a13n) 的主维护者。最近把我们在长程 Agent 运行时（本地 Harness UI + 托管 a13n Service）上做的几轮性能改造和实测数据整理成了一篇长文，分享几个踩坑后觉得最有意思的工程结论： 长对话做了正文分页，依然在 2.5 万轮时把读取拖到 3.8 秒 同样是 50,000 条消息、读取最近 64 项都只读 2 页正文（约 ",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "Firefox 通过欧盟的浏览器选择法律获得 800 万新用户",
+     "url": "https://www.solidot.org/story?sid=86310",
      "meta": "Solidot · 2026-12-31",
-     "summary": "SpaceX 的现任和前任员工透露，该公司工程师在日常工作和编写代码时严重依赖 Anthropic 的 Claude 及其它 AI 工具。其中两人表示，SpaceX 的工程师还曾秘密利用 Anthropic 的模型训练其 Grok 聊天机器人。使用一个 AI 模型的回答训练另一个模型的被称为“蒸馏”，这已成为科技行业普遍的做法。Anthropic 的服务条款禁止这种行为。当 Anthropic 的",
+     "summary": "Mozilla CEO Anthony Enzor-DeMeo 透露，受益于欧盟的监管法律 Digital Markets Act（DMA），它获得了逾 800 万新用户。DMA 要求苹果和 Google 从 2024 年起向欧盟用户展示浏览器选择屏，允许用户选择非平台默认的浏览器。在此之前，iPhone 默认使用 Safari，而 Android 手机默认使用 Chrome。Mozilla 的统",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] Emo：国产系统级编程语言，今天发布最新版本 (v0.26.1231)",
-     "url": "https://www.v2ex.com/t/1269084#reply2",
+     "title": "[分享创造] 搞了个割草游戏，把广告效果做到游戏里",
+     "url": "https://www.v2ex.com/t/1269169#reply2",
      "meta": "V2EX · 2026-12-31",
-     "summary": "大家好， 我用 OCaml 5.5 创造了一门新的编程语言，叫：Emo 定位是：国产系统级编程语言。 今天发布新版本：v0.26.1231，用来作为 2026 年的收尾。 大家如果感兴趣，欢迎访问 Emo 官网： https://www.emo-lang.cn",
+     "summary": "又一个 ai slop，把广告的效果做到游戏里，欢迎体验体验",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 当 Godot 学会了上网：让 AI Agent 直接操控浏览器（GAI v0.3）",
-     "url": "https://www.v2ex.com/t/1269083#reply2",
+     "title": "[分享创造] 赶在 2026 最后一天把自研的 Web 3D 世界 Tellawynn 上线了，欢迎来 5084 米雪山上放盏跨年天灯",
+     "url": "https://www.v2ex.com/t/1269168#reply0",
      "meta": "V2EX · 2026-12-31",
-     "summary": "最近给 GAI 加了 Browser Use 能力——一个用 Godot 引擎写的 AI Code Agent，现在可以直接驱动浏览器上网干活了。 背景 GAI 是「把智能体做进游戏引擎」的一次尝试。之前它已经能操作桌面、剪视频，v0.3 这一版让它学会了上网。 一个只会读写本地文件的 Agent 天花板很低，真实世界里大量信息、大量操作都在浏览器里：查文档、填表单、抓数据、在网页后台点来点去。 ",
+     "summary": "花了不少心血用 Three.js / WebGL 搓了一个有真实山川高程、体积云海和实时昼夜天气的网页 3D 世界 Tellawynn ，刚赶在跨年夜前推上线： 首页： https://tellawynn.com 5084 米雪峰放跨年天灯： https://tellawynn.com/?view=map&sanctuary_view=stand 原点地面步行（走到 #23 / #19 / #11",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[奇思妙想] 对于量化自我（Quantified Self）的尝试和思考",
-     "url": "https://www.v2ex.com/t/1269082#reply0",
+     "title": "[分享创造] 来交作业了，之前咨询 v 友们关于买二手机的事情的后续",
+     "url": "https://www.v2ex.com/t/1269167#reply0",
      "meta": "V2EX · 2026-12-31",
-     "summary": "之前读《未来简史》（Homo Deus）时，对书里提到的“数据主义”（Dataism）印象很深。如果数据才是本体，人只是处理网络中的载体，那单靠主观感受和记忆去回顾自己的生活其实很不可靠。从那时候起，我就一直想做量化自我（Quantified Self），也就是把自己的几乎所有维度都数字化地监控和调整。 感谢 AI 的快速发展，使我可以实现我的想法。现在我的整套系统可以完成对于我个人的数据整理，绝",
+     "summary": "之前咨询 v 友们关于买二手机的事情 https://www.v2ex.com/t/1267733 后来担心扯皮，在某二手平台加点钱买了 1 加 9pro，700 多一点，花两天刷了 Linux 而且做了一个 AI 助手 https://x.com/ez4yzs/status/2138642163697328463/video/1",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[生活] 2026 最后一天,还有一星期 31 岁",
-     "url": "https://www.v2ex.com/t/1269081#reply0",
+     "title": "[宽带症候群] 上海联通出新的上行提速包了？",
+     "url": "https://www.v2ex.com/t/1269166#reply0",
      "meta": "V2EX · 2026-12-31",
-     "summary": "苦逼打工人年假用光了,刚好在上班摸鱼,写一写 2026 碎碎念,正好对比 2025 年的总结看看比较 https://www.v2ex.com/t/1182351 重温了自己 24 年,25 年写的笔记,感觉今年没有前两年有激情了 1.找对象问题, 25 年提到的快速谈了一个又快速分了, 26 年底...emmm 又快速谈了一个,不过这个挺好的,知冷知热不作不闹,还会替我考虑,但是是异地,不知道能",
+     "summary": "看上线日期是 10 月，50 元/月提升上行带宽到 100M，有人办理过吗",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[杭州] 杭州有没有靠谱修车店推荐？",
-     "url": "https://www.v2ex.com/t/1269080#reply1",
+     "title": "[职场话题] 搞开发转售前 是不是还挺好的感觉",
+     "url": "https://www.v2ex.com/t/1269165#reply1",
      "meta": "V2EX · 2026-12-31",
-     "summary": "车子经常出些小问题，去 4s 店一问就是换，1000 起步。去外面途虎之类的连锁店，大部分修车师傅的水平真是堪忧，就是你能感觉他对车子的机械、电气等等完全不懂，排查问题的能力是一点没有的。就跟以前赤脚医生治病一样，无脑上激素、抗身素，还不好就不会治了。所以现在车子有问题，要么就是自己动手修，修不了的就放着。 大家有没有推荐的修车店，修车师傅要靠谱些，至少对车子的了解要超过一个普通的工科男吧。。。",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[分享创造] 做个 3d 俯视角的搜打撤，欢迎来提点意见",
-     "url": "https://www.v2ex.com/t/1269079#reply0",
-     "meta": "V2EX · 2026-12-31",
-     "summary": "https://asnaon.com/",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[推广] seedance2.6 模型 2 元一条 30 秒",
-     "url": "https://www.v2ex.com/t/1269078#reply0",
-     "meta": "V2EX · 2026-12-31",
-     "summary": "新上模型： 《Deneb · Seedance 2.6 Flash · 1080P 短期口子手慢无》1.8 元一条，全参，1080P 30s。 《Deneb · Seedance 2.6 · 1080P 短期口子手慢无》2 元一条，全参，1080P 30s。 midjourney 一毛一组图 4 张图 sd2.0 fast 满参 15 秒 只要 6 毛钱 sd2.0 mini 满参 15 秒 只要",
+     "summary": "RT 有好兄弟做过吗？ 30 来岁转行软件售前好搞吗？ai 有售前吗，网安售前呢。",
      "reason": null,
      "origin_source": "cn_rss"
     }
@@ -398,7 +398,7 @@
     {
      "title": "anomalyco/bloodshot",
      "url": "https://github.com/anomalyco/bloodshot",
-     "meta": "⭐ 7937 · C",
+     "meta": "⭐ 8228 · C",
      "summary": "A code-first film studio written in Blood",
      "reason": null,
      "origin_source": "github_search"
@@ -406,7 +406,7 @@
     {
      "title": "context-dot-dev/blood-browser",
      "url": "https://github.com/context-dot-dev/blood-browser",
-     "meta": "⭐ 5657 · JavaScript",
+     "meta": "⭐ 5794 · JavaScript",
      "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
      "reason": null,
      "origin_source": "github_search"
@@ -414,7 +414,7 @@
     {
      "title": "zhinea/tinydroid",
      "url": "https://github.com/zhinea/tinydroid",
-     "meta": "⭐ 3956 · Rust",
+     "meta": "⭐ 4215 · Rust",
      "summary": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
      "reason": null,
      "origin_source": "github_search"
@@ -422,31 +422,31 @@
     {
      "title": "everettjf/PocketNT",
      "url": "https://github.com/everettjf/PocketNT",
-     "meta": "⭐ 3636 · C++",
+     "meta": "⭐ 4049 · C++",
      "summary": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "NarYuki/Droidmony",
-     "url": "https://github.com/NarYuki/Droidmony",
-     "meta": "⭐ 2914 · Kotlin",
-     "summary": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "DeadInternetStudios/wet-pixels",
      "url": "https://github.com/DeadInternetStudios/wet-pixels",
-     "meta": "⭐ 2802 · Python",
+     "meta": "⭐ 3543 · Python",
      "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "NarYuki/Droidmony",
+     "url": "https://github.com/NarYuki/Droidmony",
+     "meta": "⭐ 3156 · Kotlin",
+     "summary": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "constantterm/gln",
      "url": "https://github.com/constantterm/gln",
-     "meta": "⭐ 2653 · Lean",
+     "meta": "⭐ 2828 · Lean",
      "summary": "",
      "reason": null,
      "origin_source": "github_search"
@@ -454,7 +454,7 @@
     {
      "title": "rysana-os/ftlc",
      "url": "https://github.com/rysana-os/ftlc",
-     "meta": "⭐ 2192 · C++",
+     "meta": "⭐ 2238 · C++",
      "summary": "FTLC is a C and C++ compiler",
      "reason": null,
      "origin_source": "github_search"
@@ -462,7 +462,7 @@
     {
      "title": "andrew-babo/gflow4ai",
      "url": "https://github.com/andrew-babo/gflow4ai",
-     "meta": "⭐ 2138 · TypeScript",
+     "meta": "⭐ 2152 · TypeScript",
      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
      "reason": null,
      "origin_source": "github_search"
@@ -478,7 +478,7 @@
     {
      "title": "brocketdesign/cat-cursor",
      "url": "https://github.com/brocketdesign/cat-cursor",
-     "meta": "⭐ 1769 · Swift",
+     "meta": "⭐ 1811 · Swift",
      "summary": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
      "reason": null,
      "origin_source": "github_search"
@@ -486,16 +486,16 @@
     {
      "title": "AliSharjeell/BUADive",
      "url": "https://github.com/AliSharjeell/BUADive",
-     "meta": "⭐ 1345 · Rust",
+     "meta": "⭐ 1404 · Rust",
      "summary": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
      "reason": null,
      "origin_source": "github_search"
     },
     {
-     "title": "AgentlyLabs/OpenFactory",
-     "url": "https://github.com/AgentlyLabs/OpenFactory",
-     "meta": "⭐ 1307 · JavaScript",
-     "summary": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+     "title": "andrewtdiz/anime-pilot",
+     "url": "https://github.com/andrewtdiz/anime-pilot",
+     "meta": "⭐ 1334 · TypeScript",
+     "summary": "An anime character built from code in Clay Engine",
      "reason": null,
      "origin_source": "github_search"
     }
@@ -526,6 +526,14 @@
      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
      "url": "https://news.ycombinator.com/item?id=51090202",
      "meta": "⭐ 1122 · 💬 757",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Claude Sift Beacon Evidence",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "meta": "⭐ 965 · 💬 364",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -563,6 +571,14 @@
      "origin_source": "hackernews"
     },
     {
+     "title": "Cryptographic Algorithm Transitions",
+     "url": "https://csrc.nist.gov/projects/crypto-transitions",
+     "meta": "⭐ 653 · 💬 403",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
      "title": "SpaceX used Anthropic AI to train Grok",
      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
      "meta": "⭐ 424 · 💬 360",
@@ -579,9 +595,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Cryptographic Algorithm Transitions",
-     "url": "https://csrc.nist.gov/projects/crypto-transitions",
-     "meta": "⭐ 522 · 💬 329",
+     "title": "Tell HN: Happy New Year",
+     "url": "https://news.ycombinator.com/item?id=51130763",
+     "meta": "⭐ 385 · 💬 147",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -609,22 +625,6 @@
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
-    },
-    {
-     "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
-     "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
-     "meta": "⭐ 320 · 💬 218",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "A list of websites that are closed for the holidays",
-     "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-     "meta": "⭐ 366 · 💬 216",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
     }
    ]
   },
@@ -638,6 +638,14 @@
      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
      "meta": "Product Hunt · 2026-12-23",
      "summary": "One open-source memory for Claude, ChatGPT and Cursor",
+     "reason": null,
+     "origin_source": "producthunt"
+    },
+    {
+     "title": "ActionMeshV2 by Meta",
+     "url": "https://www.producthunt.com/products/meta",
+     "meta": "Product Hunt · 2026-12-29",
+     "summary": "Turn a video into a moving 3D model",
      "reason": null,
      "origin_source": "producthunt"
     },
@@ -742,14 +750,6 @@
      "url": "https://www.producthunt.com/products/outpost-7",
      "meta": "Product Hunt · 2026-12-30",
      "summary": "Security for the machines that build software",
-     "reason": null,
-     "origin_source": "producthunt"
-    },
-    {
-     "title": "AI USB Hub",
-     "url": "https://www.producthunt.com/products/ai-usb-hub",
-     "meta": "Product Hunt · 2026-12-30",
-     "summary": "Let your AI agent reboot one USB device at a time",
      "reason": null,
      "origin_source": "producthunt"
     }
