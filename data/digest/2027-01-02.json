@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-02T02:24:59.492439+08:00",
+ "generated_at": "2027-01-02T02:43:35.347526+08:00",
  "sources": {
   "blog_rss": {
    "title": "博客与技术媒体",
@@ -135,6 +135,22 @@
    "errors": [],
    "items": [
     {
+     "title": "[推广] 174 个 Claude 账号，又多跟了 18 天：配独享 Mac 的从 93.8% 掉到了 77.0%",
+     "url": "https://www.v2ex.com/t/1269353#reply0",
+     "meta": "V2EX · 2027-01-01",
+     "summary": "12 月 15 号我整理过一次我们后台的账号存活数据，发出来的时候数字挺好看。到 1 月 2 号又过了 18 天，掉了多少也该说一声。 先说身份：我是 OnMini 的，做远程 Mac 租用，也有 Claude 账号相关的业务，下面是我们自己客户的数据，有利益关系，大家自己判断。 和上次同一个算法（只算还在用的和被封的，到期正常结束的不算）： 账号配独享 Mac 用的：61 个，还在用 47 个，",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
+     "title": "[分享创造] 我做了“天气星球”：用真实的气象数据，把此刻的地球画在你的桌面上。气温、风、雨雪、台风，连晨昏线都是真的",
+     "url": "https://www.v2ex.com/t/1269352#reply1",
+     "meta": "V2EX · 2027-01-01",
+     "summary": "这张壁纸上的风，此刻真的在吹。 安卓和 Mac 都能用。 https://www.bilibili.com/video/BV1S32qzpEpL/ ?",
+     "reason": null,
+     "origin_source": "cn_rss"
+    },
+    {
      "title": "[分享创造] 我做了“天气星球”：用真实的气象数据，把此刻的地球画在你的桌面上。气温、风、雨雪、台风，连晨昏线都是真的",
      "url": "https://www.v2ex.com/t/1269352#reply0",
      "meta": "V2EX · 2027-01-01",
@@ -237,22 +253,6 @@
      "summary": "InfoWorld 本周刊登了一篇评论，将 2026 年形容是程序员停止手写代码的第一年，是《敏捷宣言（Agile Manifesto）》发布以来软件开发史上最具深远意义的一年。2026 年 1 月，前沿大模型在编程方面已相当出色，程序员只需要下达指令和监控输出结果。二月初，随着 Claude Opus 4.6 和 GPT-5.3-Codex 的发布，开发者只需要输入需求规格就能让智能体完成后续工",
      "reason": null,
      "origin_source": "cn_rss"
-    },
-    {
-     "title": "[推广] [推广/送额度] 自营 API 中转：1:1 汇率计价，GPT-6.3 Astra 不降智 0.06×，自动定时指纹检测，前 50 位留 ID 送 ¥3",
-     "url": "https://www.v2ex.com/t/1269338#reply5",
-     "meta": "V2EX · 2027-01-01",
-     "summary": "自营 AI API 网关推广，元旦给 V 站老哥发一批实测额度，先测后用。 各位 V 佬新年好，迎新之际为我自己运营的多模型 API 中转站宣传一波，随便给各位发点新年礼品。 平时用 API 写代码，大家比较关心的通常是两个问题：实际花多少钱，调用的到底是什么模型，稳不稳定。 我这里直接贴实时价格和检测工具，大家可以自己试，自己测。 官网： https://www.aimoxt.com 站内 GP",
-     "reason": null,
-     "origin_source": "cn_rss"
-    },
-    {
-     "title": "[分享发现] 国产 Personal Agent 现在什么水平，祝大家新年快乐",
-     "url": "https://www.v2ex.com/t/1269337#reply2",
-     "meta": "V2EX · 2027-01-01",
-     "summary": "目前个人听过的有，未深入研究： （排名不分先后） 阿里，千问 Go（建议换个名字） 字节，小豆（搞个好看的图标吧） 腾讯，小元（盲猜应该是元宝团队最新力作😂） 卖了又被迫退货的 Manus 的 Cue 和 Meta Muse 之类的比（Claude Duet，ChatGPT Dots，Gemini Agent，Grok Bot），国产类 Personal Agent 如何？",
-     "reason": null,
-     "origin_source": "cn_rss"
     }
    ]
   },
@@ -264,7 +264,7 @@
     {
      "title": "zhinea/tinydroid",
      "url": "https://github.com/zhinea/tinydroid",
-     "meta": "⭐ 5181 · Rust",
+     "meta": "⭐ 5191 · Rust",
      "summary": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
      "reason": null,
      "origin_source": "github_search"
@@ -272,7 +272,7 @@
     {
      "title": "everettjf/PocketNT",
      "url": "https://github.com/everettjf/PocketNT",
-     "meta": "⭐ 5085 · C++",
+     "meta": "⭐ 5091 · C++",
      "summary": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
      "reason": null,
      "origin_source": "github_search"
@@ -280,7 +280,7 @@
     {
      "title": "DeadInternetStudios/wet-pixels",
      "url": "https://github.com/DeadInternetStudios/wet-pixels",
-     "meta": "⭐ 4997 · Python",
+     "meta": "⭐ 5013 · Python",
      "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
      "reason": null,
      "origin_source": "github_search"
@@ -288,7 +288,7 @@
     {
      "title": "NarYuki/Droidmony",
      "url": "https://github.com/NarYuki/Droidmony",
-     "meta": "⭐ 3598 · Kotlin",
+     "meta": "⭐ 3600 · Kotlin",
      "summary": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
      "reason": null,
      "origin_source": "github_search"
@@ -296,7 +296,7 @@
     {
      "title": "constantterm/gln",
      "url": "https://github.com/constantterm/gln",
-     "meta": "⭐ 3116 · Lean",
+     "meta": "⭐ 3117 · Lean",
      "summary": "",
      "reason": null,
      "origin_source": "github_search"
@@ -304,7 +304,7 @@
     {
      "title": "mino-minomushi/NatuPy",
      "url": "https://github.com/mino-minomushi/NatuPy",
-     "meta": "⭐ 2388 · Python",
+     "meta": "⭐ 2396 · Python",
      "summary": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
      "reason": null,
      "origin_source": "github_search"
@@ -320,7 +320,7 @@
     {
      "title": "colombo-77/Trapman",
      "url": "https://github.com/colombo-77/Trapman",
-     "meta": "⭐ 2046 · JavaScript",
+     "meta": "⭐ 2065 · JavaScript",
      "summary": "Endless honeypot maze for AI attack agents",
      "reason": null,
      "origin_source": "github_search"
@@ -328,7 +328,7 @@
     {
      "title": "anomalyco/bleed",
      "url": "https://github.com/anomalyco/bleed",
-     "meta": "⭐ 1896",
+     "meta": "⭐ 1910",
      "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
      "reason": null,
      "origin_source": "github_search"
@@ -336,7 +336,7 @@
     {
      "title": "WindySha/WinDroid",
      "url": "https://github.com/WindySha/WinDroid",
-     "meta": "⭐ 1450 · C++",
+     "meta": "⭐ 1451 · C++",
      "summary": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
      "reason": null,
      "origin_source": "github_search"
@@ -352,7 +352,7 @@
     {
      "title": "anomalyco/switchblade",
      "url": "https://github.com/anomalyco/switchblade",
-     "meta": "⭐ 1350 · C",
+     "meta": "⭐ 1351 · C",
      "summary": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
      "reason": null,
      "origin_source": "github_search"
@@ -368,7 +368,7 @@
     {
      "title": "34306/jinsb",
      "url": "https://github.com/34306/jinsb",
-     "meta": "⭐ 1230 · Assembly",
+     "meta": "⭐ 1234 · Assembly",
      "summary": "a random injection tool for sb and apps",
      "reason": null,
      "origin_source": "github_search"
@@ -376,7 +376,7 @@
     {
      "title": "AffPapa/Kaban",
      "url": "https://github.com/AffPapa/Kaban",
-     "meta": "⭐ 1213 · Swift",
+     "meta": "⭐ 1215 · Swift",
      "summary": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
      "reason": null,
      "origin_source": "github_search"
@@ -391,7 +391,7 @@
     {
      "title": "River-1-Base: 2.66T-parameter open-weight model",
      "url": "https://river.ai/river-1-base",
-     "meta": "⭐ 1022 · 💬 256",
+     "meta": "⭐ 1026 · 💬 258",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -399,7 +399,7 @@
     {
      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
      "url": "https://thelastshelf.org/",
-     "meta": "⭐ 948 · 💬 209",
+     "meta": "⭐ 963 · 💬 212",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -407,7 +407,7 @@
     {
      "title": "localhost has automatic subdomains",
      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-     "meta": "⭐ 603 · 💬 129",
+     "meta": "⭐ 629 · 💬 133",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -415,7 +415,7 @@
     {
      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-     "meta": "⭐ 512 · 💬 169",
+     "meta": "⭐ 522 · 💬 171",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -423,7 +423,7 @@
     {
      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-     "meta": "⭐ 268 · 💬 93",
+     "meta": "⭐ 274 · 💬 95",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -431,7 +431,7 @@
     {
      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-     "meta": "⭐ 311 · 💬 228",
+     "meta": "⭐ 328 · 💬 251",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -439,7 +439,7 @@
     {
      "title": "Newer Claude seems more willing to implement user tracking",
      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-     "meta": "⭐ 55 · 💬 20",
+     "meta": "⭐ 87 · 💬 24",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -447,7 +447,7 @@
     {
      "title": "Ask HN: What career will you switch to when AI replaces developers?",
      "url": "https://news.ycombinator.com/item?id=51146328",
-     "meta": "⭐ 86 · 💬 167",
+     "meta": "⭐ 114 · 💬 230",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -455,15 +455,15 @@
     {
      "title": "TRELLIS.3",
      "url": "https://microsoft.github.io/TRELLIS.3/",
-     "meta": "⭐ 137 · 💬 48",
+     "meta": "⭐ 191 · 💬 68",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "How not to release historic source code (2024)",
-     "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
-     "meta": "⭐ 93 · 💬 20",
+     "title": "The frustrations of Show HN in the AI age",
+     "url": "https://timjansen.id/p/feed/post/21",
+     "meta": "⭐ 162 · 💬 115",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -471,7 +471,15 @@
     {
      "title": "What if the bottleneck is software demand, not supply?",
      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-     "meta": "⭐ 109 · 💬 122",
+     "meta": "⭐ 141 · 💬 150",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "How not to release historic source code (2024)",
+     "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+     "meta": "⭐ 97 · 💬 21",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -479,7 +487,7 @@
     {
      "title": "Public Domain Day 2027 in Literature",
      "url": "https://standardebooks.org/blog/public-domain-day-2027",
-     "meta": "⭐ 98 · 💬 23",
+     "meta": "⭐ 105 · 💬 24",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -487,23 +495,15 @@
     {
      "title": "Welp, my thesis problem is probably solved now",
      "url": "https://juliptic.github.io/posts/2026/12/welp/",
-     "meta": "⭐ 90 · 💬 85",
+     "meta": "⭐ 100 · 💬 94",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
-     "url": "https://github.com/ianchitdas/Cadence",
-     "meta": "⭐ 86 · 💬 27",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "FreeBSD Is Ready for 2038",
-     "url": "https://vivianvoss.net/blog/freebsd-2038",
-     "meta": "⭐ 81 · 💬 52",
+     "title": "Chongqing on Cyberpunk 35mm",
+     "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+     "meta": "⭐ 92 · 💬 18",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
