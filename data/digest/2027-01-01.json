@@ -1,7 +1,70 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T05:47:25.418841+08:00",
+ "generated_at": "2027-01-01T10:26:19.509196+08:00",
  "sources": {
+  "rising": {
+   "title": "飙升榜",
+   "emoji": "📈",
+   "errors": [],
+   "items": [
+    {
+     "title": "Grok 5",
+     "url": "https://spacexsi.com/news/grok-5",
+     "meta": "+459 分 / 4.6 小时 · 现 ⭐ 717",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "River-1-Base: 2.66T-parameter open-weight model",
+     "url": "https://river.ai/river-1-base",
+     "meta": "+316 分 / 4.6 小时 · 现 ⭐ 602",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Claude Sift Beacon Evidence",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "meta": "+226 分 / 4.6 小时 · 现 ⭐ 678",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "ChatGPT Desktop uploads local code with training and analytics off",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+     "meta": "+140 分 / 4.6 小时 · 现 ⭐ 1321",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Performance Prompts",
+     "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+     "meta": "+50 分 / 4.6 小时 · 现 ⭐ 316",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "\"Good Enough\" Local Inference on Mac",
+     "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+     "meta": "+34 分 / 4.6 小时 · 现 ⭐ 252",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Nimony 6.0.0 – The final evolution of Nim",
+     "url": "https://nimony.org/version_6_0_0.html",
+     "meta": "+34 分 / 4.6 小时 · 现 ⭐ 153",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    }
+   ]
+  },
   "blog_rss": {
    "title": "博客与技术媒体",
    "emoji": "📰",
@@ -135,122 +198,122 @@
    "errors": [],
    "items": [
     {
-     "title": "[问与答] 最近几个月海外看抖音经常加载不出来图片",
-     "url": "https://www.v2ex.com/t/1269191#reply1",
-     "meta": "V2EX · 2026-12-31",
-     "summary": "不光是图片加载很慢，有时候视频也缓冲很久，我记得去年的时候好像还没有遇到这种情况，去年只是看 B 站的时候，高分辨率视频缓冲的慢，现在我个人体感好像抖音也这样了，怎么回事啊？",
+     "title": "[推广] 2027 年 01 月 01 日 每日 X 早报",
+     "url": "https://www.v2ex.com/t/1269209#reply1",
+     "meta": "V2EX · 2027-01-01",
+     "summary": "各位 V 友元旦快乐🎉，今日的早报来喽，起晚了，贴发的有点晚，🤣，点击下方图片查收哦！ 如果喜欢 RSS 订阅也可以通过下方链接订阅 RSS 查收每日早报。 https://x-report-day.hubianluanma.com/rss.xml 针对早报中的内容也可以在评论区进行讨论交流。",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] B 站音乐播放器: bili-music-core 1.0.0",
-     "url": "https://www.v2ex.com/t/1269190#reply2",
-     "meta": "V2EX · 2026-12-31",
-     "summary": "新年好 大家新年好! 可能大家已经见过很多 B 站音乐播放器了, 我也用过一些 为什么我还是自己开发了一款呢? 主要是我内存敏感: eletron 开发的不仅安装包大,内存占用也大 tauri 开发的虽然打包体积小, 但实际 webview2 的内存占用不低 虽然我在相关项目反馈,但作者表示面对的生态不一样,所以软件取舍也不一样 那么我直接自己开一款吧 bili-music-core 理念: 挂机",
+     "title": "[奇怪的刘日天] 尝试 wireguard 跨地域组网，实现外访绕行",
+     "url": "https://www.v2ex.com/t/1269208#reply1",
+     "meta": "V2EX · 2027-01-01",
+     "summary": "最近有一个这样的需求，我有两台 Linux 机器，一台在香港，一台在韩国，我需要将两台机器用 wireguard 组网, 然后香港机器的外访流量走韩国机器绕一下，实现香港机器回显为韩国 IP，且不影响香港机器上原本的网站伺服正常运作，花了将近半天时间研究和验证，最终成功实现。 详细内容见博客： [如何将两台 Linux 机器跨地域组网]( https://hhacker.com/2027/01/0",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[Android] AOSStudio - Android Studio 及其 SDK 的开源构建",
-     "url": "https://www.v2ex.com/t/1269189#reply0",
-     "meta": "V2EX · 2026-12-31",
-     "summary": "之前分享过 AVD，现在完整的 IDE 也做好了，使用不需要 EULA。 https://github.com/aosstudio/studio 和原版相比，去掉了你能想到的闭源组件（AI、Play 等），重新实现了一些你可能想不到属于闭源的部分（比如 lldb 集成）。原版仅支持 Linux 和 Windows 的 x64，以及 macOS 的两种架构；AOSStudio 补上了 Linux 和",
+     "title": "[问与答] 有没有觉得各个大厂的 personal agent 有点像在蒸馏",
+     "url": "https://www.v2ex.com/t/1269207#reply2",
+     "meta": "V2EX · 2027-01-01",
+     "summary": "各个厂家都在做这个 personal agent，我们还要花钱使用，这个 personal agent 把我们的使用习惯数据全都给拿去，把大家都给蒸馏了，有没有这种感觉～～～",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[生活] 2027 元旦快乐 V 友们",
-     "url": "https://www.v2ex.com/t/1269188#reply3",
-     "meta": "V2EX · 2026-12-31",
-     "summary": "元旦快乐、身体健康、羊羊得亿。",
+     "title": "[问与答] KYC 需要地址证明，但是我们获取到地址证明，上面没有公司地址，只有公司名称，统一社会信用代码，但是对方要求要有地址，万能的 V 友，有没有解决的方法能获取到合格的证明文件啊",
+     "url": "https://www.v2ex.com/t/1269206#reply2",
+     "meta": "V2EX · 2027-01-01",
+     "summary": "",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[中州韻] 给鼠须管加上了原生 Liquid Glass 候选窗，可直接覆盖官方版安装",
-     "url": "https://www.v2ex.com/t/1269187#reply2",
-     "meta": "V2EX · 2026-12-31",
-     "summary": "macOS26 以后一直想给鼠须管换个 Liquid Glass 风格的皮肤，最开始想着改改 YAML 配置就行了，结果折腾了一圈发现效果始终不太理想。 原版鼠须管用的是 NSVisualEffectView，也就是传统的毛玻璃效果。通过皮肤配置可以调整背景颜色和透明度，但调得太透明，底下的文字就会透出来，影响阅读。调整整个窗口的透明度，又会导致候选文字和选中项的蓝色一起变淡。 看了下源码，发现还",
+     "title": "[分享创造] 做了个 AI 网页游戏收录站「票根 Stub」：破 700 款打开即玩、带生成小票，已上线 56 组盲测擂台与一键随机连玩",
+     "url": "https://www.v2ex.com/t/1269205#reply0",
+     "meta": "V2EX · 2027-01-01",
+     "summary": "平时在 X 和 GitHub 上经常刷到各种「一句话生成 3D 游戏」，但大多只有短视频没试玩链接，也很难核查到底用了哪个模型、花了多少轮和 API 费用。 所以我做了一个开源社区收录站「票根 Stub」： https://stubhall.com/zh/ 目前已经突破 700 款通过在线验证的网页游戏与 3D 演示 （覆盖 19 个 AI 模型，主力为 Claude Opus 5.6 的 230",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 用 Tauri 2 + Rust 写了款本地离线 PDF 工具箱 KiwiDoc：24 项功能 + 本地 ONNX AI + 内置 MCP",
-     "url": "https://www.v2ex.com/t/1269186#reply0",
-     "meta": "V2EX · 2026-12-31",
-     "summary": "最近一直在折腾一件事：用 Tauri 2 + Rust 写了一个 100% 本地离线运行的跨平台 PDF 工具箱 KiwiDoc ， 一、为什么自己重造一个 PDF 工具 平时处理 PDF 其实逃不开三个槽点： 隐私不敢传云端 ：像合同、发票、标书、证件扫描件这类文件，每次只是想压缩一下体积、合并几页或者遮掉手机号，都得上传到第三方在线网站。尤其是脱敏场景，为了隐藏身份证号先把完整原件传给别人服务",
+     "title": "[问与答] 你们的 dmit 还能用么？换了 IP 之后感觉丢包率大幅提升了",
+     "url": "https://www.v2ex.com/t/1269204#reply3",
+     "meta": "V2EX · 2027-01-01",
+     "summary": "之前使用比较稳定，今天发现老的 IP 要被回收。 也不知道是不是错觉，换了新 IP ping 检测测试，丢包率 25%这样 网络：江苏移动",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 做了一个 2027 新年电子贺卡网站，把祝福变成一场烟花",
-     "url": "https://www.v2ex.com/t/1269185#reply0",
-     "meta": "V2EX · 2026-12-31",
-     "summary": "赶在 2027 年到来之际，做了一个有点仪式感的新年贺卡小网站 相比直接在微信里发一句「新年快乐」，想让新年祝福多一点温度和惊喜。 体验地址： https://yayble.com/zh 目前支持： 🎆 动态烟花与新年倒计时 ✨ 让对方的名字在夜空中绽放 💌 自定义新年祝福，写一封长信 📷 添加合照，收藏过去一年的美好回忆 🔗 生成专属链接，手机、电脑均可打开 基础贺卡免费，姓名烟花为可选付费功能",
+     "title": "[分享创造] 做了一个浏览器免安装的听歌识曲与音频工具箱（支持音频/视频/哼唱/模糊歌词找歌 + 本地无上传转 MP3）",
+     "url": "https://www.v2ex.com/t/1269202#reply0",
+     "meta": "V2EX · 2027-01-01",
+     "summary": "平时刷短视频、YouTube Shorts 或者看剧听到抓耳的 BGM，传统识曲 App 在有旁白、变速变调、或者只能自己哼唱/只记得半句歌词的场景下经常翻车。 所以做了一个打开浏览器就能直接用的工具站 Find Music By Sound ： https://findmusicbysound.com/ 主要功能： 多模态听歌识曲 ：支持麦克风录音、上传音频/视频片段（覆盖 YouTube/Ti",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享发现] 2027 年 1 月开发者工具换代指南：从年度软件到退役清单",
-     "url": "https://www.v2ex.com/t/1269184#reply3",
-     "meta": "V2EX · 2026-12-31",
-     "summary": "整理了 2026 年开发工具的换代清单，供 2027 年选型参考，不是实测排名，也不是说旧工具该停用了。 AI 编程：Codex、Antigravity CLI、OpenCode、Pi、Oh My Pi 多智能体：Orca、T3 Code；模型路由：Magpie IDE/编辑器：OpenIDEA、Winc 数据库：DBX、TablePro；SSH：Motty 远程桌面：Ferry；终端会话：Her",
+     "title": "[iPhone] 在犹豫要不要把 ios 从 16 升级到 27",
+     "url": "https://www.v2ex.com/t/1269201#reply5",
+     "meta": "V2EX · 2027-01-01",
+     "summary": "平时做一些 app 自用",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[OpenAI] 关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论",
-     "url": "https://www.v2ex.com/t/1269183#reply1",
-     "meta": "V2EX · 2026-12-31",
-     "summary": "在 https://news.ycombinator.com 上看到，现在 Top2 的帖子都是关于 Coding Agent 非预期的收集用户本地信息，Hacker News 中大家对隐私的关注度还是挺高的。 ChatGPT Desktop uploads local code with training and analytics off Claude Sift Beacon Evidence",
+     "title": "[分享创造] 大家新年快乐！LaunchPad 新版发了！",
+     "url": "https://www.v2ex.com/t/1269200#reply2",
+     "meta": "V2EX · 2027-01-01",
+     "summary": "First thing first. 大家 2027 新年快乐🥳🥳🥳 如果是第一次用那么 Launchpad 下载地址是: https://api.ihave.website/launchpad/download/ LaunchPad 这次 1.1.0 版本更新的内容比较多，主要在 UI 和性能上。 解决了： 突然卡顿在简单操作后恢复正常的问题； 重新设计了文件夹样式，同时增加实时混色（让文件夹“",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[推广] 做了一个民俗地图「财神庙志」，可以从地图上的 4,539 个点找到家里说的那座庙吗？",
-     "url": "https://www.v2ex.com/t/1269182#reply1",
-     "meta": "V2EX · 2026-12-31",
-     "summary": "这是我自己的项目，元旦来推广一下，也想请做地图、做搜索的朋友帮忙看看一个具体问题。 家里人说“上北高峰”，要找的可能是杭州灵顺寺。说“去观前街”，可能是指苏州玄妙观。一个是山名，一个是街名，都不是庙名。要是只记得长辈说过的地标，该怎么找？ 《财神庙志》整理了 4,539 处与财神民俗相关的坐标。在「山海巡礼」里可以切换 2D 和 3D，先看各地的分布，再从 13 处有实景资料的地点里选一处读庙志。",
+     "title": "[职场话题] 昨天看了 2 小时罗胖演讲。还在强调学习",
+     "url": "https://www.v2ex.com/t/1269199#reply16",
+     "meta": "V2EX · 2027-01-01",
+     "summary": "当然，我知道其实他在搞广子，搞用户。 实话说，学习无用，睡觉中的幻想或者梦境，或许还有点用",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[生活] 2027/01/01 新的一年",
-     "url": "https://www.v2ex.com/t/1269181#reply4",
-     "meta": "V2EX · 2026-12-31",
-     "summary": "祝新年快乐",
+     "title": "[分享发现] 和 Google play battle 了两次, A/ 退款了",
+     "url": "https://www.v2ex.com/t/1269198#reply0",
+     "meta": "V2EX · 2027-01-01",
+     "summary": "如题, 用了俩月, 这个月续费不到一周被封了, 然后用 gpt 写了小作文发起退款申请. 当时只打算有枣没枣打两杆子, 没预料真退款了",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[程序员] 求一个大佬帮忙开一下 OPENAI PRO，用礼品卡的余额，有偿",
-     "url": "https://www.v2ex.com/t/1269180#reply3",
-     "meta": "V2EX · 2026-12-31",
-     "summary": "哎蠢麻了，本来打算元旦搞个 PRO 爽爽 结果，买完礼品卡充完了，开 PRO 的时候一直提示 Checkout is not available in your region 搜了一圈都说是 IP 的问题， 我用的是自己的一个美区的 VPS ，估计确实是出口 IP 太脏了。 也不知道给多少钱，能解决的话，给个 88 RMB 讨个好彩头？(˘³˘)",
+     "title": "[OpenAI] 兄弟们，9 点重置",
+     "url": "https://www.v2ex.com/t/1269197#reply11",
+     "meta": "V2EX · 2027-01-01",
+     "summary": "继续蹬爆它",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 做了一个自动保存搜索关键词的网站,目前支持百度和谷歌,欢迎大家来试用",
-     "url": "https://www.v2ex.com/t/1269179#reply0",
-     "meta": "V2EX · 2026-12-31",
-     "summary": "做了一个自动保存搜索关键词的网站,目前支持百度和谷歌,欢迎大家来试用: https://www.keywords.cool",
+     "title": "[问与答] 8 点 46 了都还没有帖子",
+     "url": "https://www.v2ex.com/t/1269196#reply9",
+     "meta": "V2EX · 2027-01-01",
+     "summary": "看来不上班的还是多今天， 上班的来打个卡。 我今天上班， 祝大家 2027 快乐。",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 这真的是终端？！高清看图 + LaTeX 公式原生排版 + 重复日志一键折叠",
-     "url": "https://www.v2ex.com/t/1269178#reply1",
-     "meta": "V2EX · 2026-12-31",
-     "summary": "项目出发点其实是眼馋 mac 的各种优秀的终端，分屏，终端持久化，消息通知，命令补齐等等，由于 win 上实在没有太全面的终端；于是乎我又来 vibing 啦 项目出发点其实是眼馋 mac 的各种优秀的终端，分屏，终端持久化，消息通知，命令补齐等等，由于 win 上实在没有太全面的终端；于是乎我又来 vibing 啦 本次更新重大，加入了非常多的内容 项目介绍 截止至 2.7.3 更新的内容 1.",
+     "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+     "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
+     "meta": "爱范儿 · 2027-01-01",
+     "summary": "· 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 · 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 · 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[推广] Nano Banana 3 和 GPT Image 2.6 哪个好用？3 组同提示词 1K 实拍对比（附原词与单图成本）",
-     "url": "https://www.v2ex.com/t/1269177#reply1",
-     "meta": "V2EX · 2026-12-31",
-     "summary": "直接说结论：Nano Banana 3 和 GPT Image 2.6 怎么选？日常做海报和跑高频草图选 GPT Image 2.6（1K 只要 4 积分，性价比高且文字稳）；上传参考图做商业改图或者保人脸与商品标签一致选 Nano Banana 3（1K 10 积分，中文书法与材质细节更紧）。 我自己近两个月在维护一个多模型 AI 生图工作台（ Nano Banana 3 vs GPT Imag",
+     "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+     "url": "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign",
+     "meta": "爱范儿 · 2026-12-31",
+     "summary": "依旧力大飞砖 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
      "reason": null,
      "origin_source": "cn_rss"
     }
@@ -280,7 +343,7 @@
     {
      "title": "zhinea/tinydroid",
      "url": "https://github.com/zhinea/tinydroid",
-     "meta": "⭐ 4332 · Rust",
+     "meta": "⭐ 4448 · Rust",
      "summary": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
      "reason": null,
      "origin_source": "github_search"
@@ -288,7 +351,7 @@
     {
      "title": "everettjf/PocketNT",
      "url": "https://github.com/everettjf/PocketNT",
-     "meta": "⭐ 4245 · C++",
+     "meta": "⭐ 4395 · C++",
      "summary": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
      "reason": null,
      "origin_source": "github_search"
@@ -296,7 +359,7 @@
     {
      "title": "DeadInternetStudios/wet-pixels",
      "url": "https://github.com/DeadInternetStudios/wet-pixels",
-     "meta": "⭐ 3746 · Python",
+     "meta": "⭐ 3966 · Python",
      "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
      "reason": null,
      "origin_source": "github_search"
@@ -304,7 +367,7 @@
     {
      "title": "NarYuki/Droidmony",
      "url": "https://github.com/NarYuki/Droidmony",
-     "meta": "⭐ 3233 · Kotlin",
+     "meta": "⭐ 3300 · Kotlin",
      "summary": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
      "reason": null,
      "origin_source": "github_search"
@@ -312,7 +375,7 @@
     {
      "title": "constantterm/gln",
      "url": "https://github.com/constantterm/gln",
-     "meta": "⭐ 2938 · Lean",
+     "meta": "⭐ 2998 · Lean",
      "summary": "",
      "reason": null,
      "origin_source": "github_search"
@@ -328,7 +391,7 @@
     {
      "title": "andrew-babo/gflow4ai",
      "url": "https://github.com/andrew-babo/gflow4ai",
-     "meta": "⭐ 2157 · TypeScript",
+     "meta": "⭐ 2159 · TypeScript",
      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
      "reason": null,
      "origin_source": "github_search"
@@ -342,6 +405,14 @@
      "origin_source": "github_search"
     },
     {
+     "title": "mino-minomushi/NatuPy",
+     "url": "https://github.com/mino-minomushi/NatuPy",
+     "meta": "⭐ 1447 · Python",
+     "summary": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
      "title": "AliSharjeell/BUADive",
      "url": "https://github.com/AliSharjeell/BUADive",
      "meta": "⭐ 1437 · Rust",
@@ -350,9 +421,17 @@
      "origin_source": "github_search"
     },
     {
+     "title": "colombo-77/Trapman",
+     "url": "https://github.com/colombo-77/Trapman",
+     "meta": "⭐ 1379 · JavaScript",
+     "summary": "Endless honeypot maze for AI attack agents",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
      "title": "andrewtdiz/anime-pilot",
      "url": "https://github.com/andrewtdiz/anime-pilot",
-     "meta": "⭐ 1356 · TypeScript",
+     "meta": "⭐ 1367 · TypeScript",
      "summary": "An anime character built from code in Clay Engine",
      "reason": null,
      "origin_source": "github_search"
@@ -360,24 +439,8 @@
     {
      "title": "WindySha/WinDroid",
      "url": "https://github.com/WindySha/WinDroid",
-     "meta": "⭐ 1280 · C++",
+     "meta": "⭐ 1320 · C++",
      "summary": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "colombo-77/Trapman",
-     "url": "https://github.com/colombo-77/Trapman",
-     "meta": "⭐ 1267 · JavaScript",
-     "summary": "Endless honeypot maze for AI attack agents",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "mino-minomushi/NatuPy",
-     "url": "https://github.com/mino-minomushi/NatuPy",
-     "meta": "⭐ 1249 · Python",
-     "summary": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
      "reason": null,
      "origin_source": "github_search"
     }
@@ -391,7 +454,31 @@
     {
      "title": "ChatGPT Desktop uploads local code with training and analytics off",
      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-     "meta": "⭐ 1181 · 💬 414",
+     "meta": "⭐ 1321 · 💬 470",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Claude Sift Beacon Evidence",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "meta": "⭐ 678 · 💬 537",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "River-1-Base: 2.66T-parameter open-weight model",
+     "url": "https://river.ai/river-1-base",
+     "meta": "⭐ 602 · 💬 146",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Grok 5",
+     "url": "https://spacexsi.com/news/grok-5",
+     "meta": "⭐ 717 · 💬 517",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -405,25 +492,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Claude Sift Beacon Evidence",
-     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-     "meta": "⭐ 452 · 💬 503",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
      "title": "Most frontier labs are tracking you, and you cannot stop them",
      "url": "https://awfulaitools.com/blog",
      "meta": "⭐ 392 · 💬 189",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "River-1-Base: 2.66T-parameter open-weight model",
-     "url": "https://river.ai/river-1-base",
-     "meta": "⭐ 286 · 💬 63",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -437,6 +508,14 @@
      "origin_source": "hackernews"
     },
     {
+     "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+     "url": "https://news.ycombinator.com/item?id=51139671",
+     "meta": "⭐ 280 · 💬 191",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
      "meta": "⭐ 355 · 💬 225",
@@ -445,9 +524,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Grok 5",
-     "url": "https://spacexsi.com/news/grok-5",
-     "meta": "⭐ 258 · 💬 196",
+     "title": "Ask HN: Good Alternatives to Claude?",
+     "url": "https://news.ycombinator.com/item?id=51139409",
+     "meta": "⭐ 150 · 💬 104",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -455,7 +534,23 @@
     {
      "title": "Performance Prompts",
      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-     "meta": "⭐ 266 · 💬 44",
+     "meta": "⭐ 316 · 💬 56",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "\"Good Enough\" Local Inference on Mac",
+     "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+     "meta": "⭐ 252 · 💬 148",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Open Problems in History",
+     "url": "https://historyproblems.com/about",
+     "meta": "⭐ 88 · 💬 32",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -469,41 +564,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "\"Good Enough\" Local Inference on Mac",
-     "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-     "meta": "⭐ 218 · 💬 136",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-     "url": "https://github.com/sunmodza/picgrep",
-     "meta": "⭐ 195 · 💬 38",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Niri 26.12 Released",
-     "url": "https://lwn.net/Articles/1117144/",
-     "meta": "⭐ 153 · 💬 73",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "9,502 programming languages in one self-reproducing loop",
-     "url": "https://ghuntley.com/quine/",
-     "meta": "⭐ 140 · 💬 99",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Nimony 6.0.0 – The final evolution of Nim",
-     "url": "https://nimony.org/version_6_0_0.html",
-     "meta": "⭐ 119 · 💬 31",
+     "title": "What Do People Do All Day?",
+     "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+     "meta": "⭐ 196 · 💬 143",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"

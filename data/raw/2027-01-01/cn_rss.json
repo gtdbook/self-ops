@@ -1,7 +1,7 @@
 {
  "source": "cn_rss",
- "updated_at": "2027-01-01T05:47:25.163346+08:00",
- "count": 153,
+ "updated_at": "2027-01-01T10:26:19.295027+08:00",
+ "count": 178,
  "items": [
   {
    "id": "rss-00b6c08351c6ca5b",
@@ -29,6 +29,33 @@
    "published": "Wed, 30 Dec 2026 18:01:12 +0800",
    "published_iso": "2026-12-30T10:01:12+00:00",
    "summary": "根据《纽约时报》获得并验证过的一份录音，Meta 首席 AI 官汪滔在今年夏天的一个闭门会上告诉与座的硅谷创业公司创始人，“总有一天，在座的各位都会明白，资本主义从根本上说是一种错误的追求。真正能推动社会走向良性发展、让整个社会真正运转起来的，必然是某种截然不同的东西，绝非仅仅怀揣着理想主义的愿景去创办一家企业。”汪滔去年被扎克伯格（Mark Zuckerberg）挑选出来去领导该公司的 AI 实验室 Meta Superintelli"
+  },
+  {
+   "id": "rss-057ce69f25d01e24",
+   "title": "[中州韻] 给鼠须管加上了原生 Liquid Glass 候选窗，可直接覆盖官方版安装",
+   "url": "https://www.v2ex.com/t/1269187#reply4",
+   "feed_name": "V2EX",
+   "published": "2026-12-31T16:26:50Z",
+   "published_iso": "2026-12-31T16:26:50+00:00",
+   "summary": "macOS26 以后一直想给鼠须管换个 Liquid Glass 风格的皮肤，最开始想着改改 YAML 配置就行了，结果折腾了一圈发现效果始终不太理想。 原版鼠须管用的是 NSVisualEffectView，也就是传统的毛玻璃效果。通过皮肤配置可以调整背景颜色和透明度，但调得太透明，底下的文字就会透出来，影响阅读。调整整个窗口的透明度，又会导致候选文字和选中项的蓝色一起变淡。 看了下源码，发现还是得改代码。于是基于官方 1.1.2，参"
+  },
+  {
+   "id": "rss-061a2e152ac1dbf3",
+   "title": "[问与答] 你们的 dmit 还能用么？换了 IP 之后感觉丢包率大幅提升了",
+   "url": "https://www.v2ex.com/t/1269204#reply3",
+   "feed_name": "V2EX",
+   "published": "2027-01-01T01:37:11Z",
+   "published_iso": "2027-01-01T01:37:11+00:00",
+   "summary": "之前使用比较稳定，今天发现老的 IP 要被回收。 也不知道是不是错觉，换了新 IP ping 检测测试，丢包率 25%这样 网络：江苏移动"
+  },
+  {
+   "id": "rss-08ac5b8f5d1a2db6",
+   "title": "[iPhone] 在犹豫要不要把 ios 从 16 升级到 27",
+   "url": "https://www.v2ex.com/t/1269201#reply5",
+   "feed_name": "V2EX",
+   "published": "2027-01-01T01:25:59Z",
+   "published_iso": "2027-01-01T01:25:59+00:00",
+   "summary": "平时做一些 app 自用"
   },
   {
    "id": "rss-08b57755b817470b",
@@ -76,6 +103,15 @@
    "summary": "日本词典出版社三省堂（Sanseidō）把 2026 年的年度词颁给了「gyurareru（ギュられる）」。这是一个网络用词，意思是「被不断进步的 AI 超越、取代、淘汰」。 它的构造很直白：取「奇点」shingyuraritī 第二个音节里的 gyu，接上日语被动后缀 -rareru，表达一种「被怎么样」的、通常不情愿的处境。据 Nippon.com 的报道..."
   },
   {
+   "id": "rss-12c52a21dab1163e",
+   "title": "[问与答] 8 点 46 了都还没有帖子",
+   "url": "https://www.v2ex.com/t/1269196#reply9",
+   "feed_name": "V2EX",
+   "published": "2027-01-01T00:47:51Z",
+   "published_iso": "2027-01-01T00:47:51+00:00",
+   "summary": "看来不上班的还是多今天， 上班的来打个卡。 我今天上班， 祝大家 2027 快乐。"
+  },
+  {
    "id": "rss-13609e4e4dc1a50e",
    "title": "[问与答] 总成为被排挤的人",
    "url": "https://www.v2ex.com/t/1269151#reply19",
@@ -94,6 +130,15 @@
    "summary": "模型已经算出了正确答案，却在结尾重新开始解题。直接回退到上一个训练检查点可以消除这种现象，但也会丢掉刚学会的解法。浙江大学、上海科技大学与 MaxLoop AI 等机构的研究者考察了另一种修复方法，让智能体分析模型行为，编写程序直接修改权重。团队在 Qwen3.5 系列模型上安排了 48 次条件匹配的编辑实验，比较四种智..."
   },
   {
+   "id": "rss-14549ca31c524662",
+   "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+   "url": "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Thu, 31 Dec 2026 23:50:41 +0000",
+   "published_iso": "2026-12-31T23:50:41+00:00",
+   "summary": "依旧力大飞砖 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
    "id": "rss-15e3750b0e946d4a",
    "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
    "url": "https://sspai.com/post/121517",
@@ -110,6 +155,15 @@
    "published": "Thu, 31 Dec 2026 11:04:55 +0800",
    "published_iso": "2026-12-31T03:04:55+00:00",
    "summary": "从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气。东西拎在手里 ... 查看全文"
+  },
+  {
+   "id": "rss-180b4ed5426a5027",
+   "title": "[阅读] 马上 2027 年了，今年你看过最好看的书是什么？",
+   "url": "https://www.v2ex.com/t/1269175#reply6",
+   "feed_name": "V2EX",
+   "published": "2026-12-31T15:26:59Z",
+   "published_iso": "2026-12-31T15:26:59+00:00",
+   "summary": "话说还有人看书吗，看了多少本。至少我今年看的书少了很多，人变得浮躁了很多。今年一年的阅读量大约是去年的 1/3."
   },
   {
    "id": "rss-19cc2bf80508bbc1",
@@ -146,6 +200,15 @@
    "published": "Thu, 31 Dec 2026 23:10:56 +0800",
    "published_iso": "2026-12-31T15:10:56+00:00",
    "summary": "美国匿名图像讨论版 4chan 修改了其 Global Rule 5 规则，全站限制色情内容。新规则禁止用户在任何板块发布以下图片或视频：其中包含可识别身份的真人，且该人物处于裸体状态或正在进行性行为，且内容具有露骨的色情性质。这项规则同样适用于通过计算机生成的、能识别出具体人物身份的内容（如 Deepfake）。很多人认为这代表着一个时代的结束。"
+  },
+  {
+   "id": "rss-255dd3e4936c6581",
+   "title": "[iPhone] [越狱] 兄弟们苹果老设备的希望来了，解决低版本应用不能安装使用（以后不要问老设备到底要不要升级）",
+   "url": "https://www.v2ex.com/t/1269159#reply4",
+   "feed_name": "V2EX",
+   "published": "2026-12-31T13:11:57Z",
+   "published_iso": "2026-12-31T13:11:57+00:00",
+   "summary": "去越狱商店下载一个即可 可以从小苹果源里下载 https://apt.cydiabc.top/"
   },
   {
    "id": "rss-25de9c13bc1d2ff6",
@@ -281,6 +344,15 @@
    "published": "Thu, 31 Dec 2026 13:40:22 +0800",
    "published_iso": "2026-12-31T05:40:22+00:00",
    "summary": "qData 主数据平台开源版 v1.1.1 正式发布。 本次更新将审批流程融入主数据维护、主数据建模、多源融合和数据质量四大业务场景，实现数据变更、模型调整、数据合并及质量整改的审批管理，让关键数据操作经过审核后再生效。 开源地址：https://gitee.com/qiantongtech/qData-mdm 01 主数据维护：关键数据变更审批后生效 本..."
+  },
+  {
+   "id": "rss-3e22ccbcdb4357ad",
+   "title": "[OpenAI] 兄弟们，9 点重置",
+   "url": "https://www.v2ex.com/t/1269197#reply11",
+   "feed_name": "V2EX",
+   "published": "2027-01-01T00:59:01Z",
+   "published_iso": "2027-01-01T00:59:01+00:00",
+   "summary": "继续蹬爆它"
   },
   {
    "id": "rss-3e721292ab71d080",
@@ -463,6 +535,15 @@
    "summary": "蚂蚁集团开源发布中英双语全双工语音模型 LLaDA3.0-Live。它能一边说话一边继续接收用户的声音，用户插话它能停，用户只应一声\"嗯\"它知道不该停。 LLaDA3.0-Live 架构主要包括三部分： 听的部分是持续工作的流式音频编码器，每 400 毫秒处理一段新声音，AI 正在播放回复时新的语音照样送进来。 判断的部分叫 Thinker，结..."
   },
   {
+   "id": "rss-5ccbf95decce225f",
+   "title": "[分享创造] 这真的是终端？！高清看图 + LaTeX 公式原生排版 + 重复日志一键折叠",
+   "url": "https://www.v2ex.com/t/1269178#reply2",
+   "feed_name": "V2EX",
+   "published": "2026-12-31T15:37:04Z",
+   "published_iso": "2026-12-31T15:37:04+00:00",
+   "summary": "项目出发点其实是眼馋 mac 的各种优秀的终端，分屏，终端持久化，消息通知，命令补齐等等，由于 win 上实在没有太全面的终端；于是乎我又来 vibing 啦 项目出发点其实是眼馋 mac 的各种优秀的终端，分屏，终端持久化，消息通知，命令补齐等等，由于 win 上实在没有太全面的终端；于是乎我又来 vibing 啦 本次更新重大，加入了非常多的内容 项目介绍 截止至 2.7.3 更新的内容 1.加入了针对 hive，hadoop 等大"
+  },
+  {
    "id": "rss-5d21bbd56fef8506",
    "title": "[酷工作] [求职] 4 年金融 IT 全栈（ Java +Vue/React），西安/可远程，期望 15-16k",
    "url": "https://www.v2ex.com/t/1269163#reply0",
@@ -476,8 +557,8 @@
    "title": "实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南",
    "url": "https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign",
    "feed_name": "爱范儿",
-   "published": "Thu, 31 Dec 2026 10:20:30 +0000",
-   "published_iso": "2026-12-31T10:20:30+00:00",
+   "published": "Thu, 31 Dec 2026 23:00:30 +0000",
+   "published_iso": "2026-12-31T23:00:30+00:00",
    "summary": "云备份，来得有点晚 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
   },
   {
@@ -515,6 +596,15 @@
    "published": "2026-12-31T15:28:07Z",
    "published_iso": "2026-12-31T15:28:07+00:00",
    "summary": "直接说结论：Nano Banana 3 和 GPT Image 2.6 怎么选？日常做海报和跑高频草图选 GPT Image 2.6（1K 只要 4 积分，性价比高且文字稳）；上传参考图做商业改图或者保人脸与商品标签一致选 Nano Banana 3（1K 10 积分，中文书法与材质细节更紧）。 我自己近两个月在维护一个多模型 AI 生图工作台（ Nano Banana 3 vs GPT Image 2.6 同词对比页 ），把谷歌 20"
+  },
+  {
+   "id": "rss-6109714063b87643",
+   "title": "[推广] 2027 年 01 月 01 日 每日 X 早报",
+   "url": "https://www.v2ex.com/t/1269209#reply1",
+   "feed_name": "V2EX",
+   "published": "2027-01-01T02:16:37Z",
+   "published_iso": "2027-01-01T02:16:37+00:00",
+   "summary": "各位 V 友元旦快乐🎉，今日的早报来喽，起晚了，贴发的有点晚，🤣，点击下方图片查收哦！ 如果喜欢 RSS 订阅也可以通过下方链接订阅 RSS 查收每日早报。 https://x-report-day.hubianluanma.com/rss.xml 针对早报中的内容也可以在评论区进行讨论交流。"
   },
   {
    "id": "rss-630462272af3207a",
@@ -569,6 +659,15 @@
    "published": "2026-12-31T10:04:34Z",
    "published_iso": "2026-12-31T10:04:34+00:00",
    "summary": "家里小朋友 3 岁多，平时想找点安静动脑的小游戏一起玩，但市面上大部分网页小游戏站不是满屏弹窗广告，就是高饱和闪烁配色和倒计时催促，玩一会儿孩子容易烦躁，大人收平板也费劲。 于是自己动手做了「慢木思维馆」（SlowWood Mind）： https://slowwoodkids.com/ 目前整理并重写了 50 款（共 609 关）2D 逻辑与空间小游戏，按 3–5 岁、6–8 岁、9–12 岁分了三个房间，涵盖图形对称、七巧拼搭、路径"
+  },
+  {
+   "id": "rss-6dde04c98bf901fc",
+   "title": "[分享创造] 做了一个浏览器免安装的听歌识曲与音频工具箱（支持音频/视频/哼唱/模糊歌词找歌 + 本地无上传转 MP3）",
+   "url": "https://www.v2ex.com/t/1269202#reply0",
+   "feed_name": "V2EX",
+   "published": "2027-01-01T01:27:30Z",
+   "published_iso": "2027-01-01T01:27:30+00:00",
+   "summary": "平时刷短视频、YouTube Shorts 或者看剧听到抓耳的 BGM，传统识曲 App 在有旁白、变速变调、或者只能自己哼唱/只记得半句歌词的场景下经常翻车。 所以做了一个打开浏览器就能直接用的工具站 Find Music By Sound ： https://findmusicbysound.com/ 主要功能： 多模态听歌识曲 ：支持麦克风录音、上传音频/视频片段（覆盖 YouTube/TikTok/短视频 BGM），背后整合了声"
   },
   {
    "id": "rss-6e06b9eb5dd3a098",
@@ -641,6 +740,15 @@
    "published": "Tue, 29 Dec 2026 15:55:36 +0800",
    "published_iso": "2026-12-29T07:55:36+00:00",
    "summary": "最近这段时间，一批用代码直接“算”出来的视频密集刷屏：从 30 亿 Token 复原圆明园、15 亿 Token 漫游《清明上河图》，到 Claude Opus 5.6 跑通函数式 3D 动画，再到用 Blender 代码跑出 480 Hz 物理仿真的拉力赛短片。把这些案子连起来看，我对 2027 年的 Code2Video、视频模型定价以及游戏引擎的变化，有了几个很明确..."
+  },
+  {
+   "id": "rss-7d46e26f5d8c9f00",
+   "title": "[问与答] KYC 需要地址证明，但是我们获取到地址证明，上面没有公司地址，只有公司名称，统一社会信用代码，但是对方要求要有地址，万能的 V 友，有没有解决的方法能获取到合格的证明文件啊",
+   "url": "https://www.v2ex.com/t/1269206#reply2",
+   "feed_name": "V2EX",
+   "published": "2027-01-01T01:54:13Z",
+   "published_iso": "2027-01-01T01:54:13+00:00",
+   "summary": ""
   },
   {
    "id": "rss-7d5a6636c2528e28",
@@ -742,6 +850,15 @@
    "summary": "独一无二的车王，和他独一无二的车。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
   },
   {
+   "id": "rss-8fe6cf849d6edeb8",
+   "title": "[问与答] 有没有觉得各个大厂的 personal agent 有点像在蒸馏",
+   "url": "https://www.v2ex.com/t/1269207#reply2",
+   "feed_name": "V2EX",
+   "published": "2027-01-01T01:59:22Z",
+   "published_iso": "2027-01-01T01:59:22+00:00",
+   "summary": "各个厂家都在做这个 personal agent，我们还要花钱使用，这个 personal agent 把我们的使用习惯数据全都给拿去，把大家都给蒸馏了，有没有这种感觉～～～"
+  },
+  {
    "id": "rss-94826d38ab221e47",
    "title": "12 张 AI 生成的全景图，腾讯与四川大学等将其还原成立体场景",
    "url": "https://www.oschina.net/doc/873",
@@ -758,6 +875,24 @@
    "published": "Thu, 31 Dec 2026 16:55:21 +0800",
    "published_iso": "2026-12-31T08:55:21+00:00",
    "summary": "qData 数据中台开源版 v2.0.2 正式发布。 本次更新重点完善自定义 SQL 解析与动态参数处理，优化离线、实时脚本执行策略，同时升级 Oracle 数据连接与元数据采集能力，并对平台基础功能进行细节完善。 产品入口： https://gitee.com/qiantongtech/qData 01 自定义 SQL 解析：支持动态参数与字段识别 本次更新完善了单表离..."
+  },
+  {
+   "id": "rss-98fd28b9cd1b19db",
+   "title": "[分享创造] 做了个 AI 网页游戏收录站「票根 Stub」：破 700 款打开即玩、带生成小票，已上线 56 组盲测擂台与一键随机连玩",
+   "url": "https://www.v2ex.com/t/1269205#reply0",
+   "feed_name": "V2EX",
+   "published": "2027-01-01T01:49:31Z",
+   "published_iso": "2027-01-01T01:49:31+00:00",
+   "summary": "平时在 X 和 GitHub 上经常刷到各种「一句话生成 3D 游戏」，但大多只有短视频没试玩链接，也很难核查到底用了哪个模型、花了多少轮和 API 费用。 所以我做了一个开源社区收录站「票根 Stub」： https://stubhall.com/zh/ 目前已经突破 700 款通过在线验证的网页游戏与 3D 演示 （覆盖 19 个 AI 模型，主力为 Claude Opus 5.6 的 230 款、Fable 5.2 的 186 款"
+  },
+  {
+   "id": "rss-9e5d187993808124",
+   "title": "[深圳] 新的一年、又是 IT 日结工资的一年",
+   "url": "https://www.v2ex.com/t/1269195#reply1",
+   "feed_name": "V2EX",
+   "published": "2026-12-31T23:49:07Z",
+   "published_iso": "2026-12-31T23:49:07+00:00",
+   "summary": ""
   },
   {
    "id": "rss-9f0b7df41dda76b2",
@@ -913,6 +1048,15 @@
    "summary": "ApiGo 是面向企业的 AI Agent受控数据访问网关与 API 与 MCP 构建平台。采用多数据库插件化架构设计，支持接入（mysql、oracle、postgresql、达梦、TiDB、Kingbase、StarRocks）等SQL或/NoSQL数据源。 帮助企业在不重构现有业务系统的情况下，将分散在数据库、ERP、MES、WMS、CRM 等系统中的数据和业务能力，快速转换为可..."
   },
   {
+   "id": "rss-b35f552635f9618c",
+   "title": "[分享创造] B 站音乐播放器: bili-music-core 1.0.0",
+   "url": "https://www.v2ex.com/t/1269190#reply3",
+   "feed_name": "V2EX",
+   "published": "2026-12-31T16:43:13Z",
+   "published_iso": "2026-12-31T16:43:13+00:00",
+   "summary": "新年好 大家新年好! 可能大家已经见过很多 B 站音乐播放器了, 我也用过一些 为什么我还是自己开发了一款呢? 主要是我内存敏感: eletron 开发的不仅安装包大,内存占用也大 tauri 开发的虽然打包体积小, 但实际 webview2 的内存占用不低 虽然我在相关项目反馈,但作者表示面对的生态不一样,所以软件取舍也不一样 那么我直接自己开一款吧 bili-music-core 理念: 挂机听歌，性能优先， 把资源留给游戏、开发工"
+  },
+  {
    "id": "rss-b41d9e1bf1f587a0",
    "title": "[问与答] 最近几个月海外看抖音经常加载不出来图片",
    "url": "https://www.v2ex.com/t/1269191#reply1",
@@ -974,6 +1118,15 @@
    "published": "Wed, 30 Dec 2026 15:43:47 +0800",
    "published_iso": "2026-12-30T07:43:47+00:00",
    "summary": "对音乐流媒体平台 Spotify 上 18 位 AI 音乐人的跟踪显示，他们的听众数量过去半年大幅下降了 66%。在六月份他们有 1430 万听众，12 月跌至了 490 万。与此同时，Spotify 的用户数仍然在增长：根据该公司三季度财报，月活用户数从 6 月底的 7.77 亿增至 9 月底的 7.88 亿。人类音乐人也在流失听众，但下滑幅度没有如此巨大，有 1 万以上听众的人类音乐人的平均降幅为 19%，只有 2 位人类音乐人的听"
+  },
+  {
+   "id": "rss-ba3b5df61d13ca2b",
+   "title": "[奇怪的刘日天] 尝试 wireguard 跨地域组网，实现外访绕行",
+   "url": "https://www.v2ex.com/t/1269208#reply1",
+   "feed_name": "V2EX",
+   "published": "2027-01-01T02:04:49Z",
+   "published_iso": "2027-01-01T02:04:49+00:00",
+   "summary": "最近有一个这样的需求，我有两台 Linux 机器，一台在香港，一台在韩国，我需要将两台机器用 wireguard 组网, 然后香港机器的外访流量走韩国机器绕一下，实现香港机器回显为韩国 IP，且不影响香港机器上原本的网站伺服正常运作，花了将近半天时间研究和验证，最终成功实现。 详细内容见博客： [如何将两台 Linux 机器跨地域组网]( https://hhacker.com/2027/01/01/%E5%A6%82%E4%BD%95"
   },
   {
    "id": "rss-bcf2278fe4d6848d",
@@ -1039,6 +1192,15 @@
    "summary": "做了一个自动保存搜索关键词的网站,目前支持百度和谷歌,欢迎大家来试用: https://www.keywords.cool"
   },
   {
+   "id": "rss-c41a420c47e7da69",
+   "title": "[OpenAI] 关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论",
+   "url": "https://www.v2ex.com/t/1269183#reply3",
+   "feed_name": "V2EX",
+   "published": "2026-12-31T16:11:39Z",
+   "published_iso": "2026-12-31T16:11:39+00:00",
+   "summary": "在 https://news.ycombinator.com 上看到，现在 Top2 的帖子都是关于 Coding Agent 非预期的收集用户本地信息，Hacker News 中大家对隐私的关注度还是挺高的。 ChatGPT Desktop uploads local code with training and analytics off Claude Sift Beacon Evidence"
+  },
+  {
    "id": "rss-c5f37e6d61959de8",
    "title": "DeepSeek 研究员刘胜与：明年 AI 将强到无法想象，而我不会“大睡”",
    "url": "https://www.oschina.net/news/504607",
@@ -1046,6 +1208,15 @@
    "published": "Tue, 29 Dec 2026 11:49:50 +0800",
    "published_iso": "2026-12-29T03:49:50+00:00",
    "summary": "12 月 27 日晚，DeepSeek 算子研究员刘胜与发布了他的 2026 年终总结长文。距他 9 月那篇爆文《我不得不把才华埋葬在昨天》三个多月。这一篇回顾了同一件事的下半段：他正在亲手训练模型，接手自己最擅长的工作。 上半年，他的算子编写水平接近顶峰。他负责 DeepSeek 内部英伟达平台上的 Core Attention 算子，为华为平台..."
+  },
+  {
+   "id": "rss-c62fbc211fc67399",
+   "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+   "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
+   "feed_name": "爱范儿",
+   "published": "Fri, 01 Jan 2027 00:35:20 +0000",
+   "published_iso": "2027-01-01T00:35:20+00:00",
+   "summary": "· 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 · 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 · 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
   },
   {
    "id": "rss-ca0a6a4abfdb90ae",
@@ -1147,6 +1318,15 @@
    "summary": "macOS26 以后一直想给鼠须管换个 Liquid Glass 风格的皮肤，最开始想着改改 YAML 配置就行了，结果折腾了一圈发现效果始终不太理想。 原版鼠须管用的是 NSVisualEffectView，也就是传统的毛玻璃效果。通过皮肤配置可以调整背景颜色和透明度，但调得太透明，底下的文字就会透出来，影响阅读。调整整个窗口的透明度，又会导致候选文字和选中项的蓝色一起变淡。 看了下源码，发现还是得改代码。于是基于官方 1.1.2，参"
   },
   {
+   "id": "rss-d9af9111b8c7a9d1",
+   "title": "[分享发现] 2027 年 1 月开发者工具换代指南：从年度软件到退役清单",
+   "url": "https://www.v2ex.com/t/1269184#reply4",
+   "feed_name": "V2EX",
+   "published": "2026-12-31T16:13:21Z",
+   "published_iso": "2026-12-31T16:13:21+00:00",
+   "summary": "整理了 2026 年开发工具的换代清单，供 2027 年选型参考，不是实测排名，也不是说旧工具该停用了。 AI 编程：Codex、Antigravity CLI、OpenCode、Pi、Oh My Pi 多智能体：Orca、T3 Code；模型路由：Magpie IDE/编辑器：OpenIDEA、Winc 数据库：DBX、TablePro；SSH：Motty 远程桌面：Ferry；终端会话：Herdr 笔记：Obsidian、Quiet"
+  },
+  {
    "id": "rss-dab7686811036f39",
    "title": "[分享创造] 搞了个割草游戏，把广告效果做到游戏里",
    "url": "https://www.v2ex.com/t/1269169#reply2",
@@ -1174,6 +1354,15 @@
    "summary": "每年 12 月，VLC 的橙色圆锥图标会戴上圣诞帽。软件工程师 Priyavrat Misra 近日发文记录他翻 VLC 源码找这个彩蛋的过程，也挖出了几个没被注意过的东西。 根据 Priyavrat Misra 的发现，VLC 圣诞帽的触发条件写在一个常量里：QT_XMAS_JOKE_DAY 定义为 354，取一年中的第 354 天，平年落在 12 月 20 日，闰年为 12 月 19..."
   },
   {
+   "id": "rss-df69204238810f75",
+   "title": "[分享发现] 和 Google play battle 了两次, A/ 退款了",
+   "url": "https://www.v2ex.com/t/1269198#reply0",
+   "feed_name": "V2EX",
+   "published": "2027-01-01T01:00:49Z",
+   "published_iso": "2027-01-01T01:00:49+00:00",
+   "summary": "如题, 用了俩月, 这个月续费不到一周被封了, 然后用 gpt 写了小作文发起退款申请. 当时只打算有枣没枣打两杆子, 没预料真退款了"
+  },
+  {
    "id": "rss-dfd062a019c1de89",
    "title": "2027 汽车国补全解读！最高补 2 万元，第一次买车也能享受",
    "url": "https://www.ifanr.com/1705562?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -1190,6 +1379,33 @@
    "published": "Wed, 30 Dec 2026 18:55:49 +0800",
    "published_iso": "2026-12-30T10:55:49+00:00",
    "summary": "INFINI Easysearch 3.0.0 正式发布。作为 Easysearch 的重要大版本，本次升级围绕搜索内核、AI 向量检索、数据生命周期管理及集群性能等方面进行了全面增强。新版本基于 Apache Lucene 10.5.2 构建，进一步完善原生向量检索能力，新增 OSQ HNSW、OSQ Disk 两种向量量化索引方案，并增强语义搜索、混合搜索及可搜索快照归..."
+  },
+  {
+   "id": "rss-e17984e6cd67bdd7",
+   "title": "[职场话题] 昨天看了 2 小时罗胖演讲。还在强调学习",
+   "url": "https://www.v2ex.com/t/1269199#reply16",
+   "feed_name": "V2EX",
+   "published": "2027-01-01T01:03:13Z",
+   "published_iso": "2027-01-01T01:03:13+00:00",
+   "summary": "当然，我知道其实他在搞广子，搞用户。 实话说，学习无用，睡觉中的幻想或者梦境，或许还有点用"
+  },
+  {
+   "id": "rss-e18e27a77f3253a8",
+   "title": "[分享创造] 大家新年快乐！LaunchPad 新版发了！",
+   "url": "https://www.v2ex.com/t/1269200#reply2",
+   "feed_name": "V2EX",
+   "published": "2027-01-01T01:21:09Z",
+   "published_iso": "2027-01-01T01:21:09+00:00",
+   "summary": "First thing first. 大家 2027 新年快乐🥳🥳🥳 如果是第一次用那么 Launchpad 下载地址是: https://api.ihave.website/launchpad/download/ LaunchPad 这次 1.1.0 版本更新的内容比较多，主要在 UI 和性能上。 解决了： 突然卡顿在简单操作后恢复正常的问题； 重新设计了文件夹样式，同时增加实时混色（让文件夹“活”起来）； 一些性能优化，Launch"
+  },
+  {
+   "id": "rss-e4363719b4a5d64c",
+   "title": "[生活] 2027/01/01 新的一年",
+   "url": "https://www.v2ex.com/t/1269181#reply10",
+   "feed_name": "V2EX",
+   "published": "2026-12-31T16:01:44Z",
+   "published_iso": "2026-12-31T16:01:44+00:00",
+   "summary": "祝新年快乐"
   },
   {
    "id": "rss-e4741786fe4a5a0b",
@@ -1217,6 +1433,15 @@
    "published": "Thu, 31 Dec 2026 14:30:42 +0800",
    "published_iso": "2026-12-31T06:30:42+00:00",
    "summary": "在发布 macOS 和 Linux 的 Alpha 版本之后，新浏览器 Ladybird 释出首个 Windows 版本。Ladybird 的引擎完全从零开始编写，不使用 Blink、WebKit、Gecko 或其它浏览器引擎的任何代码，常用功能如图像/音频/视频格式、加密、图形等使用第三方库实现。Windows 版本采用与 macOS 和 Linux 版本相同的引擎，使用 Direct3D 页面渲染，GPU 视频解码，在沙盒环境运行网"
+  },
+  {
+   "id": "rss-e87de9530185ac3b",
+   "title": "[分享创造] 分享一个自建的 OpenAI 兼容模型网关：桌面常驻 + 服务器部署，零依赖，MIT",
+   "url": "https://www.v2ex.com/t/1269156#reply2",
+   "feed_name": "V2EX",
+   "published": "2026-12-31T12:06:08Z",
+   "published_iso": "2026-12-31T12:06:08+00:00",
+   "summary": "手上一堆上游 Key，DeepSeek、火山方舟、百炼、智谱、Kimi、OpenRouter、硅基流动各一份，地址、模型名、余额查询口径全不一样。写业务代码的时候到处改 base_url，想给同事或客户一把 \"只能用某几个模型\" 的 Key 又得另配一层。 所以自己写了个网关，叫 ModelGate，跑在自己的机器上，对外只暴露一个 OpenAI 兼容地址和一把自己的 Key。 做的时候定了几个原则： 1. 零第三方依赖 后端只用 No"
   },
   {
    "id": "rss-e8a6cc0688727067",
