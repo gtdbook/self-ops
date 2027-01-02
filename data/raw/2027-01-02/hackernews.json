@@ -1,21 +1,25 @@
 {
  "source": "hackernews",
- "updated_at": "2027-01-02T08:27:53.363427+08:00",
- "count": 46,
+ "updated_at": "2027-01-02T15:29:16.066940+08:00",
+ "count": 56,
  "items": [
   {
    "id": "hn-51092557",
    "title": "Vim flaw allows Linux, macOS command execution when opening files",
    "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
    "hn_url": "https://news.ycombinator.com/item?id=51092557",
-   "score": 70,
-   "comments": 14,
+   "score": 218,
+   "comments": 62,
    "author": "wondersky",
    "time_iso": "2026-12-28T19:09:21+00:00",
    "history": [
     {
      "t": "2027-01-02T08:27:53.363427+08:00",
      "score": 70
+    },
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 218
     }
    ]
   },
@@ -76,6 +80,22 @@
    ]
   },
   {
+   "id": "hn-51122560",
+   "title": "3D printing: How we print our own server parts",
+   "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+   "hn_url": "https://news.ycombinator.com/item?id=51122560",
+   "score": 51,
+   "comments": 20,
+   "author": "_____k",
+   "time_iso": "2026-12-30T18:55:50+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 51
+    }
+   ]
+  },
+  {
    "id": "hn-51125096",
    "title": "How to squeeze a ballet into 64KiB",
    "url": "https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/",
@@ -88,6 +108,38 @@
     {
      "t": "2027-01-02T08:27:53.363427+08:00",
      "score": 40
+    }
+   ]
+  },
+  {
+   "id": "hn-51130128",
+   "title": "Turn your Mermaid architecture into claymotion",
+   "url": "https://suvirbhargav.github.io/claymaid/",
+   "hn_url": "https://news.ycombinator.com/item?id=51130128",
+   "score": 87,
+   "comments": 9,
+   "author": "suvirb",
+   "time_iso": "2026-12-31T08:43:21+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 87
+    }
+   ]
+  },
+  {
+   "id": "hn-51130998",
+   "title": "The Art of Spying",
+   "url": "https://engelsbergideas.com/essays/the-art-of-spying/",
+   "hn_url": "https://news.ycombinator.com/item?id=51130998",
+   "score": 44,
+   "comments": 0,
+   "author": "jger15",
+   "time_iso": "2026-12-31T10:40:51+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 44
     }
    ]
   },
@@ -136,8 +188,8 @@
    "title": "River-1-Base: 2.66T-parameter open-weight model",
    "url": "https://river.ai/river-1-base",
    "hn_url": "https://news.ycombinator.com/item?id=51136885",
-   "score": 1026,
-   "comments": 258,
+   "score": 1107,
+   "comments": 267,
    "author": "jasondavies",
    "time_iso": "2026-12-31T18:35:42+00:00",
    "history": [
@@ -148,6 +200,10 @@
     {
      "t": "2027-01-02T02:43:28.290146+08:00",
      "score": 1026
+    },
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 1107
     }
    ]
   },
@@ -268,14 +324,18 @@
    "title": "Ask HN: What hidden gems did you ship in 2026?",
    "url": "https://news.ycombinator.com/item?id=51144935",
    "hn_url": "https://news.ycombinator.com/item?id=51144935",
-   "score": 56,
-   "comments": 127,
+   "score": 152,
+   "comments": 334,
    "author": "philbo",
    "time_iso": "2027-01-01T10:08:26+00:00",
    "history": [
     {
      "t": "2027-01-02T08:27:53.363427+08:00",
      "score": 56
+    },
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 152
     }
    ]
   },
@@ -344,8 +404,8 @@
    "title": "Ask HN: What career will you switch to when AI replaces developers?",
    "url": "https://news.ycombinator.com/item?id=51146328",
    "hn_url": "https://news.ycombinator.com/item?id=51146328",
-   "score": 384,
-   "comments": 812,
+   "score": 513,
+   "comments": 1018,
    "author": "DGAP",
    "time_iso": "2027-01-01T13:04:49+00:00",
    "history": [
@@ -360,6 +420,10 @@
     {
      "t": "2027-01-02T08:27:53.363427+08:00",
      "score": 384
+    },
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 513
     }
    ]
   },
@@ -368,14 +432,18 @@
    "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
    "url": "https://ooopsie.dev/",
    "hn_url": "https://news.ycombinator.com/item?id=51146566",
-   "score": 144,
-   "comments": 90,
+   "score": 222,
+   "comments": 101,
    "author": "mattgodbolt",
    "time_iso": "2027-01-01T13:29:19+00:00",
    "history": [
     {
      "t": "2027-01-02T08:27:53.363427+08:00",
      "score": 144
+    },
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 222
     }
    ]
   },
@@ -384,14 +452,18 @@
    "title": "Ask HN: What tools are you using to avoid AI lock in?",
    "url": "https://news.ycombinator.com/item?id=51147014",
    "hn_url": "https://news.ycombinator.com/item?id=51147014",
-   "score": 165,
-   "comments": 182,
+   "score": 476,
+   "comments": 431,
    "author": "newswangerd",
    "time_iso": "2027-01-01T14:12:19+00:00",
    "history": [
     {
      "t": "2027-01-02T08:27:53.363427+08:00",
      "score": 165
+    },
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 476
     }
    ]
   },
@@ -476,8 +548,8 @@
    "title": "The frustrations of Show HN in the AI age",
    "url": "https://timjansen.id/p/feed/post/21",
    "hn_url": "https://news.ycombinator.com/item?id=51147905",
-   "score": 273,
-   "comments": 169,
+   "score": 357,
+   "comments": 220,
    "author": "tjansen",
    "time_iso": "2027-01-01T15:42:20+00:00",
    "history": [
@@ -488,6 +560,10 @@
     {
      "t": "2027-01-02T08:27:53.363427+08:00",
      "score": 273
+    },
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 357
     }
    ]
   },
@@ -496,8 +572,8 @@
    "title": "What if the bottleneck is software demand, not supply?",
    "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
    "hn_url": "https://news.ycombinator.com/item?id=51147917",
-   "score": 447,
-   "comments": 428,
+   "score": 568,
+   "comments": 498,
    "author": "lokicik",
    "time_iso": "2027-01-01T15:43:02+00:00",
    "history": [
@@ -512,6 +588,10 @@
     {
      "t": "2027-01-02T08:27:53.363427+08:00",
      "score": 447
+    },
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 568
     }
    ]
   },
@@ -612,8 +692,8 @@
    "title": "Newer Claude seems more willing to implement user tracking",
    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
    "hn_url": "https://news.ycombinator.com/item?id=51148557",
-   "score": 247,
-   "comments": 87,
+   "score": 293,
+   "comments": 106,
    "author": "ModelForge",
    "time_iso": "2027-01-01T16:38:30+00:00",
    "history": [
@@ -628,6 +708,10 @@
     {
      "t": "2027-01-02T08:27:53.363427+08:00",
      "score": 247
+    },
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 293
     }
    ]
   },
@@ -692,8 +776,8 @@
    "title": "TRELLIS.3",
    "url": "https://microsoft.github.io/TRELLIS.3/",
    "hn_url": "https://news.ycombinator.com/item?id=51148915",
-   "score": 644,
-   "comments": 217,
+   "score": 777,
+   "comments": 248,
    "author": "lasajar",
    "time_iso": "2027-01-01T17:06:58+00:00",
    "history": [
@@ -708,6 +792,10 @@
     {
      "t": "2027-01-02T08:27:53.363427+08:00",
      "score": 644
+    },
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 777
     }
    ]
   },
@@ -716,14 +804,18 @@
    "title": "Ask HN: Print magazines worth supporting?",
    "url": "https://news.ycombinator.com/item?id=51149801",
    "hn_url": "https://news.ycombinator.com/item?id=51149801",
-   "score": 61,
-   "comments": 101,
+   "score": 114,
+   "comments": 164,
    "author": "hentrep",
    "time_iso": "2027-01-01T18:06:48+00:00",
    "history": [
     {
      "t": "2027-01-02T08:27:53.363427+08:00",
      "score": 61
+    },
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 114
     }
    ]
   },
@@ -732,14 +824,18 @@
    "title": "Tell HN: Travis CI shutting down by July 2027",
    "url": "https://news.ycombinator.com/item?id=51150413",
    "hn_url": "https://news.ycombinator.com/item?id=51150413",
-   "score": 297,
-   "comments": 82,
+   "score": 379,
+   "comments": 98,
    "author": "smsm42",
    "time_iso": "2027-01-01T18:48:35+00:00",
    "history": [
     {
      "t": "2027-01-02T08:27:53.363427+08:00",
      "score": 297
+    },
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 379
     }
    ]
   },
@@ -764,14 +860,18 @@
    "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
    "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
    "hn_url": "https://news.ycombinator.com/item?id=51151577",
-   "score": 134,
-   "comments": 40,
+   "score": 213,
+   "comments": 70,
    "author": "ChrisArchitect",
    "time_iso": "2027-01-01T20:14:16+00:00",
    "history": [
     {
      "t": "2027-01-02T08:27:53.363427+08:00",
      "score": 134
+    },
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 213
     }
    ]
   },
@@ -780,14 +880,18 @@
    "title": "Detecting speech without AI in just 18 KiB of C",
    "url": "https://arxiv.org/abs/2612.49265",
    "hn_url": "https://news.ycombinator.com/item?id=51152038",
-   "score": 113,
-   "comments": 25,
+   "score": 206,
+   "comments": 32,
    "author": "freelaptops",
    "time_iso": "2027-01-01T20:54:03+00:00",
    "history": [
     {
      "t": "2027-01-02T08:27:53.363427+08:00",
      "score": 113
+    },
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 206
     }
    ]
   },
@@ -828,14 +932,18 @@
    "title": "Is there anything left in the dream of cold fusion?",
    "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
    "hn_url": "https://news.ycombinator.com/item?id=51153027",
-   "score": 40,
-   "comments": 56,
+   "score": 88,
+   "comments": 139,
    "author": "bcaulfield",
    "time_iso": "2027-01-01T22:25:11+00:00",
    "history": [
     {
      "t": "2027-01-02T08:27:53.363427+08:00",
      "score": 40
+    },
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 88
     }
    ]
   },
@@ -852,6 +960,118 @@
     {
      "t": "2027-01-02T08:27:53.363427+08:00",
      "score": 9
+    }
+   ]
+  },
+  {
+   "id": "hn-51154626",
+   "title": "OpenAudible has been discontinued",
+   "url": "https://openaudible.org/",
+   "hn_url": "https://news.ycombinator.com/item?id=51154626",
+   "score": 71,
+   "comments": 35,
+   "author": "lousando",
+   "time_iso": "2027-01-02T00:52:42+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 71
+    }
+   ]
+  },
+  {
+   "id": "hn-51154827",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "hn_url": "https://news.ycombinator.com/item?id=51154827",
+   "score": 188,
+   "comments": 88,
+   "author": "simonw",
+   "time_iso": "2027-01-02T01:14:47+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 188
+    }
+   ]
+  },
+  {
+   "id": "hn-51155182",
+   "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+   "url": "https://www.petervijeh.com/projects/iran-strike",
+   "hn_url": "https://news.ycombinator.com/item?id=51155182",
+   "score": 238,
+   "comments": 133,
+   "author": "p-s-v",
+   "time_iso": "2027-01-02T01:59:26+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 238
+    }
+   ]
+  },
+  {
+   "id": "hn-51155532",
+   "title": "Stewart Brand has died",
+   "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+   "hn_url": "https://news.ycombinator.com/item?id=51155532",
+   "score": 398,
+   "comments": 62,
+   "author": "loganfrederick",
+   "time_iso": "2027-01-02T02:42:33+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 398
+    }
+   ]
+  },
+  {
+   "id": "hn-51156201",
+   "title": "StarCraft Ghost Full Game Restored (Mostly)",
+   "url": "https://ghost.hack.build",
+   "hn_url": "https://news.ycombinator.com/item?id=51156201",
+   "score": 111,
+   "comments": 32,
+   "author": "virgilvox",
+   "time_iso": "2027-01-02T04:13:42+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 111
+    }
+   ]
+  },
+  {
+   "id": "hn-51156396",
+   "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+   "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+   "hn_url": "https://news.ycombinator.com/item?id=51156396",
+   "score": 30,
+   "comments": 18,
+   "author": "Jimmc414",
+   "time_iso": "2027-01-02T04:43:15+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 30
+    }
+   ]
+  },
+  {
+   "id": "hn-51156787",
+   "title": "Blood language: More sweat and tears than proper benchmarking",
+   "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+   "hn_url": "https://news.ycombinator.com/item?id=51156787",
+   "score": 21,
+   "comments": 9,
+   "author": "ai_critic",
+   "time_iso": "2027-01-02T05:49:21+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T15:29:16.066940+08:00",
+     "score": 21
     }
    ]
   }

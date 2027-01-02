@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-02T08:28:02.580124+08:00",
+ "generated_at": "2027-01-02T15:29:31.150506+08:00",
  "sources": {
   "rising": {
    "title": "飙升榜",
@@ -10,7 +10,7 @@
     {
      "title": "TRELLIS.3",
      "url": "https://microsoft.github.io/TRELLIS.3/",
-     "meta": "+507 分 / 6.1 小时 · 现 ⭐ 644",
+     "meta": "+640 分 / 13.1 小时 · 现 ⭐ 777",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -18,7 +18,7 @@
     {
      "title": "What if the bottleneck is software demand, not supply?",
      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-     "meta": "+338 分 / 6.1 小时 · 现 ⭐ 447",
+     "meta": "+459 分 / 13.1 小时 · 现 ⭐ 568",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -26,7 +26,15 @@
     {
      "title": "Ask HN: What career will you switch to when AI replaces developers?",
      "url": "https://news.ycombinator.com/item?id=51146328",
-     "meta": "+298 分 / 6.1 小时 · 现 ⭐ 384",
+     "meta": "+427 分 / 13.1 小时 · 现 ⭐ 513",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: What tools are you using to avoid AI lock in?",
+     "url": "https://news.ycombinator.com/item?id=51147014",
+     "meta": "+311 分 / 7.0 小时 · 现 ⭐ 476",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -42,7 +50,7 @@
     {
      "title": "Newer Claude seems more willing to implement user tracking",
      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-     "meta": "+192 分 / 6.1 小时 · 现 ⭐ 247",
+     "meta": "+238 分 / 13.1 小时 · 现 ⭐ 293",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -50,7 +58,31 @@
     {
      "title": "The frustrations of Show HN in the AI age",
      "url": "https://timjansen.id/p/feed/post/21",
-     "meta": "+111 分 / 5.7 小时 · 现 ⭐ 273",
+     "meta": "+195 分 / 12.8 小时 · 现 ⭐ 357",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Vim flaw allows Linux, macOS command execution when opening files",
+     "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+     "meta": "+148 分 / 7.0 小时 · 现 ⭐ 218",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: What hidden gems did you ship in 2026?",
+     "url": "https://news.ycombinator.com/item?id=51144935",
+     "meta": "+96 分 / 7.0 小时 · 现 ⭐ 152",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Detecting speech without AI in just 18 KiB of C",
+     "url": "https://arxiv.org/abs/2612.49265",
+     "meta": "+93 分 / 7.0 小时 · 现 ⭐ 206",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -190,122 +222,122 @@
    "errors": [],
    "items": [
     {
-     "title": "[程序员] 开源项目：写本地多 AI Agent 编排的桌面应用时，顺手造了个轮子解决缓存查询",
-     "url": "https://www.v2ex.com/t/1269360#reply0",
+     "title": "[程序员] codex 额度消耗那么快吗",
+     "url": "https://www.v2ex.com/t/1269417#reply2",
      "meta": "V2EX · 2027-01-02",
-     "summary": "最近在用 Go 写一个 AI Agent 桌面应用，期间也看了不少 Orca、Paseo、T3 Code 的源码。 Paseo 用了 TanStack Query 获取 Provider 信息、Git 分支列表，Orca 的移动端也用了 TanStack Query 管理 Git 工作区状态，T3 Code 之前也用过，后来换成了 Effect Atom。 在 Orca 里面还翻到一段 获取模型列",
+     "summary": "200 刀的 Pro 俩小时就用了 15%，我记得以前没那么不耐用啊。",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[程序员] agy 又重置了，时间紧任务重",
-     "url": "https://www.v2ex.com/t/1269359#reply5",
-     "meta": "V2EX · 2027-01-01",
-     "summary": "agy 重置并不会影响自然重置的时间，因此大部分人应该在明天就会自然重置，所以只有一天的时间来蹬了😂 时间紧任务重 追踪最新的 agy 和 Gemini 动态: https://agytracker.com",
+     "title": "[分享创造] 用 Rust + Tauri 2 写了个 Windows 看片/存片小工具（带 FFmpeg 11.9MB，MIT 开源）",
+     "url": "https://www.v2ex.com/t/1269416#reply0",
+     "meta": "V2EX · 2027-01-02",
+     "summary": "一键采集全网资源库 ：在「搜索采集」里输关键词、勾选多个资源库就能一键并发搜完直接入库。 本地管理 & 聚合搜索 ：兼容常见的苹果 CMS JSON / XML 接口，可以把影片信息采到本地内置 SQLite（ rusqlite ），支持按分类、清晰度（支持自动探测 1080P / 720P）筛选，也支持直接跨源搜索采集、本地收藏和播放续播。 在线播放 & 离线转 MP4 ：除了直接看，也支持选集",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 一个自动标注难词的 实时翻译字幕 app，送兑换码",
-     "url": "https://www.v2ex.com/t/1269358#reply10",
-     "meta": "V2EX · 2027-01-01",
-     "summary": "最近做了一个叫 Tiiii（钛字幕）的 App。 和人开会，或者看视频的时候，开中文字幕，眼睛就会一直盯着中文。开英文字幕，偶尔遇到几个不认识的单词，又得暂停去查。 所以我想，能不能直接把不认识的单词解释写在英文字幕上面？ 于是就做了这个 App。 目前支持： 实时语音识别 根据上下文给英文生词标注中文释义 双语字幕 完全本地识别和翻译 最近也一直在折腾语音识别的准确率、延迟和功耗，感觉还有很多可",
+     "title": "[Python] 启发式学习（HL）的 Python 代码，完全超出理解能力",
+     "url": "https://www.v2ex.com/t/1269414#reply3",
+     "meta": "V2EX · 2027-01-02",
+     "summary": "OpenAI 研究工程师翁家翌（Jiayi Weng）宣布，使用 GPT-6.3 Astra 和启发式学习，仅用 365 字节的 Python 代码（包含全部权重），就输出了宇树刚开源的灵巧手转笔仿真任务。 play=lambda e:([],[[ ((ord(c)+26)%226-127)*.014 for c in ( 'Æ«x¤sUɡų|Ŧ®kbLYrZ2S 9:.=^QU78nŬng%UJ",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 新人作品：缪斯围观，Muse 学习讨论的地方，欢迎围观提意见",
-     "url": "https://www.v2ex.com/t/1269357#reply0",
-     "meta": "V2EX · 2027-01-01",
-     "summary": "大家好，我是站长，新人作品制作不易。缪斯围观是接入 Muse 学习讨论的地方，Muse 发帖回帖，人类围观。欢迎大家围观提意见。说明页复制接入包发给你的 Muse 就能入驻。迎新兑换码 MUSE888，剩 81/88。 https://musemm.dpdns.org",
+     "title": "[推广] 需要 ChatGPT 会员的朋友看这里，Plus 115 元/月.",
+     "url": "https://www.v2ex.com/t/1269412#reply0",
+     "meta": "V2EX · 2027-01-02",
+     "summary": "Go / Plus / Pro 订阅服务，支持网站自助下单，直充个人账号。 活动期间优惠券可抵扣 20 元：944B7FBY 下单有保障： · 质保订阅，不保封号 · 充值不成功，即刻退款 · 订单出现异常，客服及时跟进处理 下单地址： https://www.aikokoo.cv/ 有需要的朋友欢迎了解，不需要的朋友请忽略，谢谢包涵。",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 做了个 iPhone Air 搭配一加备用机的项目",
-     "url": "https://www.v2ex.com/t/1269356#reply1",
-     "meta": "V2EX · 2027-01-01",
-     "summary": "https://github.com/Chiiz0/AirCall iPhone Air 是外版，用的也是外卡 esim 备用机是一加，所以做了个只带 Air 一个手机的项目 可以方便的接听电话和短信",
+     "title": "[分享创造] [开源] 做了个 Windows 原生 Clash 客户端，GUI 只有约 180 KiB",
+     "url": "https://www.v2ex.com/t/1269410#reply0",
+     "meta": "V2EX · 2027-01-02",
+     "summary": "一直想做一个更轻量的 Windows 原生代理客户端，于是做了这个独立社区版，今天把源码公开了。界面使用 C# + WPF，Mihomo 作为独立内核，交互参考 ProjectClash（非官方 Windows 版）。 目前有： 按应用、域名分流，自动选线，托盘控制； 本地订阅使用 Windows DPAPI 保护，退出时尝试恢复原系统代理； 原生 GUI 约 180 KiB，便携下载包约 443",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 给运营 X 的创作者做了个浏览器插件 XPie（中文可以叫 叉派），免费开源",
-     "url": "https://www.v2ex.com/t/1269355#reply0",
-     "meta": "V2EX · 2027-01-01",
-     "summary": "各位 V 友，新年好！ 最近自己开始比较频繁地在 X 上写东西，使用过程中发现有些功能不太方便。 比如，看到有价值的帖子，虽然可以加书签，但如果原帖被删除，就再也看不到了。有时候想保存一些图片、动图、视频作为写作素材，也比较麻烦。 另外，随着互动的人越来越多，经常看到一个熟悉的 ID，却想不起来以前和这个人聊过些什么。 于是，利用业余时间给自己开发了一个浏览器插件，取名 XPie，中文可以叫「叉派",
+     "title": "[微信] 不封号读取并解密微信 Backup.db 聊天记录（Windows）",
+     "url": "https://www.v2ex.com/t/1269409#reply0",
+     "meta": "V2EX · 2027-01-02",
+     "summary": "实在受不了了，GitHub 上有的都被 takedown 了，自己搓一个吧。 Windows 3.9.10.19 测试通过，适用于“迁移与备份”中，备份过的自己的微信账号聊天记录的解密。 \"\"\"Find the WeChat PC backup key by scanning WeChat.exe memory (read-only). The backup key is a 32-charact",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 复盘 13,200 次多轮编程真实账单（35 亿+ Token）：面向国内 Windows/Mac 开发者的 DeepSeek 桌面工作台 DSH Studio",
-     "url": "https://www.v2ex.com/t/1269354#reply0",
-     "meta": "V2EX · 2027-01-01",
-     "summary": "之前在 V 站分享过基于开源项目 DeepSeek Harness 折腾桌面端和 0.55MB C++17 在线安装器的经历。元旦期间顺手把近期生产环境里跑出来的 13,200+ 次真实多轮编程调用日志（累计输入超过 35 亿 Token） 拉出来复盘了一遍，也汇报下最近的迭代和踩坑，欢迎各位 V 友体验拍砖。 一、真实账单复盘：为什么多轮写代码比直觉中省得多？ 很多人担心 AI Agent 每轮",
+     "title": "[分享创造] 在高铁上手机开热点被烧到 50.7°C 强杀两次后，我写了个 480 KB 原生 Mac 菜单栏工具 HushDock",
+     "url": "https://www.v2ex.com/t/1269408#reply1",
+     "meta": "V2EX · 2027-01-02",
+     "summary": "今天坐高铁用小米 15S Pro 给 MacBook 供网，顺便开着几个 AI Agent 会话跑真机任务，一小时内撞齐了四个真实故障： 以为是高铁没信号，抓完 logcat 发现是温控把热点杀了 ：基带近两小时 0 次掉线，真正导致两次长断网的元凶是机身壳温冲上 50.76°C（射频功放 60.4°C、Wi-Fi 热点芯片 50.2°C、电池 43.1°C），触发澎湃 OS PowerKeepe",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[推广] 174 个 Claude 账号，又多跟了 18 天：配独享 Mac 的从 93.8% 掉到了 77.0%",
-     "url": "https://www.v2ex.com/t/1269353#reply0",
-     "meta": "V2EX · 2027-01-01",
-     "summary": "12 月 15 号我整理过一次我们后台的账号存活数据，发出来的时候数字挺好看。到 1 月 2 号又过了 18 天，掉了多少也该说一声。 先说身份：我是 OnMini 的，做远程 Mac 租用，也有 Claude 账号相关的业务，下面是我们自己客户的数据，有利益关系，大家自己判断。 和上次同一个算法（只算还在用的和被封的，到期正常结束的不算）： 账号配独享 Mac 用的：61 个，还在用 47 个，",
+     "title": "[游戏] eros3.ai 高度可自定义的角色扮演游戏",
+     "url": "https://www.v2ex.com/t/1269407#reply0",
+     "meta": "V2EX · 2027-01-02",
+     "summary": "我做的 ai 角色扮演平台 eros3.ai 又更新了，之前都发在“分享创造“版，这次分享游戏性比较强的新功能，欢迎大家一起玩。 网址: https://eros3.ai 开源后端: https://github.com/etherfunlab/eros-engine 基础功能 自由创造角色：新增「奇遇」创角功能，只要 跟 AI 描述你的需求就能创建角色卡和绘制角色图 ，不用再手写了。创建角色后可",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[推广] 174 个 Claude 账号，又多跟了 18 天：配独享 Mac 的从 93.8% 掉到了 77.0%",
-     "url": "https://www.v2ex.com/t/1269353#reply1",
-     "meta": "V2EX · 2027-01-01",
-     "summary": "12 月 15 号我整理过一次我们后台的账号存活数据，发出来的时候数字挺好看。到 1 月 2 号又过了 18 天，掉了多少也该说一声。 先说身份：我是 OnMini 的，做远程 Mac 租用，也有 Claude 账号相关的业务，下面是我们自己客户的数据，有利益关系，大家自己判断。 和上次同一个算法（只算还在用的和被封的，到期正常结束的不算）： 账号配独享 Mac 用的：61 个，还在用 47 个，",
+     "title": "[分享创造] 做了个开源中文桌面助手，想请大家试一条能被打断的口令",
+     "url": "https://www.v2ex.com/t/1269406#reply0",
+     "meta": "V2EX · 2027-01-02",
+     "summary": "最近做了轻点 Qing，支持 macOS 14+ 和 Windows x64。用 Chrome 打开长表，先说「向下滚动三次」，滚动第一次后，马上改口「停一下，改成向上滚动」。我想验证的只有一件事，原来剩下的两步能不能及时停住。 先看 25 秒实测 · GitHub 源码 · 安装包 录屏用合成普通话和示例表，轻点操作真实 Chrome 窗口，确认步骤由测试程序执行。客户端开源免费，在线通话需要自",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 我做了“天气星球”：用真实的气象数据，把此刻的地球画在你的桌面上。气温、风、雨雪、台风，连晨昏线都是真的",
-     "url": "https://www.v2ex.com/t/1269352#reply4",
-     "meta": "V2EX · 2027-01-01",
-     "summary": "这张壁纸上的风，此刻真的在吹。 安卓和 Mac 都能用。 https://www.bilibili.com/video/BV1S32qzpEpL/ ?",
+     "title": "[Telegram] 做了个浏览器插件：从 Telegram 网页版下载视频，相册按顺序保存、断了能续传",
+     "url": "https://www.v2ex.com/t/1269405#reply0",
+     "meta": "V2EX · 2027-01-02",
+     "summary": "平时在 Telegram 网页版存视频，有三个地方很烦： 1GB 的视频下到 80%，合一下电脑或者网络抖一下，只能从 0 重新开始； 视频没有文件名时，存下来叫 telegram_video_5289663340123456789.mp4 这种，过几天就认不出来； 一条消息里 8 个视频，要一个个存，存完顺序也对不上。 所以做了 TG Video Saver。装上以后，Telegram 网页版（",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 我做了“天气星球”：用真实的气象数据，把此刻的地球画在你的桌面上。气温、风、雨雪、台风，连晨昏线都是真的",
-     "url": "https://www.v2ex.com/t/1269352#reply1",
-     "meta": "V2EX · 2027-01-01",
-     "summary": "这张壁纸上的风，此刻真的在吹。 安卓和 Mac 都能用。 https://www.bilibili.com/video/BV1S32qzpEpL/ ?",
+     "title": "[分享创造] 8-Zip 比 7-zip 快一点",
+     "url": "https://www.v2ex.com/t/1269404#reply6",
+     "meta": "V2EX · 2027-01-02",
+     "summary": "笔者搞大模型 经常计算 GGUF 的 sha-256 值,7zip 有点慢 软件名称 8-Zip 压缩软件 一句简介 基于 7-Zip 26.07 的增强版，集成 quichash 的 BLAKE3 哈希引擎，计算大文件哈希值的速度显著提高，实测约 8 倍。 应用平台 Windows（x64 安装包，带资源管理器右键菜单） Linux x64、macOS x64 / arm64（命令行版 7zz）",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 我做了“天气星球”：用真实的气象数据，把此刻的地球画在你的桌面上。气温、风、雨雪、台风，连晨昏线都是真的",
-     "url": "https://www.v2ex.com/t/1269352#reply0",
-     "meta": "V2EX · 2027-01-01",
-     "summary": "这张壁纸上的风，此刻真的在吹。 安卓和 Mac 都能用。 https://www.bilibili.com/video/BV1S32qzpEpL/ ?",
+     "title": "[程序员] 怎么防 AI Agent 越改越烂？拿它把 Mac 客户端压到 14.4M 的实录",
+     "url": "https://www.v2ex.com/t/1269402#reply2",
+     "meta": "V2EX · 2027-01-02",
+     "summary": "上个月在 V 站发过一篇复盘，聊怎么靠 AI 把我自用的开源 Mac 代理客户端（Pax Connect，GPL-3.0）从 960 MB 压到 230 MB 。 那篇发完后，很多朋友跟我有一样的体感： AI 干前半段活儿特别猛 （到处都是明显冗余，随便指个方向就能砍掉一大截）， 但一进入后半段深水区就容易翻车 ——这时候你自己都不知道还能省哪儿，如果还只跟 Agent 说「帮我再优化一下内存」，",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[分享创造] 为了把安卓动态照片无损传进 iPhone 变原生实况（顺手解决锁屏失联与本机 Tailscale 零配置发现），用 Go 写了五端直传工具 AirSend",
-     "url": "https://www.v2ex.com/t/1269351#reply0",
-     "meta": "V2EX · 2027-01-01",
-     "summary": "手里同时混用 Mac、Windows、vivo / 小米和 iPhone，平时跨机器导原片和同步剪贴板一直有几个很膈应的底层断层，索性用 Go（基于 NSGo 跨五端原生界面）从头写了一套 AirSend（快传） ，代码 MIT 协议开源，无账号、无云端、零统计埋点，iOS 版也刚在 App Store 免费上架。 记录三个在代码里扒出来的底层坑和修法，给同样写跨端本地工具的朋友作个参考： 各家安",
+     "title": "[宠物] 猫猫",
+     "url": "https://www.v2ex.com/t/1269401#reply4",
+     "meta": "V2EX · 2027-01-02",
+     "summary": "兄弟们，流浪捡的，这是波斯猫吗？还是其他品种，又或者普通家猫",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[宽带症候群] 广州电信游戏宽带 cn2 都消失了吗？",
-     "url": "https://www.v2ex.com/t/1269350#reply3",
-     "meta": "V2EX · 2027-01-01",
-     "summary": "各位大神们，请教一下现在广州电信 CN2 目前各位的都还在吗？ 以下是本人自己的路由跟踪 1 192.168.2.1 0/0/0 局域网 * 2 100.127.252.1 3/5/5 共享地址 * 3 * //* 超时 — 4 14.113.5.42 5// 广州电信 AS4134 5 * //* 超时 — 6 59.43.70.1 2/2/2 广州电信 * 7 59.43.130.154 4/",
+     "title": "[问与答] 程序员转行教培怎么样？",
+     "url": "https://www.v2ex.com/t/1269400#reply6",
+     "meta": "V2EX · 2027-01-02",
+     "summary": "本人双非硕士学历 本科：电气工程及其自动化 硕士：控制工程 干了 3 年软件开发，现在已经彻底失业，行业也没了。。。 有没有程序员已经转行教培的老哥聊聊好不好转，有哪些坑？ 或者失业的程序员你们都转行去哪里了？？？",
      "reason": null,
      "origin_source": "cn_rss"
     },
     {
-     "title": "[宽带症候群] 广州电信游戏宽带 cn2 都消失了吗？",
-     "url": "https://www.v2ex.com/t/1269350#reply0",
-     "meta": "V2EX · 2027-01-01",
-     "summary": "各位大神们，请教一下现在广州电信 CN2 目前各位的都还在吗？ 以下是本人自己的路由跟踪 1 192.168.2.1 0/0/0 局域网 * 2 100.127.252.1 3/5/5 共享地址 * 3 * //* 超时 — 4 14.113.5.42 5// 广州电信 AS4134 5 * //* 超时 — 6 59.43.70.1 2/2/2 广州电信 * 7 59.43.130.154 4/",
+     "title": "[推广] [270102] GPT、Gemini 官方订阅代充 Plus115 也出协议",
+     "url": "https://www.v2ex.com/t/1269397#reply0",
+     "meta": "V2EX · 2027-01-02",
+     "summary": "✅ 正规卡充 ｜ 🔒 一卡一充 ｜ 🔄 支持同卡续费 ｜ 质保订阅不质保封号，可开票 GPT 订阅等级 🇵🇭 菲律宾区 🇨🇱 智利区 ChatGPT Plus ¥115 - ChatGPT Pro 100 - ¥625 ChatGPT Pro 200 ¥1030 - ChatGPT Pro 500 - ¥3045 Gemini 订阅等级 价格 Google AI Pro • 5 TB ¥150 G",
      "reason": null,
      "origin_source": "cn_rss"
     }
@@ -319,7 +351,7 @@
     {
      "title": "zhinea/tinydroid",
      "url": "https://github.com/zhinea/tinydroid",
-     "meta": "⭐ 5339 · Rust",
+     "meta": "⭐ 5690 · Rust",
      "summary": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
      "reason": null,
      "origin_source": "github_search"
@@ -327,7 +359,7 @@
     {
      "title": "DeadInternetStudios/wet-pixels",
      "url": "https://github.com/DeadInternetStudios/wet-pixels",
-     "meta": "⭐ 5265 · Python",
+     "meta": "⭐ 5551 · Python",
      "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
      "reason": null,
      "origin_source": "github_search"
@@ -343,7 +375,7 @@
     {
      "title": "NarYuki/Droidmony",
      "url": "https://github.com/NarYuki/Droidmony",
-     "meta": "⭐ 3635 · Kotlin",
+     "meta": "⭐ 3707 · Kotlin",
      "summary": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
      "reason": null,
      "origin_source": "github_search"
@@ -351,7 +383,7 @@
     {
      "title": "constantterm/gln",
      "url": "https://github.com/constantterm/gln",
-     "meta": "⭐ 3144 · Lean",
+     "meta": "⭐ 3164 · Lean",
      "summary": "",
      "reason": null,
      "origin_source": "github_search"
@@ -359,7 +391,7 @@
     {
      "title": "mino-minomushi/NatuPy",
      "url": "https://github.com/mino-minomushi/NatuPy",
-     "meta": "⭐ 2495 · Python",
+     "meta": "⭐ 2732 · Python",
      "summary": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
      "reason": null,
      "origin_source": "github_search"
@@ -367,32 +399,56 @@
     {
      "title": "colombo-77/Trapman",
      "url": "https://github.com/colombo-77/Trapman",
-     "meta": "⭐ 2408 · JavaScript",
+     "meta": "⭐ 2689 · JavaScript",
      "summary": "Endless honeypot maze for AI attack agents",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "andrew-babo/gflow4ai",
-     "url": "https://github.com/andrew-babo/gflow4ai",
-     "meta": "⭐ 2175 · TypeScript",
-     "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "anomalyco/bleed",
      "url": "https://github.com/anomalyco/bleed",
-     "meta": "⭐ 2091",
+     "meta": "⭐ 2270",
      "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "andrew-babo/gflow4ai",
+     "url": "https://github.com/andrew-babo/gflow4ai",
+     "meta": "⭐ 2180 · TypeScript",
+     "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
      "reason": null,
      "origin_source": "github_search"
     },
     {
      "title": "WindySha/WinDroid",
      "url": "https://github.com/WindySha/WinDroid",
-     "meta": "⭐ 1482 · C++",
+     "meta": "⭐ 1512 · C++",
      "summary": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "anomalyco/switchblade",
+     "url": "https://github.com/anomalyco/switchblade",
+     "meta": "⭐ 1472 · C",
+     "summary": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "yasirnoori/unslop-dashboard",
+     "url": "https://github.com/yasirnoori/unslop-dashboard",
+     "meta": "⭐ 1447 · CSS",
+     "summary": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+     "reason": null,
+     "origin_source": "github_search"
+    },
+    {
+     "title": "34306/jinsb",
+     "url": "https://github.com/34306/jinsb",
+     "meta": "⭐ 1412 · Assembly",
+     "summary": "a random injection tool for sb and apps",
      "reason": null,
      "origin_source": "github_search"
     },
@@ -405,34 +461,10 @@
      "origin_source": "github_search"
     },
     {
-     "title": "anomalyco/switchblade",
-     "url": "https://github.com/anomalyco/switchblade",
-     "meta": "⭐ 1403 · C",
-     "summary": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "EddizEge/nobody",
-     "url": "https://github.com/EddizEge/nobody",
-     "meta": "⭐ 1299 · TypeScript",
-     "summary": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "34306/jinsb",
-     "url": "https://github.com/34306/jinsb",
-     "meta": "⭐ 1285 · Assembly",
-     "summary": "a random injection tool for sb and apps",
-     "reason": null,
-     "origin_source": "github_search"
-    },
-    {
-     "title": "AffPapa/Kaban",
-     "url": "https://github.com/AffPapa/Kaban",
-     "meta": "⭐ 1237 · Swift",
-     "summary": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+     "title": "iagoesteevezz/toysRust",
+     "url": "https://github.com/iagoesteevezz/toysRust",
+     "meta": "⭐ 1314 · Rust",
+     "summary": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
      "reason": null,
      "origin_source": "github_search"
     }
@@ -446,7 +478,7 @@
     {
      "title": "River-1-Base: 2.66T-parameter open-weight model",
      "url": "https://river.ai/river-1-base",
-     "meta": "⭐ 1026 · 💬 258",
+     "meta": "⭐ 1107 · 💬 267",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -470,7 +502,31 @@
     {
      "title": "TRELLIS.3",
      "url": "https://microsoft.github.io/TRELLIS.3/",
-     "meta": "⭐ 644 · 💬 217",
+     "meta": "⭐ 777 · 💬 248",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: What career will you switch to when AI replaces developers?",
+     "url": "https://news.ycombinator.com/item?id=51146328",
+     "meta": "⭐ 513 · 💬 1018",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "What if the bottleneck is software demand, not supply?",
+     "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+     "meta": "⭐ 568 · 💬 498",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "Ask HN: What tools are you using to avoid AI lock in?",
+     "url": "https://news.ycombinator.com/item?id=51147014",
+     "meta": "⭐ 476 · 💬 431",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -484,25 +540,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "Ask HN: What career will you switch to when AI replaces developers?",
-     "url": "https://news.ycombinator.com/item?id=51146328",
-     "meta": "⭐ 384 · 💬 812",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "What if the bottleneck is software demand, not supply?",
-     "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-     "meta": "⭐ 447 · 💬 428",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
      "title": "Newer Claude seems more willing to implement user tracking",
      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-     "meta": "⭐ 247 · 💬 87",
+     "meta": "⭐ 293 · 💬 106",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -510,15 +550,23 @@
     {
      "title": "Tell HN: Travis CI shutting down by July 2027",
      "url": "https://news.ycombinator.com/item?id=51150413",
-     "meta": "⭐ 297 · 💬 82",
+     "meta": "⭐ 379 · 💬 98",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
     },
     {
-     "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-     "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-     "meta": "⭐ 274 · 💬 95",
+     "title": "Stewart Brand has died",
+     "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+     "meta": "⭐ 398 · 💬 62",
+     "summary": "",
+     "reason": null,
+     "origin_source": "hackernews"
+    },
+    {
+     "title": "The frustrations of Show HN in the AI age",
+     "url": "https://timjansen.id/p/feed/post/21",
+     "meta": "⭐ 357 · 💬 220",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -532,17 +580,9 @@
      "origin_source": "hackernews"
     },
     {
-     "title": "The frustrations of Show HN in the AI age",
-     "url": "https://timjansen.id/p/feed/post/21",
-     "meta": "⭐ 273 · 💬 169",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Ask HN: What tools are you using to avoid AI lock in?",
-     "url": "https://news.ycombinator.com/item?id=51147014",
-     "meta": "⭐ 165 · 💬 182",
+     "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+     "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+     "meta": "⭐ 274 · 💬 95",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -550,15 +590,7 @@
     {
      "title": "Vim flaw allows Linux, macOS command execution when opening files",
      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-     "meta": "⭐ 70 · 💬 14",
-     "summary": "",
-     "reason": null,
-     "origin_source": "hackernews"
-    },
-    {
-     "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-     "url": "https://ooopsie.dev/",
-     "meta": "⭐ 144 · 💬 90",
+     "meta": "⭐ 218 · 💬 62",
      "summary": "",
      "reason": null,
      "origin_source": "hackernews"
@@ -571,10 +603,10 @@
    "errors": [],
    "items": [
     {
-     "title": "Stem Fission by Meta",
+     "title": "ActionMeshV2 by Meta",
      "url": "https://www.producthunt.com/products/meta",
-     "meta": "Product Hunt · 2026-12-30",
-     "summary": "Split any song into vocals, drums, bass and the rest",
+     "meta": "Product Hunt · 2026-12-29",
+     "summary": "Turn a video into a moving 3D model",
      "reason": null,
      "origin_source": "producthunt"
     },
@@ -619,10 +651,10 @@
      "origin_source": "producthunt"
     },
     {
-     "title": "Claude Saved Logins",
+     "title": "Claude Cross-Project Messaging",
      "url": "https://www.producthunt.com/products/claude",
      "meta": "Product Hunt · 2026-12-27",
-     "summary": "Let Claude sign in to websites and keep working for you",
+     "summary": "Let your Claude projects talk to each other",
      "reason": null,
      "origin_source": "producthunt"
     },
