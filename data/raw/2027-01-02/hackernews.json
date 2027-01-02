@@ -1,8 +1,24 @@
 {
  "source": "hackernews",
- "updated_at": "2027-01-02T02:43:28.290146+08:00",
- "count": 27,
+ "updated_at": "2027-01-02T08:27:53.363427+08:00",
+ "count": 46,
  "items": [
+  {
+   "id": "hn-51092557",
+   "title": "Vim flaw allows Linux, macOS command execution when opening files",
+   "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+   "hn_url": "https://news.ycombinator.com/item?id=51092557",
+   "score": 70,
+   "comments": 14,
+   "author": "wondersky",
+   "time_iso": "2026-12-28T19:09:21+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 70
+    }
+   ]
+  },
   {
    "id": "hn-51110706",
    "title": "Analysing 2048 on a 3×3 board",
@@ -56,6 +72,22 @@
     {
      "t": "2027-01-02T02:43:28.290146+08:00",
      "score": 42
+    }
+   ]
+  },
+  {
+   "id": "hn-51125096",
+   "title": "How to squeeze a ballet into 64KiB",
+   "url": "https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/",
+   "hn_url": "https://news.ycombinator.com/item?id=51125096",
+   "score": 40,
+   "comments": 5,
+   "author": "zoenolan",
+   "time_iso": "2026-12-30T22:02:08+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 40
     }
    ]
   },
@@ -140,6 +172,38 @@
    ]
   },
   {
+   "id": "hn-51138188",
+   "title": "Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025",
+   "url": "https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd",
+   "hn_url": "https://news.ycombinator.com/item?id=51138188",
+   "score": 41,
+   "comments": 9,
+   "author": "Jimmc414",
+   "time_iso": "2026-12-31T20:10:46+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 41
+    }
+   ]
+  },
+  {
+   "id": "hn-51142435",
+   "title": "We got a copy of a scammer's computer drive",
+   "url": "https://techxplore.com/news/2026-12-scammer-revealed.html",
+   "hn_url": "https://news.ycombinator.com/item?id=51142435",
+   "score": 40,
+   "comments": 10,
+   "author": "the-mitr",
+   "time_iso": "2027-01-01T03:22:05+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 40
+    }
+   ]
+  },
+  {
    "id": "hn-51143406",
    "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
    "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
@@ -200,6 +264,22 @@
    ]
   },
   {
+   "id": "hn-51144935",
+   "title": "Ask HN: What hidden gems did you ship in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51144935",
+   "hn_url": "https://news.ycombinator.com/item?id=51144935",
+   "score": 56,
+   "comments": 127,
+   "author": "philbo",
+   "time_iso": "2027-01-01T10:08:26+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 56
+    }
+   ]
+  },
+  {
    "id": "hn-51145206",
    "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
    "url": "https://github.com/ianchitdas/Cadence",
@@ -240,8 +320,8 @@
    "title": "localhost has automatic subdomains",
    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
    "hn_url": "https://news.ycombinator.com/item?id=51146184",
-   "score": 629,
-   "comments": 133,
+   "score": 853,
+   "comments": 196,
    "author": "michalc",
    "time_iso": "2027-01-01T12:46:10+00:00",
    "history": [
@@ -252,6 +332,10 @@
     {
      "t": "2027-01-02T02:43:28.290146+08:00",
      "score": 629
+    },
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 853
     }
    ]
   },
@@ -260,8 +344,8 @@
    "title": "Ask HN: What career will you switch to when AI replaces developers?",
    "url": "https://news.ycombinator.com/item?id=51146328",
    "hn_url": "https://news.ycombinator.com/item?id=51146328",
-   "score": 114,
-   "comments": 230,
+   "score": 384,
+   "comments": 812,
    "author": "DGAP",
    "time_iso": "2027-01-01T13:04:49+00:00",
    "history": [
@@ -272,6 +356,42 @@
     {
      "t": "2027-01-02T02:43:28.290146+08:00",
      "score": 114
+    },
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 384
+    }
+   ]
+  },
+  {
+   "id": "hn-51146566",
+   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "url": "https://ooopsie.dev/",
+   "hn_url": "https://news.ycombinator.com/item?id=51146566",
+   "score": 144,
+   "comments": 90,
+   "author": "mattgodbolt",
+   "time_iso": "2027-01-01T13:29:19+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 144
+    }
+   ]
+  },
+  {
+   "id": "hn-51147014",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "hn_url": "https://news.ycombinator.com/item?id=51147014",
+   "score": 165,
+   "comments": 182,
+   "author": "newswangerd",
+   "time_iso": "2027-01-01T14:12:19+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 165
     }
    ]
   },
@@ -336,18 +456,38 @@
    ]
   },
   {
+   "id": "hn-51147904",
+   "title": "Italian Radio 1983: A technical discussion",
+   "url": "https://nihilarity.com/reconstructing-rock-time/",
+   "hn_url": "https://news.ycombinator.com/item?id=51147904",
+   "score": 30,
+   "comments": 4,
+   "author": "nihilarity",
+   "time_iso": "2027-01-01T15:42:15+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 30
+    }
+   ]
+  },
+  {
    "id": "hn-51147905",
    "title": "The frustrations of Show HN in the AI age",
    "url": "https://timjansen.id/p/feed/post/21",
    "hn_url": "https://news.ycombinator.com/item?id=51147905",
-   "score": 162,
-   "comments": 115,
+   "score": 273,
+   "comments": 169,
    "author": "tjansen",
    "time_iso": "2027-01-01T15:42:20+00:00",
    "history": [
     {
      "t": "2027-01-02T02:43:28.290146+08:00",
      "score": 162
+    },
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 273
     }
    ]
   },
@@ -356,8 +496,8 @@
    "title": "What if the bottleneck is software demand, not supply?",
    "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
    "hn_url": "https://news.ycombinator.com/item?id=51147917",
-   "score": 141,
-   "comments": 150,
+   "score": 447,
+   "comments": 428,
    "author": "lokicik",
    "time_iso": "2027-01-01T15:43:02+00:00",
    "history": [
@@ -368,6 +508,10 @@
     {
      "t": "2027-01-02T02:43:28.290146+08:00",
      "score": 141
+    },
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 447
     }
    ]
   },
@@ -428,6 +572,22 @@
    ]
   },
   {
+   "id": "hn-51148415",
+   "title": "6K Monitors",
+   "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+   "hn_url": "https://news.ycombinator.com/item?id=51148415",
+   "score": 40,
+   "comments": 47,
+   "author": "edward",
+   "time_iso": "2027-01-01T16:26:24+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 40
+    }
+   ]
+  },
+  {
    "id": "hn-51148479",
    "title": "Chongqing on Cyberpunk 35mm",
    "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
@@ -452,8 +612,8 @@
    "title": "Newer Claude seems more willing to implement user tracking",
    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
    "hn_url": "https://news.ycombinator.com/item?id=51148557",
-   "score": 87,
-   "comments": 24,
+   "score": 247,
+   "comments": 87,
    "author": "ModelForge",
    "time_iso": "2027-01-01T16:38:30+00:00",
    "history": [
@@ -464,6 +624,26 @@
     {
      "t": "2027-01-02T02:43:28.290146+08:00",
      "score": 87
+    },
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 247
+    }
+   ]
+  },
+  {
+   "id": "hn-51148809",
+   "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+   "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+   "hn_url": "https://news.ycombinator.com/item?id=51148809",
+   "score": 41,
+   "comments": 2,
+   "author": "titusblair",
+   "time_iso": "2027-01-01T16:58:18+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 41
     }
    ]
   },
@@ -512,8 +692,8 @@
    "title": "TRELLIS.3",
    "url": "https://microsoft.github.io/TRELLIS.3/",
    "hn_url": "https://news.ycombinator.com/item?id=51148915",
-   "score": 191,
-   "comments": 68,
+   "score": 644,
+   "comments": 217,
    "author": "lasajar",
    "time_iso": "2027-01-01T17:06:58+00:00",
    "history": [
@@ -524,6 +704,154 @@
     {
      "t": "2027-01-02T02:43:28.290146+08:00",
      "score": 191
+    },
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 644
+    }
+   ]
+  },
+  {
+   "id": "hn-51149801",
+   "title": "Ask HN: Print magazines worth supporting?",
+   "url": "https://news.ycombinator.com/item?id=51149801",
+   "hn_url": "https://news.ycombinator.com/item?id=51149801",
+   "score": 61,
+   "comments": 101,
+   "author": "hentrep",
+   "time_iso": "2027-01-01T18:06:48+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 61
+    }
+   ]
+  },
+  {
+   "id": "hn-51150413",
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "url": "https://news.ycombinator.com/item?id=51150413",
+   "hn_url": "https://news.ycombinator.com/item?id=51150413",
+   "score": 297,
+   "comments": 82,
+   "author": "smsm42",
+   "time_iso": "2027-01-01T18:48:35+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 297
+    }
+   ]
+  },
+  {
+   "id": "hn-51150548",
+   "title": "2026 Letter",
+   "url": "https://danwang.co/2026-letter/",
+   "hn_url": "https://news.ycombinator.com/item?id=51150548",
+   "score": 44,
+   "comments": 5,
+   "author": "tangled",
+   "time_iso": "2027-01-01T18:57:19+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 44
+    }
+   ]
+  },
+  {
+   "id": "hn-51151577",
+   "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+   "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+   "hn_url": "https://news.ycombinator.com/item?id=51151577",
+   "score": 134,
+   "comments": 40,
+   "author": "ChrisArchitect",
+   "time_iso": "2027-01-01T20:14:16+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 134
+    }
+   ]
+  },
+  {
+   "id": "hn-51152038",
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "hn_url": "https://news.ycombinator.com/item?id=51152038",
+   "score": 113,
+   "comments": 25,
+   "author": "freelaptops",
+   "time_iso": "2027-01-01T20:54:03+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 113
+    }
+   ]
+  },
+  {
+   "id": "hn-51152127",
+   "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+   "url": "https://www.heliosinc.ai/engineer",
+   "hn_url": "https://news.ycombinator.com/item?id=51152127",
+   "score": 1,
+   "comments": 0,
+   "author": "oabudayyeh",
+   "time_iso": "2027-01-01T21:00:50+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "id": "hn-51152947",
+   "title": "Weirdstuff Warehouse Reopens",
+   "url": "https://weirdstuff.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=51152947",
+   "score": 35,
+   "comments": 8,
+   "author": "bananaboy",
+   "time_iso": "2027-01-01T22:17:40+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 35
+    }
+   ]
+  },
+  {
+   "id": "hn-51153027",
+   "title": "Is there anything left in the dream of cold fusion?",
+   "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+   "hn_url": "https://news.ycombinator.com/item?id=51153027",
+   "score": 40,
+   "comments": 56,
+   "author": "bcaulfield",
+   "time_iso": "2027-01-01T22:25:11+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 40
+    }
+   ]
+  },
+  {
+   "id": "hn-51153896",
+   "title": "Outperforming Rust's HashMap with 300 Lines of C",
+   "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+   "hn_url": "https://news.ycombinator.com/item?id=51153896",
+   "score": 9,
+   "comments": 7,
+   "author": "fredric-cover",
+   "time_iso": "2027-01-01T23:40:58+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T08:27:53.363427+08:00",
+     "score": 9
     }
    ]
   }
