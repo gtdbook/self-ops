@@ -1,15 +1,15 @@
 {
  "source": "hackernews",
- "updated_at": "2027-01-02T15:29:16.066940+08:00",
- "count": 56,
+ "updated_at": "2027-01-02T23:04:09.629237+08:00",
+ "count": 70,
  "items": [
   {
    "id": "hn-51092557",
    "title": "Vim flaw allows Linux, macOS command execution when opening files",
    "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
    "hn_url": "https://news.ycombinator.com/item?id=51092557",
-   "score": 218,
-   "comments": 62,
+   "score": 305,
+   "comments": 85,
    "author": "wondersky",
    "time_iso": "2026-12-28T19:09:21+00:00",
    "history": [
@@ -20,6 +20,10 @@
     {
      "t": "2027-01-02T15:29:16.066940+08:00",
      "score": 218
+    },
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 305
     }
    ]
   },
@@ -80,18 +84,86 @@
    ]
   },
   {
+   "id": "hn-51120015",
+   "title": "Show HN: Japanese Bug Fights but it's just a signed distance field",
+   "url": "https://hellojomp.com/sdf/",
+   "hn_url": "https://news.ycombinator.com/item?id=51120015",
+   "score": 21,
+   "comments": 3,
+   "author": "hellojomp",
+   "time_iso": "2026-12-30T15:30:57+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 21
+    }
+   ]
+  },
+  {
+   "id": "hn-51120632",
+   "title": "Fonts Can Do What?",
+   "url": "https://techiavellian.com/fonts-can-do-what",
+   "hn_url": "https://news.ycombinator.com/item?id=51120632",
+   "score": 60,
+   "comments": 10,
+   "author": "Bluestein",
+   "time_iso": "2026-12-30T16:18:18+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 60
+    }
+   ]
+  },
+  {
+   "id": "hn-51121170",
+   "title": "I built an open source brush that follows surfaces in a photo",
+   "url": "https://github.com/arunramana/photocraft",
+   "hn_url": "https://news.ycombinator.com/item?id=51121170",
+   "score": 4,
+   "comments": 1,
+   "author": "arunramana",
+   "time_iso": "2026-12-30T17:05:35+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 4
+    }
+   ]
+  },
+  {
    "id": "hn-51122560",
    "title": "3D printing: How we print our own server parts",
    "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
    "hn_url": "https://news.ycombinator.com/item?id=51122560",
-   "score": 51,
-   "comments": 20,
+   "score": 217,
+   "comments": 105,
    "author": "_____k",
    "time_iso": "2026-12-30T18:55:50+00:00",
    "history": [
     {
      "t": "2027-01-02T15:29:16.066940+08:00",
      "score": 51
+    },
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 217
+    }
+   ]
+  },
+  {
+   "id": "hn-51124004",
+   "title": "Toronto Subway (Typeface)",
+   "url": "https://en.wikipedia.org/wiki/Toronto_Subway_(typeface)",
+   "hn_url": "https://news.ycombinator.com/item?id=51124004",
+   "score": 20,
+   "comments": 3,
+   "author": "tripdout",
+   "time_iso": "2026-12-30T20:33:37+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 20
     }
    ]
   },
@@ -112,6 +184,22 @@
    ]
   },
   {
+   "id": "hn-51126426",
+   "title": "My 250-kilowatt home radar system",
+   "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+   "hn_url": "https://news.ycombinator.com/item?id=51126426",
+   "score": 174,
+   "comments": 25,
+   "author": "beala",
+   "time_iso": "2026-12-30T23:56:19+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 174
+    }
+   ]
+  },
+  {
    "id": "hn-51130128",
    "title": "Turn your Mermaid architecture into claymotion",
    "url": "https://suvirbhargav.github.io/claymaid/",
@@ -124,6 +212,22 @@
     {
      "t": "2027-01-02T15:29:16.066940+08:00",
      "score": 87
+    }
+   ]
+  },
+  {
+   "id": "hn-51130398",
+   "title": "How many hours does it take to make a friend?",
+   "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+   "hn_url": "https://news.ycombinator.com/item?id=51130398",
+   "score": 114,
+   "comments": 54,
+   "author": "AFF87",
+   "time_iso": "2026-12-31T09:24:37+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 114
     }
    ]
   },
@@ -188,8 +292,8 @@
    "title": "River-1-Base: 2.66T-parameter open-weight model",
    "url": "https://river.ai/river-1-base",
    "hn_url": "https://news.ycombinator.com/item?id=51136885",
-   "score": 1107,
-   "comments": 267,
+   "score": 1136,
+   "comments": 273,
    "author": "jasondavies",
    "time_iso": "2026-12-31T18:35:42+00:00",
    "history": [
@@ -204,6 +308,10 @@
     {
      "t": "2027-01-02T15:29:16.066940+08:00",
      "score": 1107
+    },
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 1136
     }
    ]
   },
@@ -432,8 +540,8 @@
    "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
    "url": "https://ooopsie.dev/",
    "hn_url": "https://news.ycombinator.com/item?id=51146566",
-   "score": 222,
-   "comments": 101,
+   "score": 268,
+   "comments": 110,
    "author": "mattgodbolt",
    "time_iso": "2027-01-01T13:29:19+00:00",
    "history": [
@@ -444,6 +552,10 @@
     {
      "t": "2027-01-02T15:29:16.066940+08:00",
      "score": 222
+    },
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 268
     }
    ]
   },
@@ -452,8 +564,8 @@
    "title": "Ask HN: What tools are you using to avoid AI lock in?",
    "url": "https://news.ycombinator.com/item?id=51147014",
    "hn_url": "https://news.ycombinator.com/item?id=51147014",
-   "score": 476,
-   "comments": 431,
+   "score": 655,
+   "comments": 570,
    "author": "newswangerd",
    "time_iso": "2027-01-01T14:12:19+00:00",
    "history": [
@@ -464,6 +576,10 @@
     {
      "t": "2027-01-02T15:29:16.066940+08:00",
      "score": 476
+    },
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 655
     }
    ]
   },
@@ -572,8 +688,8 @@
    "title": "What if the bottleneck is software demand, not supply?",
    "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
    "hn_url": "https://news.ycombinator.com/item?id=51147917",
-   "score": 568,
-   "comments": 498,
+   "score": 663,
+   "comments": 566,
    "author": "lokicik",
    "time_iso": "2027-01-01T15:43:02+00:00",
    "history": [
@@ -592,6 +708,10 @@
     {
      "t": "2027-01-02T15:29:16.066940+08:00",
      "score": 568
+    },
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 663
     }
    ]
   },
@@ -776,8 +896,8 @@
    "title": "TRELLIS.3",
    "url": "https://microsoft.github.io/TRELLIS.3/",
    "hn_url": "https://news.ycombinator.com/item?id=51148915",
-   "score": 777,
-   "comments": 248,
+   "score": 849,
+   "comments": 260,
    "author": "lasajar",
    "time_iso": "2027-01-01T17:06:58+00:00",
    "history": [
@@ -796,6 +916,10 @@
     {
      "t": "2027-01-02T15:29:16.066940+08:00",
      "score": 777
+    },
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 849
     }
    ]
   },
@@ -912,6 +1036,22 @@
    ]
   },
   {
+   "id": "hn-51152617",
+   "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+   "url": "https://spacexsi.com/legal/terms-of-service",
+   "hn_url": "https://news.ycombinator.com/item?id=51152617",
+   "score": 326,
+   "comments": 65,
+   "author": "cwal37",
+   "time_iso": "2027-01-01T21:44:14+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 326
+    }
+   ]
+  },
+  {
    "id": "hn-51152947",
    "title": "Weirdstuff Warehouse Reopens",
    "url": "https://weirdstuff.com/",
@@ -984,14 +1124,18 @@
    "title": "2026 in LLMs: The year of tools in a loop",
    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
    "hn_url": "https://news.ycombinator.com/item?id=51154827",
-   "score": 188,
-   "comments": 88,
+   "score": 358,
+   "comments": 174,
    "author": "simonw",
    "time_iso": "2027-01-02T01:14:47+00:00",
    "history": [
     {
      "t": "2027-01-02T15:29:16.066940+08:00",
      "score": 188
+    },
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 358
     }
    ]
   },
@@ -1016,14 +1160,18 @@
    "title": "Stewart Brand has died",
    "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
    "hn_url": "https://news.ycombinator.com/item?id=51155532",
-   "score": 398,
-   "comments": 62,
+   "score": 719,
+   "comments": 131,
    "author": "loganfrederick",
    "time_iso": "2027-01-02T02:42:33+00:00",
    "history": [
     {
      "t": "2027-01-02T15:29:16.066940+08:00",
      "score": 398
+    },
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 719
     }
    ]
   },
@@ -1032,14 +1180,18 @@
    "title": "StarCraft Ghost Full Game Restored (Mostly)",
    "url": "https://ghost.hack.build",
    "hn_url": "https://news.ycombinator.com/item?id=51156201",
-   "score": 111,
-   "comments": 32,
+   "score": 267,
+   "comments": 86,
    "author": "virgilvox",
    "time_iso": "2027-01-02T04:13:42+00:00",
    "history": [
     {
      "t": "2027-01-02T15:29:16.066940+08:00",
      "score": 111
+    },
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 267
     }
    ]
   },
@@ -1064,14 +1216,130 @@
    "title": "Blood language: More sweat and tears than proper benchmarking",
    "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
    "hn_url": "https://news.ycombinator.com/item?id=51156787",
-   "score": 21,
-   "comments": 9,
+   "score": 533,
+   "comments": 202,
    "author": "ai_critic",
    "time_iso": "2027-01-02T05:49:21+00:00",
    "history": [
     {
      "t": "2027-01-02T15:29:16.066940+08:00",
      "score": 21
+    },
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 533
+    }
+   ]
+  },
+  {
+   "id": "hn-51157653",
+   "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+   "url": "https://font.subf.dev/?v=8",
+   "hn_url": "https://news.ycombinator.com/item?id=51157653",
+   "score": 172,
+   "comments": 53,
+   "author": "gpessia",
+   "time_iso": "2027-01-02T08:15:53+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 172
+    }
+   ]
+  },
+  {
+   "id": "hn-51159201",
+   "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+   "url": "https://42-decks.vercel.app/",
+   "hn_url": "https://news.ycombinator.com/item?id=51159201",
+   "score": 142,
+   "comments": 48,
+   "author": "NKosmatos",
+   "time_iso": "2027-01-02T12:08:03+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 142
+    }
+   ]
+  },
+  {
+   "id": "hn-51159760",
+   "title": "Greece becomes first EU country to ban social media for children under 15",
+   "url": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15",
+   "hn_url": "https://news.ycombinator.com/item?id=51159760",
+   "score": 62,
+   "comments": 39,
+   "author": "muhuhuhaha",
+   "time_iso": "2027-01-02T13:19:07+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 62
+    }
+   ]
+  },
+  {
+   "id": "hn-51159838",
+   "title": "CoMaps release 2026.12.27 – Indoor maps",
+   "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+   "hn_url": "https://news.ycombinator.com/item?id=51159838",
+   "score": 105,
+   "comments": 27,
+   "author": "zerof1l",
+   "time_iso": "2027-01-02T13:29:44+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 105
+    }
+   ]
+  },
+  {
+   "id": "hn-51160202",
+   "title": "CP/M 2.2 on Physical Hardware",
+   "url": "https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html",
+   "hn_url": "https://news.ycombinator.com/item?id=51160202",
+   "score": 3,
+   "comments": 0,
+   "author": "AlexeyBrin",
+   "time_iso": "2027-01-02T14:10:34+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "id": "hn-51160209",
+   "title": "The Death of the Screen, for the Better",
+   "url": "https://vedtam.go.ro/blog/the-death-of-the-screen/",
+   "hn_url": "https://news.ycombinator.com/item?id=51160209",
+   "score": 7,
+   "comments": 0,
+   "author": "vedtam",
+   "time_iso": "2027-01-02T14:11:25+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 7
+    }
+   ]
+  },
+  {
+   "id": "hn-51160450",
+   "title": "I don't get the 'Weight-Space Programming' hype",
+   "url": "https://char.lt/blog/2027/01/on-weight-space-programming/",
+   "hn_url": "https://news.ycombinator.com/item?id=51160450",
+   "score": 19,
+   "comments": 1,
+   "author": "g0xA52A2A",
+   "time_iso": "2027-01-02T14:31:53+00:00",
+   "history": [
+    {
+     "t": "2027-01-02T23:04:09.629237+08:00",
+     "score": 19
     }
    ]
   }
