@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T11:46:41.578660+08:00",
+ "updated_at": "2027-01-02T11:25:11.944237+08:00",
  "entries": [
   {
    "ts": "2026-11-05T08:24:45.610888+08:00",
@@ -1116,6 +1116,12 @@
    "kind": "token_promote",
    "target": "prefs.tokens",
    "detail": "claude(13次→+4.96)、flash(12次→+4.24)、hy4(12次→+1.85)、anthropic(9次→+3.32)、ask(8次→+2.01)、linux(8次→+2.13)、desktop(6次→+0.50)、caching(6次→+0.97)"
+  },
+  {
+   "ts": "2027-01-02T11:25:11.944237+08:00",
+   "kind": "token_promote",
+   "target": "prefs.tokens",
+   "detail": "claude(12次→+5.00)、hy4(9次→+2.26)、flash(9次→+4.53)、ask(8次→+2.41)、software(6次→+0.50)、open(6次→+3.86)、desktop(6次→+0.97)、api(6次→+0.95)"
   }
  ]
 }
